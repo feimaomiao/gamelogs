@@ -14,5 +14,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      # -I keeps a file such as re.py in this folder from taking the place of a module of Python.
+      - name: The check finds what it should
+        run: python3 -I check_test.py
       - name: Only the expected files, and no personal details
-        run: python3 check.py
+        run: python3 -I check.py

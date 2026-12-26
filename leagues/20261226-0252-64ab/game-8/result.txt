@@ -1,0 +1,14 @@
+Winner: Sisay Turn 10.
+Winota has lost because life total reached 0
+RogSi has lost due to effect of spell 'Pact of Negation'
+RogThras has lost because life total reached 0
+Sisay has won because all opponents have lost
+OUTCOME P0 Winota: loss
+OUTCOME P1 RogSi: loss
+OUTCOME P2 RogThras: loss
+OUTCOME P3 Sisay: win
+
+P0 Winota: decisions 195, tokens executed 280, timeouts 0
+P1 RogSi: decisions 72, tokens executed 96, timeouts 0
+P2 RogThras: decisions 148, tokens executed 160, timeouts 0
+P3 Sisay: decisions 310, tokens executed 507, timeouts 0

@@ -1,0 +1,14 @@
+Winner: Winota Turn 7.
+Winota has won because all opponents have lost
+RogThras has lost because life total reached 0
+Sisay has lost because life total reached 0
+RogSi has lost because life total reached 0
+OUTCOME P0 Winota: win
+OUTCOME P1 RogThras: loss
+OUTCOME P2 Sisay: loss
+OUTCOME P3 RogSi: loss
+
+P0 Winota: decisions 88, tokens executed 148, timeouts 0
+P1 RogThras: decisions 23, tokens executed 25, timeouts 0
+P2 Sisay: decisions 41, tokens executed 89, timeouts 0
+P3 RogSi: decisions 55, tokens executed 85, timeouts 0

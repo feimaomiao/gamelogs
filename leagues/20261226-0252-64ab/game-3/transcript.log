@@ -1,0 +1,666 @@
+[   2.3] P0 HAND: Glen Elendra Archmage; Pact of Negation; Paradise Mantle; Springleaf Drum; Chain of Vapor; Birds of Paradise; Elvish Mystic
+[  57.9] P0 REASON: Mulligan. The hand has no land at all. Birds, Elvish Mystic, Springleaf Drum, Paradise Mantle, Pact and Chain of Vapor are all spells that need mana from somewhere. Without a land I cannot cast Kinnan on turn 2 or make a turn-3 activation, and the win (Kinnan activation at seven mana) needs a land. The first mulligan is free, and a zero-land hand is clearly a mulligan. Vs turbo RogSi and Yuriko in the pod, I want a real hand with lands and Kinnan.
+[  58.0] P0: Kinnan, you are going first! / Do you want to keep your hand? -> cancel [Mulligan]
+[  58.2] P1 HAND: Talon Gates of Madara; Linvala, Keeper of Silence; Gleaming Splendor; Delighted Halfling; Verdant Catacombs; Deafening Silence; Solitude
+[  67.8] P1 REASON: Keep plan. Hand: Verdant Catacombs, Talon Gates, Delighted Halfling, Deafening Silence, Solitude, Linvala, Gleaming Splendor. Turn 1: Catacombs for a Forest, Halfling. Turn 2: Forest, Gates, Halfling (white for legendary Sisay), which is 3 mana, so I need one land by turn 3 to cast Sisay from the command zone (4 mana). Interaction: Deafening Silence, Solitude (evoke by exiling a white card), Linvala. Win: Sisay on turn 3 or 4, then tutor Ashaya/Emiel or lock pieces. Opponents faster: RogSi (turn 2 Ad Nauseam with protection) and Kinnan (mana creatures turn 2), so Deafening Silence and Solitude must answer the first key spell. Keep at seven because the hand has two spells that stop a turbo start and a mana dork.
+[  68.9] P1: Kinnan is going first. / Sisay, you are going 2nd. / Do you want to keep your hand? -> ok [Keep]
+[  68.9] P2 HAND: Fblthp, Impossibly Lost; Marsh Flats; Force of Will; Bloodstained Mire; Enter the Infinite; Commandeer; Doomsday
+[  76.4] P2 REASON: Hand: Marsh Flats, Bloodstained Mire (both fetch only Swamps, no blue source), Force of Will, Fblthp, Commandeer, Enter the Infinite, Doomsday. No turn 2 Yuriko, no one-drop, and Doomsday needs BBB which two fetches cannot give. Plan if kept: pitch Commandeer to Force of Will, fetch Swamp, hope for Island. Win turn: Doomsday is too far away; no real win line by turn 5 without more lands. Nothing stops a faster opponent except Force of Will. Kinnan has mulliganed to 7 and RogSi is a turbo deck. Mulligan the free one to find a real land/one-drop and a counterspell.
+[  77.4] P2: Kinnan is going first. / Yuriko, you are going 3rd. / Do you want to keep your hand? -> cancel [Mulligan]
+[  77.6] P3 HAND: Necropotence; Mystic Remora; City of Traitors; Force of Will; Force of Negation; Verdant Catacombs; Imperial Seal
+[  89.3] P3 REASON: Hand: Necropotence, Mystic Remora, City of Traitors, Force of Will, Force of Negation, Verdant Catacombs, Imperial Seal. Mana: Catacombs can fetch a Swamp or a dual Swamp (Underground Sea, Watery Grave) for B or U, City gives CC once, Seal costs B. No blue or black source in hand beyond the fetch, so Remora and Necropotence (BBB) cannot come down on turns 1 or 2. Plan if kept: T1 Catacombs for a Swamp, Seal for Ad Nauseam or a mana rock to the top, T2 City and a land, T3 Ad Nauseam only with luck. Expected win turn: about turn 4 to 5 at best, and nothing in hand stops a faster turbo start before then except the two counterspells, which need pitch cards I have. This is a C hand under the guide (no S or A line on turn 2 or 3). Mulligan, using the free one. Table talk: none.
+[  89.6] P3: Kinnan is going first. / RogSi, you are going 4th. / Do you want to keep your hand? -> cancel [Mulligan]
+[  89.8] P0 HAND: Chain of Vapor; Green Sun's Zenith; Collector Ouphe; Archdruid's Charm; Volatile Stormdrake; Pili-Pala; Saruli Caretaker
+[  93.0] P0 REASON: Mulligan again. This seven also has no land: Chain of Vapor, Green Sun's Zenith, Collector Ouphe, Archdruid's Charm, Volatile Stormdrake, Pili-Pala and Saruli Caretaker. Green Sun's Zenith and Pili-Pala need mana I cannot make. Keeping seven spells with no land loses to RogSi or Yuriko. Going to six and taking the best of the new seven, looking for lands and a Kinnan or a mana creature on turn 1 or 2.
+[  93.1] P0: Kinnan, you are going first! / Do you want to keep your hand? -> cancel [Mulligan]
+[  93.2] P0 HAND: Paradise Mantle; Great Oak Guardian; City of Brass; Gigantoplasm; Multiversal Passage; Glen Elendra Archmage; Mana Confluence
+[ 100.7] P0 REASON: Keeping this six, after bottoming Great Oak Guardian (six mana, too slow here). Kept: City of Brass, Multiversal Passage, Mana Confluence (three lands), Paradise Mantle, Gigantoplasm, Glen Elendra Archmage. Plan: turn 1 Passage (Forest, pay 2 life for an untapped land or tapped if the life matters), turn 2 City or Confluence, turn 3 hold Glen Elendra or Mantle with a creature. No Kinnan in hand, so the win is not close: the key piece is drawing Kinnan or a mana creature, and I hope to have a land plus Kinnan by turn 3. Nothing in my hand stops a faster opponent except Glen Elendra, which counters noncreature spells like Ad Nauseam or Oracle for U. Going to five would be worse, so I keep six.
+[ 101.1] P0: Return 1 card(s) to the bottom of your library -> #45 [Great Oak Guardian] cancel
+[ 101.1] P2 HAND: Gush; Street Wraith; Prismatic Vista; Command Tower; Sea Gate Restoration; Nashi, Moon Sage's Scion; Mystic Remora
+[ 110.4] P2 REASON: Second hand (7 cards, first mulligan already used): Command Tower (U or B), Prismatic Vista (fetches Island or Swamp), Mystic Remora, Nashi, Gush, Street Wraith, Sea Gate Restoration. Two sources, no counterspell, no one-drop, no protection. Plan: turn 1 Command Tower for Mystic Remora (U); turn 2 Vista for a Swamp or Island; turn 3 Nashi (1BB) if a third land comes, and Remora draws off the noncreature spells of the turbo players. Win by about turn 5 with Nashi ninjutsu on an unblocked attacker or with Gush for cards. Nothing stops a faster opponent except Remora's cards, so this is weak. A six-card hand is a real cost, and this keep has a cheap engine, so I keep. Everything I have says the other decks will be faster than me; I will need to stop RogSi's Ad Nauseam or Necropotence with whatever I draw.
+[ 110.7] P2: Kinnan is going first. / Yuriko, you are going 3rd. / Do you want to keep your hand? -> ok [Keep]
+[ 110.7] P3 HAND: Daze; Command Tower; Gamble; Lion's Eye Diamond; Pact of Negation; Jeska's Will; Misty Rainforest
+[ 123.3] P3 REASON: Second hand (7): Daze, Command Tower, Gamble, Lion's Eye Diamond, Pact of Negation, Jeska's Will, Misty Rainforest. Mana: Misty fetches an Island on T1 (1 life), Command Tower gives U, B or R (my commanders are blue, black and red), so T2 gives two mana, and Daze is free with the Island. Gamble on T2 (R from Tower) tutors Ad Nauseam or Necropotence, and the random discard is the cost. Win plan: T2 Gamble, then a third land by T4 and Ad Nauseam or Necropotence with protection from Pact or Daze, so around turn 4 to 5. Honest read: a C hand under the guide, but the second mulligan would cost a card and the 6-card hand is no better. Nothing in hand stops a faster opponent before turn 4 except Daze and Pact, which I hold for their win spells. Keep. Table talk: none.
+[ 123.7] P3: Kinnan is going first. / RogSi, you are going 4th. / Do you want to keep your hand? -> ok [Keep]
+[ 123.8] P0 HAND: Multiversal Passage; Botanical Sanctum; Force of Vigor; Flusterstorm; Stunt Double; Yavimaya Coast; Marvin, Murderous Mimic
+[ 139.7] P0: Return 2 card(s) to the bottom of your library -> #34 [Flusterstorm] #86 [Stunt Double]
+[ 139.8] P0 HAND: Multiversal Passage; Botanical Sanctum; Force of Vigor; Yavimaya Coast; Marvin, Murderous Mimic
+[ 143.2] P0 REASON: Keeping five, the mulligan is already at its limit. Hand: Multiversal Passage, Botanical Sanctum, Yavimaya Coast (three lands, G/U), Marvin, Murderous Mimic and Force of Vigor. Plan: turn 1 Passage naming Forest (pay 2 life to enter untapped if needed), turn 2 Coast or Sanctum and Marvin, turn 3 with four mana Force of Vigor on an artifact (Cursed Totem, Cage or Mox) or hold it on another player's turn for a free cast by exiling a green card. Win plan: none in hand. The key piece is any Kinnan or mana creature drawn, and I hope for it by turn 3. A four-card hand would be worse, so I keep five. Nothing in hand stops a faster opponent except Force of Vigor on an artifact.
+[ 143.5] P0: Kinnan, you are going first! / Do you want to keep your hand? -> ok [Keep]
+[ 143.7] P0 HAND: Multiversal Passage; Botanical Sanctum; Force of Vigor; Yavimaya Coast; Marvin, Murderous Mimic; Spellskite
+[ 146.4] P0 REASON: Turn 1 (P0's turn). Mana: none yet. Lands in hand: Passage, Sanctum, Coast. Nothing costs one. Plan: play Multiversal Passage as a tapped Forest (no 2 life). Turn 2: Sanctum or Coast untapped and Marvin or Spellskite. Cannot win this turn or next. Naming Forest, not Island, because Force of Vigor and Kinnan need G. Say nothing to the table.
+[ 146.5] P0 -> #64.0 [Play land Multiversal Passage]
+[ 147.6] P0: Choose a basic land type -> 2 [Forest]
+[ 148.6] P0: Do you want to pay 2 life? -> cancel [No]
+[ 148.7] P0 HAND: Botanical Sanctum; Force of Vigor; Yavimaya Coast; Marvin, Murderous Mimic; Spellskite
+[ 151.6] P0 -> nextturn
+[ 154.7] P1 -> yield
+[ 156.7] P2 -> yield
+[ 158.7] P1 -> pass
+[ 158.8] P1 HAND: Talon Gates of Madara; Linvala, Keeper of Silence; Gleaming Splendor; Delighted Halfling; Verdant Catacombs; Deafening Silence; Solitude; Arid Mesa
+[ 163.8] P1 -> #190.0 [Play land Verdant Catacombs]
+[ 163.8] P1 HAND: Talon Gates of Madara; Linvala, Keeper of Silence; Gleaming Splendor; Delighted Halfling; Deafening Silence; Solitude; Arid Mesa
+[ 165.6] P1 -> #190.0 [Activate Verdant Catacombs]
+[ 166.7] P1: Pay 1 life? -> ok [Yes]
+[ 167.7] P2 -> yield
+[ 170.5] P1: Select a card from your library -> 2 [Savannah #169]
+[ 174.0] P1 REASON: Turn 1 (my first turn, mana: Savannah G). Cracked Catacombs for Savannah and cast Delighted Halfling. Plan: turn 2 Arid Mesa for Plains and Talon Gates, which gives 4 mana on turn 3 with Halfling, so Sisay comes down on my turn 3 (can I win this turn: no). Nothing else to do with one G, so I hold Deafening Silence (W) for their first key spell. Opponents: RogSi can go off on turn 2, so I keep W open on their turn when I can. Nothing to say to the table yet.
+[ 175.1] P1 -> #123.0 [Cast Delighted Halfling] ok
+[ 176.7] P2 -> yield
+[ 179.5] P3 -> pass
+[ 179.5] P1 HAND: Talon Gates of Madara; Linvala, Keeper of Silence; Gleaming Splendor; Deafening Silence; Solitude; Arid Mesa
+[ 181.5] P1 -> yield
+[ 183.2] P2 -> pass
+[ 183.3] P2 HAND: Gush; Street Wraith; Prismatic Vista; Command Tower; Sea Gate Restoration; Nashi, Moon Sage's Scion; Mystic Remora; Thassa's Oracle
+[ 190.2] P2 REASON: Turn 1 (P2's turn 1). Mana: Command Tower gives U or B, so Mystic Remora now. Drew Thassa's Oracle. Lands in hand: Prismatic Vista, Command Tower, Sea Gate Restoration (back side is a land, enters tapped or pay 3 life). Line: Command Tower, cast Remora with U. Turn 2: Vista for a Swamp, Sea Gate, 3 mana on turn 3 for Nashi (1BB needs two black). Win plan: Nashi ninjutsu or Oracle with Consultation, not turn 1. Opponents' turn-1 plays: Sisay has a Halfling and Kinnan a Passage. Nothing to stop yet. No table talk yet, I have nothing to add.
+[ 190.6] P2 -> #210.0 [Play land Command Tower] #261.0 [Mystic Remora] u ok hold
+[ 190.7] P2 !! No u mana is floating. Dropped the rest of your sequence: ok Your hold still counts.
+[ 191.7] P2: Mystic Remora / Pay Mana Cost: {U} -> ok [pay automatically using [Command Tower#210]] hold
+[ 191.8] P2 HAND: Gush; Street Wraith; Prismatic Vista; Sea Gate Restoration; Nashi, Moon Sage's Scion; Thassa's Oracle
+[ 192.8] P2 -> resolve
+[ 196.0] P3 -> pass
+[ 198.1] P1 -> yield
+[ 201.1] P2 -> yield
+[ 201.4] P3 HAND: Daze; Command Tower; Gamble; Lion's Eye Diamond; Pact of Negation; Jeska's Will; Misty Rainforest; Misdirection
+[ 205.6] P3 -> #359.0 [Play land Misty Rainforest]
+[ 205.6] P3 HAND: Daze; Command Tower; Gamble; Lion's Eye Diamond; Pact of Negation; Jeska's Will; Misdirection
+[ 207.1] P3 -> #359.0 [Activate Misty Rainforest]
+[ 208.2] P3: Pay 1 life? -> ok [Yes]
+[ 209.4] P1 -> yield
+[ 210.5] P2 -> yield
+[ 212.4] P3: Select a card from your library -> 0 [Underground Sea #391]
+[ 216.1] P3 REASON: P3's turn 1. Mana: Underground Sea (U or B), untapped. Command Tower and Commander identity give R next turn. Cannot win this turn. Line: cast Rograkh for {0} from the command zone, keep the Sea open for Daze's alternative cost (return an Island) against a threat. Next turn Command Tower, then Gamble (R) for Ad Nauseam or Necropotence, and Pact of Negation for protection. Opponents: Sisay has Delighted Halfling, Yuriko has Mystic Remora (a tax on my noncreature spells, but not a win). Nothing on the stack worth a counter now. Table talk: none.
+[ 216.5] P3 -> #404.0 [Cast Rograkh, Son of Rohgahh [from Command]] ok
+[ 218.3] P1 -> yield
+[ 219.4] P2 -> yield
+[ 221.5] P3 -> yield
+[ 221.8] P0 HAND: Botanical Sanctum; Force of Vigor; Yavimaya Coast; Marvin, Murderous Mimic; Spellskite; Prime Speaker Vannifar
+[ 229.7] P0 REASON: Turn 2 (P0's turn). Mana: Multiversal Passage (G) now, plus Botanical Sanctum (G or U, enters untapped since I control one other land) this turn, so two mana, G and G/U. Hand: Yavimaya Coast, Marvin, Spellskite, Force of Vigor, Prime Speaker Vannifar (drawn). I cannot win this turn or the next. Line: Sanctum, then Marvin for two. Board: P2 Yuriko has Mystic Remora (an enchantment, so Force of Vigor can kill it later); P1 Sisay has Delighted Halfling; P3 RogSi has Rograkh and Underground Sea. RogSi is the turbo threat, so I look for counterspell or hate pieces. Marvin pressures and keeps Kinnan options open. No talk needed.
+[ 230.2] P0 -> #10.0 [Play land Botanical Sanctum] #58.0 [Marvin, Murderous Mimic] ok
+[ 233.1] P1 -> yield
+[ 234.3] P2 -> yield
+[ 237.7] P3 -> pass
+[ 237.7] P0 HAND: Force of Vigor; Yavimaya Coast; Spellskite; Prime Speaker Vannifar
+[ 239.5] P0 -> nextturn
+[ 252.7] P1 -> pass
+[ 252.8] P1 HAND: Talon Gates of Madara; Linvala, Keeper of Silence; Gleaming Splendor; Deafening Silence; Solitude; Arid Mesa; The Queen of Dale
+[ 258.3] P1 REASON: Turn 2 (my second turn). Mana: Savannah (G or W), Delighted Halfling (any colour for a legendary spell only), Talon Gates (colourless). Playing Talon Gates gives three mana. Plan: Deafening Silence with Savannah W, so that RogSi and Yuriko can cast only one noncreature spell per turn while they set up their turbo start. Then The Queen of Dale, which is legendary, so Halfling's white pays for it with Gates. Next turn: Arid Mesa for Plains gives four mana, so Sisay comes down on turn 3. Nothing can win for them before then as far as I can see, but RogSi has 7 cards and one land, so this stops a two-spell turn. Table: nothing to say yet.
+[ 259.6] P1 -> #181.0 [Play land Talon Gates of Madara]
+[ 259.6] P1 HAND: Linvala, Keeper of Silence; Gleaming Splendor; Deafening Silence; Solitude; Arid Mesa; The Queen of Dale
+[ 262.3] P1: Talon Gates of Madara (181) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (181)] / Select up t… -> ok
+[ 264.2] P1 -> pass
+[ 265.3] P2 -> yield
+[ 267.7] P1 -> #122.0 [Cast Deafening Silence] #169.m0 [Savannah] hold
+[ 267.9] P1 HAND: Linvala, Keeper of Silence; Gleaming Splendor; Solitude; Arid Mesa; The Queen of Dale
+[ 270.8] P1 -> pass
+[ 273.0] P2 -> pass
+[ 278.7] P3 -> pass
+[ 279.9] P1: Mystic Remora (261) / Mystic Remora (261) -  / Pay Mana Cost: {4} -> cancel [do not pay]
+[ 281.0] P2: Do you want to draw a  card? -> ok [Yes]
+[ 282.7] P1 -> pass
+[ 282.7] P2 HAND: Gush; Street Wraith; Prismatic Vista; Sea Gate Restoration; Nashi, Moon Sage's Scion; Thassa's Oracle; Force of Negation
+[ 285.0] P2 -> yield
+[ 286.9] P3 -> pass
+[ 289.9] P1 -> #186.0 [Cast The Queen of Dale] #123.m1 [Delighted Halfling]
+[ 291.2] P1: The Queen of Dale - Creature 2 / 1 / Pay Mana Cost: {1} -> #181.m0 [Talon Gates of Madara]
+[ 292.3] P2 -> yield
+[ 294.2] P3 -> pass
+[ 294.2] P1 HAND: Linvala, Keeper of Silence; Gleaming Splendor; Solitude; Arid Mesa
+[ 297.2] P1 -> yield
+[ 301.0] P2 -> #210.m0 [Command Tower] resolve
+[ 301.1] P2 !! 'resolve' is not a valid answer here.
+[ 302.3] P2: Command Tower (210) / Select Mana to Produce -> ok [Blue]
+[ 304.6] P2 -> pass
+[ 305.8] P1 -> yield
+[ 307.0] P2: Cumulative upkeep for Mystic Remora (261) / Mystic Remora (261) -  / Pay Mana Cost: {1} -> ok [pay automatically]
+[ 308.1] P2 -> pass
+[ 308.2] P2 HAND: Gush; Street Wraith; Prismatic Vista; Sea Gate Restoration; Nashi, Moon Sage's Scion; Thassa's Oracle; Force of Negation; Insidious Dreams
+[ 312.6] P2 -> #274.1 [Play land Sea Gate Restoration]
+[ 312.6] P2 HAND: Gush; Street Wraith; Prismatic Vista; Sea Gate, Reborn; Nashi, Moon Sage's Scion; Thassa's Oracle; Force of Negation; Insidious Dreams
+[ 313.8] P2: Do you want to pay 3 life? -> cancel [No]
+[ 313.8] P2 HAND: Gush; Street Wraith; Prismatic Vista; Nashi, Moon Sage's Scion; Thassa's Oracle; Force of Negation; Insidious Dreams
+[ 315.4] P2 -> yield
+[ 315.7] P3 HAND: Daze; Command Tower; Gamble; Lion's Eye Diamond; Pact of Negation; Jeska's Will; Misdirection; Defense Grid
+[ 354.2] P3 REASON: P3's turn 2. Mana: Underground Sea (U or B) and Command Tower (any colour of Silas and Rograkh, so R is available). Deafening Silence is on the battlefield, so I can cast only one noncreature spell per turn, and Mystic Remora taxes each one. I cannot win this turn or the next: no Ad Nauseam in hand, and Necropotence needs BBB. Line: play Command Tower, cast Gamble for R from the Tower, tutor Sol Ring for mana, and keep the Sea open for a free Daze on their turn. Defense Grid waits, because Silence limits me to one spell a turn. Kinnan has Marvin; Sisay has Silence, the Queen and Halfling; Yuriko has Remora and a 7-card hand. Most urgent threat: Yuriko's hand, which can find Doomsday or Oracle. Table talk: none yet.
+[ 354.7] P3 -> #321.0 [Play land Command Tower] #342.0 [Gamble]
+[ 356.0] P3: Gamble (342) - RogSi searches their library for a card, reveals it, puts it into their hand, then shuffles. RogSi discards a card at random. RogSi shuffles thei… -> #321 [Command Tower]
+[ 359.3] P1 -> yield
+[ 362.9] P2 REASON: RogSi cast Gamble, a tutor, on turn 2 with two lands. Not a win spell yet. I keep Force of Negation (free on their turn by exiling a blue card) for Ad Nauseam or Necropotence. Remora draws me a card off this. Let it resolve. Table talk: nothing to add, I stay quiet to keep my counter hidden.
+[ 363.3] P2 -> pass
+[ 365.2] P3: Mystic Remora (261) / Mystic Remora (261) -  / Pay Mana Cost: {4} -> cancel [do not pay]
+[ 366.6] P2: Do you want to draw a  card? -> ok [Yes]
+[ 366.6] P2 HAND: Gush; Street Wraith; Prismatic Vista; Nashi, Moon Sage's Scion; Thassa's Oracle; Force of Negation; Insidious Dreams; Demonic Tutor
+[ 368.1] P2 -> yield
+[ 368.2] P1 HAND: Linvala, Keeper of Silence; Gleaming Splendor; Solitude; Arid Mesa; Yasharn, Implacable Earth
+[ 371.9] P1: The Queen of Dale (186) / Discard 1 card(s) -> #142 [Gleaming Splendor] ok
+[ 372.0] P3 HAND: Daze; Lion's Eye Diamond; Pact of Negation; Jeska's Will; Misdirection; Defense Grid
+[ 374.1] P3: Select a card from your library -> 70 [Sol Ring]
+[ 377.5] P3 -> yield
+[ 377.9] P0 HAND: Force of Vigor; Yavimaya Coast; Spellskite; Prime Speaker Vannifar; Deadeye Navigator
+[ 385.9] P0 REASON: Turn 3 (P0's third turn). Mana: Passage (G), Sanctum (G or U) and Yavimaya Coast (played now, G/U with 1 damage or C). Three mana. Win this turn: no. Line: play Coast, cast Kinnan for G and U from Sanctum and Passage, and keep Coast open for nothing much. Kinnan is my engine, and it needs 7 mana to activate, so getting it down while the table is busy is the point. Opponents: P1 Sisay has Deafening Silence (one noncreature spell each per turn), The Queen of Dale, and Talon Gates; P2 Yuriko has Mystic Remora (1 age counter) and Sea Gate; P3 RogSi has Rograkh and Silas in the command zone, 6 cards in hand, and just cast Gamble. RogSi is still the turbo threat, and I have no counterspell in hand. Force of Vigor can kill Remora or Deafening Silence later (both enchantments), on my turn with 4 mana or on another turn by exiling Vannifar. Nothing to say to the table yet.
+[ 386.5] P0 -> #99.0 [Play land Yavimaya Coast] #100.0 [Kinnan, Bonder Prodigy] #10.m0 [Botanical Sanctum] u #64.m0 [Multiversal Passage] g
+[ 386.6] P1 !! An opponent acted, so the rest of your sequence was dropped: ok
+[ 386.6] P1 HAND: Linvala, Keeper of Silence; Solitude; Arid Mesa; Yasharn, Implacable Earth
+[ 392.2] P1 -> pass
+[ 395.2] P2 -> yield
+[ 401.4] P3 -> pass
+[ 401.4] P0 HAND: Force of Vigor; Spellskite; Prime Speaker Vannifar; Deadeye Navigator
+[ 404.4] P0 -> nextturn
+[ 409.3] P1 -> yield
+[ 410.5] P1 -> pass
+[ 410.6] P1 HAND: Linvala, Keeper of Silence; Solitude; Arid Mesa; Yasharn, Implacable Earth; Legolas's Quick Reflexes
+[ 421.6] P1 REASON: Turn 3 (my third turn). Mana: Savannah (G/W), Halfling (any colour for legendary), Talon Gates (C), and Arid Mesa fetching Plains (untapped) = 4 mana. Kinnan is on the battlefield with Marvin. Its activation costs 7 and its mana is weak, so it is not an immediate threat. Their turn 4 is their RogSi-style payoff: Gamble found something, and Deafening Silence limits each of them to one noncreature spell. I cast Sisay now, with Savannah G, Plains W, Gates C and Halfling W for the legendary. Next turn Sisay taps for a tutor, and Quick Reflexes (G) can untap her for a second one. Linvala comes down on turn 4 if Kinnan starts to make mana. What wins: a Sisay tutor into Ashaya or Emiel, or a lock. Sisay could die to Yuriko's removal, so I keep Solitude. For the table: nothing yet.
+[ 422.8] P1 -> #105.0 [Play land Arid Mesa]
+[ 422.9] P1 HAND: Linvala, Keeper of Silence; Solitude; Yasharn, Implacable Earth; Legolas's Quick Reflexes
+[ 424.0] P1 -> #105.0 [Activate Arid Mesa]
+[ 425.2] P1: Pay 1 life? -> ok [Yes]
+[ 426.3] P2 -> yield
+[ 429.9] P1: Select a card from your library -> 3 [Temple Garden #183]
+[ 432.0] P1: Do you want to pay 2 life? -> ok [Yes]
+[ 436.0] P1 -> #201.0 [Cast Captain Sisay [from Command]] #169.m1 [Savannah] #183.m0 [Temple Garden] #181.m0 [Talon Gates of Madara] #123.m0 [Delighted Halfling]
+[ 438.3] P2 -> yield
+[ 447.0] P3 REASON: Captain Sisay on the stack from P1. Sisay is a tutor every turn and the centre of their infinite-mana line with Ashaya, so she is a win engine. Every P1 land and Halfling is tapped, so Daze's {1} tax cannot be paid. I counter her now with Daze, paying {1}{U} with Sea and Command Tower rather than returning the Sea. Costs: Mystic Remora may draw them a card, and I lose my own turn's mana, which I could not use anyway. Other holders: Kinnan and Yuriko each have mana open? Kinnan's Coast is tapped-or-free, so nobody else can answer my Daze. Table talk: none, no need to warn anyone.
+[ 447.3] P3 -> #325.0 [Daze]
+[ 447.4] P3 HAND: Lion's Eye Diamond; Pact of Negation; Jeska's Will; Misdirection; Defense Grid
+[ 449.1] P3: Select target spell -> ok
+[ 453.1] P3: Daze (325) - Counter Captain Sisay (201) unless its controller pays {1}. / Pay Mana Cost: {1}{U} -> cancel [do not pay]
+[ 453.1] P3 HAND: Daze; Lion's Eye Diamond; Pact of Negation; Jeska's Will; Misdirection; Defense Grid
+[ 456.1] P3 -> #325.1 [Cast Daze]
+[ 456.3] P3 HAND: Lion's Eye Diamond; Pact of Negation; Jeska's Will; Misdirection; Defense Grid
+[ 457.3] P3: Select target spell -> ok
+[ 458.4] P3: Daze (325) /  - Counter target spell unless its controller pays {1}. (You may return an Island you control to its owner's hand rather than pay this spell's mana… -> #391 [Underground Sea] ok
+[ 462.6] TALK P3 has answered P1's Captain Sisay with Daze. This opens a conversation (P1's turn 3, Main phase, precombat, Mystic Remora on the stack).
+[ 462.6] TALK P2 Yuriko: "nothing"
+[ 462.6] P3 HAND: Lion's Eye Diamond; Pact of Negation; Jeska's Will; Misdirection; Defense Grid; Underground Sea
+[ 464.2] TALK The conversation ends (nobody has more to say). The game goes on.
+[ 465.8] P1 -> pass
+[ 469.0] P2 -> yield
+[ 469.0] P3 !! An opponent acted, so the rest of your sequence was dropped: ok
+[ 470.1] P3: Mystic Remora (261) / Mystic Remora (261) -  / Pay Mana Cost: {4} -> cancel [do not pay]
+[ 471.3] P2: Do you want to draw a  card? -> ok [Yes]
+[ 472.8] P1 -> pass
+[ 472.9] P1 HAND: Linvala, Keeper of Silence; Solitude; Yasharn, Implacable Earth; Legolas's Quick Reflexes; Emiel the Blessed
+[ 476.1] P1: The Queen of Dale (186) / Discard 1 card(s) -> #150 [Legolas's Quick Reflexes] ok
+[ 477.4] P1: Daze (325) / Daze (325) - Counter Captain Sisay (201) unless its controller pays {1}. / Pay Mana Cost: {1} -> cancel [do not pay]
+[ 477.4] P1 HAND: Linvala, Keeper of Silence; Solitude; Yasharn, Implacable Earth; Emiel the Blessed
+[ 479.1] P1: Captain Sisay: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked, its owner… -> ok [Yes]
+[ 482.1] P1 -> yield
+[ 482.4] P2 HAND: Gush; Street Wraith; Prismatic Vista; Nashi, Moon Sage's Scion; Thassa's Oracle; Force of Negation; Insidious Dreams; Demonic Tutor; Changeling Outcast
+[ 486.6] P2 -> pass
+[ 488.4] P1 -> yield
+[ 489.4] P2: Cumulative upkeep for Mystic Remora (261) / Mystic Remora (261) -  / Pay Mana Cost: {2} -> ok [pay automatically using [Command Tower#210, Sea Gate, Reborn#274]]
+[ 491.4] P2 -> pass
+[ 491.5] P2 HAND: Gush; Street Wraith; Prismatic Vista; Nashi, Moon Sage's Scion; Thassa's Oracle; Force of Negation; Insidious Dreams; Demonic Tutor; Changeling Outcast; Flooded Strand
+[ 494.6] P2 -> #268.0 [Play land Prismatic Vista]
+[ 494.6] P2 HAND: Gush; Street Wraith; Nashi, Moon Sage's Scion; Thassa's Oracle; Force of Negation; Insidious Dreams; Demonic Tutor; Changeling Outcast; Flooded Strand
+[ 496.4] P2 -> #268.0 [Activate Prismatic Vista]
+[ 497.5] P2: Pay 1 life? -> ok [Yes]
+[ 498.7] P1 -> yield
+[ 501.7] P2: Select a card from your library -> 3 [Swamp #289]
+[ 504.8] P2 REASON: P2's turn 3 (table turn 3). Mana: Command Tower (U or B), Sea Gate (U), Swamp (B). This turn Remora's upkeep took 2, so only the Swamp is left. Cannot win this turn. Line: cast Changeling Outcast (B), a creature that cannot be blocked, for next turn's commander ninjutsu {U}{B}. Next turn I have Command Tower, Sea Gate, Swamp and Flooded Strand (Island), enough for ninjutsu and a 1-mana spell. Opponents: Kinnan with Marvin and a 2/2 Kinnan, Sisay with Queen of Dale and Halfling and tokens, RogSi who has Dazed Sisay and Gambled. Opponent holds: Deafening Silence (one noncreature spell each turn for everyone, including me), Daze used. Table talk: nothing for now.
+[ 505.2] P2 -> #207.0 [Cast Changeling Outcast] #289.m0 [Swamp] ok hold
+[ 507.2] P3 -> yield
+[ 508.4] P1 -> yield
+[ 508.5] P2 HAND: Gush; Street Wraith; Nashi, Moon Sage's Scion; Thassa's Oracle; Force of Negation; Insidious Dreams; Demonic Tutor; Flooded Strand
+[ 510.3] P2 -> yield
+[ 515.0] P2: Cleanup Phase / Select 1 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #287 [Street Wraith] ok
+[ 515.1] P3 HAND: Lion's Eye Diamond; Pact of Negation; Jeska's Will; Misdirection; Defense Grid; Underground Sea; Simian Spirit Guide
+[ 533.3] P3 REASON: P3's turn 3. Mana this turn: Underground Sea (play it now, U or B), Command Tower (any colour), and Simian Spirit Guide (exile from hand for R). Total 3. I cannot win this turn: no Ad Nauseam or Necropotence in hand, and Deafening Silence allows only one noncreature spell a turn. Options: Jeska's Will on Yuriko's 7-card hand would give 7 red, but Silence would strand exiled noncreature spells and the red cannot pay for Silas. Defense Grid taxes only spells, and their key engines are abilities (Kinnan, Sisay). So I cast Silas Renn, a creature that Silence does not limit, as a deathtouch blocker. Silas also lets me recast Sol Ring from the graveyard after combat damage. Rograkh stays home. Opponents' threats: Kinnan (2/2, needs 7 mana to activate), Marvin, Sisay with Silence and Queen. Yuriko has 7 cards and Remora at 2 age. Table talk: none.
+[ 533.7] P3 -> #391.0 [Play land Underground Sea]
+[ 533.7] P3 HAND: Lion's Eye Diamond; Pact of Negation; Jeska's Will; Misdirection; Defense Grid; Simian Spirit Guide
+[ 536.8] P3 -> #402.0 [Cast Silas Renn, Seeker Adept [from Command]] #391.m0 [Underground Sea] #321.m0 [Command Tower] #381.m0 [Simian Spirit Guide]
+[ 538.8] P1 -> yield
+[ 538.9] P3 HAND: Lion's Eye Diamond; Pact of Negation; Jeska's Will; Misdirection; Defense Grid
+[ 540.7] P3 -> yield
+[ 547.0] P0 -> pass
+[ 547.1] P0 HAND: Force of Vigor; Spellskite; Prime Speaker Vannifar; Deadeye Navigator; Worldly Tutor
+[ 561.1] P0 REASON: Turn 4 (P0's fourth turn, my second turn of the cycle). No land this turn, so three mana: Passage (G), Sanctum (G/U), Coast (C or G/U). Hand: Force of Vigor, Spellskite, Vannifar, Deadeye Navigator, Worldly Tutor (drawn). Win this turn: no. Line: cast Spellskite for two (Sanctum and Coast), keeping Passage open. Spellskite is a 0/4 that can move a removal spell from Kinnan to itself for 2 life, which protects my engine against Snuff Out, Swords or Dismember. Later, Worldly Tutor can be cast at instant speed for a mana creature (Birds, Llanowar, Elves) to set up Kinnan, or Force of Vigor can be cast free on another player's turn by exiling Tutor or Vannifar to kill Mystic Remora and Deafening Silence (both enchantments). RogSi has five cards and Silas Renn, so it is still the fast one. I have no counterspell. Not attacking, because Kinnan and Marvin are my engine. Nothing to say to the table.
+[ 561.6] P0 -> #82.0 [Cast Spellskite] #10.m0 [Botanical Sanctum] #99.m0 [Yavimaya Coast] ok
+[ 563.8] P1 -> yield
+[ 566.0] P3 -> pass
+[ 566.0] P0 HAND: Force of Vigor; Prime Speaker Vannifar; Deadeye Navigator; Worldly Tutor
+[ 569.3] P0 -> pass
+[ 570.5] P0: Select creatures to attack Sisay or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 572.7] P0 -> pass
+[ 575.8] P0 -> pass
+[ 577.5] P1 -> pass
+[ 577.6] P1 HAND: Linvala, Keeper of Silence; Solitude; Yasharn, Implacable Earth; Emiel the Blessed; Marvin, Murderous Mimic
+[ 592.2] P1 REASON: Turn 4 (my fourth turn). No land in hand, so mana is Savannah (G/W), Temple Garden (G/W), Talon Gates (C), Halfling (C, or any colour for a legendary spell). That is 4. Sisay is in the command zone with tax 2, so she costs 6 now and I cannot cast her yet. Daze countered my first attempt, so this turn I cast Linvala, which is legendary: Halfling's mana can pay for it, and it cannot be countered. Linvala stops Kinnan's 7-mana activation and Spellskite's redirect and Marvin's copies, and Spellskite is the card that can hurt a Sisay plan. Solitude evoke is kept for Kinnan if it starts activating. Their mana is 3 lands, so the activation is not yet. My win: Sisay at 6 mana with Yasharn for lands next turn, then tutor. Opponents: RogSi has Daze and Silas on board; I can't stop everything. Table: nothing.
+[ 593.4] P1 -> #152.0 [Cast Linvala, Keeper of Silence] #169.m0 [Savannah] #183.m0 [Temple Garden] #181.m0 [Talon Gates of Madara] #123.m0 [Delighted Halfling]
+[ 600.3] P3 -> pass
+[ 610.9] TALK P0 Kinnan opens a conversation (P1's turn 4, Main phase, precombat, Linvala, Keeper of Silence on the stack).
+[ 610.9] TALK P0 Kinnan: "Sisay, Linvala stops every mana creature and every Kinnan activation at this table, and that hurts the fastest engines more than anyone else. Can you take that back?"
+[ 610.9] TALK P0 ASKS P1 TO TAKE BACK Linvala, Keeper of Silence. Only P1 decides.
+[ 610.9] P1 HAND: Solitude; Yasharn, Implacable Earth; Emiel the Blessed; Marvin, Murderous Mimic
+[ 610.9] P2 HAND: Gush; Nashi, Moon Sage's Scion; Thassa's Oracle; Force of Negation; Insidious Dreams; Demonic Tutor; Flooded Strand
+[ 616.7] TALK P1 REFUSES P0's request that P1 take back Linvala, Keeper of Silence.
+[ 616.7] TALK P3 RogSi: "P3: I have no activated abilities that Linvala would stop, so it only hurts the Kinnan and Yuriko players. I would keep it on the battlefield."
+[ 616.7] TALK P2 Yuriko: "nothing"
+[ 616.7] TALK NO DEAL: P0's request that P1 take back Linvala, Keeper of Silence fails, because P1 did not agree. The game goes on.
+[ 621.1] TALK P2 Yuriko: "nothing"
+[ 622.7] TALK The conversation ends (nobody has more to say). P0 now has to decide.
+[ 626.2] P0 REASON: P1 (Sisay) cast Linvala, Keeper of Silence on their turn. It turns off every activated ability of my creatures: Kinnan's seven-mana activation, Marvin's copy of it, Spellskite's shield, and mana creatures' taps. I cannot counter a creature spell, and I hold no removal for creatures. I asked P1 to take it back and P1 refused. P3 said Linvala only hurts the Kinnan and Yuriko players, so it stays. Answer: Volatile Stormdrake steals Linvala and I keep her (her mana value is 4, and I have four energy from Stormdrake). I have Worldly Tutor, which is an instant and not an activated ability, so Linvala does not stop it. Plan: let Linvala resolve, then at P1's end step cast Worldly Tutor for Volatile Stormdrake (put on top), draw it next turn, and cast it for {1}{U}. Saying nothing more now.
+[ 626.6] P0 -> pass
+[ 628.6] P1 -> pass
+[ 629.8] P3 -> pass
+[ 632.0] P1 -> yield
+[ 637.8] P0 -> #98.0 [Cast Worldly Tutor] #64.m0 [Multiversal Passage]
+[ 639.4] P1 -> yield
+[ 639.4] P2 !! An opponent acted, so the rest of your sequence was dropped: ok
+[ 641.1] P2 -> pass
+[ 643.0] P3 -> pass
+[ 644.7] P0: Mystic Remora (261) / Mystic Remora (261) -  / Pay Mana Cost: {4} -> cancel [do not pay]
+[ 645.8] P2: Do you want to draw a  card? -> ok [Yes]
+[ 645.8] P2 HAND: Gush; Nashi, Moon Sage's Scion; Thassa's Oracle; Force of Negation; Insidious Dreams; Demonic Tutor; Flooded Strand; Flare of Denial
+[ 647.3] P2 -> yield
+[ 648.6] P3 -> yield
+[ 648.6] P1 HAND: Solitude; Yasharn, Implacable Earth; Emiel the Blessed; Marvin, Murderous Mimic; Crop Rotation
+[ 653.4] P1: The Queen of Dale (186) / Discard 1 card(s) -> #159 [Marvin, Murderous Mimic] ok
+[ 653.5] P0 HAND: Force of Vigor; Prime Speaker Vannifar; Deadeye Navigator
+[ 659.1] P0: Select a card from your library -> 42 [Volatile Stormdrake]
+[ 661.4] P0 -> nextturn
+[ 661.5] P1 !! An opponent acted, so the rest of your sequence was dropped: ok
+[ 661.5] P1 HAND: Solitude; Yasharn, Implacable Earth; Emiel the Blessed; Crop Rotation
+[ 674.2] P1 -> yield
+[ 685.9] P2 REASON: P2's turn 4 (table turn 4). Mana: Command Tower, Sea Gate (U), Swamp (B) and Flooded Strand (fetch Island, 1 life). Remora's upkeep is now 3, which would leave me 1 mana and no ninjutsu. Decision: let Remora go. Changeling Outcast is unblockable and can attack now, so ninjutsu Yuriko (UB) this turn, which draws me the top card and drains each opponent by its mana value. Recast Outcast for B after combat, so it can be returned again next turn for 3 mana a turn in total. Opponents: Linvala (3/4 flier) and Kinnan with Spellskite and Worldly Tutor, which fetched Volatile Stormdrake to the top of Kinnan's library. Linvala stops Kinnan's and Spellskite's activated abilities, and Marvin is discarded. Nothing I hold can counter a creature. Table talk: nothing.
+[ 686.2] P2: Cumulative upkeep for Mystic Remora (261) / Mystic Remora (261) -  / Pay Mana Cost: {3} -> cancel [do not pay]
+[ 686.3] P2 HAND: Gush; Nashi, Moon Sage's Scion; Thassa's Oracle; Force of Negation; Insidious Dreams; Demonic Tutor; Flooded Strand; Flare of Denial; Dark Ritual
+[ 692.6] P2 -> #231.0 [Play land Flooded Strand]
+[ 692.7] P2 HAND: Gush; Nashi, Moon Sage's Scion; Thassa's Oracle; Force of Negation; Insidious Dreams; Demonic Tutor; Flare of Denial; Dark Ritual
+[ 694.1] P2 -> #231.0 [Activate Flooded Strand]
+[ 695.3] P2: Pay 1 life? -> ok [Yes]
+[ 696.5] P1 -> yield
+[ 699.3] P2: Select a card from your library -> 2 [Underground Sea #295]
+[ 701.5] P2 -> pass
+[ 707.1] P2: Select creatures to attack RogSi or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 721.7] P2 -> #302.0 [Cast Yuriko, the Tiger's Shadow [from Command]]
+[ 723.2] P2: Yuriko, the Tiger's Shadow - Creature 1 / 3 / Pay Mana Cost: {1}{U}{B} -> ok [pay automatically using [Swamp#289, Command Tower#210, Sea Gate, Reborn#274]]
+[ 726.4] P3 -> pass
+[ 729.4] P1 -> pass
+[ 732.4] P2 REASON: Turn 4 (my turn). I attacked with Changeling Outcast (unblockable) but the engine went from declare attackers straight to postcombat main with no ninjutsu window, so the ninjutsu was lost for this turn. I then hard-cast Yuriko for 1UB, using Swamp, Command Tower and Sea Gate, and kept Underground Sea open. Yuriko is now on board; Outcast is also a Ninja through changeling, so each of their hits drains opponents next turn. Lesson for notebook: after declaring attackers, use pass and watch for the ninjutsu prompt, do not answer ok early. Opponents: Linvala (flier, stops activated abilities of my opponents' creatures, not my ninjutsu), Kinnan, Sisay, RogSi with Silas Renn. No table talk needed.
+[ 732.8] P2 -> yield
+[ 737.1] P1 -> yield
+[ 739.1] P2: Cleanup Phase / Select 1 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #239 [Gush] ok
+[ 739.2] P3 HAND: Lion's Eye Diamond; Pact of Negation; Jeska's Will; Misdirection; Defense Grid; Mnemonic Betrayal
+[ 750.5] P3 REASON: P3's turn 4. Mana: Underground Sea (U or B) and Command Tower (any of UBR), 2 total, no land in hand. Cannot win this turn or next: Jeska's Will and Mnemonic Betrayal each need 3. Silas Renn can attack now. If it connects, its trigger lets me cast Sol Ring from my graveyard this turn for 1, and Sol gives 2 back. Silence means only one noncreature spell per turn, so I hold Defense Grid until after combat. If Linvala blocks, it trades with deathtouch, which I accept. Opponents' holdings: Kinnan has 3 cards in hand and Yuriko 7 or 8. Yuriko is now on the battlefield, so ninjutsu threats are real. Table talk: none.
+[ 750.9] P3 -> pass
+[ 754.7] P3: Select creatures to attack Kinnan or select player/card you wish to attack. -> p1 [Sisay] #402 [Silas Renn, Seeker Adept] ok
+[ 758.7] P1 -> pass
+[ 759.8] P1: Select creatures to block Silas Renn, Seeker Adept (402) or select another attacker to declare blockers for. -> #407 [Human Soldier Token] ok
+[ 764.4] P3 -> #326.0 [Cast Defense Grid] ok
+[ 767.4] P1 -> yield
+[ 767.4] P2 !! An opponent acted, so the rest of your sequence was dropped: ok
+[ 767.4] P2 HAND: Nashi, Moon Sage's Scion; Thassa's Oracle; Force of Negation; Insidious Dreams; Demonic Tutor; Flare of Denial; Dark Ritual
+[ 778.8] P2 REASON: RogSi cast Defense Grid on its own turn: every spell costs 3 more except during RogSi's turn. That taxes my own spells on my turns (Oracle, Tutor, Insidious Dreams) and my instants on their turns. I can counter it now for free: Force of Negation on a noncreature spell on another player's turn, exiling Flare of Denial. I keep Oracle and Demonic Tutor. Flare can still be cast on my turn with the tax; Flare can also be sacrificed for Yuriko, but I keep Yuriko. The win plan is Yuriko triggers and Outcast next turn, which the tax would slow. Table talk: I will say nothing; my counter is not needed to be announced.
+[ 779.2] P2 -> #234.1 [Cast Force of Negation] =Flare of Denial
+[ 779.5] P2 !! '=Flare of Denial' is not a valid answer here.
+[ 779.5] P2 HAND: Nashi, Moon Sage's Scion; Thassa's Oracle; Insidious Dreams; Demonic Tutor; Flare of Denial; Dark Ritual
+[ 781.2] P2: Select target noncreature spell -> ok
+[ 782.3] P2: Force of Negation (234) /  - Counter target noncreature spell. If that spell is countered this way, exile it instead of putting it into its owner's graveyard. (… -> #229 [Flare of Denial] ok
+[ 782.4] P3 HAND: Lion's Eye Diamond; Pact of Negation; Jeska's Will; Misdirection; Mnemonic Betrayal
+[ 786.5] P1 -> yield
+[ 786.5] P1 HAND: Solitude; Yasharn, Implacable Earth; Emiel the Blessed; Crop Rotation; Selvala, Heart of the Wilds
+[ 789.6] P1: The Queen of Dale (186) / Discard 1 card(s) -> #121 [Crop Rotation] ok
+[ 789.8] P1 !! 'ok' is not available now.
+[ 789.8] P1 HAND: Solitude; Yasharn, Implacable Earth; Emiel the Blessed; Selvala, Heart of the Wilds; Karn, the Great Creator
+[ 793.1] P1: The Queen of Dale (186) / Discard 1 card(s) -> #129 [Emiel the Blessed]
+[ 795.0] P0 -> pass
+[ 795.1] P0 HAND: Force of Vigor; Prime Speaker Vannifar; Deadeye Navigator; Volatile Stormdrake
+[ 801.0] P0 REASON: Turn 5 (P0's fifth turn in game numbering, my third turn). Mana: Passage (G), Sanctum (G/U), Coast (C or G/U). No land drawn; I drew Volatile Stormdrake from the Tutor. Can I win this turn: no. Line: cast Stormdrake for 1U (Sanctum for U, Passage for the generic). Its ETB swaps Stormdrake for P1's Linvala. I get four energy and Linvala's mana value is 4, so I keep her. Stormdrake goes to P1 (a 3/2 flyer with hexproof from activated and triggered abilities), which is a fair trade. Linvala under my control stops P1's and P2's activated abilities (Halfling, Changeling, Captain Sisay) and does not touch my own engine, so Kinnan and Marvin come back online. Risk: P1 might respond to the ETB trigger, and it could take back Linvala with a response, but Stormdrake exchange is triggered so P1 has to respond to it. RogSi holds five cards and can counter the creature. I cannot counter it either way, so casting now while P1 is tapped low is the window. Saying nothing to the table yet.
+[ 801.5] P0 -> #93.0 [Cast Volatile Stormdrake] #10.m0 [Botanical Sanctum] u #64.m0 [Multiversal Passage]
+[ 801.8] P1 HAND: Solitude; Yasharn, Implacable Earth; Selvala, Heart of the Wilds; Karn, the Great Creator
+[ 807.3] P1 -> pass
+[ 807.3] P2 !! An opponent acted, so the rest of your sequence was dropped: ok
+[ 807.3] P2 HAND: Nashi, Moon Sage's Scion; Thassa's Oracle; Insidious Dreams; Demonic Tutor; Dark Ritual
+[ 813.9] P2 -> pass
+[ 818.0] P3 -> pass
+[ 818.0] P0 HAND: Force of Vigor; Prime Speaker Vannifar; Deadeye Navigator
+[ 822.7] P0: Volatile Stormdrake (93) - When Volatile Stormdrake enters, exchange control of Volatile Stormdrake and target creature an opponent controls. If you do, you get… -> #152 [Linvala, Keeper of Silence]
+[ 823.9] P0 -> pass
+[ 830.9] P1 -> pass
+[ 834.9] P2 -> yield
+[ 836.2] P0: Do you want to spend 4 Energy counter? -> ok [Yes]
+[ 839.6] P0 -> nextturn
+[ 847.4] P1 -> #178.1 [Cast Solitude]
+[ 847.5] P1 HAND: Yasharn, Implacable Earth; Selvala, Heart of the Wilds; Karn, the Great Creator
+[ 849.4] P1: Solitude (178) - As an additional cost to cast this spell, exile a white card from your hand. / Exile 1 card(s) from your hand -> #198 [Yasharn, Implacable Earth] ok
+[ 851.5] P2 -> pass
+[ 854.8] P3 -> pass
+[ 854.9] P1 HAND: Selvala, Heart of the Wilds; Karn, the Great Creator
+[ 858.8] P1: Solitude (178) - When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. [Zone Changer: Solitude … -> #152 [Linvala, Keeper of Silence] ok
+[ 861.7] P2 -> pass
+[ 863.9] P2 -> yield
+[ 864.1] P1 HAND: Selvala, Heart of the Wilds; Karn, the Great Creator; Sylvan Library
+[ 873.7] P1 REASON: Turn 5 (my fifth turn). Mana: Savannah, Temple Garden, Talon Gates, Halfling = 4, no land in hand. I cannot win this turn: Sisay costs 6 with tax and I have no way to get 6. Stormdrake (stolen back from Kinnan when they exchanged for Linvala) is mine and can attack, and Solitude (evoked, Yasharn exiled) took Linvala out of their control at their end step, so Halfling mana works again. Line: cast Selvala (1GG) now. Next turn Selvala taps for X = greatest power among my creatures, which is 3 with Stormdrake, so next turn I have about 7 mana for Sisay at 6 with tax. Karn can wait. Attack with Stormdrake for 3 in the air, since none of their creatures fly. Opponents: Yuriko's Outcast and Ninjutsu, Kinnan's engine (7 mana, they have 3 lands), RogSi with Defense Grid gone and Daze used. Talk: nothing.
+[ 874.9] P1 -> #171.0 [Cast Selvala, Heart of the Wilds] #169.m1 [Savannah] #183.m1 [Temple Garden] #181.m0 [Talon Gates of Madara]
+[ 877.9] P2 -> yield
+[ 880.9] P3 -> pass
+[ 880.9] P1 HAND: Karn, the Great Creator; Sylvan Library
+[ 883.0] P1 -> pass
+[ 887.3] P1: Select creatures to attack Yuriko or select player/card you wish to attack. -> #93 [Volatile Stormdrake] p2 [Yuriko] ok
+[ 890.6] P1 -> nextturn
+[ 901.3] P2 -> pass
+[ 901.4] P2 HAND: Nashi, Moon Sage's Scion; Thassa's Oracle; Insidious Dreams; Demonic Tutor; Dark Ritual; Disrupting Shoal
+[ 911.8] P2 REASON: P2's turn 5 (my fifth turn). Mana: Swamp (B), Command Tower (U or B), Sea Gate (U), Underground Sea (U or B), total 4, and no land in hand. Cannot win this turn. Opponents are all tapped out, so nothing can be countered this turn. Plan: attack with Changeling Outcast (unblockable), then ninjutsu Nashi from hand for {3}{B} in the declare blockers step, so Outcast returns to hand and Nashi hits. Nashi's hit triggers Yuriko (reveal the top card, put it in hand, each opponent loses its mana value), and Nashi exiles the top card of each library. Target: Sisay, because her Stormdrake and Selvala are the most active board. Then Outcast comes back for B next turn. Opponents: Stormdrake (3/2 flier, Sisay's) hit Yuriko for 3, Sisay has Selvala and a Queen; RogSi has Silas Renn and Rograkh; Kinnan has Marvin, Spellskite, a 2/2 Kinnan. Hold Disrupting Shoal for their next spell. Table talk: nothing.
+[ 912.2] P2 -> pass
+[ 915.4] P2: Select creatures to attack RogSi or select player/card you wish to attack. -> p1 [Sisay] #207 [Changeling Outcast]
+[ 917.8] P2: Select creatures to attack Sisay or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 920.9] P2 -> #263.0 [Activate Nashi, Moon Sage's Scion]
+[ 922.0] P2: Nashi, Moon Sage's Scion (263) - Ninjutsu {3}{B} ({3}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand ta… -> ok [pay automatically using [Swamp#289, Command Tower#210, Sea Gate, Reborn#274, Und…]
+[ 923.8] P2: Nashi, Moon Sage's Scion (263) /  - Ninjutsu {3}{B} ({3}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand… -> #207 [Changeling Outcast] ok
+[ 924.0] P2 !! An opponent acted, so the rest of your sequence was dropped: ok
+[ 924.0] P2 HAND: Thassa's Oracle; Insidious Dreams; Demonic Tutor; Dark Ritual; Disrupting Shoal; Changeling Outcast
+[ 926.3] P2: Select order for simultaneous abilities [first in your list = Resolve first] -> 0,1 [Yuriko, the Tiger's Shadow: Whenever a Ninja you control deals combat damage to …; Nashi, Moon Sage's Scion: Whenever Nashi, Moon Sage's Scion deals combat damage …]
+[ 926.5] P2 HAND: Thassa's Oracle; Insidious Dreams; Demonic Tutor; Dark Ritual; Disrupting Shoal; Changeling Outcast; Sakashima's Student
+[ 938.4] P2 -> #309.0 [Play land Badlands [from Exile]]
+[ 944.1] P2 -> #207.0 [Cast Changeling Outcast] ok hold
+[ 944.3] P2 HAND: Thassa's Oracle; Insidious Dreams; Demonic Tutor; Dark Ritual; Disrupting Shoal; Sakashima's Student
+[ 946.3] P2 -> pass
+[ 949.3] P3 -> pass
+[ 949.5] P3 HAND: Lion's Eye Diamond; Pact of Negation; Jeska's Will; Misdirection; Mnemonic Betrayal; Rhystic Study
+[ 959.7] P3 REASON: P3's turn 5. Mana: Underground Sea and Command Tower, 2 total, no land in hand. I cannot win this turn or the next few: Rhystic Study and Mnemonic Betrayal cost 3, Jeska's Will costs 3, and LED would discard five cards. Opponents: Sisay has Selvala, Volatile Stormdrake (stolen from Kinnan, tapped now), Queen, Halfling and four 1/1 tokens; Yuriko has Nashi, Changeling Outcast and Yuriko (ninjutsu engine, 35 life), Kinnan has Marvin, Kinnan and Spellskite. Their Stormdrake and Nashi are tapped on my turn, so only the untapped blockers stop Silas. Plan: attack Sisay with Silas, a deathtouch 2/2, to recast Sol Ring if it connects. Otherwise pass with the Sea open for Misdirection (alt cost, exile a blue card). Pact is still uncastable: I cannot pay {3}{U}{U} at upkeep. Table talk: none.
+[ 960.1] P3 -> pass
+[ 961.3] P3: Select creatures to attack Kinnan or select player/card you wish to attack. -> p1 [Sisay] #402 [Silas Renn, Seeker Adept] ok
+[ 965.5] P1: Select creatures to block Silas Renn, Seeker Adept (402) or select another attacker to declare blockers for. -> #409 [Human Soldier Token] ok
+[ 967.6] P3 -> yield
+[ 971.9] P0 -> pass
+[ 972.1] P0 HAND: Force of Vigor; Prime Speaker Vannifar; Deadeye Navigator; Collector Ouphe
+[ 979.6] P0 REASON: Turn 6 (P0's sixth turn in game numbering, my fourth turn). Mana: Passage (G), Sanctum (G/U), Coast (C or G/U), three in total, no land drop yet (none in hand). Drew Collector Ouphe. Win this turn: no. Line: cast Ouphe for 1G now, leaving one mana. Ouphe is a 2/2 body and stops artifact activations, which hits Stormdrake? no, it stops RogSi's and P1's artifact mana (none on board now). Vannifar and Force of Vigor cost four, so next turn if I draw a land. Linvala was exiled by Solitude, and I still have the Stormdrake problem: Stormdrake is with P1 and it can attack me in the air. RogSi is down to two lands. Yuriko has Nashi and a 1/3 body, and hand 6. Not attacking, to keep Kinnan and Marvin home. Saying nothing to the table.
+[ 980.0] P0 -> #20.0 [Cast Collector Ouphe] #64.m0 [Multiversal Passage] #99.m0 [Yavimaya Coast] ok
+[ 983.3] P2 -> pass
+[ 985.3] P3 -> yield
+[ 985.4] P0 HAND: Force of Vigor; Prime Speaker Vannifar; Deadeye Navigator
+[ 988.4] P0 -> nextturn
+[ 988.9] P1 HAND: Karn, the Great Creator; Sylvan Library; Silence
+[1006.6] P1 REASON: Turn 6 (my sixth turn). Mana: Savannah, Temple Garden, Talon Gates, Halfling, plus Selvala tapping for X=3 (greatest power, Stormdrake) for one G. Net 6 mana: Sisay from the command zone costs 6 with tax 2. I cannot win this turn. Line: Selvala's ability paid with Savannah G, then Sisay with Selvala's three mana, Temple, Gates and Halfling. Sisay then tutors on turn 7 for Ashaya (5, with Selvala as a Forest-maker) or Toph/Emiel is discarded so Toph. Silence (W) stays in hand. Their side: Yuriko's Nashi and Outcast deal 4 a turn, and they untap with 6 lands and Collector Ouphe on board, which stops my artifact-type abilities (none). RogSi has Command Tower and Underground Sea untapped, so a free counter is possible (Force of Will, Daze with an Island). If Sisay is countered, I still keep Karn and Library. Talk: nothing.
+[1007.8] P1 -> #171.m0 [Selvala, Heart of the Wilds]
+[1009.1] P1: Selvala, Heart of the Wilds (171) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control. / Pay Mana Cos… -> #169.m1 [Savannah]
+[1011.2] P1: Distribute 3 mana: how many to WHITE (3 left) -> 1
+[1012.4] P1: Distribute 3 mana: how many to BLUE (2 left) -> 0
+[1013.6] P1: Distribute 3 mana: how many to BLACK (2 left) -> 0
+[1014.9] P1: Distribute 3 mana: how many to RED (2 left) -> 0
+[1017.8] P1 -> #201.0 [Cast Captain Sisay [from Command]]
+[1019.5] P1: Captain Sisay - Creature 2 / 2 / Pay Mana Cost: {4}{W}{G} -> ok [pay automatically using [Talon Gates of Madara#181, Temple Garden#183, Delighted…]
+[1029.7] P2 REASON: Captain Sisay is on the stack, cast by P1 from the command zone with tax 2. She taps every turn to tutor a legendary card, such as Ashaya, Emiel or Magus, and that is how Sisay's table builds infinite mana or a win. I cannot pay for Disrupting Shoal (my lands are tapped), so I use its alternative cost: exile Sakashima's Student, which has mana value 4, to counter Captain Sisay because her mana value is 4. This costs me a 4-drop ninja that I would use next turn. I decided that stopping their engine is worth more than the Student, since Sisay is their repeating tutor. Table talk: nothing; I stay quiet so that the counter is a surprise.
+[1030.2] P2 -> #220.1 [Cast Disrupting Shoal]
+[1030.4] P2 HAND: Thassa's Oracle; Insidious Dreams; Demonic Tutor; Dark Ritual; Sakashima's Student
+[1032.2] P2: Choose X for Disrupting Shoal -> 4
+[1033.4] P2: Select target spell -> ok
+[1034.7] P2: Disrupting Shoal (220) /  -  (You may exile a blue card with mana value X from your hand rather than pay this spell's mana cost.)  Counter target spell if its m… -> #271 [Sakashima's Student] ok
+[1037.7] TALK P2 has answered P1's Captain Sisay with Disrupting Shoal. This opens a conversation (P1's turn 6, Main phase, precombat, The Queen of Dale on the stack).
+[1037.7] TALK P1 Sisay: "Yuriko, the Shoal costs you a blue card, and Sisay is only a 2/2 creature. Can you take it back?"
+[1037.7] TALK P1 ASKS P2 TO TAKE BACK Disrupting Shoal. Only P2 decides.
+[1037.7] P2 HAND: Thassa's Oracle; Insidious Dreams; Demonic Tutor; Dark Ritual
+[1039.2] TALK P2 Yuriko: "No. Captain Sisay tutors every turn, and I am stopping that engine."
+[1039.2] TALK P2 REFUSES P1's request that P2 take back Disrupting Shoal.
+[1039.2] TALK NO DEAL: P1's request that P2 take back Disrupting Shoal fails, because P2 did not agree. The game goes on.
+[1040.7] TALK The conversation ends (nobody has more to say). The game goes on.
+[1043.6] P3 -> yield
+[1043.6] P1 HAND: Karn, the Great Creator; Sylvan Library; Silence; Mox Diamond
+[1046.3] P1: The Queen of Dale (186) / Discard 1 card(s) -> #161 [Mox Diamond] ok
+[1047.5] P3 -> yield
+[1047.7] P1 HAND: Karn, the Great Creator; Sylvan Library; Silence
+[1053.2] P1 -> pass
+[1063.6] P1: Select creatures to attack Yuriko or select player/card you wish to attack. -> #93 [Volatile Stormdrake] p2 [Yuriko] ok
+[1064.0] P2 !! An opponent acted, so the rest of your sequence was dropped: ok
+[1072.9] P2 -> pass
+[1073.0] P2 HAND: Thassa's Oracle; Insidious Dreams; Demonic Tutor; Dark Ritual; Dismember
+[1100.8] P2 -> #292.0 [Cast Thassa's Oracle]
+[1102.7] P2: Thassa's Oracle - Creature 1 / 3 / Pay Mana Cost: {U}{U} -> ok [pay automatically using [Sea Gate, Reborn#274, Underground Sea#295]]
+[1107.7] P3 -> yield
+[1107.8] P2 HAND: Insidious Dreams; Demonic Tutor; Dark Ritual; Dismember
+[1109.4] P2 -> pass
+[1110.6] P2 -> pass
+[1113.6] P2: Choose card(s) to put on top of Yuriko library -> 0 [Temporal Trespass #291]
+[1125.8] P2 -> #219.0 [Cast Dismember]
+[1126.0] P2 HAND: Insidious Dreams; Demonic Tutor; Dark Ritual
+[1127.6] P2: Dismember (219) - Target creature gets -5/-5 until end of turn. / Select target creature -> #201 [Captain Sisay]
+[1128.8] P2: Dismember (219) - Captain Sisay (201) gets -5/-5 until end of turn. / Pay Mana Cost: {1}{B/P}{B/P} / (Click on your life total to pay life for phyrexian mana.) -> ok [pay automatically using [Swamp#289, Command Tower#210, Badlands#309]]
+[1137.9] P3 -> yield
+[1141.6] P1 -> pass
+[1141.7] P1 HAND: Karn, the Great Creator; Sylvan Library; Silence; The One Ring
+[1145.2] P1: The Queen of Dale (186) / Discard 1 card(s) -> #148 [Karn, the Great Creator] ok
+[1146.4] P3 -> yield
+[1152.1] P2: Select creatures to attack RogSi or select player/card you wish to attack. -> p1 [Sisay] #207 [Changeling Outcast] ok
+[1152.6] P3 HAND: Lion's Eye Diamond; Pact of Negation; Jeska's Will; Misdirection; Mnemonic Betrayal; Rhystic Study; Rain of Filth
+[1165.0] P3 REASON: P3's turn 6. Mana: Underground Sea and Command Tower, 2 total, still no land in hand. Hand: LED, Pact, Jeska's Will, Misdirection, Mnemonic Betrayal, Rhystic Study, Rain of Filth. Nothing castable for 2 except free spells. LED would discard the whole hand for 3 mana, so I do not play it. Cannot win soon: Yuriko's ninjas and Thassa's Oracle are on their side, and their life is Kinnan 28, Sisay 17, Yuriko 32, me 24. Opponents' threats: Yuriko's Oracle (devotion about 3, no win yet), Ninja hits that each reveal a card, and Kinnan. Silas stays home as a deathtouch blocker against Nashi and ninjutsu, because a double block would kill it on attack. Pact stays unpaid, since I cannot find 5 mana. Table talk: none.
+[1165.4] P3 -> pass
+[1166.7] P3: Select creatures to attack Kinnan or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1168.4] P3 -> yield
+[1173.4] P0 -> pass
+[1173.5] P0 HAND: Force of Vigor; Prime Speaker Vannifar; Deadeye Navigator; Verdant Catacombs
+[1185.6] P0 REASON: Turn 7 (P0's seventh turn in game numbering, my fifth turn). I am at 28 after Yuriko's ninja hit for 11 (Temporal Trespass revealed). P1 Sisay is at 17 with Sisay in the command zone (tax 4), and Captain Sisay died to Dismember. P3 RogSi is at 24 with two lands and seven cards in hand, stuck. P2 Yuriko is at 32 with Yuriko, Nashi, Changeling Outcast and a fresh Thassa's Oracle. I drew Verdant Catacombs. Mana this turn: Passage, Sanctum, Coast, and a fetched Forest, four in all. Win this turn: no. Line: play Catacombs, fetch a Forest (1 life), then cast Prime Speaker Vannifar for 2GU. Vannifar is a 2/4 blocker against Nashi and a tutor engine. My Kinnan activation needs seven mana, and I have no mana creatures in play, so the win is at least three turns away. Yuriko's ninja hits are the danger; Changeling Outcast cannot be blocked at all. Keep Force of Vigor for a real artifact or enchantment later. Saying nothing to the table.
+[1186.1] P0 -> #92.0 [Play land Verdant Catacombs]
+[1186.1] P0 HAND: Force of Vigor; Prime Speaker Vannifar; Deadeye Navigator
+[1187.3] P0 -> #92.0 [Activate Verdant Catacombs]
+[1188.5] P0: Pay 1 life? -> ok [Yes]
+[1189.8] P3 -> yield
+[1193.5] P0: Select a card from your library -> 1 [Forest #37]
+[1195.7] P0 -> #73.0 [Cast Prime Speaker Vannifar] #10.m0 [Botanical Sanctum] u #37.m0 [Forest] g #64.m0 [Multiversal Passage] g #99.m0 [Yavimaya Coast] ok
+[1198.3] P3 -> yield
+[1199.5] P3 -> yield
+[1199.5] P0 !! An opponent acted, so the rest of your sequence was dropped: ok
+[1199.5] P0 HAND: Force of Vigor; Deadeye Navigator
+[1201.7] P0 -> pass
+[1203.1] P0: Select creatures to attack Sisay or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1203.3] P1 HAND: Sylvan Library; Silence; The One Ring
+[1218.8] P1 -> pass
+[1219.0] P1 HAND: Sylvan Library; Silence; The One Ring; Jennifer Walters
+[1227.5] P1 REASON: Turn 7 (my seventh turn). I am at 17 life after Yuriko's ninja hits; Sisay was Dismembered, so she is in the command zone with tax 4, costing 8. Mana: Savannah, Temple Garden, Talon Gates, Halfling and Selvala (X=3 with Stormdrake, paid with one G), so 6 total. Hand: Sylvan Library, Silence, The One Ring, Jennifer Walters. Plan: The One Ring (4) now. Its protection lasts until my next turn, so their Outcast and Nashi can deal no damage on their turn, which stops the ninja triggers that cost me life. Temple Garden stays open for Silence (W) on their turn, to stop a big spell such as Enter the Infinite. Jennifer waits for next turn. Win: nothing yet. The engine line: Ring and Library, which Yuriko's deck can attack through. Their Oracle is on board, but its win needs an empty library, and they have 77 cards. Table: nothing.
+[1228.7] P1 -> #171.m0 [Selvala, Heart of the Wilds] #169.m1 [Savannah]
+[1232.1] P1: Distribute 3 mana: how many to WHITE (3 left) -> 3
+[1234.8] P1 -> #185.0 [Cast The One Ring] ok
+[1236.6] P3 -> yield
+[1237.9] P3 -> yield
+[1237.9] P1 HAND: Sylvan Library; Silence; Jennifer Walters
+[1243.5] P1 -> pass
+[1247.8] P1: Select creatures to attack Yuriko or select player/card you wish to attack. -> #93 [Volatile Stormdrake] p0 [Kinnan] ok
+[1251.6] P1 -> upkeep:on
+[1254.9] P1 -> pass
+[1255.0] P2 HAND: Insidious Dreams; Demonic Tutor; Dark Ritual; Temporal Trespass
+[1292.1] P2 REASON: P2's turn 7 (my own seventh turn). Mana: Command Tower, Sea Gate (U), Underground Sea (U or B), Swamp (B), Badlands (B). No land in hand. Life totals: Kinnan 27, RogSi 24, Sisay 17 (Sisay has The One Ring, which gives protection from everything until her next turn, so my creatures cannot damage her; do not attack her). Hand: Insidious Dreams, Demonic Tutor, Dark Ritual, Temporal Trespass. Graveyard has 8 cards, so delve pays all 8 generic and Trespass costs UUU, which my Command Tower, Sea Gate and Underground Sea can pay. Plan: Trespass now for an extra turn (only noncreature spell this turn), then attack with Changeling Outcast at Kinnan (a Ninja through changeling, unblockable), which drains with Yuriko's trigger. On the extra turn: Insidious Dreams, discarding Tutor and Ritual, to put Enter the Infinite (MV 12) and Shadow of Mortality (MV 15) on top. Two Outcast hits drain 27, which kills all three opponents if Kinnan is still at 27 and nothing gains life. Opponents' open mana: RogSi has two untapped lands (Command Tower, Underground Sea), so Trespass could be countered. Table talk: nothing yet.
+[1292.5] P2 -> pass
+[1302.6] P1 REASON: Yuriko's upkeep on turn 7, and I hold Silence (W, Temple Garden untapped). Yuriko has six lands and four cards, and Oracle is on the battlefield, so this is the turn with the most mana for a Doomsday, Consultation or Enter the Infinite line. RogSi has two lands, so its turn is less dangerous. My Ring protects me from ninja damage this turn anyway, so Silence now stops their spells during the turn that matters most. Table: nothing to say.
+[1303.9] P1 -> #174.0 [Cast Silence]
+[1308.3] P1: Silence (174) - Your opponents can't cast spells this turn. / Pay Mana Cost: {W} -> cancel [do not pay]
+[1310.7] P1 -> yield
+[1310.8] P2 HAND: Insidious Dreams; Demonic Tutor; Dark Ritual; Temporal Trespass; Snow-Covered Swamp
+[1313.7] P2 -> #282.0 [Play land Snow-Covered Swamp]
+[1313.7] P2 HAND: Insidious Dreams; Demonic Tutor; Dark Ritual; Temporal Trespass
+[1321.2] P2 -> #291.0 [Cast Temporal Trespass]
+[1321.7] P2 HAND: Insidious Dreams; Demonic Tutor; Dark Ritual
+[1322.8] P2: Delve how many cards? -> 8
+[1325.2] P2: Exile which card(1/8)? -> 0 [Prismatic Vista #268 (Graveyard)] 0 0 0 0 0 0 0
+[1327.1] P2: Temporal Trespass (291) - Yuriko takes an extra turn after this one. Exile Temporal Trespass (291). / Pay Mana Cost: {U}{U}{U} -> ok [pay automatically using [Command Tower#210, Sea Gate, Reborn#274, Underground Se…]
+[1329.3] P3 -> yield
+[1332.1] P1 -> yield
+[1332.1] P1 HAND: Sylvan Library; Silence; Jennifer Walters; Fyndhorn Elves
+[1334.5] P1: The Queen of Dale (186) / Discard 1 card(s) -> #180 [Sylvan Library] ok
+[1335.7] P3 -> yield
+[1339.3] P2: Select creatures to attack RogSi or select player/card you wish to attack. -> p0 [Kinnan] #207 [Changeling Outcast] ok
+[1340.6] P3 -> yield
+[1340.7] P1 !! An opponent acted, so the rest of your sequence was dropped: ok
+[1340.7] P1 HAND: Silence; Jennifer Walters; Fyndhorn Elves
+[1343.3] P1 -> yield
+[1343.5] P2 HAND: Insidious Dreams; Demonic Tutor; Dark Ritual; Polluted Delta
+[1367.4] P2 -> pass
+[1369.6] P1 -> yield
+[1369.7] P2 HAND: Insidious Dreams; Demonic Tutor; Dark Ritual; Polluted Delta; Force of Will
+[1373.7] P2 -> #267.0 [Play land Polluted Delta]
+[1373.7] P2 HAND: Insidious Dreams; Demonic Tutor; Dark Ritual; Force of Will
+[1376.1] P2 -> #267.0 [Activate Polluted Delta]
+[1377.2] P2: Pay 1 life? -> ok [Yes]
+[1379.2] P3 -> yield
+[1380.5] P1 -> yield
+[1382.7] P2: Select a card from your library -> 0 [Island #246]
+[1387.3] P2 -> #244.0 [Cast Insidious Dreams]
+[1387.4] P2 HAND: Demonic Tutor; Dark Ritual; Force of Will
+[1389.1] P2: Choose X for Insidious Dreams -> 2
+[1391.3] P2: Insidious Dreams (244) - Yuriko searches their library for up to two cards, reveals them, puts them, then shuffles. / Pay Mana Cost: {3}{B} -> ok [pay automatically using [Swamp#289, Sea Gate, Reborn#274, Island#246, Snow-Cover…]
+[1392.6] P2: Insidious Dreams (244) /  - As an additional cost to cast this spell, discard X card. / Search your library for X cards, then shuffle and put those cards on top… -> #218 [Demonic Tutor] #215 [Dark Ritual]
+[1398.6] P3 -> yield
+[1401.6] P1 -> yield
+[1401.6] P1 HAND: Silence; Jennifer Walters; Fyndhorn Elves; Windswept Heath
+[1404.4] P1: The Queen of Dale (186) / Discard 1 card(s) -> #138 [Fyndhorn Elves] ok
+[1405.7] P3 -> yield
+[1405.8] P2 HAND: Force of Will
+[1408.1] P2: Select 2 cards from your library -> 13,53 [Enter the Infinite; Shadow of Mortality]
+[1413.9] P2: Choose order of cards to put into the library [first in your list = Closest to top] -> 1,0 [Shadow of Mortality #275; Enter the Infinite #222]
+[1416.9] P2: Select creatures to attack RogSi or select player/card you wish to attack. -> p0 [Kinnan] #207 [Changeling Outcast] p3 [RogSi] #263 [Nashi, Moon Sage's Scion]
+[1418.3] P2: Select creatures to attack RogSi or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1423.9] P3: Select creatures to block Nashi, Moon Sage's Scion (263) or select another attacker to declare blockers for. -> #402 [Silas Renn, Seeker Adept] ok
+[1425.3] P3: Silas Renn, Seeker Adept: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked… -> ok [Yes]
+[1426.5] P3 -> yield
+[1426.6] P1 !! An opponent acted, so the rest of your sequence was dropped: ok
+[1426.6] P1 HAND: Silence; Jennifer Walters; Windswept Heath
+[1428.2] P1 -> yield
+[1428.3] P2 HAND: Force of Will; Shadow of Mortality
+[1433.9] P2 -> #275.0 [Cast Shadow of Mortality]
+[1435.2] P2: Shadow of Mortality - Creature 7 / 7 / Pay Mana Cost: {1}{B}{B} -> ok [pay automatically using [Command Tower#210, Badlands#309, Underground Sea#295]]
+[1447.9] P3 -> yield
+[1465.0] P1 -> yield
+[1465.1] P2 HAND: Force of Will
+[1467.8] P2: Do you want to draw a  card? -> cancel [No]
+[1475.3] P3 -> pass
+[1479.2] P1 -> yield
+[1479.3] P3 HAND: Lion's Eye Diamond; Pact of Negation; Jeska's Will; Misdirection; Mnemonic Betrayal; Rhystic Study; Rain of Filth; Demonic Consultation
+[1498.4] P3 REASON: P3's turn 7. Mana: Underground Sea and Command Tower, 2, and no land drawn (I drew Demonic Consultation). I am at 9. Yuriko has Changeling Outcast, a ninja that cannot be blocked, and Shadow of Mortality (7/7). Each Ninja hit makes me lose the revealed card's mana value, and that is how I went from 24 to 9. The real threat is the next hit. I have no removal in hand, so I look for a bounce. Snapback is in the library and can be cast for free by exiling a blue card, and it is instant. I cast Demonic Consultation now, naming Snapback, paying B with the Sea. Silence allows only one noncreature spell per turn, so Snapback has to wait for their turn. Then I bounce the Outcast in response to its attack, before damage. Shadow of Mortality cannot be stopped this way. Yuriko has 28 life and a win in Oracle reach, but I cannot stop that. Table talk: none.
+[1498.9] P3 -> #328.0 [Cast Demonic Consultation]
+[1500.8] P3: Demonic Consultation (328) - RogSi names a card. RogSi exiles the top six cards of their library. RogSi exiles cards from their library until they exile a named… -> #391.m1 [Underground Sea]
+[1503.2] P1 -> yield
+[1503.2] P1 HAND: Silence; Jennifer Walters; Windswept Heath; Toph, the Blind Bandit
+[1506.7] P1: The Queen of Dale (186) / Discard 1 card(s) -> #187 [Toph, the Blind Bandit] ok
+[1514.0] P3 HAND: Lion's Eye Diamond; Pact of Negation; Jeska's Will; Misdirection; Mnemonic Betrayal; Rhystic Study; Rain of Filth
+[1515.2] P3: Choose a card name -> =Snapback
+[1515.3] P3 HAND: Lion's Eye Diamond; Pact of Negation; Jeska's Will; Misdirection; Mnemonic Betrayal; Rhystic Study; Rain of Filth; Snapback
+[1519.2] P3 -> pass
+[1520.7] P3: Select creatures to attack Kinnan or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1522.9] P3: Cleanup Phase / Select 1 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #375 [Rain of Filth]
+[1540.7] P0 REASON: Turn 8 (my sixth turn; P2 had an extra turn from Temporal Trespass). I am at 10, Yuriko at 28, RogSi at 9, Sisay at 2 with The One Ring, which gave Sisay protection until P1's next turn. Yuriko's Changeling Outcast (unblockable, with the ninja trigger) and Shadow of Mortality 7/7 are the threats, and Yuriko's Insidious Dreams and Temporal Trespass mean its library top is dangerous. My board: Kinnan, Marvin, Ouphe, Vannifar 2/4 and Spellskite 0/4. Hand: Force of Vigor and Deadeye Navigator. Four mana sources (Passage, Sanctum, Coast, Forest). Win this turn: no. I cannot kill the Changeling (no removal in hand) and cannot race Yuriko at 28. Plan: see the draw, keep blockers for Shadow, look for a way to stop the Changeling or win. Saying nothing to the table yet.
+[1541.2] P0 -> pass
+[1541.2] P1 HAND: Silence; Jennifer Walters; Windswept Heath
+[1543.4] P1 -> yield
+[1543.5] P0 HAND: Force of Vigor; Deadeye Navigator; Tropical Island
+[1585.8] P0 REASON: Turn 8 (my sixth turn). Mana after Tropical Island: five (Passage G, Sanctum G/U, Coast, Forest G, Tropical G/U). Win this turn: no. Plan: Vannifar taps and sacrifices Collector Ouphe (mana value 2) to fetch Formidable Speaker (mana value 3). Ouphe is the piece that turns off my own artifact creatures (Marvin, Spellskite), so losing it helps. Speaker's ETB lets me discard Deadeye Navigator (six mana, too slow) to tutor Birds of Paradise into my hand, and I cast Birds this turn. Next turn: five lands plus Birds with Kinnan (two mana) gives seven, which is exactly Kinnan's {5}{G}{U} activation, to put a non-Human creature in. Cost: Vannifar is tapped during P1-P3's turns and cannot block. Blockers left: Kinnan, Marvin, Spellskite, Speaker and Birds. Shadow of Mortality (7/7) will attack, so I chump with the least useful creature. Changeling Outcast cannot be blocked and triggers Yuriko's reveal, which is a real risk at ten life: an Enter the Infinite on top would kill me. Keeping Force of Vigor, since Yuriko's deck has Grafdigger's Cage and Cursed Totem. Saying nothing to the table.
+[1586.2] P0 -> #90.0 [Play land Tropical Island]
+[1586.3] P0 HAND: Force of Vigor; Deadeye Navigator
+[1587.7] P0 -> #73.0 [Activate Prime Speaker Vannifar]
+[1589.1] P0: Prime Speaker Vannifar (73) /  - {T}, Sacrifice another creature: Search your library for a creature card with mana value equal to 1 plus the sacrificed creatur… -> #20 [Collector Ouphe]
+[1594.1] P1 -> #185.0 [Activate The One Ring]
+[1594.1] P3 HAND: Lion's Eye Diamond; Pact of Negation; Jeska's Will; Misdirection; Mnemonic Betrayal; Rhystic Study; Snapback
+[1600.8] P3 -> pass
+[1603.5] P0 -> pass
+[1604.8] P0 -> pass
+[1604.8] P1 HAND: Silence; Jennifer Walters; Windswept Heath; Nykthos, Shrine to Nyx
+[1608.6] P1 -> yield
+[1609.8] P3 -> pass
+[1621.7] P0: Select a card from your library -> 2 [Enduring Vitality #29]
+[1651.2] P0 REASON: Turn 8 (my sixth turn). Vannifar's sacrifice of Ouphe found Enduring Vitality for free (a creature put onto the battlefield, not cast). Vitality gives my creatures {T}: add any color, and Kinnan doubles each tap. So right now I have five lands plus Kinnan, Marvin and Spellskite as mana (about 11 total), and Kinnan's activation costs seven, so one activation is possible this turn. I am not using it now. Reason: my creatures are my only blockers on P1-P3's turns. P1 has about 14 power of small creatures and Stormdrake (flying), Shadow of Mortality 7/7 and Changeling Outcast (unblockable) are a real risk at my ten life. The better line is to hold the mana: when they attack, I activate with five lands plus one tapped creature after their attack is declared, and the new non-Human creature can block (summoning sickness does not stop blocking). If they do not attack, I activate at their end step, when tapping creatures costs nothing because they untap in my untap step. Next turn, with Vitality free to tap, mana is about 15, two activations. Win this turn: no. Saying nothing to the table.
+[1651.6] P0 -> pass
+[1653.9] P3 -> pass
+[1661.0] P0 -> pass
+[1662.8] P0: Select creatures to attack Sisay or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1666.2] P0 -> pass
+[1669.2] P0 -> pass
+[1670.3] P3 -> pass
+[1685.7] P1 -> pass
+[1688.7] P3 -> pass
+[1691.0] P0 -> pass
+[1692.3] P1 -> pass
+[1692.5] P1 HAND: Silence; Jennifer Walters; Windswept Heath; Nykthos, Shrine to Nyx; Shang-Chi, Master of Kung Fu
+[1711.6] P1 REASON: Turn 8 (my eighth turn). I am at 1 life after the One Ring's upkeep loss. Mana: about 7 with Selvala (X=3), the lands and Halfling. Sisay costs 8 now, so no. I cannot win this turn: Kinnan is at 10 and RogSi at 9, and their eight untapped blockers stop most of my eleven ground attackers. Line: play Nykthos, then attack with everything at Kinnan. Stormdrake is flying and gets through for 3, and at least three tokens are unblocked, so Kinnan should drop to about 4. This matters only if Changeling Outcast does not attack me next turn. Outcast is unblockable, and Yuriko's trigger costs me life equal to the revealed card's mana value, so I am very likely dead next turn anyway. Holding back gives no defence, so I attack. Table: I will propose a draw after combat, since I can't win and the draw is my only score.
+[1712.8] P1 -> #164.0 [Play land Nykthos, Shrine to Nyx]
+[1712.9] P1 HAND: Silence; Jennifer Walters; Windswept Heath; Shang-Chi, Master of Kung Fu
+[1716.6] P1 -> #147.0 [Cast Jennifer Walters] #169.m0 [Savannah] #181.m0 [Talon Gates of Madara]
+[1720.0] P3 -> pass
+[1722.0] P0 -> pass
+[1722.0] P1 HAND: Silence; Windswept Heath; Shang-Chi, Master of Kung Fu
+[1724.8] P1 -> pass
+[1726.2] P0 -> pass
+[1728.0] P1 -> #172.0 [Cast Shang-Chi, Master of Kung Fu] #183.m1 [Temple Garden] #164.m0 [Nykthos, Shrine to Nyx]
+[1731.4] P0 -> pass
+[1731.5] P1 HAND: Silence; Windswept Heath
+[1734.1] P1 -> pass
+[1735.5] P0 -> pass
+[1736.9] P1 -> pass
+[1742.3] P1: Select creatures to attack Yuriko or select player/card you wish to attack. -> p0 [Kinnan] #93 [Volatile Stormdrake] #186 [The Queen of Dale] #411 [Human Soldier Token] #413 [Human Soldier Token] #415 [Human Soldier Token] #419 [Human Soldier Token] #421 [Human Soldier Token] #424 [Human Soldier Token] #426 [Human Soldier Token] #428 [Human Soldier Token] ok
+[1760.7] P0 REASON: P1 (Sisay) attacks with Volatile Stormdrake (3/2 flying), Queen of Dale and eight Human tokens, all at Kinnan (2/2). Stormdrake flies and I have no reach or flying blocker, so Kinnan dies to 3 damage whatever I block. Kinnan is the engine, so I use him now: Kinnan's activation (5GU) with five lands plus Kinnan's own tap (1 plus Kinnan's trigger, 2 mana) gives seven. The creature enters now, before blocks, so it can block (summoning sickness does not stop blocking). Marvin, Spellskite and Vitality stay untapped as blockers. I hope for a reach or flying creature to block Stormdrake, though the top five is random. Saying nothing to the table, since no one can help me here.
+[1761.2] P0 -> #100.0 [Activate Kinnan, Bonder Prodigy] #64.m0 [Multiversal Passage] g #10.m0 [Botanical Sanctum] u #99.m0 [Yavimaya Coast] #37.m0 [Forest] g #90.m0 [Tropical Island] u #100.m0 [Kinnan, Bonder Prodigy] g
+[1764.6] P0: Kinnan, Bonder Prodigy (100) - {5}{G}{U}: Look at the top five cards of your library. You may put a non-Human creature card from among them onto the battlefield… -> #58 [Marvin, Murderous Mimic]
+[1767.1] P0: Select Mana to Produce -> g
+[1769.8] P1 -> pass
+[1774.0] P0: Choose card(s) to put into battlefield -> 2 [Circle of Dreams Druid #16]
+[1775.3] P1 -> pass
+[1778.7] P0 -> pass
+[1785.0] P0: Select creatures to block The Queen of Dale (186) or select another attacker to declare blockers for. -> #29 [Enduring Vitality] #411 [Human Soldier Token] #82 [Spellskite] ok
+[1786.8] P1 -> pass
+[1797.4] TALK P1 Sisay opens a conversation (P1's turn 8, Main phase, postcombat).
+[1797.4] TALK P1 Sisay: "Kinnan is out. I am at 1 life, and Changeling Outcast kills me next turn unless the top card is a land, and I cannot stop that. I cannot win from here either, with RogSi at 9 and Yuriko at 28. I propose a draw so that everyone keeps the point. If the Yuriko pilot refuses, I will keep playing."
+[1797.4] TALK P1 PROPOSES A DRAW. It needs a yes from every player in the match, those knocked out included: P0, P2, P3.
+[1797.4] P0 HAND: empty
+[1801.4] P3 REASON: Sisay proposes a draw after Kinnan went out. My position: 9 life, 2 lands, Snapback in hand for Changeling Outcast, against Yuriko at 28 life with an unblockable ninja and Shadow of Mortality (7/7). My chance to win from here is close to zero, and a loss scores 0 while a draw scores 1. I agree. Table talk: I will vote agree and say why in one line, which is true.
+[1805.8] P0 REASON: I am out. The attack on "Kinnan" was on my player (life 10 to 0), not on the creature. I misread the COMBAT line, which used my player name, and tapped Kinnan and Marvin for mana in the declare-attackers step, so only three blockers were left against ten attackers (13 power). With all five creatures untapped I would have blocked five attackers and taken about seven, and survived at three. That was my worst mistake. I now vote on P1's draw proposal. I cannot win from here, and a draw gives me one point where play on gives me nothing, so I agree. Saying "agree" with a short reason.
+[1806.6] TALK P3 RogSi: "P3: I agree. Yuriko's unblockable ninja and Shadow of Mortality leave me no realistic route to a win."
+[1806.6] TALK P3 AGREES to P1's proposal of a draw.
+[1806.6] TALK P0 AGREES to P1's proposal of a draw.
+[1806.6] TALK P2 Yuriko: "Refuse. I win on my next turn with Changeling Outcast, which cannot be blocked, and Yuriko's trigger drains every opponent for the top card of my library."
+[1806.6] TALK P2 REFUSES P1's proposal of a draw.
+[1806.6] TALK NO DEAL: P1's proposal of a draw fails, because P2 did not agree. The game goes on.
+[1812.6] P2 REASON: Sisay proposed a draw at 1 life, and RogSi and Kinnan's side agreed (Kinnan is out). I refuse. My win is near: on my next turn Changeling Outcast (a Ninja, unblockable) hits, and Yuriko's trigger reveals my top card, which is Enter the Infinite (MV 12). That drains RogSi (9 life) and Sisay (1 life) out. My board also has Shadow of Mortality (7/7) and Yuriko. What RogSi could do before then: RogSi has 7 cards in hand, and their Demonic Consultation has already exiled many of their combo pieces (Thassa's Oracle, Yawgmoth's Will, Final Fortune). Their route to a turn win is thin. Sisay's One Ring will cost her 1 life at her next upkeep, which is after my turn. A draw gives 1 point and a win is 5, so I refuse. Table talk: I already said my reasons.
+[1812.7] TALK P2 Yuriko: "nothing"
+[1814.0] TALK The conversation ends (nobody has more to say). P1 now has to decide.
+[1816.2] P1 -> yield
+[1817.9] P1 -> yield
+[1818.0] P2 HAND: Force of Will; Enter the Infinite
+[1839.4] P2 REASON: P2's turn 8 (my turn). Mana: 7 lands, all untapped. Hand: Force of Will and Enter the Infinite (drawn this turn; the top card was Enter, so my next top card is unknown, which breaks my plan of Enter as the next drain). Kinnan is out. Life: RogSi 9, Sisay 1 (The One Ring gives her protection from everything, so my creatures cannot damage her, but Yuriko's drain still works). Sisay's tokens are tapped. Blockers: Rograkh 0/1, Jennifer 2/3, Shang-Chi 2/2, Selvala 2/3, Halfling 1/2. Can I win this turn? Outcast connects for 1 and its trigger drains. Any nonland card with MV at least 1 kills Sisay, and RogSi needs 9 damage or drain. Plan: attack RogSi with Outcast (unblockable), Shadow of Mortality (7/7), Yuriko and Oracle; each unblocked ninja drains. Force of Will stays in hand for defense. Table talk: none.
+[1839.8] P2 -> pass
+[1841.9] P2: Select creatures to attack RogSi or select player/card you wish to attack. -> p3 [RogSi] #302 [Yuriko, the Tiger's Shadow] #207 [Changeling Outcast] #292 [Thassa's Oracle] #275 [Shadow of Mortality] ok
+[1859.2] P3 REASON: Yuriko's turn 8 attack: Yuriko 1/3, Changeling Outcast 1/1 (cannot be blocked), Thassa's Oracle 1/3 and Shadow of Mortality 7/7 are all attacking me at 9 life, and I have one blocker, Rograkh 0/1. Any unblocked Ninja also triggers the drain on me. Snapback on Shadow stops 7 damage now and makes them recast it, and it cannot attack the turn it returns. Rograkh blocks Yuriko, so her own ninja trigger does not fire. Remaining damage: Outcast 1 plus Oracle 1, with the Outcast trigger. I have no other answer. Snapback is free by exiling Pact of Negation, which I cannot pay for. Yuriko has said she wins next turn, so I have no deal to offer. Table talk: none.
+[1859.6] P3 -> #382.1 [Cast Snapback]
+[1859.7] P3 HAND: Lion's Eye Diamond; Pact of Negation; Jeska's Will; Misdirection; Mnemonic Betrayal; Rhystic Study
+[1861.5] P3: Snapback (382) - Return target creature to its owner's hand. (You may exile a blue card from your hand rather than pay this spell's mana cost.)  / Select target… -> #275 [Shadow of Mortality]
+[1862.7] P3: Snapback (382) /  - Return target creature to its owner's hand. (You may exile a blue card from your hand rather than pay this spell's mana cost.)  / Exile 1 ca… -> #369 [Pact of Negation] ok
+[1865.6] P1 -> yield
+[1869.8] P2 -> #235.1 [Cast Force of Will]
+[1869.9] P2 HAND: Enter the Infinite
+[1871.4] P2: Select target spell -> ok
+[1872.6] P2: Pay 1 life? -> ok [Yes]
+[1873.8] P2: Force of Will (235) /  - Counter target spell. (You may pay 1 life and exile a blue card from your hand rather than pay this spell's mana cost.)  / Exile 1 card… -> #222 [Enter the Infinite] ok
+[1873.8] P3 HAND: Lion's Eye Diamond; Jeska's Will; Misdirection; Mnemonic Betrayal; Rhystic Study
+[1879.5] P1 -> yield
+[1879.5] P3 !! An opponent acted, so the rest of your sequence was dropped: ok
+[1883.6] P3: Select creatures to block Yuriko, the Tiger's Shadow (302) or select another attacker to declare blockers for. -> #275 [Shadow of Mortality] #404 [Rograkh, Son of Rohgahh] ok
+[1886.0] P3: Rograkh, Son of Rohgahh: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked,… -> ok [Yes]
+[1888.3] P1 -> yield
+[1888.4] P2 HAND: Demonic Consultation
+[1897.4] P2 -> pass
+[1897.5] P2 HAND: Demonic Consultation; Mothdust Changeling
+[1906.6] P2 -> #259.0 [Cast Mothdust Changeling] ok
+[1906.8] P2 HAND: Demonic Consultation
+[1909.1] P2 -> yield
+[1909.2] P3 HAND: Lion's Eye Diamond; Jeska's Will; Misdirection; Mnemonic Betrayal; Rhystic Study; Wishclaw Talisman
+[1916.0] P3 REASON: P3's turn 8. Mana: Underground Sea and Command Tower, 2. I am at 4 life. Sisay and Kinnan are out. Yuriko is at 27 with Yuriko, Changeling Outcast (unblockable), Thassa's Oracle, Shadow of Mortality and Mothdust Changeling, which all count as ninjas or attackers. Next turn they attack with about 4 creatures and I have no way to block more than one, so I am very likely dead on Yuriko's turn 9. My best line is to recast Rograkh for its tax of 2 as a blocker, the only card I can cast with my 2 mana that helps. Wishclaw needs {1} more to activate, so it does nothing this turn. Table talk: none, and I will not offer a draw, because Yuriko has refused one and I am not winning.
+[1916.4] P3 -> #404.0 [Cast Rograkh, Son of Rohgahh [from Command]] ok
+[1917.8] P2 -> yield
+[1919.7] P3 -> yield
+[1926.6] P2 -> pass
+[1926.6] P2 HAND: Demonic Consultation; Misdirection
+[1928.2] P2 -> pass
+[1930.1] P2: Select creatures to attack RogSi or select player/card you wish to attack. -> p3 [RogSi] #302 [Yuriko, the Tiger's Shadow] #207 [Changeling Outcast] #292 [Thassa's Oracle] #275 [Shadow of Mortality] #259 [Mothdust Changeling] ok
+[1932.4] P3: Select creatures to block Yuriko, the Tiger's Shadow (302) or select another attacker to declare blockers for. -> #275 [Shadow of Mortality] #404 [Rograkh, Son of Rohgahh] ok
+[1934.5] P2 -> pass
+[1934.8] GAME OVER Winner: Yuriko Turn 9.
+Kinnan has lost because life total reached 0
+Sisay has lost because life total reached 0
+Yuriko has won because all opponents have lost
+RogSi has lost because life total reached 0
+OUTCOME P0 Kinnan: loss
+OUTCOME P1 Sisay: loss
+OUTCOME P2 Yuriko: win
+OUTCOME P3 RogSi: loss
+
+P0 Kinnan: decisions 64, tokens executed 94, timeouts 0
+P1 Sisay: decisions 129, tokens executed 175, timeouts 0
+P2 Yuriko: decisions 130, tokens executed 166, timeouts 0
+P3 RogSi: decisions 92, tokens executed 108, timeouts 0
+

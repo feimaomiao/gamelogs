@@ -1,0 +1,11 @@
+Draw by time limit. Turn 18.
+Time was called and nobody won by the end of the last player's turn.
+OUTCOME P0 Yuriko: draw
+OUTCOME P1 Sisay: draw
+OUTCOME P2 Kinnan: draw
+OUTCOME P3 BlueFarm: draw
+
+P0 Yuriko: decisions 242, tokens executed 281, timeouts 0
+P1 Sisay: decisions 341, tokens executed 500, timeouts 0
+P2 Kinnan: decisions 338, tokens executed 400, timeouts 0
+P3 BlueFarm: decisions 221, tokens executed 272, timeouts 0

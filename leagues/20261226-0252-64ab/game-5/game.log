@@ -1,0 +1,773 @@
+MULLIGAN: Kinnan has mulliganed down to 7 cards.
+MULLIGAN: BlueFarm has mulliganed down to 7 cards.
+MULLIGAN: BlueFarm has mulliganed down to 6 cards.
+MULLIGAN: Kinnan has kept a hand of 7 cards
+MULLIGAN: Yuriko has kept a hand of 7 cards
+MULLIGAN: RogThras has kept a hand of 7 cards
+MULLIGAN: BlueFarm has kept a hand of 6 cards
+TURN: Turn 1 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+EFFECT_REPLACED: This land enters tapped unless it's your first, second, or third turn of the game.
+LAND: Kinnan played Starting Town (85)
+LIFE: Life: Kinnan 40 > 39
+LAND: Starting Town (85) picked {G}
+LAND: Starting Town (85) picked {G}
+LAND: Starting Town (85) picked {G}
+MANA: Starting Town (85) - {T}, Pay 1 life: Add one mana of any color.
+STACK_ADD: Kinnan cast Citanul Stalwart
+STACK_RESOLVE: Citanul Stalwart - Creature 1 / 1
+TURN: Turn 1 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Snow-Covered Swamp (181)
+MANA: Snow-Covered Swamp (181) - {T}: Add {B}.
+STACK_ADD: Yuriko cast Grafdigger's Cage
+STACK_RESOLVE: Grafdigger's Cage
+TURN: Turn 1 (RogThras)
+PHASE: RogThras' Main phase, precombat
+LAND: RogThras played Boseiju, Who Endures (208)
+MANA: Boseiju, Who Endures (208) - {T}: Add {G}.
+STACK_ADD: RogThras cast Birds of Paradise
+STACK_RESOLVE: Birds of Paradise - Creature 0 / 1
+STACK_ADD: RogThras cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 1 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+EFFECT_REPLACED: As Cavern of Souls enters, choose a creature type.
+LAND: BlueFarm played Cavern of Souls (316)
+LAND: Cavern of Souls (316) picked {R}
+LAND: Cavern of Souls (316) picked {R}
+LAND: Cavern of Souls (316) picked {R}
+MANA: Cavern of Souls (316) - {T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.
+STACK_ADD: BlueFarm cast Ragavan, Nimble Pilferer
+STACK_RESOLVE: Ragavan, Nimble Pilferer - Creature 2 / 1
+STACK_ADD: BlueFarm cast Chrome Mox
+STACK_RESOLVE: Chrome Mox
+STACK_ADD: BlueFarm triggered Chrome Mox
+STACK_RESOLVE: Imprint — When Chrome Mox enters, you may exile a nonartifact, nonland card from your hand. [Zone Changer: Chrome Mox (318)]
+TURN: Turn 2 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Otawara, Soaring City (67)
+LIFE: Life: Kinnan 39 > 38
+LAND: Starting Town (85) picked {G}
+LAND: Starting Town (85) picked {G}
+LAND: Starting Town (85) picked {G}
+MANA: Starting Town (85) - {T}, Pay 1 life: Add one mana of any color.
+MANA: Otawara, Soaring City (67) - {T}: Add {U}.
+STACK_ADD: Kinnan cast Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+LAND: Citanul Stalwart (17) picked {G}
+LAND: Citanul Stalwart (17) picked {G}
+LAND: Citanul Stalwart (17) picked {G}
+MANA: Citanul Stalwart (17) - {T}, Tap an untapped artifact or creature you control: Add one mana of any color.
+STACK_ADD: Kinnan cast Incubation Druid
+STACK_RESOLVE: Incubation Druid - Creature 0 / 2
+TURN: Turn 2 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+EFFECT_REPLACED: Morphic Pool enters tapped unless you have two or more opponents.
+LAND: Yuriko played Morphic Pool (157)
+TURN: Turn 2 (RogThras)
+PHASE: RogThras' Main phase, precombat
+LAND: RogThras played Otawara, Soaring City (266)
+MANA: Otawara, Soaring City (266) - {T}: Add {U}.
+MANA: Boseiju, Who Endures (208) - {T}: Add {G}.
+STACK_ADD: RogThras cast Thrasios, Triton Hero
+STACK_RESOLVE: Thrasios, Triton Hero - Creature 1 / 3
+TURN: Turn 2 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+LAND: BlueFarm played Misty Rainforest (355)
+LIFE: Life: BlueFarm 40 > 39
+ZONE_CHANGE: Misty Rainforest (355) was put into Graveyard from Battlefield.
+STACK_ADD: BlueFarm activated Misty Rainforest
+STACK_RESOLVE: Misty Rainforest (355) - BlueFarm searches their library for a Forest or Island card, puts it onto the battlefield, then shuffles.
+MANA: Volcanic Island (398) - {T}: Add {U}.
+STACK_ADD: BlueFarm cast Into the Flood Maw targeting [Kinnan, Bonder Prodigy (100)] []
+EFFECT_REPLACED: If a commander would be put into its owner's hand or library from anywhere, its owner may put it into the command zone instead.
+STACK_RESOLVE: Into the Flood Maw (344) - Return Kinnan, Bonder Prodigy (100) to its owner's hand.
+PHASE: BlueFarm's End step
+MANA: Snow-Covered Swamp (181) - {T}: Add {B}.
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+MANA: Morphic Pool (157) - {T}: Add {U} or {B}.
+STACK_ADD: Yuriko cast Orcish Bowmasters
+STACK_RESOLVE: Orcish Bowmasters - Creature 1 / 1
+STACK_ADD: Yuriko triggered Orcish Bowmasters targeting [Ragavan, Nimble Pilferer (369)]
+DAMAGE: Orcish Bowmasters (163) deals 1 damage to Ragavan, Nimble Pilferer (369).
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[Ragavan, Nimble Pilferer (369)]]) [Zone Changer: Orcish Bowmasters (163)]
+ZONE_CHANGE: Ragavan, Nimble Pilferer (369) was put into Graveyard from Battlefield.
+TURN: Turn 3 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Mana Confluence (56)
+LIFE: Life: Kinnan 38 > 37
+LAND: Starting Town (85) picked {G}
+LAND: Starting Town (85) picked {G}
+LAND: Starting Town (85) picked {G}
+MANA: Starting Town (85) - {T}, Pay 1 life: Add one mana of any color.
+LIFE: Life: Kinnan 37 > 36
+LAND: Mana Confluence (56) picked {G}
+LAND: Mana Confluence (56) picked {G}
+LAND: Mana Confluence (56) picked {G}
+MANA: Mana Confluence (56) - {T}, Pay 1 life: Add one mana of any color.
+MANA: Otawara, Soaring City (67) - {T}: Add {U}.
+STACK_ADD: Kinnan cast Enduring Vitality
+STACK_RESOLVE: Enduring Vitality - Creature 3 / 3
+LAND: Citanul Stalwart (17) picked {G}
+LAND: Citanul Stalwart (17) picked {G}
+LAND: Citanul Stalwart (17) picked {G}
+MANA: Citanul Stalwart (17) - {T}: Add one mana of any color.
+LAND: Incubation Druid (47) picked {G}
+LAND: Incubation Druid (47) picked {G}
+LAND: Incubation Druid (47) picked {G}
+MANA: Incubation Druid (47) - {T}: Add one mana of any color.
+STACK_ADD: Kinnan cast Devoted Druid
+STACK_RESOLVE: Devoted Druid - Creature 0 / 2
+TURN: Turn 3 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played City of Brass (108)
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Orcish Bowmasters (163) and Orc Army Token (407) to attack BlueFarm.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: BlueFarm didn't block Orcish Bowmasters (163). / BlueFarm didn't block Orc Army Token (407).
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+MANA: Morphic Pool (157) - {T}: Add {U} or {B}.
+MANA: Snow-Covered Swamp (181) - {T}: Add {B}.
+STACK_ADD: Yuriko activated Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Yuriko, the Tiger's Shadow (201) - Put Yuriko, the Tiger's Shadow (201) onto the battlefield.
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Orcish Bowmasters (163) deals 1 combat damage to BlueFarm.
+DAMAGE: Yuriko, the Tiger's Shadow (201) deals 1 combat damage to BlueFarm.
+LIFE: Life: BlueFarm 39 > 37
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: RogThras 40 > 36
+LIFE: Life: BlueFarm 37 > 33
+LIFE: Life: Kinnan 36 > 32
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, the Tiger's Shadow (201), Damaged: BlueFarm, Amount: 1]
+PHASE: Yuriko's Main phase, postcombat
+LAND: City of Brass (108) picked {U}
+LAND: City of Brass (108) picked {U}
+LAND: City of Brass (108) picked {U}
+MANA: City of Brass (108) - {T}: Add one mana of any color.
+STACK_ADD: Yuriko cast Mystic Remora
+STACK_ADD: Yuriko triggered City of Brass
+DAMAGE: City of Brass (108) deals 1 non-combat damage to Yuriko.
+LIFE: Life: Yuriko 40 > 39
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (108)]
+STACK_RESOLVE: Mystic Remora
+TURN: Turn 3 (RogThras)
+PHASE: RogThras' Main phase, precombat
+LAND: RogThras played Gaea's Cradle (240)
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+MANA: Otawara, Soaring City (266) - {T}: Add {U}.
+STACK_ADD: RogThras cast The Unbeatable Squirrel Girl
+STACK_RESOLVE: The Unbeatable Squirrel Girl - Creature 4 / 4
+STACK_ADD: RogThras triggered The Unbeatable Squirrel Girl
+STACK_RESOLVE: Do You Like Squirrels? — Whenever The Unbeatable Squirrel Girl enters or attacks, create a 1/1 green Squirrel creature token. [Zone Changer: The Unbeatable Squirrel Girl (290)]
+MANA: Boseiju, Who Endures (208) - {T}: Add {G}.
+LAND: Birds of Paradise (206) picked {G}
+LAND: Birds of Paradise (206) picked {G}
+LAND: Birds of Paradise (206) picked {G}
+MANA: Birds of Paradise (206) - {T}: Add one mana of any color.
+STACK_ADD: RogThras cast Carnivorous Cultivator
+EFFECT_REPLACED: This creature enters prepared.
+STACK_RESOLVE: Carnivorous Cultivator - Creature 2 / 3
+TURN: Turn 3 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+LAND: BlueFarm played Bloodstained Mire (312)
+LIFE: Life: BlueFarm 33 > 32
+ZONE_CHANGE: Bloodstained Mire (312) was put into Graveyard from Battlefield.
+STACK_ADD: BlueFarm activated Bloodstained Mire
+STACK_RESOLVE: Bloodstained Mire (312) - BlueFarm searches their library for a Swamp or Mountain card, puts it onto the battlefield, then shuffles.
+STACK_ADD: BlueFarm cast Lotus Petal
+STACK_ADD: Yuriko triggered Mystic Remora
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Lotus Petal (350), Activator: BlueFarm, SpellAbility: Lotus Petal]
+STACK_RESOLVE: Lotus Petal
+MANA: Volcanic Island (398) - {T}: Add {U}.
+MANA: Badlands (309) - {T}: Add {R}.
+MANA: Chrome Mox (318) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Cavern of Souls (316) - {T}: Add {C}.
+ZONE_CHANGE: Lotus Petal (350) was put into Graveyard from Battlefield.
+LAND: Lotus Petal (350) picked {U}
+LAND: Lotus Petal (350) picked {U}
+LAND: Lotus Petal (350) picked {U}
+MANA: Lotus Petal (350) - {T}, Sacrifice Lotus Petal: Add one mana of any color.
+STACK_ADD: BlueFarm cast Kraum, Ludevic's Opus
+STACK_RESOLVE: Kraum, Ludevic's Opus - Creature 4 / 4
+PHASE: BlueFarm's Declare Attackers Step
+COMBAT: BlueFarm assigned Kraum, Ludevic's Opus (402) to attack RogThras.
+PHASE: BlueFarm's Declare Blockers Step
+COMBAT: RogThras didn't block Kraum, Ludevic's Opus (402).
+PHASE: BlueFarm's Combat Damage Step
+DAMAGE: Kraum, Ludevic's Opus (402) deals 4 combat damage to RogThras.
+LIFE: Life: RogThras 36 > 32
+TURN: Turn 4 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Forbidden Orchard (35)
+MANA: Otawara, Soaring City (67) - {T}: Add {U}.
+MANA: Starting Town (85) - {T}: Add {C}.
+LIFE: Life: Kinnan 32 > 31
+LAND: Mana Confluence (56) picked {G}
+LAND: Mana Confluence (56) picked {G}
+LAND: Mana Confluence (56) picked {G}
+MANA: Mana Confluence (56) - {T}, Pay 1 life: Add one mana of any color.
+LAND: Citanul Stalwart (17) picked {G}
+LAND: Citanul Stalwart (17) picked {G}
+LAND: Citanul Stalwart (17) picked {G}
+MANA: Citanul Stalwart (17) - {T}: Add one mana of any color.
+STACK_ADD: Kinnan cast Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+LAND: Incubation Druid (47) picked {G}
+LAND: Incubation Druid (47) picked {G}
+LAND: Incubation Druid (47) picked {G}
+MANA: Incubation Druid (47) - {T}: Add one mana of any color.
+LAND: Enduring Vitality (29) picked {G}
+LAND: Enduring Vitality (29) picked {G}
+LAND: Enduring Vitality (29) picked {G}
+MANA: Enduring Vitality (29) - {T}: Add one mana of any color.
+STACK_ADD: Kinnan cast Formidable Speaker
+STACK_ADD: BlueFarm triggered Kraum, Ludevic's Opus
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Formidable Speaker (38), Activator: Kinnan, SpellAbility: Formidable Speaker - Creature 2 / 4]
+STACK_ADD: Yuriko triggered Orcish Bowmasters targeting [Birds of Paradise (206)]
+DAMAGE: Orcish Bowmasters (163) deals 1 damage to Birds of Paradise (206).
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[Birds of Paradise (206)]]) [Player: BlueFarm]
+ZONE_CHANGE: Birds of Paradise (206) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Formidable Speaker - Creature 2 / 4
+STACK_ADD: Kinnan triggered Formidable Speaker
+DISCARD: Kinnan discards Worldly Tutor (98).
+STACK_RESOLVE: When this creature enters, you may discard a card. If you do, search your library for a creature card, reveal it, put it into your hand, then shuffle. [Zone Changer: Formidable Speaker (38)]
+TURN: Turn 4 (Yuriko)
+PHASE: Yuriko's Upkeep step
+STACK_ADD: Yuriko triggered Mystic Remora
+ZONE_CHANGE: Mystic Remora (160) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.) [Phase: Yuriko]
+PHASE: Yuriko's Main phase, precombat
+LIFE: Life: Yuriko 39 > 36
+EFFECT_REPLACED: As Hydroelectric Laboratory enters, you may pay 3 life. If you don't, it enters tapped.
+LAND: Yuriko played Hydroelectric Laboratory (140)
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Orcish Bowmasters (163), Yuriko, the Tiger's Shadow (201) and Orc Army Token (413) to attack BlueFarm.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: BlueFarm didn't block Orcish Bowmasters (163). / BlueFarm didn't block Yuriko, the Tiger's Shadow (201). / BlueFarm didn't block Orc Army Token (413).
+MANA: Hydroelectric Laboratory (140) - {T}: Add {U}.
+MANA: Snow-Covered Swamp (181) - {T}: Add {B}.
+STACK_ADD: Yuriko activated Silver-Fur Master
+STACK_RESOLVE: Silver-Fur Master (177) - Yuriko puts Silver-Fur Master (177) from their hand onto the battlefield tapped and attacking.
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+MANA: Morphic Pool (157) - {T}: Add {U} or {B}.
+LAND: City of Brass (108) picked {B}
+LAND: City of Brass (108) picked {B}
+LAND: City of Brass (108) picked {B}
+MANA: City of Brass (108) - {T}: Add one mana of any color.
+STACK_ADD: Yuriko activated Kaito, Bane of Nightmares
+STACK_ADD: Yuriko triggered City of Brass
+DAMAGE: City of Brass (108) deals 1 non-combat damage to Yuriko.
+LIFE: Life: Yuriko 36 > 35
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (108)]
+EFFECT_REPLACED: Kaito, Bane of Nightmares enters with four loyalty counters on it.
+STACK_RESOLVE: Kaito, Bane of Nightmares (146) - Yuriko puts Kaito, Bane of Nightmares (146) from their hand onto the battlefield tapped and attacking.
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Yuriko, the Tiger's Shadow (201) deals 2 combat damage to BlueFarm.
+DAMAGE: Silver-Fur Master (177) deals 2 combat damage to BlueFarm.
+DAMAGE: Kaito, Bane of Nightmares (146) deals 4 combat damage to BlueFarm.
+LIFE: Life: BlueFarm 32 > 24
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: RogThras 32 > 27
+LIFE: Life: BlueFarm 24 > 19
+LIFE: Life: Kinnan 31 > 26
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, the Tiger's Shadow (201), Damaged: BlueFarm, Amount: 2]
+LIFE: Life: RogThras 27 > 23
+LIFE: Life: BlueFarm 19 > 15
+LIFE: Life: Kinnan 26 > 22
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Silver-Fur Master (177), Damaged: BlueFarm, Amount: 2]
+LIFE: Life: RogThras 23 > 18
+LIFE: Life: BlueFarm 15 > 10
+LIFE: Life: Kinnan 22 > 17
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Kaito, Bane of Nightmares (146), Damaged: BlueFarm, Amount: 4]
+PHASE: Yuriko's Main phase, postcombat
+STACK_ADD: Yuriko activated Kaito, Bane of Nightmares
+STACK_RESOLVE: Yuriko surveiled 2 card(s) to the graveyard
+STACK_RESOLVE: Kaito, Bane of Nightmares (146) - Yuriko surveils (2). Yuriko draws a card for each opponent who lost life this turn.
+LIFE: Life: Yuriko 35 > 34
+STACK_ADD: Yuriko cast Contagion targeting [Squirrel Token (409), Rograkh, Son of Rohgahh (301)]
+STACK_RESOLVE: Contagion (111) - Yuriko distributes two -2/-1 counters among Squirrel Token (409) (1 counter) and Rograkh, Son of Rohgahh (301) (1 counter).
+ZONE_CHANGE: Rograkh, Son of Rohgahh (301) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Squirrel Token (409) was put into Graveyard from Battlefield.
+PHASE: Yuriko's Cleanup step
+DISCARD: Yuriko discards Thassa's Oracle (191).
+DISCARD: Yuriko discards Misdirection (153).
+TURN: Turn 4 (RogThras)
+PHASE: RogThras' Main phase, precombat
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: RogThras triggered Eternal Witness targeting [Birds of Paradise (206)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Birds of Paradise (206)]]) [Zone Changer: Eternal Witness (229)]
+MANA: Boseiju, Who Endures (208) - {T}: Add {G}.
+STACK_ADD: RogThras cast Enroot
+STACK_ADD: BlueFarm triggered Kraum, Ludevic's Opus
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Enroot (410), Activator: RogThras, SpellAbility: Search your library for a land card, put it into your graveyard, then shuffle.]
+STACK_RESOLVE: Enroot (410) - RogThras searches their library for a land card, puts it into its owner's graveyard, then shuffles.
+PHASE: RogThras' Declare Attackers Step
+COMBAT: RogThras assigned Carnivorous Cultivator (212) to attack BlueFarm. / RogThras assigned The Unbeatable Squirrel Girl (290) to attack Kaito, Bane of Nightmares (146).
+STACK_ADD: RogThras triggered The Unbeatable Squirrel Girl
+STACK_RESOLVE: Do You Like Squirrels? — Whenever The Unbeatable Squirrel Girl enters or attacks, create a 1/1 green Squirrel creature token. [Attacker: The Unbeatable Squirrel Girl (290)]
+PHASE: RogThras' Declare Blockers Step
+COMBAT: BlueFarm didn't block Carnivorous Cultivator (212).
+COMBAT: Yuriko didn't block The Unbeatable Squirrel Girl (290).
+PHASE: RogThras' Combat Damage Step
+DAMAGE: Carnivorous Cultivator (212) deals 2 combat damage to BlueFarm.
+LIFE: Life: BlueFarm 10 > 8
+ZONE_CHANGE: Kaito, Bane of Nightmares (146) was put into Graveyard from Battlefield.
+STACK_ADD: RogThras triggered Carnivorous Cultivator targeting [Talon Gates of Madara (289)]
+STACK_RESOLVE: Whenever this creature deals combat damage to a player, return target land card from your graveyard to your hand. (Targeting: [[Talon Gates of Madara (289)]]) [Damage Source: Carnivorous Cultivator (212), Damaged: BlueFarm, Amount: 2]
+PHASE: RogThras' Main phase, postcombat
+LAND: RogThras played Talon Gates of Madara (289)
+STACK_ADD: RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (289)]
+MANA: Otawara, Soaring City (266) - {T}: Add {U}.
+MANA: Talon Gates of Madara (289) - {T}: Add {C}.
+STACK_ADD: RogThras cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 4 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+LAND: BlueFarm played Flooded Strand (334)
+TURN: Turn 5 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Citanul Stalwart (17) picked {G}
+LAND: Citanul Stalwart (17) picked {G}
+LAND: Citanul Stalwart (17) picked {G}
+MANA: Citanul Stalwart (17) - {T}: Add one mana of any color.
+LAND: Incubation Druid (47) picked {G}
+LAND: Incubation Druid (47) picked {G}
+LAND: Incubation Druid (47) picked {G}
+MANA: Incubation Druid (47) - {T}: Add one mana of any color.
+MANA: Otawara, Soaring City (67) - {T}: Add {U}.
+MANA: Starting Town (85) - {T}: Add {C}.
+MANA: Devoted Druid (25) - {T}: Add {G}.
+STACK_ADD: Kinnan cast Brutalizer Exarch
+STACK_RESOLVE: Brutalizer Exarch - Creature 3 / 3
+STACK_ADD: Kinnan triggered Brutalizer Exarch
+STACK_RESOLVE: When Brutalizer Exarch enters, put target noncreature permanent on the bottom of its owner's library. (Targeting: Gaea's Cradle (240)) [Zone Changer: Brutalizer Exarch (12)]
+LIFE: Life: Kinnan 17 > 16
+LAND: Mana Confluence (56) picked {G}
+LAND: Mana Confluence (56) picked {G}
+LAND: Mana Confluence (56) picked {G}
+MANA: Mana Confluence (56) - {T}, Pay 1 life: Add one mana of any color.
+LAND: Formidable Speaker (38) picked {G}
+LAND: Formidable Speaker (38) picked {G}
+LAND: Formidable Speaker (38) picked {G}
+MANA: Formidable Speaker (38) - {T}: Add one mana of any color.
+LAND: Kinnan, Bonder Prodigy (100) picked {G}
+LAND: Kinnan, Bonder Prodigy (100) picked {G}
+LAND: Kinnan, Bonder Prodigy (100) picked {G}
+MANA: Kinnan, Bonder Prodigy (100) - {T}: Add one mana of any color.
+LAND: Forbidden Orchard (35) picked {G}
+LAND: Forbidden Orchard (35) picked {G}
+LAND: Forbidden Orchard (35) picked {G}
+MANA: Forbidden Orchard (35) - {T}: Add one mana of any color.
+STACK_ADD: Kinnan activated Incubation Druid
+STACK_ADD: Kinnan triggered Forbidden Orchard targeting [BlueFarm]
+STACK_RESOLVE: Whenever you tap Forbidden Orchard for mana, target opponent creates a 1/1 colorless Spirit creature token. (Targeting: [[BlueFarm]]) [Tapped for Mana: Forbidden Orchard (35) Produced: {G}]
+STACK_RESOLVE: Incubation Druid (47) - Adapt 3
+PHASE: Kinnan's End step
+MANA: Volcanic Island (398) - {T}: Add {U}.
+MANA: Chrome Mox (318) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Badlands (309) - {T}: Add {R}.
+STACK_ADD: BlueFarm cast Valley Floodcaller
+STACK_RESOLVE: Valley Floodcaller - Creature 2 / 2
+TURN: Turn 5 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Flooded Strand (130)
+LIFE: Life: Yuriko 34 > 33
+ZONE_CHANGE: Flooded Strand (130) was put into Graveyard from Battlefield.
+STACK_ADD: Yuriko activated Flooded Strand
+STACK_RESOLVE: Flooded Strand (130) - Yuriko searches their library for a Plains or Island card, puts it onto the battlefield, then shuffles.
+MANA: Snow-Covered Swamp (181) - {T}: Add {B}.
+STACK_ADD: Yuriko cast Imperial Seal
+LIFE: Life: Yuriko 33 > 31
+STACK_RESOLVE: Imperial Seal (141) - Yuriko searches their library for a card, reveals it, puts it, then shuffles. Yuriko loses 2 life.
+TURN: Turn 5 (RogThras)
+PHASE: RogThras' Main phase, precombat
+EFFECT_REPLACED: As Cavern of Souls enters, choose a creature type.
+LAND: RogThras played Cavern of Souls (213)
+MANA: Boseiju, Who Endures (208) - {T}: Add {G}.
+STACK_ADD: RogThras cast Birds of Paradise
+STACK_RESOLVE: Birds of Paradise - Creature 0 / 1
+PHASE: RogThras' Declare Attackers Step
+COMBAT: RogThras assigned The Unbeatable Squirrel Girl (290), Carnivorous Cultivator (212), Eternal Witness (229) and Squirrel Token (415) to attack BlueFarm.
+STACK_ADD: RogThras triggered The Unbeatable Squirrel Girl
+STACK_RESOLVE: Do You Like Squirrels? — Whenever The Unbeatable Squirrel Girl enters or attacks, create a 1/1 green Squirrel creature token. [Attacker: The Unbeatable Squirrel Girl (290)]
+PHASE: RogThras' Declare Blockers Step
+COMBAT: BlueFarm assigned Kraum, Ludevic's Opus (402) to block The Unbeatable Squirrel Girl (290). / BlueFarm didn't block Carnivorous Cultivator (212). / BlueFarm assigned Spirit Token (417) to block Eternal Witness (229). / BlueFarm assigned Valley Floodcaller (394) to block Squirrel Token (415).
+PHASE: RogThras' Combat Damage Step
+DAMAGE: The Unbeatable Squirrel Girl (290) deals 4 damage to Kraum, Ludevic's Opus (402).
+DAMAGE: Carnivorous Cultivator (212) deals 2 combat damage to BlueFarm.
+DAMAGE: Eternal Witness (229) deals 2 damage to Spirit Token (417).
+DAMAGE: Squirrel Token (415) deals 1 damage to Valley Floodcaller (394).
+DAMAGE: Kraum, Ludevic's Opus (402) deals 4 damage to The Unbeatable Squirrel Girl (290).
+DAMAGE: Valley Floodcaller (394) deals 2 damage to Squirrel Token (415).
+DAMAGE: Spirit Token (417) deals 1 damage to Eternal Witness (229).
+LIFE: Life: BlueFarm 8 > 6
+ZONE_CHANGE: The Unbeatable Squirrel Girl (290) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Eternal Witness (229) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Squirrel Token (415) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Kraum, Ludevic's Opus (402) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Spirit Token (417) was put into Graveyard from Battlefield.
+PHASE: RogThras' End step
+MANA: Otawara, Soaring City (266) - {T}: Add {U}.
+MANA: Talon Gates of Madara (289) - {T}: Add {C}.
+STACK_ADD: RogThras cast Faerie Mastermind
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+MANA: Morphic Pool (157) - {T}: Add {U} or {B}.
+MANA: Hydroelectric Laboratory (140) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Orcish Bowmasters
+STACK_RESOLVE: Orcish Bowmasters - Creature 1 / 1
+STACK_ADD: Yuriko triggered Orcish Bowmasters targeting [Valley Floodcaller (394)]
+DAMAGE: Orcish Bowmasters (163) deals 1 damage to Valley Floodcaller (394).
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[Valley Floodcaller (394)]]) [Zone Changer: Orcish Bowmasters (163)]
+ZONE_CHANGE: Valley Floodcaller (394) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Faerie Mastermind - Creature 2 / 1
+TURN: Turn 5 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+LAND: BlueFarm played Scrubland (378)
+MANA: Scrubland (378) - {T}: Add {W}.
+MANA: Badlands (309) - {T}: Add {B}.
+MANA: Cavern of Souls (316) - {T}: Add {C}.
+STACK_ADD: BlueFarm cast Tymna the Weaver
+STACK_RESOLVE: Tymna the Weaver - Creature 2 / 2
+PHASE: BlueFarm's Main phase, postcombat
+STACK_ADD: BlueFarm triggered Tymna the Weaver
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: BlueFarm]
+TURN: Turn 6 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LIFE: Life: Kinnan 16 > 15
+LAND: Starting Town (85) picked {G}
+LAND: Starting Town (85) picked {G}
+LAND: Starting Town (85) picked {G}
+MANA: Starting Town (85) - {T}, Pay 1 life: Add one mana of any color.
+STACK_ADD: Kinnan cast Elvish Mystic
+STACK_RESOLVE: Elvish Mystic - Creature 1 / 1
+PHASE: Kinnan's Declare Attackers Step
+COMBAT: Kinnan assigned Incubation Druid (47), Enduring Vitality (29), Brutalizer Exarch (12) and Kinnan, Bonder Prodigy (100) to attack BlueFarm.
+PHASE: Kinnan's Declare Blockers Step
+COMBAT: BlueFarm assigned Tymna the Weaver (404) to block Incubation Druid (47). / BlueFarm didn't block Enduring Vitality (29). / BlueFarm didn't block Brutalizer Exarch (12). / BlueFarm didn't block Kinnan, Bonder Prodigy (100).
+PHASE: Kinnan's Combat Damage Step
+DAMAGE: Incubation Druid (47) deals 3 damage to Tymna the Weaver (404).
+DAMAGE: Enduring Vitality (29) deals 3 combat damage to BlueFarm.
+DAMAGE: Brutalizer Exarch (12) deals 3 combat damage to BlueFarm.
+DAMAGE: Kinnan, Bonder Prodigy (100) deals 2 combat damage to BlueFarm.
+DAMAGE: Tymna the Weaver (404) deals 2 damage to Incubation Druid (47).
+LIFE: Life: BlueFarm 6 > 8
+LIFE: Life: BlueFarm 8 > 0
+TURN: Turn 6 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Marsh Flats (149)
+LIFE: Life: Yuriko 31 > 30
+ZONE_CHANGE: Marsh Flats (149) was put into Graveyard from Battlefield.
+STACK_ADD: Yuriko activated Marsh Flats
+STACK_RESOLVE: Marsh Flats (149) - Yuriko searches their library for a Plains or Swamp card, puts it onto the battlefield, then shuffles.
+MANA: Snow-Covered Swamp (181) - {T}: Add {B}.
+MANA: Swamp (188) - {T}: Add {B}.
+MANA: Hydroelectric Laboratory (140) - {T}: Add {U}.
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+MANA: Morphic Pool (157) - {T}: Add {U} or {B}.
+MANA: Underground Sea (194) - {T}: Add {B}.
+STACK_ADD: Yuriko cast Shadow of Mortality
+STACK_RESOLVE: Shadow of Mortality - Creature 7 / 7
+TURN: Turn 6 (RogThras)
+PHASE: RogThras' Main phase, precombat
+MANA: Boseiju, Who Endures (208) - {T}: Add {G}.
+MANA: Talon Gates of Madara (289) - {T}: Add {C}.
+MANA: Cavern of Souls (213) - {T}: Add {C}.
+MANA: Otawara, Soaring City (266) - {T}: Add {U}.
+STACK_ADD: RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - RogThras scries 1. RogThras reveals the top card of their library. RogThras draws a card.
+STACK_ADD: Yuriko triggered Orcish Bowmasters targeting [Faerie Mastermind (231)]
+DAMAGE: Orcish Bowmasters (163) deals 1 damage to Faerie Mastermind (231).
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[Faerie Mastermind (231)]]) [Player: RogThras]
+ZONE_CHANGE: Faerie Mastermind (231) was put into Graveyard from Battlefield.
+TURN: Turn 7 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+MANA: Elvish Mystic (27) - {T}: Add {G}.
+STACK_ADD: Kinnan cast Bloom Tender
+STACK_RESOLVE: Bloom Tender - Creature 1 / 1
+MANA: Devoted Druid (25) - {T}: Add {G}.
+LAND: Citanul Stalwart (17) picked {G}
+LAND: Citanul Stalwart (17) picked {G}
+MANA: Citanul Stalwart (17) - {T}: Add one mana of any color.
+MANA: Otawara, Soaring City (67) - {T}: Add {U}.
+MANA: Starting Town (85) - {T}: Add {C}.
+STACK_ADD: Kinnan cast Disciple of Freyalise
+STACK_RESOLVE: Disciple of Freyalise - Creature 3 / 3
+STACK_ADD: Kinnan triggered Disciple of Freyalise
+STACK_RESOLVE: When Disciple of Freyalise enters, you may sacrifice another creature. If you do, you gain X life and draw X cards, where X is that creature's power. [Zone Changer: Disciple of Freyalise (26)]
+TURN: Turn 7 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+MANA: Snow-Covered Swamp (181) - {T}: Add {B}.
+MANA: Swamp (188) - {T}: Add {B}.
+MANA: Hydroelectric Laboratory (140) - {T}: Add {U}.
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+MANA: Morphic Pool (157) - {T}: Add {U} or {B}.
+STACK_ADD: Yuriko cast Fell the Profane targeting [Thrasios, Triton Hero (303)]
+ZONE_CHANGE: Thrasios, Triton Hero (303) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Fell the Profane (126) - Destroy Thrasios, Triton Hero (303).
+TURN: Turn 7 (RogThras)
+TURN: Turn 8 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+MANA: Starting Town (85) - {T}: Add {C}.
+MANA: Otawara, Soaring City (67) - {T}: Add {U}.
+STACK_ADD: Kinnan cast Arcane Signet
+STACK_RESOLVE: Arcane Signet
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Arcane Signet (2) - {T}: Add one mana of any color in your commander's color identity.
+LIFE: Life: Kinnan 15 > 14
+LAND: Mana Confluence (56) picked {G}
+LAND: Mana Confluence (56) picked {G}
+MANA: Mana Confluence (56) - {T}, Pay 1 life: Add one mana of any color.
+MANA: Elvish Mystic (27) - {T}: Add {G}.
+MANA: Devoted Druid (25) - {T}: Add {G}.
+LAND: Citanul Stalwart (17) picked {G}
+LAND: Citanul Stalwart (17) picked {G}
+MANA: Citanul Stalwart (17) - {T}: Add one mana of any color.
+MANA: Bloom Tender (8) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: Kinnan cast Finale of Devastation
+MANA: Otawara, Soaring City (266) - {T}: Add {U}.
+LAND: Birds of Paradise (206) picked {U}
+LAND: Birds of Paradise (206) picked {U}
+MANA: Birds of Paradise (206) - {T}: Add one mana of any color.
+MANA: Boseiju, Who Endures (208) - {T}: Add {G}.
+MANA: Cavern of Souls (213) - {T}: Add {C}.
+STACK_ADD: RogThras cast Mindbreak Trap targeting [Search your library and/or graveyard for a creature card with mana value X or less and put it onto the battlefield. If you search your library this way, shuffle. If X is 10 or more, creatures you control get +X/+X and gain haste until end of turn.]
+STACK_RESOLVE: Mindbreak Trap (258) - Exile any number of target spells. (Targeting: Finale of Devastation (32))
+TURN: Turn 8 (Yuriko)
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Yuriko, the Tiger's Shadow (201), Silver-Fur Master (177), Orcish Bowmasters (163) and Orc Army Token (421) to attack RogThras.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: RogThras assigned Carnivorous Cultivator (212) to block Yuriko, the Tiger's Shadow (201). / RogThras assigned Squirrel Token (419) to block Silver-Fur Master (177). / RogThras didn't block Orcish Bowmasters (163). / RogThras didn't block Orc Army Token (421).
+MANA: Hydroelectric Laboratory (140) - {T}: Add {U}.
+STACK_ADD: Yuriko activated Moon-Circuit Hacker
+STACK_RESOLVE: Moon-Circuit Hacker (156) - Yuriko puts Moon-Circuit Hacker (156) from their hand onto the battlefield tapped and attacking.
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+MANA: Morphic Pool (157) - {T}: Add {U} or {B}.
+MANA: Snow-Covered Swamp (181) - {T}: Add {B}.
+STACK_ADD: Yuriko activated Ingenious Infiltrator
+STACK_RESOLVE: Ingenious Infiltrator (142) - Yuriko puts Ingenious Infiltrator (142) from their hand onto the battlefield tapped and attacking.
+MANA: Swamp (188) - {T}: Add {B}.
+MANA: Underground Sea (194) - {T}: Add {B}.
+STACK_ADD: Yuriko cast Orcish Bowmasters
+STACK_RESOLVE: Orcish Bowmasters - Creature 1 / 1
+STACK_ADD: Yuriko triggered Orcish Bowmasters targeting [Birds of Paradise (206)]
+DAMAGE: Orcish Bowmasters (163) deals 1 damage to Birds of Paradise (206).
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[Birds of Paradise (206)]]) [Zone Changer: Orcish Bowmasters (163)]
+ZONE_CHANGE: Birds of Paradise (206) was put into Graveyard from Battlefield.
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Yuriko, the Tiger's Shadow (201) deals 2 damage to Carnivorous Cultivator (212).
+DAMAGE: Silver-Fur Master (177) deals 2 damage to Squirrel Token (419).
+DAMAGE: Moon-Circuit Hacker (156) deals 3 combat damage to RogThras.
+DAMAGE: Ingenious Infiltrator (142) deals 3 combat damage to RogThras.
+DAMAGE: Carnivorous Cultivator (212) deals 2 damage (Deathtouch) to Yuriko, the Tiger's Shadow (201).
+DAMAGE: Squirrel Token (419) deals 1 damage to Silver-Fur Master (177).
+LIFE: Life: RogThras 18 > 12
+ZONE_CHANGE: Yuriko, the Tiger's Shadow (201) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Squirrel Token (419) was put into Graveyard from Battlefield.
+STACK_ADD: Yuriko triggered Ingenious Infiltrator
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_ADD: Yuriko triggered Ingenious Infiltrator
+STACK_ADD: Yuriko triggered Moon-Circuit Hacker
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: RogThras 12 > 11
+LIFE: Life: Kinnan 14 > 13
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Moon-Circuit Hacker (156), Damaged: RogThras, Amount: 3]
+STACK_RESOLVE: Whenever Moon-Circuit Hacker deals combat damage to a player, you may draw a card. If you do, discard a card unless Moon-Circuit Hacker entered this turn. [Damage Source: Moon-Circuit Hacker (156), Damaged: RogThras, Amount: 3]
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, draw a card. [Damage Source: Moon-Circuit Hacker (156), Damaged: RogThras, Amount: 3]
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Ingenious Infiltrator (142), Damaged: RogThras, Amount: 3]
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, draw a card. [Damage Source: Ingenious Infiltrator (142), Damaged: RogThras, Amount: 3]
+PHASE: Yuriko's Main phase, postcombat
+LIFE: Life: Yuriko 30 > 28
+EFFECT_REPLACED: As Watery Grave enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: Yuriko played Watery Grave (197)
+TURN: Turn 8 (RogThras)
+TURN: Turn 9 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Gaea's Cradle (40)
+PHASE: Kinnan's End step
+MANA: Watery Grave (197) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Yuriko, Hope from the Shadows
+STACK_RESOLVE: Yuriko, Hope from the Shadows - Creature 1 / 1
+STACK_ADD: Yuriko triggered Yuriko, Hope from the Shadows
+STACK_RESOLVE: Yuriko surveiled 2 card(s) to the top of the library
+STACK_RESOLVE: When Yuriko enters, surveil 2. [Zone Changer: Yuriko, Hope from the Shadows (200)]
+TURN: Turn 9 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Verdant Catacombs (196)
+LIFE: Life: Yuriko 28 > 27
+ZONE_CHANGE: Verdant Catacombs (196) was put into Graveyard from Battlefield.
+STACK_ADD: Yuriko activated Verdant Catacombs
+STACK_RESOLVE: Verdant Catacombs (196) - Yuriko searches their library for a Swamp or Forest card, puts it onto the battlefield, then shuffles.
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Silver-Fur Master (177), Shadow of Mortality (174), Moon-Circuit Hacker (156), Ingenious Infiltrator (142), Orcish Bowmasters (163), Orc Army Token (423) and Yuriko, Hope from the Shadows (200) to attack RogThras.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: RogThras didn't block Silver-Fur Master (177). / RogThras assigned Carnivorous Cultivator (212) to block Shadow of Mortality (174). / RogThras didn't block Moon-Circuit Hacker (156). / RogThras assigned Rograkh, Son of Rohgahh (301) to block Ingenious Infiltrator (142). / RogThras didn't block Orcish Bowmasters (163). / RogThras didn't block Orc Army Token (423). / RogThras didn't block Yuriko, Hope from the Shadows (200).
+MANA: Hydroelectric Laboratory (140) - {T}: Add {U}.
+MANA: Snow-Covered Swamp (181) - {T}: Add {B}.
+STACK_ADD: Yuriko activated Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Yuriko, the Tiger's Shadow (201) - Put Yuriko, the Tiger's Shadow (201) onto the battlefield.
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Silver-Fur Master (177) deals 2 combat damage to RogThras.
+DAMAGE: Shadow of Mortality (174) deals 7 damage to Carnivorous Cultivator (212).
+DAMAGE: Moon-Circuit Hacker (156) deals 3 combat damage to RogThras.
+DAMAGE: Ingenious Infiltrator (142) deals 3 damage to Rograkh, Son of Rohgahh (301).
+DAMAGE: Orcish Bowmasters (163) deals 1 combat damage to RogThras.
+DAMAGE: Yuriko, Hope from the Shadows (200) deals 2 combat damage to RogThras.
+DAMAGE: Yuriko, the Tiger's Shadow (201) deals 2 combat damage to RogThras.
+DAMAGE: Carnivorous Cultivator (212) deals 2 damage (Deathtouch) to Shadow of Mortality (174).
+LIFE: Life: RogThras 11 > 1
+ZONE_CHANGE: Shadow of Mortality (174) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Carnivorous Cultivator (212) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Rograkh, Son of Rohgahh (301) was put into Graveyard from Battlefield.
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_ADD: Yuriko triggered Ingenious Infiltrator
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_ADD: Yuriko triggered Ingenious Infiltrator
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_ADD: Yuriko triggered Ingenious Infiltrator
+STACK_ADD: Yuriko triggered Moon-Circuit Hacker
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_ADD: Yuriko triggered Ingenious Infiltrator
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, draw a card. [Damage Source: Silver-Fur Master (177), Damaged: RogThras, Amount: 2]
+LIFE: Life: RogThras 1 > 0
+LIFE: Life: Kinnan 13 > 12
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Silver-Fur Master (177), Damaged: RogThras, Amount: 2]
+DISCARD: Yuriko discards Mausoleum Wanderer (150).
+STACK_RESOLVE: Whenever Moon-Circuit Hacker deals combat damage to a player, you may draw a card. If you do, discard a card unless Moon-Circuit Hacker entered this turn. [Damage Source: Moon-Circuit Hacker (156), Damaged: RogThras, Amount: 3]
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, draw a card. [Damage Source: Moon-Circuit Hacker (156), Damaged: RogThras, Amount: 3]
+LIFE: Life: Kinnan 12 > 8
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Moon-Circuit Hacker (156), Damaged: RogThras, Amount: 3]
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, draw a card. [Damage Source: Yuriko, Hope from the Shadows (200), Damaged: RogThras, Amount: 2]
+LIFE: Life: Kinnan 8 > 5
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, Hope from the Shadows (200), Damaged: RogThras, Amount: 2]
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, draw a card. [Damage Source: Yuriko, the Tiger's Shadow (201), Damaged: RogThras, Amount: 2]
+LIFE: Life: Kinnan 5 > 2
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, the Tiger's Shadow (201), Damaged: RogThras, Amount: 2]
+PHASE: Yuriko's Main phase, postcombat
+MANA: Swamp (188) - {T}: Add {B}.
+LAND: Yuriko picked {U}
+MANA: Morphic Pool (157) - {T}: Add {U} or {B}.
+STACK_ADD: Yuriko cast Cursed Totem
+STACK_RESOLVE: Cursed Totem
+MANA: Underground Sea (194) - {T}: Add {U}.
+MANA: Watery Grave (197) - {T}: Add {B}.
+STACK_ADD: Yuriko cast Fblthp, Impossibly Lost
+STACK_RESOLVE: Fblthp, Impossibly Lost - Creature 1 / 1
+PHASE: Yuriko's Cleanup step
+DISCARD: Yuriko discards Samut, Tyrant of Naktamun (171).
+DISCARD: Yuriko discards Boggart Trawler (104).
+DISCARD: Yuriko discards Mockingbird (155).
+DISCARD: Yuriko discards Rhystic Study (169).
+DISCARD: Yuriko discards Insidious Dreams (143).
+TURN: Turn 10 (Kinnan)
+TURN: Turn 10 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Snow-Covered Island (180)
+MANA: Hydroelectric Laboratory (140) - {T}: Add {U}.
+DISCARD: Yuriko discards Otawara, Soaring City (165).
+STACK_ADD: Yuriko activated Otawara, Soaring City targeting [Incubation Druid (47)]
+STACK_RESOLVE: Otawara, Soaring City (165) - Return Incubation Druid (47) to its owner's hand.
+MANA: Snow-Covered Island (180) - {T}: Add {U}.
+LAND: Yuriko picked {U}
+MANA: Morphic Pool (157) - {T}: Add {U} or {B}.
+MANA: Snow-Covered Swamp (181) - {T}: Add {B}.
+STACK_ADD: Yuriko cast Sink into Stupor targeting [Enduring Vitality (29)]
+STACK_RESOLVE: Sink into Stupor (178) - Return Enduring Vitality (29) to its owner's hand.
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Silver-Fur Master (177), Moon-Circuit Hacker (156), Ingenious Infiltrator (142), Orcish Bowmasters (163), Yuriko, Hope from the Shadows (200), Yuriko, the Tiger's Shadow (201) and Fblthp, Impossibly Lost (125) to attack Kinnan.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: Kinnan assigned Brutalizer Exarch (12) to block Silver-Fur Master (177). / Kinnan assigned Disciple of Freyalise (26) to block Moon-Circuit Hacker (156). / Kinnan assigned Formidable Speaker (38) to block Ingenious Infiltrator (142). / Kinnan assigned Bloom Tender (8) to block Orcish Bowmasters (163). / Kinnan assigned Citanul Stalwart (17) to block Yuriko, Hope from the Shadows (200). / Kinnan assigned Elvish Mystic (27) to block Yuriko, the Tiger's Shadow (201). / Kinnan assigned Kinnan, Bonder Prodigy (100) to block Fblthp, Impossibly Lost (125).
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Silver-Fur Master (177) deals 2 damage to Brutalizer Exarch (12).
+DAMAGE: Moon-Circuit Hacker (156) deals 3 damage to Disciple of Freyalise (26).
+DAMAGE: Ingenious Infiltrator (142) deals 3 damage to Formidable Speaker (38).
+DAMAGE: Orcish Bowmasters (163) deals 1 damage to Bloom Tender (8).
+DAMAGE: Yuriko, Hope from the Shadows (200) deals 2 damage to Citanul Stalwart (17).
+DAMAGE: Yuriko, the Tiger's Shadow (201) deals 2 damage to Elvish Mystic (27).
+DAMAGE: Fblthp, Impossibly Lost (125) deals 1 damage to Kinnan, Bonder Prodigy (100).
+DAMAGE: Brutalizer Exarch (12) deals 3 damage to Silver-Fur Master (177).
+DAMAGE: Disciple of Freyalise (26) deals 3 damage to Moon-Circuit Hacker (156).
+DAMAGE: Formidable Speaker (38) deals 2 damage to Ingenious Infiltrator (142).
+DAMAGE: Citanul Stalwart (17) deals 1 damage to Yuriko, Hope from the Shadows (200).
+DAMAGE: Elvish Mystic (27) deals 1 damage to Yuriko, the Tiger's Shadow (201).
+DAMAGE: Bloom Tender (8) deals 1 damage to Orcish Bowmasters (163).
+DAMAGE: Kinnan, Bonder Prodigy (100) deals 2 damage to Fblthp, Impossibly Lost (125).
+ZONE_CHANGE: Silver-Fur Master (177) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Moon-Circuit Hacker (156) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Orcish Bowmasters (163) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Fblthp, Impossibly Lost (125) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Citanul Stalwart (17) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Elvish Mystic (27) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Bloom Tender (8) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Disciple of Freyalise (26) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Yuriko, Hope from the Shadows (200) was put into Graveyard from Battlefield.
+PHASE: Yuriko's Main phase, postcombat
+MANA: Swamp (188) - {T}: Add {B}.
+MANA: Underground Sea (194) - {T}: Add {B}.
+MANA: Watery Grave (197) - {T}: Add {B}.
+LAND: City of Brass (108) picked {U}
+MANA: City of Brass (108) - {T}: Add one mana of any color.
+STACK_ADD: Yuriko cast Splinter's Technique
+STACK_ADD: Yuriko triggered City of Brass
+DAMAGE: City of Brass (108) deals 1 non-combat damage to Yuriko.
+LIFE: Life: Yuriko 27 > 26
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (108)]
+STACK_RESOLVE: Splinter's Technique (184) - Search your library for a card, put that card into your hand, then shuffle.
+TURN: Turn 11 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Gemstone Caverns (41)
+MANA: Gaea's Cradle (40) - {T}: Add {G} for each creature you control.
+STACK_ADD: Kinnan cast Enduring Vitality
+STACK_RESOLVE: Enduring Vitality - Creature 3 / 3
+STACK_ADD: Kinnan cast Delighted Halfling
+STACK_RESOLVE: Delighted Halfling - Creature 1 / 2
+LAND: Kinnan picked {G}
+MANA: Arcane Signet (2) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: Kinnan cast Incubation Druid
+STACK_RESOLVE: Incubation Druid - Creature 0 / 2
+TURN: Turn 11 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+MANA: Hydroelectric Laboratory (140) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Wingcrafter
+STACK_RESOLVE: Wingcrafter - Creature 1 / 1
+STACK_ADD: Yuriko triggered Wingcrafter
+STACK_RESOLVE: When Wingcrafter enters, you may pair Wingcrafter with another unpaired creature you control [Zone Changer: Wingcrafter (198)]
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Yuriko, the Tiger's Shadow (201) to attack Kinnan.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: Kinnan didn't block Yuriko, the Tiger's Shadow (201).
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Yuriko, the Tiger's Shadow (201) deals 1 combat damage to Kinnan.
+LIFE: Life: Kinnan 2 > 1
+STACK_ADD: Yuriko triggered Ingenious Infiltrator
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: Kinnan 1 > -3
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, the Tiger's Shadow (201), Damaged: Kinnan, Amount: 1]
+PLAYER_CONTROL: Kinnan has restored control over themself
+PLAYER_CONTROL: Yuriko has restored control over themself
+PLAYER_CONTROL: RogThras has restored control over themself
+PLAYER_CONTROL: BlueFarm has restored control over themself
+GAME_OUTCOME: Match Duration 38m : 07s
+GAME_OUTCOME: Kinnan has lost because life total reached 0
+GAME_OUTCOME: Yuriko has won because all opponents have lost
+GAME_OUTCOME: RogThras has lost because life total reached 0
+GAME_OUTCOME: BlueFarm has lost because life total reached 0
+MATCH_RESULTS: Kinnan: 0 Yuriko: 1 RogThras: 0 BlueFarm: 0

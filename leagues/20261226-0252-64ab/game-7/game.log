@@ -1,0 +1,520 @@
+MULLIGAN: RogThras has mulliganed down to 7 cards.
+MULLIGAN: RogThras has mulliganed down to 6 cards.
+MULLIGAN: Winota has kept a hand of 7 cards
+MULLIGAN: RogThras has kept a hand of 6 cards
+MULLIGAN: Sisay has kept a hand of 7 cards
+MULLIGAN: RogSi has kept a hand of 7 cards
+TURN: Turn 1 (Winota)
+PHASE: Winota's Main phase, precombat
+EFFECT_REPLACED: As Cavern of Souls enters, choose a creature type.
+LAND: Winota played Cavern of Souls (16)
+LAND: Cavern of Souls (16) picked {W}
+LAND: Cavern of Souls (16) picked {W}
+LAND: Cavern of Souls (16) picked {W}
+MANA: Cavern of Souls (16) - {T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.
+STACK_ADD: Winota cast Esper Sentinel
+STACK_RESOLVE: Esper Sentinel - Creature 1 / 1
+TURN: Turn 1 (RogThras)
+PHASE: RogThras' Main phase, precombat
+EFFECT_REPLACED: As Cavern of Souls enters, choose a creature type.
+LAND: RogThras played Cavern of Souls (112)
+STACK_ADD: RogThras cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 1 (Sisay)
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Misty Rainforest (261)
+LIFE: Life: Sisay 40 > 39
+ZONE_CHANGE: Misty Rainforest (261) was put into Graveyard from Battlefield.
+STACK_ADD: Sisay activated Misty Rainforest
+STACK_RESOLVE: Misty Rainforest (261) - Sisay searches their library for a Forest or Island card, puts it onto the battlefield, then shuffles.
+MANA: Forest (237) - {T}: Add {G}.
+STACK_ADD: Sisay cast Quirion Ranger
+STACK_RESOLVE: Quirion Ranger - Creature 1 / 1
+TURN: Turn 1 (RogSi)
+PHASE: RogSi's Main phase, precombat
+LAND: RogSi played Wooded Foothills (400)
+LIFE: Life: RogSi 40 > 39
+ZONE_CHANGE: Wooded Foothills (400) was put into Graveyard from Battlefield.
+STACK_ADD: RogSi activated Wooded Foothills
+STACK_RESOLVE: Wooded Foothills (400) - RogSi searches their library for a Mountain or Forest card, puts it onto the battlefield, then shuffles.
+STACK_ADD: RogSi cast Chrome Mox
+STACK_ADD: Winota triggered Esper Sentinel
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Chrome Mox (318), Activator: RogSi, SpellAbility: Chrome Mox]
+STACK_RESOLVE: Chrome Mox
+STACK_ADD: RogSi triggered Chrome Mox
+STACK_RESOLVE: Imprint — When Chrome Mox enters, you may exile a nonartifact, nonland card from your hand. [Zone Changer: Chrome Mox (318)]
+STACK_ADD: RogSi cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+MANA: Volcanic Island (397) - {T}: Add {R}.
+STACK_ADD: RogSi cast Gamble
+DISCARD: RogSi discards Exotic Orchard (332).
+STACK_RESOLVE: Gamble (342) - RogSi searches their library for a card, reveals it, puts it into their hand, then shuffles. RogSi discards a card at random. RogSi shuffles their library.
+TURN: Turn 2 (Winota)
+PHASE: Winota's Main phase, precombat
+EFFECT_REPLACED: Spectator Seating enters tapped unless you have two or more opponents.
+LAND: Winota played Spectator Seating (88)
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+MANA: Spectator Seating (88) - {T}: Add {R} or {W}.
+STACK_ADD: Winota cast Enlightened Tutor
+STACK_RESOLVE: Enlightened Tutor (28) - Winota searches their library for an artifact or enchantment card, reveals it, puts it, then shuffles.
+TURN: Turn 2 (RogThras)
+TURN: Turn 2 (Sisay)
+PHASE: Sisay's Main phase, precombat
+LIFE: Life: Sisay 39 > 37
+EFFECT_REPLACED: As Temple Garden enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: Sisay played Temple Garden (284)
+STACK_ADD: Sisay cast Chrome Mox
+STACK_ADD: Winota triggered Esper Sentinel
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Chrome Mox (220), Activator: Sisay, SpellAbility: Chrome Mox]
+STACK_RESOLVE: Chrome Mox
+STACK_ADD: Sisay triggered Chrome Mox
+STACK_RESOLVE: Imprint — When Chrome Mox enters, you may exile a nonartifact, nonland card from your hand. [Zone Changer: Chrome Mox (220)]
+MANA: Forest (237) - {T}: Add {G}.
+STACK_ADD: Sisay cast Elvish Mystic
+STACK_RESOLVE: Elvish Mystic - Creature 1 / 1
+MANA: Temple Garden (284) - {T}: Add {W}.
+MANA: Chrome Mox (220) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: Sisay cast Voice of Victory
+STACK_RESOLVE: Voice of Victory - Creature 1 / 3
+TURN: Turn 2 (RogSi)
+PHASE: RogSi's Main phase, precombat
+LAND: RogSi played Badlands (309)
+MANA: Volcanic Island (397) - {T}: Add {U}.
+MANA: Chrome Mox (318) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Badlands (309) - {T}: Add {R}.
+STACK_ADD: RogSi cast Silas Renn, Seeker Adept
+STACK_RESOLVE: Silas Renn, Seeker Adept - Creature 2 / 2
+TURN: Turn 3 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Battlefield Forge (11)
+MANA: Cavern of Souls (16) - {T}: Add {C}.
+STACK_ADD: Winota cast Sol Ring
+STACK_RESOLVE: Sol Ring
+MANA: Sol Ring (86) - {T}: Add {C}{C}.
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+MANA: Spectator Seating (88) - {T}: Add {R} or {W}.
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+DAMAGE: Battlefield Forge (11) deals 1 non-combat damage to Winota.
+LIFE: Life: Winota 40 > 39
+MANA: Battlefield Forge (11) - {T}: Add {R} or {W}. Battlefield Forge deals 1 damage to you.
+STACK_ADD: Winota cast Linvala, Keeper of Silence
+STACK_RESOLVE: Linvala, Keeper of Silence - Creature 3 / 4
+TURN: Turn 3 (RogThras)
+PHASE: RogThras' Cleanup step
+DISCARD: RogThras discards Training Grounds (190).
+TURN: Turn 3 (Sisay)
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Marsh Flats (259)
+LIFE: Life: Sisay 37 > 36
+ZONE_CHANGE: Marsh Flats (259) was put into Graveyard from Battlefield.
+STACK_ADD: Sisay activated Marsh Flats
+STACK_RESOLVE: Marsh Flats (259) - Sisay searches their library for a Plains or Swamp card, puts it onto the battlefield, then shuffles.
+MANA: Savannah (270) - {T}: Add {W}.
+MANA: Temple Garden (284) - {T}: Add {W}.
+MANA: Chrome Mox (220) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Forest (237) - {T}: Add {G}.
+STACK_ADD: Sisay cast Linvala, Keeper of Silence
+STACK_RESOLVE: Linvala, Keeper of Silence - Creature 3 / 4
+TURN: Turn 3 (RogSi)
+PHASE: RogSi's Main phase, precombat
+LAND: RogSi played Flooded Strand (338)
+LIFE: Life: RogSi 39 > 38
+ZONE_CHANGE: Flooded Strand (338) was put into Graveyard from Battlefield.
+STACK_ADD: RogSi activated Flooded Strand
+STACK_RESOLVE: Flooded Strand (338) - RogSi searches their library for a Plains or Island card, puts it onto the battlefield, then shuffles.
+MANA: Chrome Mox (318) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Badlands (309) - {T}: Add {B}.
+MANA: Underground Sea (391) - {T}: Add {B}.
+STACK_ADD: RogSi cast Necropotence
+STACK_ADD: Winota triggered Esper Sentinel
+MANA: Volcanic Island (397) - {T}: Add {R}.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Necropotence (366), Activator: RogSi, SpellAbility: Necropotence]
+STACK_RESOLVE: Necropotence
+LIFE: Life: RogSi 38 > 37
+STACK_ADD: RogSi activated Necropotence
+LIFE: Life: RogSi 37 > 36
+STACK_ADD: RogSi activated Necropotence
+LIFE: Life: RogSi 36 > 35
+STACK_ADD: RogSi activated Necropotence
+LIFE: Life: RogSi 35 > 34
+STACK_ADD: RogSi activated Necropotence
+STACK_RESOLVE: Necropotence (366) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (366) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (366) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (366) - Exile the top card of your library face down. Put the exiled card into your hand.
+LIFE: Life: RogSi 34 > 33
+STACK_ADD: RogSi activated Necropotence
+LIFE: Life: RogSi 33 > 32
+STACK_ADD: RogSi activated Necropotence
+LIFE: Life: RogSi 32 > 31
+STACK_ADD: RogSi activated Necropotence
+LIFE: Life: RogSi 31 > 30
+STACK_ADD: RogSi activated Necropotence
+STACK_RESOLVE: Necropotence (366) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (366) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (366) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (366) - Exile the top card of your library face down. Put the exiled card into your hand.
+PHASE: RogSi's End step
+STACK_ADD: RogSi triggered Necropotence
+STACK_ADD: RogSi triggered Necropotence
+STACK_ADD: RogSi triggered Necropotence
+STACK_ADD: RogSi triggered Necropotence
+STACK_ADD: RogSi triggered Necropotence
+STACK_ADD: RogSi triggered Necropotence
+STACK_ADD: RogSi triggered Necropotence
+STACK_ADD: RogSi triggered Necropotence
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H1)]) [Phase: RogSi]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H2)]) [Phase: RogSi]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H3)]) [Phase: RogSi]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H4)]) [Phase: RogSi]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H5)]) [Phase: RogSi]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H6)]) [Phase: RogSi]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H7)]) [Phase: RogSi]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H8)]) [Phase: RogSi]
+PHASE: RogSi's Cleanup step
+DISCARD: RogSi discards Misdirection (358).
+DISCARD: RogSi discards Flare of Duplication (336).
+DISCARD: RogSi discards Mental Misstep (356).
+DISCARD: RogSi discards Rite of Flame (378).
+STACK_ADD: RogSi triggered Necropotence
+STACK_ADD: RogSi triggered Necropotence
+STACK_ADD: RogSi triggered Necropotence
+STACK_ADD: RogSi triggered Necropotence
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Misdirection (358), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Flare of Duplication (336), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Mental Misstep (356), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Rite of Flame (378), Cause: null]
+TURN: Turn 4 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Mountain (55)
+LAND: Cavern of Souls (16) picked {W}
+LAND: Cavern of Souls (16) picked {W}
+LAND: Cavern of Souls (16) picked {W}
+MANA: Cavern of Souls (16) - {T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.
+MANA: Mountain (55) - {T}: Add {R}.
+MANA: Sol Ring (86) - {T}: Add {C}{C}.
+STACK_ADD: Winota cast Winota, Joiner of Forces
+STACK_RESOLVE: Winota, Joiner of Forces - Creature 4 / 4
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Linvala, Keeper of Silence (46) to attack RogSi.
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Linvala, Keeper of Silence (46)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: RogSi didn't block Linvala, Keeper of Silence (46). / RogSi didn't block Combat Celebrant (20).
+PHASE: Winota's Combat Damage Step
+DAMAGE: Linvala, Keeper of Silence (46) deals 3 combat damage to RogSi.
+DAMAGE: Combat Celebrant (20) deals 4 combat damage to RogSi.
+LIFE: Life: RogSi 30 > 23
+TURN: Turn 4 (RogThras)
+PHASE: RogThras' Cleanup step
+DISCARD: RogThras discards Gene Pollinator (142).
+TURN: Turn 4 (Sisay)
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Snow-Covered Plains (277)
+MANA: Forest (237) - {T}: Add {G}.
+MANA: Savannah (270) - {T}: Add {G}.
+MANA: Temple Garden (284) - {T}: Add {W}.
+MANA: Chrome Mox (220) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Snow-Covered Plains (277) - {T}: Add {W}.
+STACK_ADD: Sisay cast Seedborn Muse
+STACK_RESOLVE: Seedborn Muse - Creature 2 / 4
+PHASE: Sisay's Declare Attackers Step
+COMBAT: Sisay assigned Linvala, Keeper of Silence (253) to attack RogSi.
+PHASE: Sisay's Declare Blockers Step
+COMBAT: RogSi didn't block Linvala, Keeper of Silence (253).
+PHASE: Sisay's Combat Damage Step
+DAMAGE: Linvala, Keeper of Silence (253) deals 3 combat damage to RogSi.
+LIFE: Life: RogSi 23 > 20
+TURN: Turn 4 (RogSi)
+PHASE: RogSi's Upkeep step
+EFFECT_REPLACED: Skip your draw step.
+PHASE: RogSi's Main phase, precombat
+LAND: RogSi played Marsh Flats (355)
+LIFE: Life: RogSi 20 > 19
+ZONE_CHANGE: Marsh Flats (355) was put into Graveyard from Battlefield.
+STACK_ADD: RogSi activated Marsh Flats
+LIFE: Life: RogSi 19 > 17
+EFFECT_REPLACED: As Blood Crypt enters, you may pay 2 life. If you don't, it enters tapped.
+STACK_RESOLVE: Marsh Flats (355) - RogSi searches their library for a Plains or Swamp card, puts it onto the battlefield, then shuffles.
+MANA: Volcanic Island (397) - {T}: Add {R}.
+MANA: Chrome Mox (318) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: RogSi cast Underworld Breach
+STACK_ADD: Winota triggered Esper Sentinel
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Underworld Breach (392), Activator: RogSi, SpellAbility: Underworld Breach]
+STACK_RESOLVE: Underworld Breach
+MANA: Badlands (309) - {T}: Add {R}.
+STACK_ADD: RogSi cast Gamble
+DISCARD: RogSi discards Polluted Delta (372).
+STACK_RESOLVE: Gamble (342) - RogSi searches their library for a card, reveals it, puts it into their hand, then shuffles. (Escaped) RogSi discards a card at random. RogSi shuffles their library.
+STACK_ADD: RogSi triggered Necropotence
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Polluted Delta (372), Cause:  ]
+MANA: Underground Sea (391) - {T}: Add {B}.
+MANA: Blood Crypt (312) - {T}: Add {R}.
+ZONE_CHANGE: Rograkh, Son of Rohgahh (404) was put into Graveyard from Battlefield.
+STACK_ADD: RogSi cast Diabolic Intent
+STACK_RESOLVE: Diabolic Intent (330) - RogSi searches their library for a card, reveals it, puts it into their hand, then shuffles.
+PHASE: RogSi's End step
+STACK_ADD: RogSi triggered Underworld Breach
+ZONE_CHANGE: Underworld Breach (392) was put into Graveyard from Battlefield.
+STACK_RESOLVE: At the beginning of the end step, sacrifice Underworld Breach. [Phase: RogSi]
+TURN: Turn 5 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played City of Brass (18)
+MANA: Mountain (55) - {T}: Add {R}.
+LAND: Winota picked {R}
+LAND: Winota picked {R}
+LAND: Winota picked {R}
+MANA: Spectator Seating (88) - {T}: Add {R} or {W}.
+LAND: Cavern of Souls (16) picked {R}
+LAND: Cavern of Souls (16) picked {R}
+LAND: Cavern of Souls (16) picked {R}
+MANA: Cavern of Souls (16) - {T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.
+LAND: City of Brass (18) picked {R}
+LAND: City of Brass (18) picked {R}
+LAND: City of Brass (18) picked {R}
+MANA: City of Brass (18) - {T}: Add one mana of any color.
+STACK_ADD: Winota cast Blade Historian
+STACK_ADD: Winota triggered City of Brass
+DAMAGE: City of Brass (18) deals 1 non-combat damage to Winota.
+LIFE: Life: Winota 39 > 38
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (18)]
+STACK_RESOLVE: Blade Historian - Creature 2 / 3
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Linvala, Keeper of Silence (46), Winota, Joiner of Forces (100), Combat Celebrant (20) and Esper Sentinel (29) to attack RogSi.
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Combat Celebrant
+STACK_RESOLVE: When you do, untap all other creatures you control and after this phase, there is an additional combat phase.
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Linvala, Keeper of Silence (46)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: RogSi didn't block Linvala, Keeper of Silence (46). / RogSi assigned Silas Renn, Seeker Adept (402) to block Winota, Joiner of Forces (100). / RogSi didn't block Combat Celebrant (20). / RogSi didn't block Esper Sentinel (29). / RogSi didn't block Ethersworn Canonist (30).
+PHASE: Winota's First Strike Damage Step
+DAMAGE: Linvala, Keeper of Silence (46) deals 3 combat damage to RogSi.
+DAMAGE: Winota, Joiner of Forces (100) deals 4 damage to Silas Renn, Seeker Adept (402).
+DAMAGE: Combat Celebrant (20) deals 4 combat damage to RogSi.
+DAMAGE: Esper Sentinel (29) deals 1 combat damage to RogSi.
+DAMAGE: Ethersworn Canonist (30) deals 2 combat damage to RogSi.
+LIFE: Life: RogSi 17 > 7
+ZONE_CHANGE: Silas Renn, Seeker Adept (402) was put into Graveyard from Battlefield.
+PHASE: Winota's Combat Damage Step
+DAMAGE: Linvala, Keeper of Silence (46) deals 3 combat damage to RogSi.
+DAMAGE: Combat Celebrant (20) deals 4 combat damage to RogSi.
+DAMAGE: Esper Sentinel (29) deals 1 combat damage to RogSi.
+DAMAGE: Ethersworn Canonist (30) deals 2 combat damage to RogSi.
+LIFE: Life: RogSi 7 > -3
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Linvala, Keeper of Silence (46) to attack Sisay.
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Linvala, Keeper of Silence (46)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: Sisay didn't block Linvala, Keeper of Silence (46). / Sisay assigned Quirion Ranger (268) to block Myrel, Shield of Argive (59).
+PHASE: Winota's First Strike Damage Step
+DAMAGE: Linvala, Keeper of Silence (46) deals 3 combat damage to Sisay.
+DAMAGE: Myrel, Shield of Argive (59) deals 3 damage to Quirion Ranger (268).
+LIFE: Life: Sisay 36 > 33
+ZONE_CHANGE: Quirion Ranger (268) was put into Graveyard from Battlefield.
+PHASE: Winota's Combat Damage Step
+DAMAGE: Linvala, Keeper of Silence (46) deals 3 combat damage to Sisay.
+LIFE: Life: Sisay 33 > 30
+PHASE: Winota's Main phase, postcombat
+MANA: Sol Ring (86) - {T}: Add {C}{C}.
+STACK_ADD: Winota cast Thorn of Amethyst
+STACK_RESOLVE: Thorn of Amethyst
+TURN: Turn 5 (RogThras)
+PHASE: RogThras' Cleanup step
+DISCARD: RogThras discards Biomancer's Familiar (104).
+TURN: Turn 5 (Sisay)
+PHASE: Sisay's Main phase, precombat
+MANA: Forest (237) - {T}: Add {G}.
+MANA: Snow-Covered Plains (277) - {T}: Add {W}.
+MANA: Temple Garden (284) - {T}: Add {W}.
+MANA: Chrome Mox (220) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: Sisay cast Green Sun's Zenith
+STACK_ADD: Winota triggered Esper Sentinel
+MANA: Savannah (270) - {T}: Add {G}.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Green Sun's Zenith (245), Activator: Sisay, SpellAbility: Search your library for a green creature card with mana value X or less, put it onto the battlefield, then shuffle. Shuffle Green Sun's Zenith into its owner's library. ]
+STACK_RESOLVE: Green Sun's Zenith (245) - Search your library for a green creature card with mana value X or less, put it onto the battlefield, then shuffle. Shuffle into its owner's library. (X=2)
+STACK_ADD: Sisay triggered Badgermole Cub targeting [Snow-Covered Plains (277)]
+STACK_RESOLVE: When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Snow-Covered Plains (277)]]) [Zone Changer: Badgermole Cub (211)]
+TURN: Turn 6 (Winota)
+PHASE: Winota's Main phase, precombat
+MANA: Sol Ring (86) - {T}: Add {C}{C}.
+STACK_ADD: Winota cast Mox Amber
+STACK_RESOLVE: Mox Amber
+MANA: Mountain (55) - {T}: Add {R}.
+MANA: Mox Amber (56) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+STACK_ADD: Winota cast Goblin Rabblemaster
+STACK_RESOLVE: Goblin Rabblemaster - Creature 2 / 2
+PHASE: Winota's Beginning of Combat Step
+STACK_ADD: Winota triggered Goblin Rabblemaster
+STACK_RESOLVE: At the beginning of combat on your turn, create a 1/1 red Goblin creature token with haste. [Phase: Winota]
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Linvala, Keeper of Silence (46), Winota, Joiner of Forces (100), Myrel, Shield of Argive (59) and Goblin Token (409) to attack Sisay.
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Myrel, Shield of Argive
+STACK_RESOLVE: Whenever Myrel, Shield of Argive attacks, create X 1/1 colorless Soldier artifact creature tokens, where X is the number of Soldiers you control. [Attacker: Myrel, Shield of Argive (59)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Linvala, Keeper of Silence (46)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Goblin Token (409)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: Sisay didn't block Linvala, Keeper of Silence (46). / Sisay assigned Elvish Mystic (227) to block Winota, Joiner of Forces (100). / Sisay assigned Badgermole Cub (211) to block Myrel, Shield of Argive (59). / Sisay assigned Voice of Victory (292) to block Goblin Token (409). / Sisay assigned Snow-Covered Plains (277) to block Glowrider (35). / Sisay didn't block Magus of the Moon (49).
+PHASE: Winota's First Strike Damage Step
+DAMAGE: Linvala, Keeper of Silence (46) deals 3 combat damage to Sisay.
+DAMAGE: Winota, Joiner of Forces (100) deals 4 damage to Elvish Mystic (227).
+DAMAGE: Myrel, Shield of Argive (59) deals 3 damage to Badgermole Cub (211).
+DAMAGE: Goblin Token (409) deals 1 damage to Voice of Victory (292).
+DAMAGE: Glowrider (35) deals 2 damage to Snow-Covered Plains (277).
+DAMAGE: Magus of the Moon (49) deals 2 combat damage to Sisay.
+LIFE: Life: Sisay 30 > 25
+ZONE_CHANGE: Elvish Mystic (227) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Snow-Covered Plains (277) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Badgermole Cub (211) was put into Graveyard from Battlefield.
+STACK_ADD: Sisay triggered Badgermole Cub
+STACK_RESOLVE: When it dies or is exiled, return it to the battlefield tapped. ([Snow-Covered Plains (277)]) [Zone Changer: Snow-Covered Plains (277)]
+PHASE: Winota's Combat Damage Step
+DAMAGE: Linvala, Keeper of Silence (46) deals 3 combat damage to Sisay.
+DAMAGE: Goblin Token (409) deals 1 damage to Voice of Victory (292).
+DAMAGE: Magus of the Moon (49) deals 2 combat damage to Sisay.
+DAMAGE: Voice of Victory (292) deals 1 damage to Goblin Token (409).
+LIFE: Life: Sisay 25 > 20
+ZONE_CHANGE: Goblin Token (409) was put into Graveyard from Battlefield.
+TURN: Turn 6 (RogThras)
+PHASE: RogThras' Cleanup step
+DISCARD: RogThras discards Flusterstorm (135).
+TURN: Turn 6 (Sisay)
+PHASE: Sisay's Main phase, precombat
+MANA: Forest (237) - {T}: Add {G}.
+MANA: Snow-Covered Plains (277) - {T}: Add {W}.
+MANA: Chrome Mox (220) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Temple Garden (284) - {T}: Add {R}.
+STACK_ADD: Sisay cast Captain Sisay
+STACK_RESOLVE: Captain Sisay - Creature 2 / 2
+PHASE: Sisay's Declare Attackers Step
+COMBAT: Sisay assigned Linvala, Keeper of Silence (253) to attack Winota.
+PHASE: Sisay's Declare Blockers Step
+COMBAT: Winota didn't block Linvala, Keeper of Silence (253).
+PHASE: Sisay's Combat Damage Step
+DAMAGE: Linvala, Keeper of Silence (253) deals 3 combat damage to Winota.
+LIFE: Life: Winota 38 > 35
+TURN: Turn 7 (Winota)
+PHASE: Winota's Beginning of Combat Step
+STACK_ADD: Winota triggered Goblin Rabblemaster
+STACK_RESOLVE: At the beginning of combat on your turn, create a 1/1 red Goblin creature token with haste. [Phase: Winota]
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Linvala, Keeper of Silence (46), Winota, Joiner of Forces (100), Combat Celebrant (20), Blade Historian (12), Ethersworn Canonist (30), Myrel, Shield of Argive (59), Goblin Rabblemaster (36), Soldier Token (411), Soldier Token (412), Glowrider (35), Magus of the Moon (49) and Goblin Token (414) to attack Sisay.
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Goblin Rabblemaster
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Combat Celebrant
+STACK_ADD: Winota triggered Myrel, Shield of Argive
+STACK_RESOLVE: Whenever Myrel, Shield of Argive attacks, create X 1/1 colorless Soldier artifact creature tokens, where X is the number of Soldiers you control. [Attacker: Myrel, Shield of Argive (59)]
+STACK_RESOLVE: When you do, untap all other creatures you control and after this phase, there is an additional combat phase.
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Linvala, Keeper of Silence (46)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Goblin Rabblemaster (36)]
+STACK_RESOLVE: Whenever Goblin Rabblemaster attacks, it gets +1/+0 until end of turn for each other attacking Goblin. [Attacker: Goblin Rabblemaster (36)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Soldier Token (411)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Soldier Token (412)]
+STACK_ADD: Winota triggered Recruiter of the Guard
+STACK_RESOLVE: When Recruiter of the Guard enters, you may search your library for a creature card with toughness 2 or less, reveal it, put it into your hand, then shuffle. [Zone Changer: Recruiter of the Guard (77)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Goblin Token (414)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: Sisay didn't block Linvala, Keeper of Silence (46). / Sisay assigned Captain Sisay (302) to block Winota, Joiner of Forces (100). / Sisay didn't block Combat Celebrant (20). / Sisay didn't block Blade Historian (12). / Sisay didn't block Ethersworn Canonist (30). / Sisay assigned Voice of Victory (292) to block Myrel, Shield of Argive (59). / Sisay didn't block Goblin Rabblemaster (36). / Sisay didn't block Soldier Token (411). / Sisay didn't block Soldier Token (412). / Sisay didn't block Glowrider (35). / Sisay didn't block Magus of the Moon (49). / Sisay didn't block Goblin Token (414). / Sisay assigned Seedborn Muse (271) to block Adeline, Resplendent Cathar (1). / Sisay didn't block Recruiter of the Guard (77). / Sisay didn't block Drannith Magistrate (25).
+PHASE: Winota's First Strike Damage Step
+DAMAGE: Linvala, Keeper of Silence (46) deals 3 combat damage to Sisay.
+DAMAGE: Winota, Joiner of Forces (100) deals 4 damage to Captain Sisay (302).
+DAMAGE: Combat Celebrant (20) deals 4 combat damage to Sisay.
+DAMAGE: Blade Historian (12) deals 2 combat damage to Sisay.
+DAMAGE: Ethersworn Canonist (30) deals 2 combat damage to Sisay.
+DAMAGE: Myrel, Shield of Argive (59) deals 3 damage to Voice of Victory (292).
+DAMAGE: Goblin Rabblemaster (36) deals 3 combat damage to Sisay.
+DAMAGE: Soldier Token (411) deals 1 combat damage to Sisay.
+DAMAGE: Soldier Token (412) deals 1 combat damage to Sisay.
+DAMAGE: Glowrider (35) deals 2 combat damage to Sisay.
+DAMAGE: Magus of the Moon (49) deals 2 combat damage to Sisay.
+DAMAGE: Goblin Token (414) deals 1 combat damage to Sisay.
+DAMAGE: Adeline, Resplendent Cathar (1) deals 20 damage to Seedborn Muse (271).
+DAMAGE: Recruiter of the Guard (77) deals 1 combat damage to Sisay.
+DAMAGE: Drannith Magistrate (25) deals 1 combat damage to Sisay.
+LIFE: Life: Sisay 20 > -3
+PHASE: AdditionalWinota's Beginning of Combat Step
+STACK_ADD: Winota triggered Goblin Rabblemaster
+STACK_RESOLVE: At the beginning of combat on your turn, create a 1/1 red Goblin creature token with haste. [Phase: Winota]
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Esper Sentinel (29), Linvala, Keeper of Silence (46), Winota, Joiner of Forces (100), Blade Historian (12), Ethersworn Canonist (30), Myrel, Shield of Argive (59), Goblin Rabblemaster (36), Soldier Token (411), Soldier Token (412), Glowrider (35), Magus of the Moon (49), Goblin Token (414) and Goblin Token (421) to attack RogThras.
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Goblin Rabblemaster
+STACK_ADD: Winota triggered Myrel, Shield of Argive
+STACK_ADD: Winota triggered Adeline, Resplendent Cathar
+STACK_RESOLVE: Whenever you attack, for each opponent, create a 1/1 white Human creature token that's tapped and attacking that player or a planeswalker they control. [Number Attackers: [Esper Sentinel (29), Linvala, Keeper of Silence (46), Winota, Joiner of Forces (100), Blade Historian (12), Ethersworn Canonist (30), Myrel, Shield of Argive (59), Goblin Rabblemaster (36), Soldier Token (411), Soldier Token (412), Glowrider (35), Magus of the Moon (49), Goblin Token (414), Goblin Token (421)]]
+STACK_RESOLVE: Whenever Myrel, Shield of Argive attacks, create X 1/1 colorless Soldier artifact creature tokens, where X is the number of Soldiers you control. [Attacker: Myrel, Shield of Argive (59)]
+STACK_RESOLVE: Whenever Goblin Rabblemaster attacks, it gets +1/+0 until end of turn for each other attacking Goblin. [Attacker: Goblin Rabblemaster (36)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Linvala, Keeper of Silence (46)]
+EFFECT_REPLACED: As Sanctum Prelate enters, choose a number.
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Goblin Rabblemaster (36)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Soldier Token (411)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Soldier Token (412)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Goblin Token (414)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Goblin Token (421)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: RogThras assigned Rograkh, Son of Rohgahh (200) to block Esper Sentinel (29). / RogThras didn't block Linvala, Keeper of Silence (46). / RogThras didn't block Winota, Joiner of Forces (100). / RogThras didn't block Blade Historian (12). / RogThras didn't block Ethersworn Canonist (30). / RogThras didn't block Myrel, Shield of Argive (59). / RogThras didn't block Goblin Rabblemaster (36). / RogThras didn't block Soldier Token (411). / RogThras didn't block Soldier Token (412). / RogThras didn't block Glowrider (35). / RogThras didn't block Magus of the Moon (49). / RogThras didn't block Goblin Token (414). / RogThras didn't block Goblin Token (421). / RogThras didn't block Human Token (423). / RogThras didn't block Voice of Victory (95). / RogThras didn't block Sanctum Prelate (82). / RogThras didn't block Angrath's Marauders (4). / RogThras didn't block Loyal Apprentice (48).
+PHASE: Winota's First Strike Damage Step
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+DAMAGE: Esper Sentinel (29) deals 2 damage to Rograkh, Son of Rohgahh (200).
+DAMAGE: Linvala, Keeper of Silence (46) deals 6 combat damage to RogThras.
+DAMAGE: Winota, Joiner of Forces (100) deals 8 combat damage to RogThras.
+DAMAGE: Blade Historian (12) deals 4 combat damage to RogThras.
+DAMAGE: Ethersworn Canonist (30) deals 4 combat damage to RogThras.
+DAMAGE: Myrel, Shield of Argive (59) deals 6 combat damage to RogThras.
+DAMAGE: Goblin Rabblemaster (36) deals 10 combat damage to RogThras.
+DAMAGE: Soldier Token (411) deals 2 combat damage to RogThras.
+DAMAGE: Soldier Token (412) deals 2 combat damage to RogThras.
+DAMAGE: Glowrider (35) deals 4 combat damage to RogThras.
+DAMAGE: Magus of the Moon (49) deals 4 combat damage to RogThras.
+DAMAGE: Goblin Token (414) deals 2 combat damage to RogThras.
+DAMAGE: Goblin Token (421) deals 2 combat damage to RogThras.
+DAMAGE: Human Token (423) deals 2 combat damage to RogThras.
+DAMAGE: Voice of Victory (95) deals 2 combat damage to RogThras.
+DAMAGE: Sanctum Prelate (82) deals 4 combat damage to RogThras.
+DAMAGE: Angrath's Marauders (4) deals 8 combat damage to RogThras.
+DAMAGE: Loyal Apprentice (48) deals 4 combat damage to RogThras.
+LIFE: Life: RogThras 40 > -34
+PLAYER_CONTROL: Winota has restored control over themself
+PLAYER_CONTROL: RogThras has restored control over themself
+PLAYER_CONTROL: Sisay has restored control over themself
+PLAYER_CONTROL: RogSi has restored control over themself
+GAME_OUTCOME: Match Duration 17m : 54s
+GAME_OUTCOME: Winota has won because all opponents have lost
+GAME_OUTCOME: RogThras has lost because life total reached 0
+GAME_OUTCOME: Sisay has lost because life total reached 0
+GAME_OUTCOME: RogSi has lost because life total reached 0
+MATCH_RESULTS: Winota: 1 RogThras: 0 Sisay: 0 RogSi: 0

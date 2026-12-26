@@ -1,0 +1,780 @@
+[   2.2] P0 HAND: Inspiring Vantage; Plains; Drannith Magistrate; Angel's Grace; Arid Mesa; Lotus Petal; Plains
+[  68.6] P0 REASON: Keep plan. Hand: Inspiring Vantage, Plains, Plains, Arid Mesa, Lotus Petal, Drannith Magistrate, Angel's Grace. Four lands plus Petal is plenty of mana. Turn 1 land, turn 2 Drannith Magistrate (1W), which stops all three commanders being cast from the command zone (Yuriko's commander ninjutsu is not stopped). Turn 3 onward I need to draw Winota or a non-Human attacker plus Winota; Angel's Grace is an answer to a lethal turn. Expected win: turn 5-7 by combat once Winota lands, since I have no win in hand; key piece is Winota, and I need to find her by turn 4. Faster-opponent threat: Yuriko or RogSi turbo on turn 2-3 (no counter in hand), so Angel's Grace and Drannith are the only stops. Keep.
+[  68.9] P0: Winota, you are going first! / Do you want to keep your hand? -> ok [Keep]
+[  68.9] P1 HAND: Finale of Devastation; Lotus Petal; Flooded Strand; Crop Rotation; Nykthos, Shrine to Nyx; Enlightened Tutor; Wooded Foothills
+[  86.1] P1 REASON: Hand: Finale of Devastation, Lotus Petal, Flooded Strand, Crop Rotation, Nykthos, Enlightened Tutor, Wooded Foothills. Three lands with fetches for G and W, Petal, Nykthos. Plan: T1 Foothills for Forest, T2 Strand for Plains, Enlightened Tutor for Sol Ring or a mox on top, T3 Sisay with Forest, Plains, Nykthos and Petal (2G W tax free from command zone), then Sisay taps to find Ashaya or Emiel. Win is far off, key piece is Sisay on turn 3 and an engine by turn 4 or 5. Nothing in hand stops RogSi or Yuriko if they go off early, so this is a risk. A mulligan to six is not clearly better, so keep.
+[  86.5] P1: Winota is going first. / Sisay, you are going 2nd. / Do you want to keep your hand? -> ok [Keep]
+[  86.5] P2 HAND: Volcanic Island; Mox Diamond; Pact of Negation; Force of Will; Springleaf Drum; City of Traitors; Mindbreak Trap
+[ 100.0] P2 REASON: Mulligan decision, seven cards. Hand: Volcanic Island, City of Traitors, Mox Diamond (needs a land discard, so effectively one land plus one mox), Springleaf Drum, Force of Will, Pact of Negation, Mindbreak Trap. Plan if kept: T1 Volcanic and Mox Diamond discarding City, free Rograkh, hold FoW and Trap. Win turn: none. No Ad Nauseam, Necropotence, Oracle, Breach, Rhystic Study or Remora, so the guide rates this C, and I cannot name a win by turn 3 or 4 without drawing two or three specific cards. Opponents: Winota (stax, slow), Sisay (creature combo, fast with mana creatures), Yuriko (turbo-ish with Oracle, Doomsday). Nothing in the hand stops a turn-2 Sisay or Yuriko win without draws. The free mulligan goes on a hand that is short of fuel. Mulligan.
+[ 101.3] P2: Winota is going first. / RogSi, you are going 3rd. / Do you want to keep your hand? -> cancel [Mulligan]
+[ 101.5] P3 HAND: Silver-Fur Master; Skullsnatcher; Verdant Catacombs; Underground River; Command Tower; Marsh Flats; Wonder
+[ 112.0] P3 REASON: Keep. Hand: Underground River, Command Tower, Verdant Catacombs, Marsh Flats (four lands, all making U or B via Tower/River or fetching Swamp), Silver-Fur Master, Skullsnatcher, Wonder. Plan: T1 land. T2 cast Silver-Fur Master for UB (or Skullsnatcher for 1B). My next turn attack with the 2-drop; if unblocked, commander ninjutsu Yuriko for UB, and Yuriko or the Ninja hits for card advantage and life loss. Expect a win around turn 5 to 6 from the Yuriko triggers and Wonder for flying. Path: two Ninjas plus Yuriko from the command zone. Threats: RogSi (seat before me, turbo, mulled to 7) can win by turn 3 if unanswered. Nothing in hand stops it (no counterspell), so I accept that risk: a mulligan to six with no counter is not better, and four lands are a real start. Winota can lock my small ninjas later. Plan to watch RogSi's Ad Nauseam or Necropotence and to keep UB open for Force-type answers once I draw them.
+[ 113.1] P3: Winota is going first. / Yuriko, you are going 4th. / Do you want to keep your hand? -> ok [Keep]
+[ 113.1] P2 HAND: Mana Vault; Phyrexian Tower; Springleaf Drum; Starting Town; Volcanic Island; Rite of Flame; Chain of Vapor
+[ 124.2] P2 REASON: Keep or mulligan to six, this is my second hand and the mulligan now costs a card. Hand: Mana Vault, Springleaf Drum, Starting Town, Volcanic Island, Phyrexian Tower, Rite of Flame, Chain of Vapor. Three lands and Vault give plenty of mana. Plan: T1 Volcanic pays for Vault, then Vault gives CCC for Drum and Rite-style spend or holds for T2. Black for Silas and Ad Nauseam comes from Starting Town (1 life) or Tower. Chain of Vapor answers a lock piece or a hate permanent. Win turn: none from hand. Need a draw to Ad Nauseam, Necropotence or Oracle, so about turn 4 to 5 with draws. Second hand at six would be worse. Stop faster opponents: Chain of Vapor for a lock or turbo setup, and a counter only if I draw one. Keep.
+[ 124.5] P2: Winota is going first. / RogSi, you are going 3rd. / Do you want to keep your hand? -> ok [Keep]
+[ 124.7] P0 HAND: Inspiring Vantage; Plains; Drannith Magistrate; Angel's Grace; Arid Mesa; Lotus Petal; Plains; Flooded Strand
+[ 131.8] P0 REASON: Turn 1 (P0's turn 1). Mana: none on battlefield; hand has Vantage (R/W, untapped now since I control no other lands), Plains x2, Arid Mesa, Flooded Strand, Lotus Petal. Can win this turn: no. Line: play Inspiring Vantage now while it enters untapped, Petal and Drannith next. Turn 2 Plains and Drannith Magistrate (1W) from Vantage and Plains. Turn 3 Mesa fetches Mountain, then Winota from the command zone with Petal for the red. Nothing to say to the table yet.
+[ 132.2] P0 -> #42.0 [Play land Inspiring Vantage]
+[ 132.3] P0 HAND: Plains; Drannith Magistrate; Angel's Grace; Arid Mesa; Lotus Petal; Plains; Flooded Strand
+[ 135.5] P0 -> yield
+[ 135.8] P1 HAND: Finale of Devastation; Lotus Petal; Flooded Strand; Crop Rotation; Nykthos, Shrine to Nyx; Enlightened Tutor; Wooded Foothills; Utopia Sprawl
+[ 141.7] P1 REASON: My turn 1 (game turn 2, on the draw). Mana by colour this turn: none yet, after Wooded Foothills fetches a Forest I have G. Cannot win this turn. Line: play Foothills, fetch Forest, cast Utopia Sprawl on that Forest choosing white, so next turn the Forest taps for G and W. Turn 2: Flooded Strand for Plains, then Forest (GW) + Plains + Petal pays for Captain Sisay from the command zone. Nobody has shown anything yet. Nothing to say to the table yet.
+[ 142.1] P1 -> #196.0 [Play land Wooded Foothills]
+[ 142.1] P1 HAND: Finale of Devastation; Lotus Petal; Flooded Strand; Crop Rotation; Nykthos, Shrine to Nyx; Enlightened Tutor; Utopia Sprawl
+[ 143.2] P1 -> #196.0 [Activate Wooded Foothills]
+[ 144.2] P1: Pay 1 life? -> ok [Yes]
+[ 145.4] P0 -> resolve
+[ 149.5] P1: Select a card from your library -> 2 [Savannah #169]
+[ 151.6] P1 -> #188.0 [Cast Utopia Sprawl] #169.m1 [Savannah]
+[ 151.8] P1 !! '#169.m1' is not a valid answer here.
+[ 151.8] P1 HAND: Finale of Devastation; Lotus Petal; Flooded Strand; Crop Rotation; Nykthos, Shrine to Nyx; Enlightened Tutor
+[ 152.8] P1: Utopia Sprawl (188) - Utopia Sprawl / Select target Forest -> #169 [Savannah]
+[ 153.9] P1: Utopia Sprawl (188) - Attach Utopia Sprawl (188) to Savannah (169). / Pay Mana Cost: {G} -> #169.m1 [Savannah]
+[ 155.4] P0 -> resolve
+[ 156.5] P1: Choose a color -> 0 [WHITE]
+[ 160.9] P1 -> yield
+[ 162.1] P0 -> yield
+[ 162.2] P2 HAND: Mana Vault; Phyrexian Tower; Springleaf Drum; Starting Town; Volcanic Island; Rite of Flame; Chain of Vapor; Mindbreak Trap
+[ 172.3] P2 REASON: P2 (my) turn 1. Mana: Starting Town gives C untapped (first three turns), Volcanic and Tower next turn. No win this turn or next. Line: play Starting Town, cast Mana Vault with its C, cast Rograkh for free. Keep Vault untapped for turn 2 (3 extra mana then), because tapping it now would only pay for Drum and cost 1 damage at my draw step. Hold Chain of Vapor and Trap for a lock piece or a win attempt. Winota and Sisay are both on their first turns, nothing to answer yet. Say nothing to the table.
+[ 172.6] P2 -> #284.0 [Play land Starting Town]
+[ 172.6] P2 HAND: Mana Vault; Phyrexian Tower; Springleaf Drum; Volcanic Island; Rite of Flame; Chain of Vapor; Mindbreak Trap
+[ 174.1] P2 -> #253.0 [Cast Mana Vault] #284.m0 [Starting Town] ok #303.0 [Rograkh, Son of Rohgahh] ok
+[ 177.4] P0 -> resolve
+[ 178.5] P0 -> resolve
+[ 178.6] P2 HAND: Phyrexian Tower; Springleaf Drum; Volcanic Island; Rite of Flame; Chain of Vapor; Mindbreak Trap
+[ 181.7] P2 -> pass
+[ 182.8] P2 -> pass
+[ 183.9] P0 -> yield
+[ 184.0] P3 HAND: Silver-Fur Master; Skullsnatcher; Verdant Catacombs; Underground River; Command Tower; Marsh Flats; Wonder; Orcish Bowmasters
+[ 190.1] P3 -> #311.0 [Play land Command Tower]
+[ 190.1] P3 HAND: Silver-Fur Master; Skullsnatcher; Verdant Catacombs; Underground River; Marsh Flats; Wonder; Orcish Bowmasters
+[ 192.4] P3 -> nextturn
+[ 195.9] P0 -> pass
+[ 197.8] P0 -> pass
+[ 197.9] P0 HAND: Plains; Drannith Magistrate; Angel's Grace; Arid Mesa; Lotus Petal; Plains; Flooded Strand; Mana Confluence
+[ 203.4] P0 REASON: Turn 2 (P0's second turn). Mana: Inspiring Vantage on battlefield, Plains in hand; I can make two mana this turn (Vantage R/W, Plains W), plus Lotus Petal if needed. Cannot win this turn. Line: play Plains, cast Drannith Magistrate with Vantage and Plains, keep Arid Mesa for turn 3 to fetch Mountain for Winota from the command zone. RogSi has Mana Vault untapped (3 colourless) and Starting Town, so it may have up to four colourless now. Drannith stops RogSi's Silas and Rograkh from being cast from the command zone and Sisay's commander, and it stops Yuriko's casting too, though not her commander ninjutsu. Nothing to say to the table this turn.
+[ 203.8] P0 -> #69.0 [Play land Plains] #25.0 [Drannith Magistrate] #42.m0 [Inspiring Vantage] #69.m0 [Plains]
+[ 204.0] P0 HAND: Angel's Grace; Arid Mesa; Lotus Petal; Plains; Flooded Strand; Mana Confluence
+[ 206.2] P0 -> yield
+[ 224.2] P1 -> pass
+[ 224.3] P1 HAND: Finale of Devastation; Lotus Petal; Flooded Strand; Crop Rotation; Nykthos, Shrine to Nyx; Enlightened Tutor; Nature's Rhythm
+[ 243.3] P1 REASON: My turn 2 (game turn 4). Mana by colour this turn: Savannah makes G plus W from Utopia Sprawl, Strand fetch gives a Plains for W, Lotus Petal gives one of any colour. Cannot win this turn. Captain Sisay is blocked from the command zone by Drannith Magistrate (Winota), so the Sisay plan is off for now. Nature's Rhythm finds a creature for the mana and Enlightened Tutor puts Sol Ring on top to draw next turn. Line: play Flooded Strand and fetch Plains, Enlightened Tutor for Sol Ring, Lotus Petal, then Nature's Rhythm X=1 for Birds of Paradise. The Magistrate is the first thing to answer in my library (Swords, Path, Solitude). Winota's Magistrate is a stax piece that cannot be stopped by one card in hand. Nothing to say to the table yet.
+[ 243.8] P1 -> #135.0 [Play land Flooded Strand]
+[ 243.8] P1 HAND: Finale of Devastation; Lotus Petal; Crop Rotation; Nykthos, Shrine to Nyx; Enlightened Tutor; Nature's Rhythm
+[ 245.0] P1 -> #135.0 [Activate Flooded Strand]
+[ 246.2] P1: Pay 1 life? -> ok [Yes]
+[ 248.1] P1: Select a card from your library -> 1 [Plains #166]
+[ 251.3] P1 -> #154.0 [Cast Lotus Petal]
+[ 251.5] P1 HAND: Finale of Devastation; Crop Rotation; Nykthos, Shrine to Nyx; Enlightened Tutor; Nature's Rhythm
+[ 253.1] P1 -> #131.0 [Cast Enlightened Tutor] #166.m0 [Plains]
+[ 253.3] P1 HAND: Finale of Devastation; Crop Rotation; Nykthos, Shrine to Nyx; Nature's Rhythm
+[ 256.2] P1: Select a card from your library -> 12 [Sol Ring #177]
+[ 258.2] P1 -> #163.0 [Cast Nature's Rhythm]
+[ 258.3] P1 HAND: Finale of Devastation; Crop Rotation; Nykthos, Shrine to Nyx
+[ 259.8] P1: Choose X for Nature's Rhythm -> 1 #169.m1 [Savannah] #154.m0 [Lotus Petal]
+[ 263.8] P1: Nature's Rhythm (163) - Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle. (X=1) / Pay Mana Cost: {1} -> ok [pay automatically using [Savannah#169, Lotus Petal#154]]
+[ 270.1] P2 REASON: Holding back Mindbreak Trap on Nature's Rhythm (X=1). Trap is free now because Sisay cast three spells this turn, but Rhythm only fetches a one-mana creature, a mana elf, which is not a win. My counters are for Sisay's combo pieces (Ashaya, Emiel, Toph) or an Ad Nauseam-type win. Drannith Magistrate on the board means I cannot recast Silas Renn or Rograkh from the command zone, so I keep Rograkh on the battlefield. Note for later: Drannith also stops Chain of Vapor from cast-from-anywhere tricks. No table talk for now.
+[ 270.4] P2 -> pass
+[ 275.7] P1: Select a card from your library -> 2 [Birds of Paradise #111]
+[ 278.1] P1 -> yield
+[ 280.5] P2 -> pass
+[ 282.7] P2 -> pass
+[ 283.9] P2: Mana Vault (253) -  / Pay Mana Cost: {4} -> cancel [do not pay]
+[ 285.5] P2 -> pass
+[ 285.6] P2 HAND: Phyrexian Tower; Springleaf Drum; Volcanic Island; Rite of Flame; Chain of Vapor; Mindbreak Trap; Mnemonic Betrayal
+[ 299.6] P2 REASON: P2's turn 2. Mana by colour: Volcanic (U or R), Starting Town (C, or any for 1 life), Phyrexian Tower (C), Mana Vault (CCC once, it stays tapped unless I pay 4). Total 6 mana this turn, one blue source only. No win this turn: Mnemonic Betrayal, nothing in opponents' graveyards worth it, Silas Renn blocked by Drannith Magistrate. Line: play Volcanic, cast Springleaf Drum with Starting Town's C, keep Volcanic (U), Tower (C) and Vault (CCC) up so Mindbreak Trap (2UU, with Drum giving the second U through Rograkh) and Chain of Vapor are available on their turns. Drannith also stops Sisay's and Yuriko's commanders from being cast from command zone (Yuriko's ninjutsu still works). Winota's board: Drannith only. Nothing to say to the table now.
+[ 300.0] P2 -> #296.0 [Play land Volcanic Island]
+[ 300.0] P2 HAND: Phyrexian Tower; Springleaf Drum; Rite of Flame; Chain of Vapor; Mindbreak Trap; Mnemonic Betrayal
+[ 302.7] P2 -> #283.0 [Cast Springleaf Drum] #284.m0 [Starting Town] ok pass
+[ 302.9] P2 !! Your sequence's pass was not used: the stack is already empty, so passing would have moved to the next step. Send pass alone if you want that.
+[ 302.9] P2 HAND: Phyrexian Tower; Rite of Flame; Chain of Vapor; Mindbreak Trap; Mnemonic Betrayal
+[ 304.7] P2 -> pass
+[ 306.6] P2: Select creatures to attack Yuriko or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 307.9] P2 -> pass
+[ 309.2] P2 -> pass
+[ 309.3] P3 HAND: Silver-Fur Master; Skullsnatcher; Verdant Catacombs; Underground River; Marsh Flats; Wonder; Orcish Bowmasters; Faerie Seer
+[ 322.4] P3 REASON: My second turn (trip 2). Mana: Command Tower (U or B) plus Underground River (U or B, 1 damage) after I play it, so two mana, UB. Cannot win this turn. Line: play Underground River, cast Silver-Fur Master for UB. Faerie Seer would waste a mana, and Master is the 2-drop for the ninjutsu plan. Next turn it can attack, and if unblocked I ninjutsu Yuriko from the command zone. Drannith Magistrate does not stop ninjutsu, since it is an ability, not a cast. Winota's Drannith 1/3 is their only blocker, so Master may be stonewalled. Holding Orcish Bowmasters instead is a real option, but I want the clock first. Opponents: RogSi (P2) is the fastest threat, with Mana Vault, Springleaf Drum and Rograkh on board; Ad Nauseam or Necropotence next turn would be the warning. If RogSi draws extra cards on its turn, Bowmasters with flash answers it, so I keep Bowmasters for that. Say nothing to the table now.
+[ 325.5] P3 -> #395.0 [Play land Underground River] #379.0 [Silver-Fur Master]
+[ 327.1] P3: Silver-Fur Master - Creature 2 / 2 / Pay Mana Cost: {U}{B} -> ok [pay automatically using [Command Tower#311, Underground River#395]]
+[ 330.0] P2 REASON: Letting Silver-Fur Master (Yuriko's 2/2 Ninja, UB) resolve. It is a body that makes Ninjas bigger, not a win, and Yuriko's win needs a ninja hit plus Oracle or big top-decks. Holding Mindbreak Trap for Oracle, Ad Nauseam-style or turbo payoffs. Yuriko's deck is quick, so I expect a Ninja attack next turn. Nothing to say to the table.
+[ 330.5] P2 -> pass
+[ 330.5] P3 HAND: Skullsnatcher; Verdant Catacombs; Marsh Flats; Wonder; Orcish Bowmasters; Faerie Seer
+[ 332.6] P3 -> nextturn
+[ 334.0] P2 -> pass
+[ 339.2] P0 -> pass
+[ 339.3] P0 HAND: Angel's Grace; Arid Mesa; Lotus Petal; Plains; Flooded Strand; Mana Confluence; Simian Spirit Guide
+[ 359.2] P0 REASON: Turn 3 (P0's third turn). Mana: Inspiring Vantage (R/W) and Plains on battlefield, plus a Plains to play now gives three lands, and Lotus Petal gives a fourth mana. Cannot win this turn. Line: play Plains, cast Winota from the command zone for 2RW, paying the red with Lotus Petal and keeping Simian Spirit Guide in hand as my next non-Human attacker. Arid Mesa cannot be used this turn because the fetched Mountain does not count as a land drop and Mesa would leave me one mana short. Why now: Drannith keeps all three opponent commanders in the command zone, so Winota is the only real threat-maker I have. RogSi has Mana Vault untapped and five cards, so a counter could hit her, but nothing else I hold can stop that. Opponents' threats next: Yuriko's Silver-Fur Master attacking with ninjutsu, and RogSi drawing into Ad Nauseam or Necropotence. I have no answer in hand except Angel's Grace, so I keep it for a lethal turn. Nothing to say to the table yet.
+[ 359.6] P0 -> #67.0 [Play land Plains]
+[ 359.6] P0 HAND: Angel's Grace; Arid Mesa; Lotus Petal; Flooded Strand; Mana Confluence; Simian Spirit Guide
+[ 362.6] P0 -> #100.0 [Cast Winota, Joiner of Forces [from Command]]
+[ 364.8] P0: Winota, Joiner of Forces - Creature 4 / 4 / Pay Mana Cost: {2}{W}{R} -> cancel [do not pay]
+[ 368.3] P0 -> #47.0 [Cast Lotus Petal] hold
+[ 368.5] P0 HAND: Angel's Grace; Arid Mesa; Flooded Strand; Mana Confluence; Simian Spirit Guide
+[ 369.9] P0 -> pass
+[ 371.8] P2 -> pass
+[ 374.0] P0 -> #100.0 [Cast Winota, Joiner of Forces [from Command]] #47.m0 [Lotus Petal]
+[ 375.3] P0: Lotus Petal (47) / Select Mana to Produce -> ok [Red]
+[ 376.4] P0: Winota, Joiner of Forces - Creature 4 / 4 / Pay Mana Cost: {2}{W} -> ok [pay automatically using [Plains#67, Plains#69, Inspiring Vantage#42, Lotus Petal…] hold
+[ 378.5] P0 -> pass
+[ 384.9] P2 -> pass
+[ 387.0] P0 -> yield
+[ 388.4] P2 -> pass
+[ 409.8] P1 -> pass
+[ 409.9] P1 HAND: Finale of Devastation; Crop Rotation; Nykthos, Shrine to Nyx; Linvala, Keeper of Silence
+[ 421.0] P1 REASON: My turn 3 (game turn 6). Mana by colour: Savannah G and W (Sprawl), Plains W, Birds any, Nykthos colourless after I play it, 5 total. Cannot win this turn. Captain Sisay is still locked by Drannith Magistrate. I drew Linvala, not Sol Ring: Nature's Rhythm shuffled the library after Enlightened Tutor put Sol Ring on top. Winota is on the board at 4/4 and RogSi has Mana Vault, Springleaf Drum and about 5 cards, so Ad Nauseam is possible next turn. Line: play Nykthos, cast Linvala for WW from Plains and Birds plus Savannah for generic. Linvala is a flying blocker and holds off Silver-Fur Master, and next turn Finale of Devastation for Solitude (X=5, seven mana) is the way to remove Drannith. Nothing in hand answers a turbo kill. Nothing to say to the table.
+[ 421.5] P1 -> #164.0 [Play land Nykthos, Shrine to Nyx] #152.0 [Linvala, Keeper of Silence] #166.m0 [Plains] #111.m0 [Birds of Paradise] #169.m1 [Savannah]
+[ 424.3] P1: Linvala, Keeper of Silence - Creature 3 / 4 / Pay Mana Cost: {1} -> ok [pay automatically using [Nykthos, Shrine to Nyx#164, Plains#166, Savannah#169]]
+[ 429.2] P2 REASON: Letting Linvala, Keeper of Silence resolve (Sisay's 3/4 flyer). It stops activated abilities of my creatures only. Rograkh has none, and Drum and Mana Vault are artifacts, so my mana is fine. It does not stop Sisay's win, which runs on Sisay's own tap ability. Not a win piece, and I keep Trap for Sisay's tutor-into-combo or an Ad Nauseam. Linvala is a good answer to my future Silas or Rograkh tricks though, not to my draws. Nothing to say to the table.
+[ 429.6] P2 -> pass
+[ 429.8] P1 HAND: Finale of Devastation; Crop Rotation
+[ 431.7] P1 -> yield
+[ 433.0] P2 -> pass
+[ 434.5] P2 -> pass
+[ 435.7] P1 -> yield
+[ 436.9] P2: Mana Vault (253) -  / Pay Mana Cost: {4} -> cancel [do not pay]
+[ 438.2] P2 -> pass
+[ 438.3] P2 HAND: Phyrexian Tower; Rite of Flame; Chain of Vapor; Mindbreak Trap; Mnemonic Betrayal; Simian Spirit Guide
+[ 445.7] P2 REASON: P2's turn 3. Mana by colour: Volcanic (U or R), Starting Town (C, or any for 1 life), Phyrexian Tower (C) once I play it, Mana Vault (CCC once), Springleaf Drum (any colour, paid by tapping Rograkh), Simian Spirit Guide (R from hand). About 7 to 8 mana. I cannot win this turn or next: no Ad Nauseam, Necropotence, Oracle or Breach in hand, and Silas Renn is locked by Drannith. Line: play Tower, cast nothing, and keep Mindbreak Trap (UU through Volcanic and Drum) plus Chain of Vapor up for their turn. Their board: Winota 4/4 summoning sick, Drannith, Sisay's Linvala 3/4 flyer, Silver-Fur Master 2/2 ninja. Their win is not visible yet. Saving Trap for a combo piece or an Ad Nauseam-style payoff. Nothing to say to the table.
+[ 446.1] P2 -> #270.0 [Play land Phyrexian Tower]
+[ 446.2] P2 HAND: Rite of Flame; Chain of Vapor; Mindbreak Trap; Mnemonic Betrayal; Simian Spirit Guide
+[ 448.1] P2 -> pass
+[ 449.4] P2: Select creatures to attack Yuriko or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 450.7] P2 -> pass
+[ 451.9] P2 -> pass
+[ 474.8] P3 -> #365.0 [Cast Orcish Bowmasters]
+[ 482.6] P3: Orcish Bowmasters - Creature 1 / 1 / Pay Mana Cost: {1}{B} -> cancel [do not pay]
+[ 483.8] P3 -> pass
+[ 483.9] P3 HAND: Skullsnatcher; Verdant Catacombs; Marsh Flats; Wonder; Orcish Bowmasters; Faerie Seer; Mox Amber
+[ 487.3] P3 -> #398.0 [Play land Verdant Catacombs]
+[ 487.3] P3 HAND: Skullsnatcher; Marsh Flats; Wonder; Orcish Bowmasters; Faerie Seer; Mox Amber
+[ 488.8] P3 -> #398.0 [Activate Verdant Catacombs]
+[ 490.1] P3: Pay 1 life? -> ok [Yes]
+[ 491.4] P1 -> yield
+[ 493.2] P2 -> pass
+[ 495.2] P3: Select a card from your library -> 2 [Underground Sea #396]
+[ 502.7] P3 -> #365.0 [Cast Orcish Bowmasters] #396.m1 [Underground Sea] #311.m0 [Command Tower] ok
+[ 505.0] P1 -> yield
+[ 513.2] P2 REASON: Letting Orcish Bowmasters resolve. Its enter trigger probably pings my Rograkh (0/1) and it amasses an army. It is a hate piece for my extra draws, but it does not stop my win, and Mindbreak Trap (4 mana now, since it is no longer free) is my only counter in hand. Their win is not yet visible; Yuriko is in command zone and needs a ninja hit. Saving Trap for an Oracle, Doomsday or a big Yuriko flip, or for Sisay's combo piece. I can answer Bowmasters' extra-draw damage later with Ad Nauseam at five life only if I know it will win. Nothing to say to the table.
+[ 513.6] P2 -> pass
+[ 513.6] P3 !! 'ok' is not available now.
+[ 513.6] P3 HAND: Skullsnatcher; Marsh Flats; Wonder; Faerie Seer; Mox Amber
+[ 514.8] P3: Orcish Bowmasters (365) - When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish… -> #111 [Birds of Paradise]
+[ 516.6] P1 -> yield
+[ 518.5] P2 -> pass
+[ 520.8] P3 -> #326.0 [Cast Faerie Seer] ok
+[ 522.2] P1 -> yield
+[ 524.0] P2 -> pass
+[ 525.2] P1 -> yield
+[ 526.4] P2 -> pass
+[ 526.4] P3 HAND: Skullsnatcher; Marsh Flats; Wonder; Mox Amber
+[ 534.1] P3: Select cards to be put on the bottom of your library [Cards to put on the bottom] -> none
+[ 535.2] P3: Arrange cards to be put on top of your library [first in your list = Top of Library] -> 0,1 [Kaito, Bane of Nightmares #348; Brainstorm #307]
+[ 540.6] P3 REASON: My third turn (trip 3). Mana: Command Tower, Underground River and Underground Sea (fetched from Verdant Catacombs), all U or B, three mana. Cannot win this turn. Line taken: Orcish Bowmasters for 1B, ping Birds of Paradise (Sisay's only mana dork, and Sisay has Linvala on board, which limits my creatures' activated abilities but not ninjutsu from hand or command zone). Faerie Seer for U, scry 2 kept Kaito on top, then Brainstorm. No attack: Master 2/2 would meet Winota 4/4, Linvala 3/4 or Drannith 1/3 as blockers, and an unblocked ninjutsu needs the AI to skip the block. Next turn I draw Kaito (ninjutsu 1UB or cast 2UB) and have a fourth land from Marsh Flats. Threats: RogSi (P2) has five cards, Mana Vault, Springleaf Drum, Phyrexian Tower and Rograkh; it has not cast anything big yet, so I keep watching for Ad Nauseam or Necropotence. Sisay's Linvala stops my Bowmasters amass and my creatures' activated abilities, not ninjutsu. Say nothing to the table now.
+[ 541.7] P3 -> nextturn
+[ 543.1] P2 -> pass
+[ 554.3] P0 -> pass
+[ 554.4] P0 HAND: Angel's Grace; Arid Mesa; Flooded Strand; Mana Confluence; Simian Spirit Guide; Talisman of Conviction
+[ 563.5] P0 REASON: Turn 4 (P0's fourth turn). Mana: Inspiring Vantage (R/W), Plains, Plains on battlefield. Flooded Strand as land drop fetching a Plains gives a fourth land, and Talisman of Conviction (2) then taps for colourless on the same turn. Total five mana this turn, which is enough for Talisman plus Simian Spirit Guide (2R). Cannot win this turn. Line: Strand for a Plains, Talisman, then Spirit Guide as a non-Human attacker so Winota's trigger can find a Human from next turn. Opponents: Yuriko has Silver-Fur Master 2/2 that can attack and ninjutsu Yuriko, and Bowmasters, Faerie Seer and an Orc token on board. Sisay has Linvala 3/4 flier, which stops my opponents' activated abilities, not my triggers. RogSi has Mana Vault and Phyrexian Tower. Nobody can win before their next turn unless they have Oracle lines. Angel's Grace stays in hand; I spend all my mana to develop the board because the lock needs bodies. Nothing to say to the table yet.
+[ 564.0] P0 -> #31.0 [Play land Flooded Strand]
+[ 564.0] P0 HAND: Angel's Grace; Arid Mesa; Mana Confluence; Simian Spirit Guide; Talisman of Conviction
+[ 565.4] P0 -> #31.0 [Activate Flooded Strand] hold
+[ 566.6] P0: Pay 1 life? -> ok [Yes]
+[ 567.8] P0 -> pass
+[ 569.9] P1 -> yield
+[ 571.1] P2 -> pass
+[ 576.2] P0: Select a card from your library -> 4 [Plateau #71]
+[ 581.7] P0 -> #85.0 [Cast Simian Spirit Guide]
+[ 584.4] P0: Simian Spirit Guide - Creature 2 / 2 / Pay Mana Cost: {2}{R} -> #71.m1 [Plateau] #69.m0 [Plains] #67.m0 [Plains]
+[ 585.7] P1 -> yield
+[ 587.4] P2 -> pass
+[ 587.4] P0 HAND: Angel's Grace; Arid Mesa; Mana Confluence; Talisman of Conviction
+[ 589.1] P0 -> yield
+[ 590.7] P2 -> pass
+[ 592.9] P1 -> pass
+[ 593.0] P1 HAND: Finale of Devastation; Crop Rotation; Ancient Tomb
+[ 633.5] P1 REASON: My turn 4 (game turn 8). I have 4 mana now (Savannah G+W via Sprawl, Plains W, Nykthos C) and Ancient Tomb to play for 2 more, so 6 mana, but only one green source (Savannah), so Finale of Devastation needs a second G. Plan: play Ancient Tomb, then Crop Rotation (G from Savannah) sacrificing the tapped Plains to fetch Gaea's Cradle, which taps for G per creature (Linvala gives one). Then Finale X=2 for Arbor Elf (Forest untapper for Savannah), paid with Cradle G, Nykthos devotion G (costs 2 from Tomb) and two W. Next turn I hope for 9 mana with Savannah untapped twice, Cradle giving two G, and Finale X=5 for Solitude to exile Drannith Magistrate, which would free Captain Sisay from the command zone. I cannot win soon: Winota is at 4/4 with Drannith and a 2/2 Spirit Guide, and RogSi holds Mana Vault and Drum with a lot of cards. Nothing in hand stops RogSi's Ad Nauseam. No need to talk to the table.
+[ 634.0] P1 -> #103.0 [Play land Ancient Tomb]
+[ 634.0] P1 HAND: Finale of Devastation; Crop Rotation
+[ 637.0] P1 -> #166.m0 [Plains] #169.m1 [Savannah] #121.0 [Crop Rotation]
+[ 640.2] P1: Crop Rotation (121) - Sisay searches their library for a land card, puts it onto the battlefield, then shuffles. / Pay Mana Cost: {G} -> ok [pay automatically]
+[ 640.2] P1 HAND: Finale of Devastation
+[ 642.1] P1: Crop Rotation (121) /  - As an additional cost to cast this spell, sacrifice a land. / Search your library for a land card, put that card onto the battlefield, … -> #166 [Plains]
+[ 645.0] P2 -> pass
+[ 647.3] P0 -> pass
+[ 653.3] P1: Select a card from your library -> 9 [Gaea's Cradle #139]
+[ 656.7] P1 -> #133.0 [Cast Finale of Devastation]
+[ 656.9] P1 HAND: empty
+[ 658.4] P1: Choose X for Finale of Devastation -> 2
+[ 661.3] P1: Finale of Devastation (133) - Sisay searches their library and/or graveyard for a creature card, puts it onto the battlefield, then shuffles if they searched th… -> #139.m0 [Gaea's Cradle] #164.m1 [Nykthos, Shrine to Nyx] #103.m0 [Ancient Tomb] g
+[ 662.8] P1: Finale of Devastation (133) - Sisay searches their library and/or graveyard for a creature card, puts it onto the battlefield, then shuffles if they searched th… -> ok [pay automatically]
+[ 668.1] P2 REASON: Letting Sisay's Finale of Devastation (X=2) resolve. It searches for a creature with mana value 2 or less, which is a mana creature or Quirion Ranger-style piece, not a win. Sisay has now played Gaea's Cradle, and the Cradle makes mana equal to her creatures, so the combo engine is building. Sisay has no cards in hand. My Mindbreak Trap costs four now, and I want it for Ashaya, Emiel or the Toph line, which are the real win pieces, or for a Yuriko flip. Nothing to say to the table yet.
+[ 668.5] P2 -> pass
+[ 670.5] P0 -> pass
+[ 673.8] P1: Would you like to search your library with this ability? If you do, your library will be shuffled. 1 cards match your searching type in Alternate Zones. -> ok [Yes]
+[ 675.3] P1: Search your graveyard? -> cancel [No]
+[ 680.0] P1: Select a card from your library -> 1 [Arbor Elf #104]
+[ 683.3] P1: Select creatures to attack RogSi or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 685.7] P2 -> pass
+[ 687.4] P0 -> yield
+[ 688.9] P2 -> pass
+[ 690.2] P0 -> yield
+[ 693.2] P2: Mana Vault (253) -  / Pay Mana Cost: {4} -> cancel [do not pay]
+[ 694.4] P2 -> pass
+[ 694.5] P2 HAND: Rite of Flame; Chain of Vapor; Mindbreak Trap; Mnemonic Betrayal; Simian Spirit Guide; Polluted Delta
+[ 708.9] P2 REASON: P2's turn 4. Mana by colour: Volcanic (U or R), Starting Town (C or any for 1 life), Phyrexian Tower (C), Mana Vault (CCC), Springleaf Drum (any colour through Rograkh), Simian Spirit Guide (R from hand), and Polluted Delta, which I play now to fetch an untapped dual such as Underground Sea for a second blue source. About 8 mana with the fetch. No win this turn: my hand is Rite, Chain, Trap, Mnemonic Betrayal and Spirit Guide. Drannith stops Sisay's commander, so Sisay has no tutor engine now, only her library draws. Winota attacks next turn with Simian Spirit Guide, and a Human from the top six is the danger. Line: play Delta and fetch Underground Sea, cast Spirit Guide as a blocker and Drum partner (R from Volcanic, two from Vault), and hold Mindbreak Trap (UU from Sea and Drum, two from Town and Tower) for their turn. Nothing to say to the table yet.
+[ 709.3] P2 -> #271.0 [Play land Polluted Delta]
+[ 709.3] P2 HAND: Rite of Flame; Chain of Vapor; Mindbreak Trap; Mnemonic Betrayal; Simian Spirit Guide
+[ 711.6] P2 -> #271.0 [Activate Polluted Delta] ok
+[ 712.8] P0 -> yield
+[ 715.9] P2: Select a card from your library -> 2 [Underground Sea #290]
+[ 721.4] P2 -> #280.0 [Cast Simian Spirit Guide] #296.m1 [Volcanic Island] #284.m0 [Starting Town] #270.m0 [Phyrexian Tower] ok
+[ 722.7] P0 -> yield
+[ 722.7] P2 HAND: Rite of Flame; Chain of Vapor; Mindbreak Trap; Mnemonic Betrayal
+[ 724.4] P2 -> pass
+[ 725.7] P2: Select creatures to attack Yuriko or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 727.0] P2 -> pass
+[ 728.2] P2 -> pass
+[ 728.3] P3 HAND: Skullsnatcher; Marsh Flats; Wonder; Mox Amber; Kaito, Bane of Nightmares
+[ 760.0] P3 -> #351.0 [Play land Marsh Flats]
+[ 760.0] P3 HAND: Skullsnatcher; Wonder; Mox Amber; Kaito, Bane of Nightmares
+[ 762.0] P3 -> #351.0 [Activate Marsh Flats] ok
+[ 763.2] P0 -> yield
+[ 764.4] P2 -> pass
+[ 767.1] P3: Select a card from your library -> 1 [Swamp #390]
+[ 775.2] P3 -> pass
+[ 782.7] P3: Select creatures to attack Winota or select player/card you wish to attack. -> p2 [RogSi] #326 [Faerie Seer] #406 [Orc Army Token] ok
+[ 789.1] P2 -> pass
+[ 791.8] P2: Select creatures to block Orc Army Token (406) or select another attacker to declare blockers for. -> #280 [Simian Spirit Guide] ok
+[ 796.4] P3 -> #403.0 [Activate Yuriko, the Tiger's Shadow [from Command]]
+[ 799.3] P3: Yuriko, the Tiger's Shadow (403) - Commander Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from … -> ok [pay automatically using [Swamp#390, Command Tower#311]]
+[ 800.5] P3: Yuriko, the Tiger's Shadow (403) /  - Commander Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield fr… -> #326 [Faerie Seer] ok
+[ 805.6] P0 -> pass
+[ 814.5] P2 REASON: Yuriko's commander ninjutsu is on the stack, returning the unblocked Faerie Seer. I could not block the flying Seer, and blocking the Orc Army with Spirit Guide is what I did. Yuriko enters attacking and deals 1 to me, then her trigger reveals my... no, her top card goes to their hand and I lose life equal to its mana value. Chain of Vapor on Yuriko after she enters would not stop the trigger, which resolves anyway. Chain would also give them a sacrifice-a-land copy. Yuriko can be recast only through ninjutsu now, because Drannith stops command-zone casting. Their board is small, so I keep Chain and Trap for Sisay's and Winota's real threats. Nothing to say to the table.
+[ 815.0] P2 -> pass
+[ 815.0] P3 HAND: Skullsnatcher; Wonder; Mox Amber; Kaito, Bane of Nightmares; Faerie Seer
+[ 818.1] P3 -> pass
+[ 820.9] P3 -> pass
+[ 822.5] P0 -> pass
+[ 825.1] P2 -> pass
+[ 825.2] P3 HAND: Skullsnatcher; Wonder; Mox Amber; Kaito, Bane of Nightmares; Faerie Seer; Morphic Pool
+[ 836.9] P3 -> pass
+[ 839.0] P3 -> #361.0 [Cast Mox Amber]
+[ 842.3] P0 -> pass
+[ 844.1] P2 -> pass
+[ 844.1] P3 HAND: Skullsnatcher; Wonder; Kaito, Bane of Nightmares; Faerie Seer; Morphic Pool
+[ 847.0] P3 -> #326.0 [Cast Faerie Seer] #396.m0 [Underground Sea] ok
+[ 848.4] P0 -> pass
+[ 849.6] P2 -> pass
+[ 850.8] P0 -> pass
+[ 852.0] P2 -> pass
+[ 852.0] P3 !! This decision needs numbers, not 'ok'.
+[ 852.0] P3 HAND: Skullsnatcher; Wonder; Kaito, Bane of Nightmares; Morphic Pool
+[ 855.6] P3: Select cards to be put on the bottom of your library [Cards to put on the bottom] -> none
+[ 857.4] P3: Arrange cards to be put on top of your library [first in your list = Top of Library] -> 1,0 [Flare of Denial #330; Street Wraith #388]
+[ 861.8] P3 REASON: My fourth turn (trip 4). Mana: Command Tower, Underground River, Underground Sea, Swamp (from Marsh Flats), and Mox Amber, which counts as a mana source because Yuriko is a legendary creature. Cannot win outright this turn. Line: attacked RogSi with Faerie Seer and Orc Army token. RogSi's only flyer-less blockers could not block the flying Seer, so it was unblocked and I commander-ninjutsu'd Yuriko for UB returning the Seer. Yuriko hit RogSi for 2. The reveal was Morphic Pool (zero, so no life loss). Post combat: Mox Amber, and Seer recast (scry 2 kept Flare of Denial on top, Street Wraith second). Kept Skullsnatcher in hand for its cheap ninjutsu later. Board: Yuriko, Master, Bowmasters, Seer. Opponents: Winota (Drannith, Winota 4/4, Linvala for Sisay, SSG x2), RogSi (Mana Vault, Drum, Rograkh, Phyrexian Tower, 4 cards, no big spell yet). Next turn: Flare of Denial is my counter-style answer, cast on the opponent's turn if they cast Ad Nauseam or Necropotence, and my mana is UB open. Say nothing to the table now.
+[ 863.1] P3 -> nextturn
+[ 864.4] P0 -> pass
+[ 865.7] P2 -> pass
+[ 867.6] P0 -> pass
+[ 867.7] P0 HAND: Angel's Grace; Arid Mesa; Mana Confluence; Talisman of Conviction; Gingerbrute
+[ 896.1] P0 REASON: Turn 5 (P0's fifth turn). Mana: Vantage, Plains, Plains, Plateau on battlefield. Arid Mesa as land drop fetching Mountain gives a fifth land, so five mana, plus Talisman of Conviction (2 cost, taps for colourless on the same turn). Cannot win this turn. Board: Winota 4/4, Drannith 1/3, Simian Spirit Guide 2/2 (no longer sick), and Gingerbrute drawn (haste, non-Human). Opponents: Yuriko is tapped from her ninjutsu attack, so she cannot block. Blockers left: Silver-Fur 2/2, Bowmasters 1/1, Faerie Seer 1/1 flier, Linvala 3/4 flier, Arbor Elf 1/1, Rograkh 0/1 first strike, RogSi's Guide 2/2. Linvala stops Gingerbrute's {1} unblockable ability, so Gingerbrute can be blocked. Line: Mesa for Mountain, Talisman with Mountain and Plateau, Gingerbrute with Talisman colourless, keep Vantage plus a Plains open for Angel's Grace. Attack with Gingerbrute and Spirit Guide: two non-Human attackers give Winota two triggers, so two chances at a Human such as Adeline. Winota stays home, a Human attacker would be blocked by Linvala and die. The risk is Linvala blocking the Guide and killing it, which I accept for two triggers this turn. Opponent threats: Yuriko's ninjas, and Doomsday or Oracle lines from the table. I want my first lock or Adeline before their next turn.
+[ 896.5] P0 -> #8.0 [Play land Arid Mesa]
+[ 896.5] P0 HAND: Angel's Grace; Mana Confluence; Talisman of Conviction; Gingerbrute
+[ 898.4] P0 -> #8.0 [Activate Arid Mesa] ok
+[ 901.9] P2 -> pass
+[ 903.7] P0: Select a card from your library -> 0 [Mountain #53]
+[ 906.5] P0 -> #91.0 [Cast Talisman of Conviction] #53.m0 [Mountain] #71.m0 [Plateau]
+[ 908.0] P2 -> pass
+[ 908.0] P0 HAND: Angel's Grace; Mana Confluence; Gingerbrute
+[ 909.5] P0 -> #34.0 [Cast Gingerbrute] #91.m0 [Talisman of Conviction] hold
+[ 909.6] P0 HAND: Angel's Grace; Mana Confluence
+[ 910.7] P0 -> pass
+[ 913.6] P2 -> pass
+[ 915.5] P0 -> pass
+[ 921.1] P0: Select creatures to attack Sisay or select player/card you wish to attack. -> p3 [Yuriko] #34 [Gingerbrute] #85 [Simian Spirit Guide] ok
+[ 922.5] P0: Select order for simultaneous abilities [first in your list = Resolve first] -> 0,1 [Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…]
+[ 923.7] P0 -> pass
+[ 927.2] P2 -> pass
+[ 929.9] P0: Choose card(s) to put into battlefield -> 0 [Combat Celebrant #20]
+[ 934.0] P0: Winota, Joiner of Forces (100) /  -    / Choose which defender to attack with Combat Celebrant -> p3 [Yuriko]
+[ 936.0] P0 -> pass
+[ 939.1] P2 -> pass
+[ 942.4] P0: Choose card(s) to put into battlefield -> 0 [Ranger-Captain of Eos #76]
+[ 945.5] P0: Winota, Joiner of Forces (100) /  -    / Choose which defender to attack with Ranger-Captain of Eos -> p2 [RogSi]
+[ 948.9] P0 -> pass
+[ 953.3] P2 -> pass
+[ 954.4] P0: Use triggered ability of Ranger-Captain of Eos (76)? / Triggered by: Ranger-Captain of Eos (76) -> ok [Yes]
+[ 957.9] P0: Select a card from your library -> 4 [Ragavan, Nimble Pilferer #75]
+[ 960.5] P2 -> pass
+[ 963.6] P2: Select creatures to block Ranger-Captain of Eos (76) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[ 979.8] P3: Select creatures to block Gingerbrute (34) or select another attacker to declare blockers for. -> #379 [Silver-Fur Master] ok
+[ 979.9] P0 HAND: Angel's Grace; Mana Confluence; Ragavan, Nimble Pilferer
+[ 983.1] P0 -> pass
+[ 986.2] P0 -> #75.0 [Cast Ragavan, Nimble Pilferer] #42.m0 [Inspiring Vantage] hold
+[ 986.3] P0 HAND: Angel's Grace; Mana Confluence
+[ 987.5] P0 -> pass
+[ 996.0] P2 REASON: Winota cast Ragavan, the third spell this turn, so Mindbreak Trap is free now. I am letting Ragavan resolve. It is a 2/1 that steals my top card on a hit, but it is a value creature, not a win condition, and the guide says those are not worth a counter. My Trap stays for an Ad Nauseam, Oracle or a turbo payoff, or for a Sisay or Yuriko win. I can block Ragavan with Spirit Guide, which trades. Take 3 from Ranger-Captain (34 life now). Winota's board is wide: Winota, Ranger-Captain, Combat Celebrant, Spirit Guide, Ragavan, Drannith. Ranger-Captain can be sacrificed to stop my noncreature spells, so cast my important spells while it is in play or wait for it to be gone. Nothing to say to the table yet.
+[ 996.4] P2 -> pass
+[ 998.4] P0 -> yield
+[1000.8] P2 -> pass
+[1010.1] P1 -> pass
+[1010.1] P1 HAND: Mana Vault
+[1048.6] P1 REASON: My turn 5 (game turn 10). Mana by colour available: Mana Vault (drawn, cast for 1 and tapped for CCC this turn), Ancient Tomb CC, Nykthos C, Savannah G and W twice (Arbor Elf untaps it), Gaea's Cradle G for each creature (Linvala and Arbor Elf, so GG before Solitude). Total about 12. Cannot win this turn. Plan: Finale of Devastation X=5 for Solitude, paid with Cradle GG and 5 colourless from Vault, Tomb and Nykthos. Solitude's ETB exiles Drannith Magistrate, which frees Captain Sisay from the command zone, and then I cast Sisay with Savannah twice (G W G W) this turn. Next turn Sisay tutors Ashaya or Emiel. Winota is the bigger attacker, but the lock on my commander is the piece that decides my game, and Linvala with Solitude can block. Risk: Yuriko's deck has free counters (Force of Negation and Force of Will) on my turn. I cannot play around that and I have nothing else to do with the mana. Nothing to say to the table.
+[1049.1] P1 -> #164.m0 [Nykthos, Shrine to Nyx]
+[1052.6] P1 -> #157.0 [Cast Mana Vault]
+[1053.8] P1: Mana Vault / Pay Mana Cost: {1} -> ok [pay automatically]
+[1055.6] P2 -> pass
+[1057.4] P0 -> yield
+[1057.4] P1 HAND: empty
+[1066.8] P1 -> pass
+[1068.3] P1: Select creatures to attack RogSi or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1070.1] P1 -> yield
+[1071.4] P2 -> pass
+[1073.5] P2 -> pass
+[1074.8] P0 -> yield
+[1076.3] P1 -> yield
+[1077.5] P2: Mana Vault (253) -  / Pay Mana Cost: {4} -> cancel [do not pay]
+[1078.8] P2 -> pass
+[1078.9] P2 HAND: Rite of Flame; Chain of Vapor; Mindbreak Trap; Mnemonic Betrayal; Mana Confluence
+[1088.4] P2 REASON: P2's turn 5. Mana by colour: Volcanic (U or R), Underground Sea (U or B), Starting Town (C or any for 1 life), Phyrexian Tower (C), Mana Vault (CCC), Drum (any colour via Rograkh or Spirit Guide), Mana Confluence (any colour for 1 life) once I play it. About 9 mana. I cannot win this turn or next: no Ad Nauseam, Necropotence, Oracle or Breach in hand, and Mnemonic Betrayal's targets are weak (Enlightened Tutor and Nature's Rhythm would only find my own cards). The board is theirs: Winota with Ranger-Captain, Combat Celebrant, Ragavan and Spirit Guide, which means more Human hits. Plan: play Mana Confluence, hold Mindbreak Trap (UU from Sea and Volcanic, two from Vault) and Chain of Vapor on their turn, and watch for a lock or a Winota attack-trigger payoff that I can stop. Nothing to say to the table yet.
+[1088.8] P2 -> #252.0 [Play land Mana Confluence]
+[1088.8] P2 HAND: Rite of Flame; Chain of Vapor; Mindbreak Trap; Mnemonic Betrayal
+[1090.3] P2 -> pass
+[1091.5] P2: Select creatures to attack Yuriko or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1093.4] P2 -> pass
+[1094.7] P2 -> pass
+[1094.9] P3 HAND: Skullsnatcher; Wonder; Kaito, Bane of Nightmares; Morphic Pool; Flare of Denial
+[1129.4] P3 -> #359.0 [Play land Morphic Pool]
+[1129.5] P3 HAND: Skullsnatcher; Wonder; Kaito, Bane of Nightmares; Flare of Denial
+[1132.3] P3 -> pass
+[1134.3] P3: Select creatures to attack Winota or select player/card you wish to attack. -> p2 [RogSi] #326 [Faerie Seer] ok
+[1137.0] P2 -> pass
+[1139.5] P3 -> #348.0 [Activate Kaito, Bane of Nightmares] #396.m0 [Underground Sea] #390.m0 [Swamp] #395.m0 [Underground River] ok
+[1139.5] P3 !! '#395.m0' is not a valid answer here. Dropped the rest of your sequence: ok
+[1142.7] P3: Kaito, Bane of Nightmares (348) /  - Ninjutsu {1}{U}{B} ({1}{U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from yo… -> #326 [Faerie Seer] ok
+[1146.8] P0 -> pass
+[1149.2] P1 -> yield
+[1159.8] P2 -> pass
+[1159.9] P3 HAND: Skullsnatcher; Wonder; Flare of Denial; Faerie Seer
+[1162.7] P3 -> pass
+[1164.0] P3 -> pass
+[1168.2] P0 -> pass
+[1170.1] P1 -> yield
+[1174.8] P2 -> pass
+[1175.0] P3 HAND: Skullsnatcher; Wonder; Flare of Denial; Faerie Seer; Street Wraith
+[1181.7] P3 -> pass
+[1186.0] P3 -> #326.0 [Cast Faerie Seer] #361.m0 [Mox Amber] ok
+[1189.1] P0 -> pass
+[1191.1] P1 -> yield
+[1195.4] P2 -> pass
+[1195.4] P3 HAND: Skullsnatcher; Wonder; Flare of Denial; Street Wraith
+[1198.6] P3 -> pass
+[1199.9] P0 -> pass
+[1201.1] P1 -> yield
+[1202.8] P2 -> pass
+[1207.2] P3: Select cards to be put on the bottom of your library [Cards to put on the bottom] -> none
+[1208.4] P3: Arrange cards to be put on top of your library [first in your list = Top of Library] -> 0,1 [Vampiric Tutor #397; Fourth Bridge Prowler #337]
+[1212.6] P3 REASON: My fifth turn (trip 5). Mana: Command Tower, River, Sea, Swamp, Morphic Pool, Mox Amber, six in all. Cannot win this turn. Line: Winota attacked me with Gingerbrute, Simian Spirit Guide and Combat Celebrant, and Master blocked the Gingerbrute to kill it, taking 6 (now at 30). Then Faerie Seer attacked RogSi, which has no flyer, and was unblocked. I commander-ninjutsu'd KAITO for 1UB returning the Seer. Kaito hit RogSi for 4. The Yuriko trigger revealed Street Wraith (MV 5), so each opponent lost 5: Winota 33, Sisay 31, RogSi 25. The Seer was recast with a scry 2 (Vampiric Tutor and Fourth Bridge Prowler kept on top). Mistake I now see: Kaito's loyalty abilities are shut off by Linvala while he is a creature on my turn, so his draw/stun is dead while Linvala lives. He still attacks as a 4/5 Ninja. Holding Flare of Denial with 1UU open on their turn (Tower, River, Morphic). Their Ad Nauseam or Necropotence or Rhystic Study is the target. I will yield so I am asked when they cast something. Say nothing to the table.
+[1213.7] P3 -> yield
+[1215.1] P0 -> pass
+[1216.4] P2 -> pass
+[1221.8] P0 -> pass
+[1221.9] P0 HAND: Angel's Grace; Mana Confluence; Gemstone Caverns
+[1239.4] P0 REASON: Turn 6 (P0's sixth trip). Mana: Vantage, Plains, Plains, Plateau, Mountain, Talisman, plus Gemstone Caverns (colourless) as my land drop: six mana, and I hold Angel's Grace and Mana Confluence. Cannot win this turn. Opponents: Yuriko 30 with untapped Yuriko 2/4, Silver-Fur 2/2, Bowmasters 1/1, Faerie Seer 1/1 flier; Kaito is tapped; Sisay 31 with Linvala 3/4 flier and Arbor Elf 1/1; RogSi 25 with Rograkh 0/1 first strike and Simian Spirit Guide 2/2. Linvala stops my Ranger-Captain sacrifice and Gingerbrute, so those are off. Line: Combat Celebrant attacks and exerts, which untaps all my other creatures and gives me an extra combat. Attack in combat one with Celebrant, Ranger-Captain, Ragavan and Spirit Guide, keeping Winota and Drannith home. Ragavan and Spirit Guide are non-Humans, so each makes a Winota trigger. In the extra combat, my untapped creatures attack again, Winota included if it is safe. The risk is Yuriko's ninjas on their turn if I leave no blockers, so Winota and Drannith stay back this combat. Opponents can chump, and I accept losing Ragavan or the Guide for the triggers. I will say nothing to the table until blockers are declared.
+[1239.9] P0 -> #33.0 [Play land Gemstone Caverns]
+[1239.9] P0 HAND: Angel's Grace; Mana Confluence
+[1241.3] P0 -> pass
+[1247.9] P0: Select creatures to attack Sisay or select player/card you wish to attack. -> #348 [Kaito, Bane of Nightmares] #20 [Combat Celebrant] p3 [Yuriko] #76 [Ranger-Captain of Eos] #85 [Simian Spirit Guide] p2 [RogSi] #75 [Ragavan, Nimble Pilferer] ok
+[1249.3] P0: Exert Attackers? -> 0 [Combat Celebrant #20 (Battlefield)]
+[1253.3] P0: Select order for simultaneous abilities [first in your list = Resolve first] -> 1,2,0 [Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Combat Celebrant: Combat Celebrant (20): When you do, untap all other creatures …]
+[1254.6] P0 -> pass
+[1256.7] P1 -> yield
+[1261.5] P2 -> pass
+[1276.0] P3 -> pass
+[1283.0] P0: Choose card(s) to put into battlefield -> 2 [Magus of the Moon #49]
+[1286.0] P0: Winota, Joiner of Forces (100) /  -    / Choose which defender to attack with Magus of the Moon -> p1 [Sisay]
+[1289.0] P0 -> pass
+[1304.9] P2 REASON: Winota's trigger put Magus of the Moon onto the battlefield. It makes nonbasic lands Mountains, so my Underground Sea, Volcanic, Tower, Confluence and Starting Town now make only red, and Mindbreak Trap (UU) is dead unless Drum gives a second blue. Magus also hits every nonbasic land on the table, but Winota's basics survive it, so it helps her most. Blue and black are what my win needs (Oracle, Ad Nauseam, Necropotence). Plan: cast Chain of Vapor on Magus now, paying U from Drum by tapping Rograkh, which keeps Spirit Guide free to block Ragavan. Winota may sacrifice a land to copy Chain, and I accept that. Ragavan is attacking me, so I plan to block it with Spirit Guide. Chain is my only answer I can cast this turn; I will say to the table only that I bounce Magus, to let the others know it hurts them too.
+[1305.4] P2 -> #216.0 [Cast Chain of Vapor]
+[1305.6] P2 HAND: Rite of Flame; Mindbreak Trap; Mnemonic Betrayal
+[1309.9] P2: Chain of Vapor (216) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may … -> #49 [Magus of the Moon] #283.m0 [Springleaf Drum] #303 [Rograkh, Son of Rohgahh] ok
+[1314.2] P3 -> pass
+[1320.7] P0 -> pass
+[1320.7] P0 HAND: Angel's Grace; Mana Confluence; Magus of the Moon
+[1326.4] P0: Chain of Vapor (216) / Select land to sacrifice (1 left) -> cancel
+[1328.2] P0 -> pass
+[1330.1] P3 -> pass
+[1332.2] P0 -> pass
+[1334.5] P2 -> pass
+[1335.7] P3 -> pass
+[1337.1] P2 -> pass
+[1339.0] P3 -> pass
+[1342.3] P2: Select creatures to block Ragavan, Nimble Pilferer (75) or select another attacker to declare blockers for. -> #280 [Simian Spirit Guide] ok
+[1356.1] P3: Select creatures to block Combat Celebrant (20) or select another attacker to declare blockers for. -> #365 [Orcish Bowmasters] ok
+[1357.5] P0 -> pass
+[1364.3] P0: Select creatures to attack Sisay or select player/card you wish to attack. -> p2 [RogSi] #85 [Simian Spirit Guide] ok
+[1365.6] P0 -> pass
+[1368.8] P2 -> pass
+[1372.1] P3 -> pass
+[1374.9] P0: Choose card(s) to put into battlefield -> 0 [Ethersworn Canonist #30]
+[1378.1] P0: Winota, Joiner of Forces (100) /  -    / Choose which defender to attack with Ethersworn Canonist -> #348 [Kaito, Bane of Nightmares]
+[1381.0] P3 -> pass
+[1382.5] P3: Select creatures to block Ethersworn Canonist (30) or select another attacker to declare blockers for. -> #403 [Yuriko, the Tiger's Shadow] ok
+[1384.2] P0 -> pass
+[1389.8] P0 -> #49.0 [Cast Magus of the Moon] #53.m0 [Mountain] #33.m0 [Gemstone Caverns] #91.m0 [Talisman of Conviction]
+[1393.7] P1 -> yield
+[1402.9] P3 -> #330.0 [Cast Flare of Denial] #395.m1 [Underground River] #359.m0 [Morphic Pool] #311.m0 [Command Tower] ok
+[1403.1] P3 !! '#395.m1' is not a valid answer here. Dropped the rest of your sequence: #359.m0 #311.m0 ok
+[1403.1] P3 HAND: Skullsnatcher; Wonder; Street Wraith
+[1405.2] P3: Select target spell -> s117 [Magus of the Moon - Creature 2 / 2] ok
+[1405.2] P0 HAND: Angel's Grace; Mana Confluence
+[1408.8] TALK P3 has answered P0's Magus of the Moon with Flare of Denial. This opens a conversation (P0's turn 6, Main phase, postcombat, Flare of Denial on the stack).
+[1408.8] TALK P1 Sisay: "nothing"
+[1408.8] TALK P0 Winota: "nothing"
+[1411.3] TALK The conversation ends (nobody has more to say). The game goes on.
+[1412.5] P1 -> yield
+[1418.3] P3 REASON: Countered Winota's Magus of the Moon with Flare of Denial, hardcast for 1UU. Reason: Magus makes every nonbasic land a Mountain, and my mana is Command Tower, Underground River, Underground Sea, Morphic Pool, and Mox Amber. Without them my only blue source would be Mox Amber, which would have ended my Kaito and Seer plan. Winota is a stax deck, so the lock piece that hurts me most is worth the counter. I kept the free Seer sacrifice in reserve. Chain of Vapor earlier, which bounced Magus from play, was RogSi's card and I let it resolve since it hit their own creature. Table talk: all three opponents said nothing, and I said nothing. Combat losses this turn: Bowmasters chumped Combat Celebrant, which killed it along with Ragavan and RogSi's Simian Spirit Guide in the blocks. Life is 25 and Kaito is at 4 loyalty, still a 4/5 Ninja attacker for my turn. Linvala shuts off his loyalty abilities.
+[1419.6] P3 -> nextturn
+[1421.8] P1 -> pass
+[1424.6] P2 -> pass
+[1428.2] P0 -> yield
+[1430.6] P1: Mana Vault (157) -  / Pay Mana Cost: {4} -> cancel [do not pay]
+[1431.9] P1 -> pass
+[1432.0] P1 HAND: Emergence Zone
+[1435.1] P1 -> #128.0 [Play land Emergence Zone]
+[1435.2] P1 HAND: empty
+[1436.6] P1 -> yield
+[1438.1] P2 -> pass
+[1439.4] P2 -> pass
+[1440.6] P0 -> yield
+[1442.5] P1 -> yield
+[1444.2] P2: Mana Vault (253) -  / Pay Mana Cost: {4} -> cancel [do not pay]
+[1445.5] P2 -> pass
+[1445.6] P2 HAND: Rite of Flame; Mindbreak Trap; Mnemonic Betrayal; Fellwar Stone
+[1457.6] P2 REASON: P2's turn 6. Mana by colour now: Starting Town (C), Phyrexian Tower (C), Volcanic Island, Underground Sea and Mana Confluence (nonbasic, back after Magus was countered by Yuriko), Mana Vault (CCC), Springleaf Drum (any colour through Rograkh). Hand: Rite of Flame, Mindbreak Trap, Mnemonic Betrayal, Fellwar Stone. No win this turn: I have no Ad Nauseam, Necropotence, Oracle or Breach in hand, and Betrayal's targets only give a creature. Plan: cast Fellwar Stone with Town and Tower, which gives a second blue source (it makes any colour an opponent's land can make, and Yuriko's Sea makes U). Keep Mindbreak Trap up for their turn: Sea U, Fellwar U, Vault CC. Their threats: Yuriko's Ninja hits (Kaito is a 3/4 hexproof creature on their turn), Winota's Human triggers, and Ethersworn Canonist, which stops my second nonartifact spell per turn. Nothing to say to the table yet.
+[1458.1] P2 -> #232.0 [Cast Fellwar Stone] #284.m0 [Starting Town] #270.m0 [Phyrexian Tower] ok
+[1459.6] P0 -> yield
+[1460.9] P1 -> yield
+[1460.9] P2 HAND: Rite of Flame; Mindbreak Trap; Mnemonic Betrayal
+[1462.7] P2 -> pass
+[1464.0] P2: Select creatures to attack Yuriko or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1465.5] P2 -> pass
+[1466.8] P2 -> pass
+[1487.7] P3 -> pass
+[1487.9] P3 HAND: Skullsnatcher; Wonder; Street Wraith; Vampiric Tutor
+[1511.5] P3 -> #397.0 [Cast Vampiric Tutor] #390.m0 [Swamp] ok
+[1514.8] P0 -> pass
+[1516.4] P1 -> yield
+[1520.9] P2 REASON: Letting Yuriko's Vampiric Tutor resolve. It tutors a card to the top of P3's library, most likely a win piece for a Yuriko flip (Shadow of Mortality, Enter the Infinite, Doomsday or Thassa's Oracle). I cannot see which. Mindbreak Trap costs 2UU now (Sea, Fellwar, Volcanic and Vault can pay), and it is my only counter. Hold it for the first real win spell they cast, most likely the one they draw next turn, and do not spend it on the tutor itself, which only puts a card on top. Their win is coming in a turn or two. Nothing to say to the table yet.
+[1521.4] P2 -> pass
+[1521.4] P3 HAND: Skullsnatcher; Wonder; Street Wraith
+[1524.6] P3: Select a card from your library -> 64 [Shadow of Mortality]
+[1528.9] P3 -> pass
+[1530.2] P3: Select creatures to attack Winota or select player/card you wish to attack. -> p2 [RogSi] #326 [Faerie Seer] #379 [Silver-Fur Master] ok
+[1538.4] P2 -> pass
+[1539.8] P2: Select creatures to block Silver-Fur Master (379) or select another attacker to declare blockers for. -> #303 [Rograkh, Son of Rohgahh] ok
+[1542.7] P3 -> #381.0 [Activate Skullsnatcher] #396.m1 [Underground Sea] ok
+[1542.7] P3 !! 'ok' is not available now.
+[1544.0] P3: Skullsnatcher (381) /  - Ninjutsu {B} ({B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attac… -> #326 [Faerie Seer] ok
+[1547.0] P0 -> pass
+[1548.2] P1 -> yield
+[1554.8] P2 -> pass
+[1554.9] P3 HAND: Wonder; Street Wraith; Faerie Seer
+[1556.1] P3 -> pass
+[1559.8] P2: Rograkh, Son of Rohgahh: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked,… -> ok [Yes]
+[1562.7] P3: Select order for simultaneous abilities [first in your list = Resolve first] -> 0,1 [Yuriko, the Tiger's Shadow: Whenever a Ninja you control deals combat damage to …; Skullsnatcher: Whenever Skullsnatcher deals combat damage to a player, exile up …]
+[1565.7] P3: Skullsnatcher (381) - Whenever Skullsnatcher deals combat damage to a player, exile up to two target cards from that player's graveyard. [Damage Source: Skullsn… -> #216 [Chain of Vapor] #280 [Simian Spirit Guide] ok
+[1569.0] P0 -> pass
+[1570.7] P1 -> yield
+[1572.8] P2 -> pass
+[1572.8] P3 HAND: Wonder; Street Wraith; Faerie Seer; Shadow of Mortality
+[1584.9] P3 -> pass
+[1597.1] P0 -> pass
+[1613.8] P2 -> pass
+[1618.0] P3 REASON: My sixth turn. Mana: five lands and Mox Amber, four untapped at the end. Went for damage. Vampiric Tutor (B, paid 2 life, now at 23) found Shadow of Mortality, put on top, and the Skullsnatcher ninjutsu returned Seer to hand. Skullsnatcher hit RogSi for 3, and Yuriko's trigger revealed Shadow (MV 15), so each opponent lost 15: Winota 18, Sisay 16, RogSi 5. Master was blocked by Rograkh, which died. Canonist stops nonartifact spells after any cast this turn, so Shadow and Seer cannot be cast until my next turn. Next turn: RogSi is at 5 with no untapped blocker that flies and only Mana Vault and Drum left. Seer returns (unblockable against RogSi) and any Ninja hit with a card of MV 5 or more kills it. I expect Winota's team to swing back at me at 23, with Yuriko my only untapped blocker, since Kaito is a planeswalker on their turn. Say nothing to the table: nobody is helped by my words.
+[1619.4] P3 -> yield
+[1620.7] P0 -> yield
+[1632.3] P2 REASON: Proposing a draw. Yuriko's Vampiric Tutor put Shadow of Mortality on top, and Skullsnatcher's Ninja hit revealed it: Yuriko's drain took 15 from me, Winota and Sisay each. I am at 5, with no creatures, a hand of Rite of Flame, Mnemonic Betrayal and Mindbreak Trap, and Yuriko's Ninjas (Silver-Fur Master, Skullsnatcher, Kaito on their turn) plus Winota's Human attacks finish me next turn. I cannot stop them: Trap answers one spell only, and I have no win line at 5 life. I am likely to lose, so a draw (1 point) beats a loss (0). Winota, Sisay and Yuriko are ahead, so they will probably refuse, which costs me nothing. Telling the table: the Yuriko drain hits all of us, so a draw is worth asking for.
+[1633.3] TALK P2 RogSi opens a conversation (P3's turn 6, End step).
+[1633.3] TALK P2 RogSi: "I am at 5 life with no creatures. Yuriko's Ninja drain (Shadow of Mortality, 15) hit all of us, and her Ninjas finish me next turn. I cannot stop Yuriko or Winota, so I am likely to lose. I propose a draw, so everyone gets 1 point and nobody is hit by the drain again. If you think you can win from here, refuse."
+[1633.3] TALK P2 PROPOSES A DRAW. It needs a yes from every player in the match, those knocked out included: P0, P1, P3.
+[1640.3] P1 REASON: RogSi proposes a draw at 5 life with no creatures. My position: 16 life, empty hand, Sisay still locked by Drannith Magistrate, board of Linvala, Arbor Elf and Mana Vault against Winota (18 life, Ranger-Captain, Canonist, Magistrate), Yuriko (23 life, Kaito, Skullsnatcher, Silver-Fur Master) and Shadow of Mortality on top of Yuriko's library (15 drain to each opponent). My outs are one answer in the library for Drannith, then Sisay and Ashaya, which needs several turns while Winota and Yuriko hit me. The chance I win from here is very small, and a draw gives 1 point where a loss gives 0. I accept the draw. What I say to the table: I agree, because I cannot stop Yuriko's Ninja drain or Winota's attacks.
+[1664.0] TALK P3 Yuriko: "Refused. I am not taking a draw from this position."
+[1664.0] TALK P3 REFUSES P2's proposal of a draw.
+[1664.0] TALK P1 Sisay: "I agree to the draw. I cannot stop Yuriko's Ninja drain or Winota's attacks from here."
+[1664.0] TALK P1 AGREES to P2's proposal of a draw.
+[1664.0] TALK P0 Winota: "Refuse. I still have five creatures and a Human engine, and RogSi has no blockers, so I can keep attacking."
+[1664.0] TALK P0 REFUSES P2's proposal of a draw.
+[1664.0] TALK NO DEAL: P2's proposal of a draw fails, because P0, P3 did not agree. The game goes on.
+[1666.2] TALK The conversation ends (nobody has more to say). P2 now has to decide.
+[1668.0] P2 -> pass
+[1670.8] P0 -> pass
+[1670.9] P0 HAND: Angel's Grace; Mana Confluence; Marsh Flats
+[1706.6] P0 REASON: Turn 7 (P0's seventh trip). I refused RogSi's draw offer at 18 life, because Sisay's agreement alone does not end the game and Yuriko refused too. Mana: Vantage, two Plains, Plateau, Mountain, Gemstone Caverns and Talisman, all untapped. Hand: Angel's Grace, Mana Confluence, Marsh Flats, so no spell to cast; I keep life and skip the land drop. Board: Winota 4/4, Drannith 1/3, Ranger-Captain 3/3, Canonist 2/2 and Spirit Guide 2/2, all untapped. Opponents: Yuriko 23 with untapped Yuriko 2/4, Linvala 3/4 and Arbor Elf 1/1 as blockers; Silver-Fur, Skullsnatcher and Kaito are tapped from their own attacks. Yuriko's Faerie Seer is in her hand, and it is a flier I cannot block, so her ninjutsu will connect next turn whatever I do. Kaito, at 4 loyalty, is their card engine and a 4/5 ninja on their turn, so I attack it. Plan: Ranger, Canonist and Spirit Guide attack Kaito, the Guide makes a Winota trigger for a fourth attacker. Winota and Drannith stay home as blockers and so Winota does not die to a double block from Linvala and Yuriko. Risk: the three attackers are tapped on their turn, so their ninjas hit me for combat damage plus drains; I hold Angel's Grace for one survival turn. I will say nothing to the table during combat unless a deal is offered.
+[1707.1] P0 -> pass
+[1709.8] P0: Select creatures to attack Sisay or select player/card you wish to attack. -> #348 [Kaito, Bane of Nightmares] #76 [Ranger-Captain of Eos] #30 [Ethersworn Canonist] #85 [Simian Spirit Guide] ok
+[1711.9] P0 -> pass
+[1713.9] P1 -> yield
+[1716.5] P2 -> pass
+[1721.5] P3 -> pass
+[1725.8] P0: Choose card(s) to put into battlefield -> 0 [Witch Enchanter #98]
+[1728.6] P0: Winota, Joiner of Forces (100) /  -    / Choose which defender to attack with Witch Enchanter -> #348 [Kaito, Bane of Nightmares]
+[1731.6] P0: Witch Enchanter (98) - When Witch Enchanter enters, destroy target artifact or enchantment an opponent controls. [Zone Changer: Witch Enchanter (98)] / Select t… -> #361 [Mox Amber]
+[1733.0] P0 -> pass
+[1734.2] P1 -> yield
+[1736.2] P2 -> pass
+[1738.4] P3 -> pass
+[1739.7] P3 -> pass
+[1741.6] P3: Select creatures to block Ranger-Captain of Eos (76) or select another attacker to declare blockers for. -> #85 [Simian Spirit Guide] #403 [Yuriko, the Tiger's Shadow] ok
+[1743.3] P0 -> pass
+[1746.7] P0 -> pass
+[1748.1] P0 -> yield
+[1750.2] P2 -> pass
+[1753.3] P3 -> nextturn
+[1755.4] P1 -> pass
+[1757.1] P2 -> pass
+[1759.4] P0 -> yield
+[1760.6] P1: Mana Vault (157) -  / Pay Mana Cost: {4} -> cancel [do not pay]
+[1761.9] P1 -> pass
+[1762.0] P1 HAND: Tataru Taru
+[1766.3] P1 -> #182.0 [Cast Tataru Taru] #169.m0 [Savannah] #157.m0 [Mana Vault]
+[1770.1] P2 -> pass
+[1773.9] P0 -> pass
+[1774.0] P1 HAND: empty
+[1777.5] P1: Tataru Taru (182) - When Tataru Taru enters, you draw a card and target opponent may draw a card. [Zone Changer: Tataru Taru (182)] / Select target opponent -> p2 [RogSi]
+[1778.7] P1 -> pass
+[1781.5] P2 -> pass
+[1783.0] P0 -> yield
+[1784.2] P2: Do you want to draw a  card? -> ok [Yes]
+[1784.2] P1 HAND: Hope Tender
+[1790.9] P1 -> pass
+[1791.0] P2 HAND: Rite of Flame; Mindbreak Trap; Mnemonic Betrayal; Infernal Plunge
+[1792.7] P2 -> pass
+[1795.7] P1 -> yield
+[1797.2] P2 -> pass
+[1798.5] P2 -> pass
+[1799.8] P0 -> yield
+[1801.7] P1 -> yield
+[1803.0] P2: Mana Vault (253) -  / Pay Mana Cost: {4} -> cancel [do not pay]
+[1804.2] P2 -> pass
+[1804.3] P2 HAND: Rite of Flame; Mindbreak Trap; Mnemonic Betrayal; Infernal Plunge; Sol Ring
+[1830.2] P2 REASON: P2's turn 7, at 5 life with no creatures. Hand: Rite of Flame, Mindbreak Trap, Mnemonic Betrayal, Infernal Plunge, Sol Ring. Mana: about 10 with Sol Ring, but Springleaf Drum needs a creature and I have none. No win this turn: I have no Oracle plus Demonic Consultation pair in hand, and Betrayal would only give Vampiric Tutor, Flare of Denial or creatures from graveyards. Winota's team (Winota 4/4, Ranger-Captain 3/3, Canonist 2/2, Witch Enchanter 2/2) is lethal next turn against a board of nothing. My only plan is to hold Mindbreak Trap for a spell and to cast Sol Ring now for mana. I expect to lose. Nothing useful to say to the table, since a draw was refused.
+[1830.7] P2 -> #282.0 [Cast Sol Ring] pass
+[1830.8] P2 !! 'pass' is not a usable mana source. Use one of the listed codes, such as #12 or #12.m1.
+[1832.6] P2: Sol Ring / Pay Mana Cost: {1} -> #270.m0 [Phyrexian Tower] ok
+[1834.0] P0 -> yield
+[1835.2] P1 -> yield
+[1835.3] P2 HAND: Rite of Flame; Mindbreak Trap; Mnemonic Betrayal; Infernal Plunge
+[1837.8] P2 -> pass
+[1839.3] P2 -> pass
+[1840.6] P2 -> pass
+[1866.4] P3 -> pass
+[1866.5] P3 HAND: Wonder; Street Wraith; Faerie Seer; Shadow of Mortality; Prismatic Vista
+[1871.8] P3 -> #369.0 [Play land Prismatic Vista]
+[1871.8] P3 HAND: Wonder; Street Wraith; Faerie Seer; Shadow of Mortality
+[1875.7] P3 REASON: My seventh turn. Mana: Command Tower, River, Sea, Swamp, Morphic Pool, Prismatic Vista (uncracked), so five usable mana. RogSi (P2) is at 5 life and has no creatures, so no blocker can stop an attacker sent at RogSi. Attacking RogSi with Silver-Fur Master (2), Skullsnatcher (3) and Yuriko (2) is 7 unblockable damage, which kills RogSi, and each Ninja hit reveals a card and drains every opponent by that card's MV. I keep Seer in hand because Ethersworn Canonist allows only one nonartifact spell per turn, so after combat I cast Shadow of Mortality for BB (its cost drops by 17 at my 23 life). Winota and Sisay lose life from the triggers, and their untapped blockers (Winota 4/4, Drannith, Linvala, Arbor Elf, Tataru) cannot stop these attacks. Winota's team will swing back at my 23 life next turn, so Shadow 7/7 is my blocker. Say nothing to the table: any words would only cost me.
+[1876.9] P3 -> pass
+[1878.3] P3: Select creatures to attack Winota or select player/card you wish to attack. -> p2 [RogSi] #379 [Silver-Fur Master] #403 [Yuriko, the Tiger's Shadow] #381 [Skullsnatcher] ok
+[1881.7] P2 -> pass
+[1883.0] P3 -> pass
+[1885.5] P3: Select order for simultaneous abilities [first in your list = Resolve first] -> 0,1,2,3 [Yuriko, the Tiger's Shadow: Whenever a Ninja you control deals combat damage to …; Yuriko, the Tiger's Shadow: Whenever a Ninja you control deals combat damage to …; Yuriko, the Tiger's Shadow: Whenever a Ninja you control deals combat damage to …; Skullsnatcher: Whenever Skullsnatcher deals combat damage to a player, exile up …]
+[1886.7] P3 -> pass
+[1890.0] P0 -> pass
+[1892.2] P1 -> yield
+[1892.2] P3 HAND: Wonder; Street Wraith; Faerie Seer; Shadow of Mortality; Sol Ring
+[1894.0] P3 -> pass
+[1895.3] P0 -> pass
+[1895.3] P3 HAND: Wonder; Street Wraith; Faerie Seer; Shadow of Mortality; Sol Ring; Otawara, Soaring City
+[1897.1] P3 -> pass
+[1898.3] P0 -> pass
+[1898.4] P3 HAND: Wonder; Street Wraith; Faerie Seer; Shadow of Mortality; Sol Ring; Otawara, Soaring City; Grafdigger's Cage
+[1900.4] P3 -> pass
+[1903.9] P0 -> pass
+[1912.9] P3 -> #385.0 [Cast Sol Ring] #311.m0 [Command Tower] ok
+[1914.4] P0 -> pass
+[1917.8] P1 -> yield
+[1917.8] P3 HAND: Wonder; Street Wraith; Faerie Seer; Shadow of Mortality; Otawara, Soaring City; Grafdigger's Cage
+[1923.7] P3 -> #339.0 [Cast Grafdigger's Cage] #385.m0 [Sol Ring] ok
+[1927.5] P0 -> pass
+[1929.3] P1 -> yield
+[1929.3] P3 HAND: Wonder; Street Wraith; Faerie Seer; Shadow of Mortality; Otawara, Soaring City
+[1932.0] P3 -> #376.0 [Cast Shadow of Mortality]
+[1933.4] P3: Shadow of Mortality - Creature 7 / 7 / Pay Mana Cost: {B}{B} -> ok [pay automatically using [Swamp#390, Morphic Pool#359]]
+[1937.1] P0 -> pass
+[1940.1] P1 -> yield
+[1940.2] P3 HAND: Wonder; Street Wraith; Faerie Seer; Otawara, Soaring City
+[1951.0] P3 -> yield
+[1952.3] P0 -> yield
+[1961.5] P0 -> pass
+[1961.6] P0 HAND: Angel's Grace; Mana Confluence; Marsh Flats; Chrome Mox
+[1969.1] P0 REASON: Turn 8 (P0's eighth trip). RogSi is out, leaving Yuriko at 23 and Sisay at 14, with me at 16. Yuriko has Shadow of Mortality 7/7 untapped, and Grafdigger's Cage, which stops Winota's library triggers. Her Silver-Fur, Yuriko and Skullsnatcher are tapped from their attack. Sisay's Linvala 3/4, Arbor Elf and Tataru Taru 0/3 can block. My hand is Angel's Grace, Mana Confluence, Marsh Flats and Chrome Mox with no imprint card, so I have no spell to cast. Attacking into a 7/7 with 5 creatures gives them free blocks. Line: hold everything back as blockers. Their next attack is 7+2+2+3 at most, and I have five blockers for four attackers, so ninjutsu cannot connect, and the Faerie Seer is still in hand and summoning sick. I keep Angel's Grace for a lethal turn. No table talk now.
+[1969.5] P0 -> pass
+[1971.2] P0: Select creatures to attack Sisay or select player/card you wish to attack. -> cancel
+[1976.6] P0: Select creatures to attack Sisay or select player/card you wish to attack. -> cancel
+[1978.6] P0: Select creatures to attack Sisay or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1980.8] P0 -> yield
+[1983.0] P1 -> yield
+[1986.2] P3 -> pass
+[1989.0] P1 -> pass
+[1990.8] P3 -> yield
+[1992.2] P0 -> yield
+[1995.6] P1: Mana Vault (157) -  / Pay Mana Cost: {4} -> cancel [do not pay]
+[1996.8] P1 -> pass
+[1996.9] P1 HAND: Hope Tender; Veil of Summer
+[2001.3] P1 -> pass
+[2005.3] P1 -> #146.0 [Cast Hope Tender] #139.m0 [Gaea's Cradle] #128.m0 [Emergence Zone]
+[2005.7] P1 HAND: Veil of Summer
+[2008.4] P1 -> pass
+[2010.2] P3 -> yield
+[2011.5] P0 -> yield
+[2018.4] P1 -> pass
+[2019.7] P1: Select creatures to attack Yuriko or select player/card you wish to attack. -> ok [finish declaring attackers]
+[2021.0] P1 -> yield
+[2027.6] P3 -> pass
+[2027.7] P3 HAND: Wonder; Street Wraith; Faerie Seer; Otawara, Soaring City; Rhystic Study
+[2044.3] P3 -> #367.0 [Play land Otawara, Soaring City]
+[2044.4] P3 HAND: Wonder; Street Wraith; Faerie Seer; Rhystic Study
+[2046.7] P3 -> #371.0 [Cast Rhystic Study] #385.m0 [Sol Ring] #367.m0 [Otawara, Soaring City] ok
+[2048.7] P0 -> yield
+[2053.5] P1 -> #189.0 [Cast Veil of Summer] #169.m1 [Savannah]
+[2053.9] P3 HAND: Wonder; Street Wraith; Faerie Seer
+[2058.2] P3 -> pass
+[2059.5] P0 -> yield
+[2061.5] P3 -> pass
+[2061.5] P1 HAND: Endurance
+[2064.8] P1 -> yield
+[2068.2] P3 -> pass
+[2069.6] P3: Select creatures to attack Winota or select player/card you wish to attack. -> p1 [Sisay] #376 [Shadow of Mortality] ok
+[2074.1] P1: Select creatures to block Shadow of Mortality (376) or select another attacker to declare blockers for. -> #376 [Shadow of Mortality] #182 [Tataru Taru] ok
+[2075.3] P3 -> pass
+[2077.9] P3 -> yield
+[2081.6] P0 -> pass
+[2081.6] P0 HAND: Angel's Grace; Mana Confluence; Marsh Flats; Chrome Mox; Jeska's Will
+[2089.8] P0 REASON: Turn 9 (P0's ninth trip). Mana: Vantage, two Plains, Plateau, Mountain, Gemstone Caverns and Talisman, plus Marsh Flats as land drop fetching a Plains, so eight mana, and Chrome Mox has no card to imprint. Cannot win this turn. Hand: Jeska's Will, Angel's Grace, Mana Confluence, Chrome Mox. Opponents: Yuriko 23 with Silver-Fur, Yuriko and Skullsnatcher untapped as blockers, Shadow of Mortality 7/7 tapped from its attack, Rhystic Study (I pay 1 or they draw per spell). Sisay 13 with Linvala 3/4, Arbor Elf, Hope Tender 2/2 and a Treasure. Plan: Jeska's Will, exile the top three and play them this turn, paying Rhystic's 1. Keep one Plains open for Angel's Grace if the exiled cards allow. Winota's triggers are off while Cage is in play, so my card advantage has to come from spells. Nothing to say to the table yet.
+[2090.3] P0 -> #52.0 [Play land Marsh Flats]
+[2090.3] P0 HAND: Angel's Grace; Mana Confluence; Chrome Mox; Jeska's Will
+[2092.1] P0 -> #52.0 [Activate Marsh Flats] ok
+[2097.6] P1 -> pass
+[2099.3] P3 -> yield
+[2100.5] P0: Select a card from your library -> 0 [Plains #65]
+[2102.8] P0 -> #43.0 [Cast Jeska's Will] #53.m0 [Mountain] #65.m0 [Plains] #91.m0 [Talisman of Conviction]
+[2102.9] P0 !! This decision needs numbers, not '#53.m0'. Dropped the rest of your sequence: #65.m0 #91.m0
+[2104.2] P0: Winota activated Jeska's Will - Choose a mode -> 1 [Jeska's Will: Exile the top three cards of your library. You may play them this …]
+[2106.6] P0: Winota activated Jeska's Will - Choose a mode -> none
+[2110.4] P0: Jeska's Will (43) - Exile the top three cards of your library. You may play them this turn. / Pay Mana Cost: {2}{R} -> #53.m0 [Mountain] #91.m0 [Talisman of Conviction] #65.m0 [Plains]
+[2112.8] P1 -> pass
+[2114.7] P3 -> yield
+[2117.1] P0: Rhystic Study (371) / Rhystic Study (371) -  / Pay Mana Cost: {1} -> #33.m0 [Gemstone Caverns]
+[2118.4] P1 -> pass
+[2118.4] P0 HAND: Angel's Grace; Mana Confluence; Chrome Mox
+[2123.9] P0 -> #56.0 [Cast Mox Amber [from Exile]] hold
+[2127.3] P0 -> pass
+[2130.2] P1 -> pass
+[2132.4] P3 -> yield
+[2134.4] P0: Rhystic Study (371) / Rhystic Study (371) -  / Pay Mana Cost: {1} -> #71.m0 [Plateau]
+[2135.6] P1 -> pass
+[2140.0] P0 -> pass
+[2142.8] P0: Select creatures to attack Sisay or select player/card you wish to attack. -> cancel ok
+[2158.1] P1 -> #104.0 [Activate Arbor Elf]
+[2159.3] P1: Arbor Elf (104) - {T}: Untap target Forest. / Select target Forest -> #169 [Savannah]
+[2163.3] P3 -> yield
+[2165.0] P1 -> #130.0 [Cast Endurance] #169.m1 [Savannah] #408.m0 [Treasure Token] g #164.m0 [Nykthos, Shrine to Nyx]
+[2168.5] P3 -> yield
+[2173.3] P1: Rhystic Study (371) / Rhystic Study (371) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[2174.6] P3: Do you want to draw a  card? -> ok [Yes]
+[2174.7] P1 HAND: empty
+[2179.9] P1: Endurance (130) - When Endurance enters, up to one target player puts all the cards from their graveyard on the bottom of their library in a random order. [Zone… -> p3 [Yuriko] ok
+[2180.0] P3 HAND: Wonder; Street Wraith; Faerie Seer; Fell the Profane
+[2189.8] P3 -> pass
+[2203.1] P0 -> pass
+[2221.6] P3 -> pass
+[2227.0] P1 -> pass
+[2231.1] P3 -> yield
+[2234.2] P0 -> pass
+[2237.7] P1: Mana Vault (157) -  / Pay Mana Cost: {4} -> ok [pay automatically using [Gaea's Cradle#139]]
+[2239.6] P1 -> pass
+[2239.6] P1 HAND: Elvish Spirit Guide
+[2245.6] P1 REASON: Mistake this turn: I cast Endurance with flash in the declare attackers step, and my extra "ok" answered the blocker prompt, so Sisay declared no blocks and took 13 damage. I am at 1 life with Linvala, Endurance, Hope Tender and Arbor Elf against nine attackers, Shadow of Mortality on Yuriko's side, and Yuriko's Ninja triggers each drain me by the card's mana value. Winota has 15 life and Yuriko 23. I drew Elvish Spirit Guide. Mana: Mana Vault needed 4 paid to untap, because a tapped Vault deals 1 at my draw step. Ancient Tomb must not be tapped at 1 life. I cannot win from here. A draw is worth 1 point and a loss 0, so I propose a draw and cast the Spirit Guide as an extra blocker. What I say to the table: I propose a draw, because I have no defence against the attacks coming next turn.
+[2246.3] TALK P1 Sisay opens a conversation (P1's turn 9, Main phase, precombat).
+[2246.3] TALK P1 Sisay: "I am at 1 life against nine attackers, so I cannot stop the next attack. A draw is better for everyone than a loss by me, so I propose one."
+[2246.3] TALK P1 PROPOSES A DRAW. It needs a yes from every player in the match, those knocked out included: P0, P2, P3.
+[2246.3] P2 HAND: empty
+[2252.5] P2 REASON: I am knocked out and vote on Sisay's draw proposal. Sisay is at 1 life, Winota at 15, Yuriko at 23 with Shadow of Mortality as a 7/7 and Rhystic Study. A draw pays me 1 point and a loss pays 0, and the game is not in my hands any more. I agree. My vote does not change who is likely to win.
+[2254.1] TALK P3 Yuriko: "Refused. I am not taking a draw."
+[2254.1] TALK P3 REFUSES P1's proposal of a draw.
+[2254.1] TALK P2 AGREES to P1's proposal of a draw.
+[2254.1] TALK P0 Winota: "Refuse. I still have five creatures and Angel's Grace for their attack, and Yuriko is the one I have to beat."
+[2254.1] TALK P0 REFUSES P1's proposal of a draw.
+[2254.1] TALK NO DEAL: P1's proposal of a draw fails, because P0, P3 did not agree. The game goes on.
+[2263.0] TALK The conversation ends (nobody has more to say). P1 now has to decide.
+[2269.6] P1 -> #127.0 [Cast Elvish Spirit Guide] #169.m1 [Savannah] #164.m0 [Nykthos, Shrine to Nyx] #128.m0 [Emergence Zone]
+[2269.7] P1 HAND: empty
+[2272.2] P1 -> pass
+[2273.8] P3 -> yield
+[2275.8] P0 -> pass
+[2277.0] P1: Rhystic Study (371) / Rhystic Study (371) -  / Pay Mana Cost: {1} -> ok [pay automatically using [Mana Vault#157]]
+[2278.9] P1 -> pass
+[2280.2] P0 -> pass
+[2282.2] P1 -> yield
+[2284.3] P0 -> pass
+[2290.7] P3 -> pass
+[2290.7] P3 HAND: Wonder; Street Wraith; Faerie Seer; Fell the Profane; Brainstorm
+[2300.5] P3 -> #307.0 [Cast Brainstorm] #367.m0 [Otawara, Soaring City] ok
+[2303.6] P0 -> pass
+[2305.9] P1 -> yield
+[2305.9] P3 HAND: Wonder; Street Wraith; Faerie Seer; Fell the Profane; Yuriko, Hope from the Shadows; Fierce Guardianship; Mental Misstep
+[2309.6] P3: Brainstorm (307) / Select 2 cards from your hand -> #388 [Street Wraith] #401 [Wonder] ok
+[2309.6] P3 HAND: Faerie Seer; Fell the Profane; Yuriko, Hope from the Shadows; Fierce Guardianship; Mental Misstep
+[2312.9] P3 -> pass
+[2314.2] P3: Select creatures to attack Winota or select player/card you wish to attack. -> p0 [Winota] #379 [Silver-Fur Master] #403 [Yuriko, the Tiger's Shadow] #381 [Skullsnatcher] #376 [Shadow of Mortality] ok
+[2318.5] P0 -> pass
+[2319.8] P3 -> pass
+[2321.8] P3: Skullsnatcher (381) - Whenever Skullsnatcher deals combat damage to a player, exile up to two target cards from that player's graveyard. [Damage Source: Skullsn… -> ok
+[2323.7] P3 -> pass
+[2327.9] P0 -> #3.0 [Cast Angel's Grace]
+[2330.5] P0: Angel's Grace (3) - You can't lose the game this turn and your opponents can't win the game this turn. Until end of turn, damage that would reduce your life tot… -> ok [pay automatically using [Plains#69]]
+[2333.5] P0: Rhystic Study (371) / Rhystic Study (371) -  / Pay Mana Cost: {1} -> #56.m0 [Mox Amber]
+[2333.5] P0 HAND: Mana Confluence; Chrome Mox
+[2335.3] P0: Mox Amber (56) / Select Mana to Produce -> ok [Red]
+[2339.5] P3 -> pass
+[2343.3] P1 -> yield
+[2343.3] P3 HAND: Faerie Seer; Fell the Profane; Yuriko, Hope from the Shadows; Fierce Guardianship; Mental Misstep; Street Wraith
+[2346.2] P3 -> pass
+[2360.4] TALK P0 Winota opens a conversation (P3's turn 9, Combat Damage Step, Yuriko, the Tiger's Shadow on the stack).
+[2360.4] TALK P0 Winota: "Angel's Grace only holds until the end of this turn, and I am already at -4 with more drains on the stack, so I lose at cleanup unless the game is drawn. Yuriko, I propose a draw; a draw is worth more to both of us than a win here for you, since you would only be winning over a game that you already have."
+[2360.4] TALK P0 PROPOSES A DRAW. It needs a yes from every player in the match, those knocked out included: P1, P2, P3.
+[2363.1] TALK P1 AGREES to P0's proposal of a draw.
+[2363.1] TALK P3 Yuriko: "Refused. Your life is already below zero and you lose when Angel's Grace ends."
+[2363.1] TALK P3 REFUSES P0's proposal of a draw.
+[2363.1] TALK P2 AGREES to P0's proposal of a draw.
+[2363.1] TALK NO DEAL: P0's proposal of a draw fails, because P3 did not agree. The game goes on.
+[2368.1] TALK The conversation ends (nobody has more to say). P0 now has to decide.
+[2369.4] P0 -> pass
+[2369.4] P3 HAND: Faerie Seer; Fell the Profane; Yuriko, Hope from the Shadows; Fierce Guardianship; Mental Misstep; Street Wraith; Wonder
+[2370.7] P3 -> pass
+[2372.8] P0 -> pass
+[2372.8] P3 HAND: Faerie Seer; Fell the Profane; Yuriko, Hope from the Shadows; Fierce Guardianship; Mental Misstep; Street Wraith; Wonder; Sea Gate Restoration
+[2376.2] P3 -> pass
+[2377.5] P0 -> pass
+[2380.9] P3 -> #375.1 [Play land Sea Gate Restoration]
+[2380.9] P3 HAND: Faerie Seer; Fell the Profane; Yuriko, Hope from the Shadows; Fierce Guardianship; Mental Misstep; Street Wraith; Wonder; Sea Gate, Reborn
+[2382.2] P3: Do you want to pay 3 life? -> cancel [No]
+[2382.2] P3 HAND: Faerie Seer; Fell the Profane; Yuriko, Hope from the Shadows; Fierce Guardianship; Mental Misstep; Street Wraith; Wonder
+[2384.0] P3 -> yield
+[2386.8] P0 -> pass
+[2387.0] GAME OVER Winner: Yuriko Turn 9.
+Winota has lost because life total reached 0
+Sisay has lost because life total reached 0
+RogSi has lost because life total reached 0
+Yuriko has won because all opponents have lost
+OUTCOME P0 Winota: loss
+OUTCOME P1 Sisay: loss
+OUTCOME P2 RogSi: loss
+OUTCOME P3 Yuriko: win
+
+P0 Winota: decisions 168, tokens executed 208, timeouts 0
+P1 Sisay: decisions 123, tokens executed 149, timeouts 0
+P2 RogSi: decisions 133, tokens executed 154, timeouts 0
+P3 Yuriko: decisions 130, tokens executed 184, timeouts 0
+

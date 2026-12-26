@@ -1,0 +1,631 @@
+MULLIGAN: Kinnan has mulliganed down to 7 cards.
+MULLIGAN: Yuriko has mulliganed down to 7 cards.
+MULLIGAN: RogSi has mulliganed down to 7 cards.
+MULLIGAN: Kinnan has mulliganed down to 6 cards.
+MULLIGAN: Kinnan has mulliganed down to 5 cards.
+MULLIGAN: Kinnan has kept a hand of 5 cards
+MULLIGAN: Sisay has kept a hand of 7 cards
+MULLIGAN: Yuriko has kept a hand of 7 cards
+MULLIGAN: RogSi has kept a hand of 7 cards
+TURN: Turn 1 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+EFFECT_REPLACED: As this land enters, choose a basic land type. Then you may pay 2 life. If you don't, it enters tapped.
+LAND: Kinnan played Multiversal Passage (64)
+TURN: Turn 1 (Sisay)
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Verdant Catacombs (190)
+LIFE: Life: Sisay 40 > 39
+ZONE_CHANGE: Verdant Catacombs (190) was put into Graveyard from Battlefield.
+STACK_ADD: Sisay activated Verdant Catacombs
+STACK_RESOLVE: Verdant Catacombs (190) - Sisay searches their library for a Swamp or Forest card, puts it onto the battlefield, then shuffles.
+MANA: Savannah (169) - {T}: Add {G}.
+STACK_ADD: Sisay cast Delighted Halfling
+STACK_RESOLVE: Delighted Halfling - Creature 1 / 2
+TURN: Turn 1 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Command Tower (210)
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+MANA: Command Tower (210) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: Yuriko cast Mystic Remora
+STACK_RESOLVE: Mystic Remora
+TURN: Turn 1 (RogSi)
+PHASE: RogSi's Main phase, precombat
+LAND: RogSi played Misty Rainforest (359)
+LIFE: Life: RogSi 40 > 39
+ZONE_CHANGE: Misty Rainforest (359) was put into Graveyard from Battlefield.
+STACK_ADD: RogSi activated Misty Rainforest
+STACK_RESOLVE: Misty Rainforest (359) - RogSi searches their library for a Forest or Island card, puts it onto the battlefield, then shuffles.
+STACK_ADD: RogSi cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 2 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+EFFECT_REPLACED: Botanical Sanctum enters tapped unless you control two or fewer other lands.
+LAND: Kinnan played Botanical Sanctum (10)
+MANA: Multiversal Passage (64) - {T}: Add {G}.
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Botanical Sanctum (10) - {T}: Add {G} or {U}.
+STACK_ADD: Kinnan cast Marvin, Murderous Mimic
+STACK_RESOLVE: Marvin, Murderous Mimic - Creature 2 / 2
+TURN: Turn 2 (Sisay)
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Talon Gates of Madara (181)
+STACK_ADD: Sisay triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (181)]
+MANA: Savannah (169) - {T}: Add {W}.
+STACK_ADD: Sisay cast Deafening Silence
+STACK_ADD: Yuriko triggered Mystic Remora
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Deafening Silence (122), Activator: Sisay, SpellAbility: Deafening Silence]
+STACK_RESOLVE: Deafening Silence
+LAND: Delighted Halfling (123) picked {W}
+LAND: Delighted Halfling (123) picked {W}
+LAND: Delighted Halfling (123) picked {W}
+MANA: Delighted Halfling (123) - {T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered.
+MANA: Talon Gates of Madara (181) - {T}: Add {C}.
+STACK_ADD: Sisay cast The Queen of Dale
+STACK_RESOLVE: The Queen of Dale - Creature 2 / 1
+TURN: Turn 2 (Yuriko)
+PHASE: Yuriko's Upkeep step
+STACK_ADD: Yuriko triggered Mystic Remora
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+MANA: Command Tower (210) - {T}: Add one mana of any color in your commander's color identity.
+STACK_RESOLVE: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.) [Phase: Yuriko]
+PHASE: Yuriko's Main phase, precombat
+EFFECT_REPLACED: As Sea Gate, Reborn enters, you may pay 3 life. If you don't, it enters tapped.
+LAND: Yuriko played Sea Gate, Reborn (274)
+TURN: Turn 2 (RogSi)
+PHASE: RogSi's Main phase, precombat
+LAND: RogSi played Command Tower (321)
+LAND: RogSi picked {R}
+LAND: RogSi picked {R}
+LAND: RogSi picked {R}
+MANA: Command Tower (321) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: RogSi cast Gamble
+STACK_ADD: Sisay triggered The Queen of Dale
+STACK_ADD: Yuriko triggered Mystic Remora
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Gamble (342), Activator: RogSi, SpellAbility: Search your library for a card, put that card into your hand, discard a card at random, then shuffle.  ]
+DISCARD: Sisay discards Gleaming Splendor (142).
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, you recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.) [Card: Gamble (342), Activator: RogSi, SpellAbility: Search your library for a card, put that card into your hand, discard a card at random, then shuffle.  ]
+DISCARD: RogSi discards Sol Ring (383).
+STACK_RESOLVE: Gamble (342) - RogSi searches their library for a card, reveals it, puts it into their hand, then shuffles. RogSi discards a card at random. RogSi shuffles their library.
+TURN: Turn 3 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Yavimaya Coast (99)
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Botanical Sanctum (10) - {T}: Add {G} or {U}.
+MANA: Multiversal Passage (64) - {T}: Add {G}.
+STACK_ADD: Kinnan cast Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+TURN: Turn 3 (Sisay)
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Arid Mesa (105)
+LIFE: Life: Sisay 39 > 38
+ZONE_CHANGE: Arid Mesa (105) was put into Graveyard from Battlefield.
+STACK_ADD: Sisay activated Arid Mesa
+LIFE: Life: Sisay 38 > 36
+EFFECT_REPLACED: As Temple Garden enters, you may pay 2 life. If you don't, it enters tapped.
+STACK_RESOLVE: Arid Mesa (105) - Sisay searches their library for a Mountain or Plains card, puts it onto the battlefield, then shuffles.
+MANA: Savannah (169) - {T}: Add {G}.
+MANA: Temple Garden (183) - {T}: Add {W}.
+MANA: Talon Gates of Madara (181) - {T}: Add {C}.
+MANA: Delighted Halfling (123) - {T}: Add {C}.
+STACK_ADD: Sisay cast Captain Sisay
+STACK_ADD: RogSi cast Daze targeting [Captain Sisay - Creature 2 / 2]
+STACK_ADD: Sisay triggered The Queen of Dale
+STACK_ADD: Yuriko triggered Mystic Remora
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Daze (325), Activator: RogSi, SpellAbility: Counter target spell unless its controller pays {1}. (You may return an Island you control to its owner's hand rather than pay this spell's mana cost.) ]
+DISCARD: Sisay discards Legolas's Quick Reflexes (150).
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, you recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.) [Card: Daze (325), Activator: RogSi, SpellAbility: Counter target spell unless its controller pays {1}. (You may return an Island you control to its owner's hand rather than pay this spell's mana cost.) ]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Daze (325) - Counter Captain Sisay (201) unless its controller pays {1}.
+TURN: Turn 3 (Yuriko)
+PHASE: Yuriko's Upkeep step
+STACK_ADD: Yuriko triggered Mystic Remora
+MANA: Sea Gate, Reborn (274) - {T}: Add {U}.
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+MANA: Command Tower (210) - {T}: Add one mana of any color in your commander's color identity.
+STACK_RESOLVE: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.) [Phase: Yuriko]
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Prismatic Vista (268)
+LIFE: Life: Yuriko 40 > 39
+ZONE_CHANGE: Prismatic Vista (268) was put into Graveyard from Battlefield.
+STACK_ADD: Yuriko activated Prismatic Vista
+STACK_RESOLVE: Prismatic Vista (268) - Yuriko searches their library for a basic land card, puts it onto the battlefield, then shuffles.
+MANA: Swamp (289) - {T}: Add {B}.
+STACK_ADD: Yuriko cast Changeling Outcast
+STACK_RESOLVE: Changeling Outcast - Creature 1 / 1
+PHASE: Yuriko's Cleanup step
+DISCARD: Yuriko discards Street Wraith (287).
+TURN: Turn 3 (RogSi)
+PHASE: RogSi's Main phase, precombat
+LAND: RogSi played Underground Sea (391)
+MANA: Underground Sea (391) - {T}: Add {U}.
+LAND: RogSi picked {B}
+LAND: RogSi picked {B}
+LAND: RogSi picked {B}
+MANA: Command Tower (321) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Simian Spirit Guide (381) - Exile Simian Spirit Guide from your hand: Add {R}.
+STACK_ADD: RogSi cast Silas Renn, Seeker Adept
+STACK_RESOLVE: Silas Renn, Seeker Adept - Creature 2 / 2
+TURN: Turn 4 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Botanical Sanctum (10) - {T}: Add {G} or {U}.
+MANA: Yavimaya Coast (99) - {T}: Add {C}.
+STACK_ADD: Kinnan cast Spellskite
+STACK_RESOLVE: Spellskite - Creature 0 / 4
+TURN: Turn 4 (Sisay)
+PHASE: Sisay's Main phase, precombat
+MANA: Savannah (169) - {T}: Add {W}.
+MANA: Temple Garden (183) - {T}: Add {W}.
+MANA: Talon Gates of Madara (181) - {T}: Add {C}.
+MANA: Delighted Halfling (123) - {T}: Add {C}.
+STACK_ADD: Sisay cast Linvala, Keeper of Silence
+STACK_RESOLVE: Linvala, Keeper of Silence - Creature 3 / 4
+PHASE: Sisay's End step
+MANA: Multiversal Passage (64) - {T}: Add {G}.
+STACK_ADD: Kinnan cast Worldly Tutor
+STACK_ADD: Sisay triggered The Queen of Dale
+STACK_ADD: Yuriko triggered Mystic Remora
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Worldly Tutor (98), Activator: Kinnan, SpellAbility: Search your library for a creature card, reveal it, then shuffle and put the card on top.]
+DISCARD: Sisay discards Marvin, Murderous Mimic (159).
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, you recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.) [Card: Worldly Tutor (98), Activator: Kinnan, SpellAbility: Search your library for a creature card, reveal it, then shuffle and put the card on top.]
+STACK_RESOLVE: Worldly Tutor (98) - Kinnan searches their library for a creature card, reveals it, puts it, then shuffles.
+TURN: Turn 4 (Yuriko)
+PHASE: Yuriko's Upkeep step
+STACK_ADD: Yuriko triggered Mystic Remora
+ZONE_CHANGE: Mystic Remora (261) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.) [Phase: Yuriko]
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Flooded Strand (231)
+LIFE: Life: Yuriko 39 > 38
+ZONE_CHANGE: Flooded Strand (231) was put into Graveyard from Battlefield.
+STACK_ADD: Yuriko activated Flooded Strand
+STACK_RESOLVE: Flooded Strand (231) - Yuriko searches their library for a Plains or Island card, puts it onto the battlefield, then shuffles.
+PHASE: Yuriko's Main phase, postcombat
+MANA: Sea Gate, Reborn (274) - {T}: Add {U}.
+MANA: Swamp (289) - {T}: Add {B}.
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+MANA: Command Tower (210) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: Yuriko cast Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Yuriko, the Tiger's Shadow - Creature 1 / 3
+PHASE: Yuriko's Cleanup step
+DISCARD: Yuriko discards Gush (239).
+TURN: Turn 4 (RogSi)
+PHASE: RogSi's Declare Attackers Step
+COMBAT: RogSi assigned Silas Renn, Seeker Adept (402) to attack Sisay.
+PHASE: RogSi's Declare Blockers Step
+COMBAT: Sisay assigned Human Soldier Token (407) to block Silas Renn, Seeker Adept (402).
+PHASE: RogSi's Combat Damage Step
+DAMAGE: Silas Renn, Seeker Adept (402) deals 2 damage (Deathtouch) to Human Soldier Token (407).
+DAMAGE: Human Soldier Token (407) deals 1 damage to Silas Renn, Seeker Adept (402).
+ZONE_CHANGE: Human Soldier Token (407) was put into Graveyard from Battlefield.
+PHASE: RogSi's Main phase, postcombat
+MANA: Underground Sea (391) - {T}: Add {B}.
+LAND: RogSi picked {U}
+LAND: RogSi picked {U}
+LAND: RogSi picked {U}
+MANA: Command Tower (321) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: RogSi cast Defense Grid
+STACK_ADD: Sisay triggered The Queen of Dale
+STACK_ADD: Yuriko cast Force of Negation targeting [Defense Grid]
+STACK_ADD: Sisay triggered The Queen of Dale
+DISCARD: Sisay discards Crop Rotation (121).
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, you recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.) [Card: Force of Negation (234), Activator: Yuriko, SpellAbility: Counter target noncreature spell. If that spell is countered this way, exile it instead of putting it into its owner's graveyard. (If it's not your turn, you may exile a blue card from your hand rather than pay this spell's mana cost.) ]
+ZONE_CHANGE: Send countered spell to Exile
+STACK_RESOLVE: Force of Negation (234) - Counter target noncreature spell. If that spell is countered this way, exile it instead of putting it into its owner's graveyard. (Targeting: Defense Grid (326))
+DISCARD: Sisay discards Emiel the Blessed (129).
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, you recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.) [Card: Defense Grid (326), Activator: RogSi, SpellAbility: Defense Grid]
+TURN: Turn 5 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Botanical Sanctum (10) - {T}: Add {G} or {U}.
+MANA: Multiversal Passage (64) - {T}: Add {G}.
+STACK_ADD: Kinnan cast Volatile Stormdrake
+STACK_RESOLVE: Volatile Stormdrake - Creature 3 / 2
+STACK_ADD: Kinnan triggered Volatile Stormdrake targeting [Linvala, Keeper of Silence (152)]
+STACK_RESOLVE: When Volatile Stormdrake enters, exchange control of Volatile Stormdrake and target creature an opponent controls. If you do, you get {E}{E}{E}{E}, then sacrifice that creature unless you pay an amount of {E} equal to its mana value. (Targeting: [[Linvala, Keeper of Silence (152)]]) [Zone Changer: Volatile Stormdrake (93)]
+PHASE: Kinnan's End step
+STACK_ADD: Sisay cast Solitude
+STACK_RESOLVE: Solitude (Evoked)
+STACK_ADD: Sisay triggered Solitude
+STACK_ADD: Sisay triggered Solitude targeting [Linvala, Keeper of Silence (152)]
+ZONE_CHANGE: Linvala, Keeper of Silence (152) was put into Exile from Battlefield.
+LIFE: Life: Kinnan 40 > 43
+STACK_RESOLVE: When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. (Targeting: [[Linvala, Keeper of Silence (152)]]) [Zone Changer: Solitude (178)]
+ZONE_CHANGE: Solitude (178) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Evoke (You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters.) [Zone Changer: Solitude (178)]
+TURN: Turn 5 (Sisay)
+PHASE: Sisay's Main phase, precombat
+MANA: Savannah (169) - {T}: Add {G}.
+MANA: Temple Garden (183) - {T}: Add {G}.
+MANA: Talon Gates of Madara (181) - {T}: Add {C}.
+STACK_ADD: Sisay cast Selvala, Heart of the Wilds
+STACK_RESOLVE: Selvala, Heart of the Wilds - Creature 2 / 3
+PHASE: Sisay's Declare Attackers Step
+COMBAT: Sisay assigned Volatile Stormdrake (93) to attack Yuriko.
+PHASE: Sisay's Declare Blockers Step
+COMBAT: Yuriko didn't block Volatile Stormdrake (93).
+PHASE: Sisay's Combat Damage Step
+DAMAGE: Volatile Stormdrake (93) deals 3 combat damage to Yuriko.
+LIFE: Life: Yuriko 38 > 35
+TURN: Turn 5 (Yuriko)
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Changeling Outcast (207) to attack Sisay.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: Sisay didn't block Changeling Outcast (207).
+MANA: Swamp (289) - {T}: Add {B}.
+MANA: Sea Gate, Reborn (274) - {T}: Add {U}.
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+MANA: Command Tower (210) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Underground Sea (295) - {T}: Add {B}.
+STACK_ADD: Yuriko activated Nashi, Moon Sage's Scion
+STACK_RESOLVE: Nashi, Moon Sage's Scion (263) - Yuriko puts Nashi, Moon Sage's Scion (263) from their hand onto the battlefield tapped and attacking.
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Nashi, Moon Sage's Scion (263)]
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Nashi, Moon Sage's Scion (263) deals 3 combat damage to Sisay.
+LIFE: Life: Sisay 36 > 33
+STACK_ADD: Yuriko triggered Nashi, Moon Sage's Scion
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: RogSi 39 > 35
+LIFE: Life: Kinnan 43 > 39
+LIFE: Life: Sisay 33 > 29
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Nashi, Moon Sage's Scion (263), Damaged: Sisay, Amount: 3]
+STACK_RESOLVE: Whenever Nashi, Moon Sage's Scion deals combat damage to a player, exile the top card of each player's library. Until end of turn, you may play one of those cards. If you cast a spell this way, pay life equal to its mana value rather than paying its mana cost. [Damage Source: Nashi, Moon Sage's Scion (263), Damaged: Sisay, Amount: 3]
+PHASE: Yuriko's Main phase, postcombat
+LAND: Yuriko played Badlands (309)
+MANA: Badlands (309) - {T}: Add {B}.
+STACK_ADD: Yuriko cast Changeling Outcast
+STACK_RESOLVE: Changeling Outcast - Creature 1 / 1
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Changeling Outcast (207)]
+TURN: Turn 5 (RogSi)
+PHASE: RogSi's Declare Attackers Step
+COMBAT: RogSi assigned Silas Renn, Seeker Adept (402) to attack Sisay.
+PHASE: RogSi's Declare Blockers Step
+COMBAT: Sisay assigned Human Soldier Token (409) to block Silas Renn, Seeker Adept (402).
+PHASE: RogSi's Combat Damage Step
+DAMAGE: Silas Renn, Seeker Adept (402) deals 2 damage (Deathtouch) to Human Soldier Token (409).
+DAMAGE: Human Soldier Token (409) deals 1 damage to Silas Renn, Seeker Adept (402).
+ZONE_CHANGE: Human Soldier Token (409) was put into Graveyard from Battlefield.
+TURN: Turn 6 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+MANA: Multiversal Passage (64) - {T}: Add {G}.
+MANA: Yavimaya Coast (99) - {T}: Add {C}.
+STACK_ADD: Kinnan cast Collector Ouphe
+STACK_RESOLVE: Collector Ouphe - Creature 2 / 2
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Collector Ouphe (20)]
+TURN: Turn 6 (Sisay)
+PHASE: Sisay's Main phase, precombat
+MANA: Savannah (169) - {T}: Add {G}.
+LAND: Sisay picked {G}{G}{W}
+LAND: Sisay picked {G}{G}{W}
+LAND: Sisay picked {G}{G}{W}
+MANA: Selvala, Heart of the Wilds (171) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control.
+MANA: Temple Garden (183) - {T}: Add {G}.
+MANA: Talon Gates of Madara (181) - {T}: Add {C}.
+LAND: Delighted Halfling (123) picked {W}
+LAND: Delighted Halfling (123) picked {W}
+LAND: Delighted Halfling (123) picked {W}
+MANA: Delighted Halfling (123) - {T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered.
+STACK_ADD: Sisay cast Captain Sisay
+STACK_ADD: Yuriko cast Disrupting Shoal targeting [Captain Sisay - Creature 2 / 2]
+STACK_ADD: Sisay triggered The Queen of Dale
+DISCARD: Sisay discards Mox Diamond (161).
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, you recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.) [Card: Disrupting Shoal (220), Activator: Yuriko, SpellAbility:  (You may exile a blue card with mana value X from your hand rather than pay this spell's mana cost.)  Counter target spell if its mana value is X.]
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Human Soldier Token (419)]
+STACK_RESOLVE: Disrupting Shoal (220) - Counter Captain Sisay (201). (X=4)
+STACK_RESOLVE: Captain Sisay - Creature 2 / 2
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Captain Sisay (201)]
+PHASE: Sisay's Declare Attackers Step
+COMBAT: Sisay assigned Volatile Stormdrake (93) to attack Yuriko.
+PHASE: Sisay's Declare Blockers Step
+COMBAT: Yuriko didn't block Volatile Stormdrake (93).
+PHASE: Sisay's Combat Damage Step
+DAMAGE: Volatile Stormdrake (93) deals 3 combat damage to Yuriko.
+LIFE: Life: Yuriko 35 > 32
+TURN: Turn 6 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+MANA: Sea Gate, Reborn (274) - {T}: Add {U}.
+MANA: Underground Sea (295) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Thassa's Oracle
+STACK_RESOLVE: Thassa's Oracle - Creature 1 / 3
+STACK_ADD: Yuriko triggered Thassa's Oracle
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Thassa's Oracle (292)]
+STACK_RESOLVE: When Thassa's Oracle enters, look at the top X cards of your library, where X is your devotion to blue. Put up to one of them on top of your library and the rest on the bottom of your library in a random order. If X is greater than or equal to the number of cards in your library, you win the game. [Zone Changer: Thassa's Oracle (292)]
+MANA: Swamp (289) - {T}: Add {B}.
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+MANA: Command Tower (210) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Badlands (309) - {T}: Add {R}.
+STACK_ADD: Yuriko cast Dismember targeting [Captain Sisay (201)]
+STACK_ADD: Sisay triggered The Queen of Dale
+DISCARD: Sisay discards Karn, the Great Creator (148).
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, you recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.) [Card: Dismember (219), Activator: Yuriko, SpellAbility: Target creature gets -5/-5 until end of turn.]
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Human Soldier Token (421)]
+STACK_RESOLVE: Dismember (219) - Captain Sisay (201) gets -5/-5 until end of turn.
+ZONE_CHANGE: Captain Sisay (201) was put into Graveyard from Battlefield.
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Changeling Outcast (207) to attack Sisay.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: Sisay didn't block Changeling Outcast (207).
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Changeling Outcast (207) deals 1 combat damage to Sisay.
+LIFE: Life: Sisay 29 > 28
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: RogSi 35 > 24
+LIFE: Life: Kinnan 39 > 28
+LIFE: Life: Sisay 28 > 17
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Changeling Outcast (207), Damaged: Sisay, Amount: 1]
+TURN: Turn 6 (RogSi)
+TURN: Turn 7 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Verdant Catacombs (92)
+LIFE: Life: Kinnan 28 > 27
+ZONE_CHANGE: Verdant Catacombs (92) was put into Graveyard from Battlefield.
+STACK_ADD: Kinnan activated Verdant Catacombs
+STACK_RESOLVE: Verdant Catacombs (92) - Kinnan searches their library for a Swamp or Forest card, puts it onto the battlefield, then shuffles.
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Botanical Sanctum (10) - {T}: Add {G} or {U}.
+MANA: Forest (37) - {T}: Add {G}.
+MANA: Multiversal Passage (64) - {T}: Add {G}.
+MANA: Yavimaya Coast (99) - {T}: Add {C}.
+STACK_ADD: Kinnan cast Prime Speaker Vannifar
+STACK_RESOLVE: Prime Speaker Vannifar - Creature 2 / 4
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Prime Speaker Vannifar (73)]
+TURN: Turn 7 (Sisay)
+PHASE: Sisay's Main phase, precombat
+MANA: Savannah (169) - {T}: Add {G}.
+LAND: Sisay picked {W}{W}{W}
+LAND: Sisay picked {W}{W}{W}
+LAND: Sisay picked {W}{W}{W}
+MANA: Selvala, Heart of the Wilds (171) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control.
+MANA: Temple Garden (183) - {T}: Add {G}.
+STACK_ADD: Sisay cast The One Ring
+STACK_RESOLVE: The One Ring
+STACK_ADD: Sisay triggered The One Ring
+STACK_RESOLVE: When The One Ring enters, if you cast it, you gain protection from everything until your next turn. [Zone Changer: The One Ring (185)]
+PHASE: Sisay's Declare Attackers Step
+COMBAT: Sisay assigned Volatile Stormdrake (93) to attack Yuriko.
+PHASE: Sisay's Declare Blockers Step
+COMBAT: Yuriko didn't block Volatile Stormdrake (93).
+PHASE: Sisay's Combat Damage Step
+DAMAGE: Volatile Stormdrake (93) deals 3 combat damage to Yuriko.
+LIFE: Life: Yuriko 32 > 29
+TURN: Turn 7 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Snow-Covered Swamp (282)
+MANA: Sea Gate, Reborn (274) - {T}: Add {U}.
+MANA: Underground Sea (295) - {T}: Add {U}.
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+MANA: Command Tower (210) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: Yuriko cast Temporal Trespass
+STACK_ADD: Sisay triggered The Queen of Dale
+DISCARD: Sisay discards Sylvan Library (180).
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, you recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.) [Card: Temporal Trespass (291), Activator: Yuriko, SpellAbility: Take an extra turn after this one. Exile Temporal Trespass. ]
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Human Soldier Token (424)]
+STACK_RESOLVE: Temporal Trespass (291) - Yuriko takes an extra turn after this one. Exile Temporal Trespass (291).
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Changeling Outcast (207) to attack Kinnan.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: Kinnan didn't block Changeling Outcast (207).
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Changeling Outcast (207) deals 1 combat damage to Kinnan.
+LIFE: Life: Kinnan 27 > 26
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Changeling Outcast (207), Damaged: Kinnan, Amount: 1]
+TURN: Turn 7, extra turn 1 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Polluted Delta (267)
+LIFE: Life: Yuriko 29 > 28
+ZONE_CHANGE: Polluted Delta (267) was put into Graveyard from Battlefield.
+STACK_ADD: Yuriko activated Polluted Delta
+STACK_RESOLVE: Polluted Delta (267) - Yuriko searches their library for an Island or Swamp card, puts it onto the battlefield, then shuffles.
+MANA: Swamp (289) - {T}: Add {B}.
+MANA: Sea Gate, Reborn (274) - {T}: Add {U}.
+MANA: Island (246) - {T}: Add {U}.
+MANA: Snow-Covered Swamp (282) - {T}: Add {B}.
+DISCARD: Yuriko discards Demonic Tutor (218).
+DISCARD: Yuriko discards Dark Ritual (215).
+STACK_ADD: Yuriko cast Insidious Dreams
+STACK_ADD: Sisay triggered The Queen of Dale
+DISCARD: Sisay discards Fyndhorn Elves (138).
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, you recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.) [Card: Insidious Dreams (244), Activator: Yuriko, SpellAbility: As an additional cost to cast this spell, discard X card. / Search your library for X cards, then shuffle and put those cards on top in any order.]
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Human Soldier Token (426)]
+STACK_RESOLVE: Insidious Dreams (244) - Yuriko searches their library for up to two cards, reveals them, puts them, then shuffles.
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Nashi, Moon Sage's Scion (263) to attack RogSi. / Yuriko assigned Changeling Outcast (207) to attack Kinnan.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: RogSi assigned Silas Renn, Seeker Adept (402) to block Nashi, Moon Sage's Scion (263).
+COMBAT: Kinnan didn't block Changeling Outcast (207).
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Changeling Outcast (207) deals 1 combat damage to Kinnan.
+DAMAGE: Nashi, Moon Sage's Scion (263) deals 3 damage to Silas Renn, Seeker Adept (402).
+DAMAGE: Silas Renn, Seeker Adept (402) deals 2 damage (Deathtouch) to Nashi, Moon Sage's Scion (263).
+LIFE: Life: Kinnan 26 > 25
+ZONE_CHANGE: Nashi, Moon Sage's Scion (263) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Silas Renn, Seeker Adept (402) was put into Graveyard from Battlefield.
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: RogSi 24 > 9
+LIFE: Life: Kinnan 25 > 10
+LIFE: Life: Sisay 17 > 2
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Changeling Outcast (207), Damaged: Kinnan, Amount: 1]
+PHASE: Yuriko's Main phase, postcombat
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+MANA: Command Tower (210) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Badlands (309) - {T}: Add {B}.
+MANA: Underground Sea (295) - {T}: Add {B}.
+STACK_ADD: Yuriko cast Shadow of Mortality
+STACK_RESOLVE: Shadow of Mortality - Creature 7 / 7
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Shadow of Mortality (275)]
+TURN: Turn 7 (RogSi)
+PHASE: RogSi's Main phase, precombat
+MANA: Underground Sea (391) - {T}: Add {B}.
+STACK_ADD: RogSi cast Demonic Consultation
+STACK_ADD: Sisay triggered The Queen of Dale
+DISCARD: Sisay discards Toph, the Blind Bandit (187).
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, you recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.) [Card: Demonic Consultation (328), Activator: RogSi, SpellAbility: Choose a card name. Exile the top six cards of your library, then reveal cards from the top of your library until you reveal a card with the chosen name. Put that card into your hand and exile all other cards revealed this way.  ]
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Human Soldier Token (428)]
+STACK_RESOLVE: RogSi names Snapback (Demonic Consultation (328)).
+STACK_RESOLVE: Demonic Consultation (328) - RogSi names a card. RogSi exiles the top six cards of their library. RogSi exiles cards from their library until they exile a named card. Put that card into their hand and exile all other cards revealed this way.
+PHASE: RogSi's Cleanup step
+DISCARD: RogSi discards Rain of Filth (375).
+TURN: Turn 8 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Tropical Island (90)
+ZONE_CHANGE: Collector Ouphe (20) was put into Graveyard from Battlefield.
+STACK_ADD: Kinnan activated Prime Speaker Vannifar
+STACK_ADD: Sisay activated The One Ring
+STACK_RESOLVE: The One Ring (185) - Sisay puts a burden counter on The One Ring (185). Sisay draws a card for each burden counter on The One Ring.
+STACK_RESOLVE: Prime Speaker Vannifar (73) - Kinnan searches their library for a creature card with mana value X, puts it onto the battlefield, then shuffles.
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Enduring Vitality (29)]
+TURN: Turn 8 (Sisay)
+PHASE: Sisay's Upkeep step
+STACK_ADD: Sisay triggered The One Ring
+LIFE: Life: Sisay 2 > 1
+STACK_RESOLVE: At the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring. [Phase: Sisay]
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Nykthos, Shrine to Nyx (164)
+MANA: Savannah (169) - {T}: Add {W}.
+MANA: Talon Gates of Madara (181) - {T}: Add {C}.
+STACK_ADD: Sisay cast Jennifer Walters
+STACK_RESOLVE: Jennifer Walters - Creature 2 / 3
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Jennifer Walters (147)]
+MANA: Temple Garden (183) - {T}: Add {G}.
+MANA: Nykthos, Shrine to Nyx (164) - {T}: Add {C}.
+STACK_ADD: Sisay cast Shang-Chi, Master of Kung Fu
+STACK_RESOLVE: Shang-Chi, Master of Kung Fu - Creature 2 / 2
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Shang-Chi, Master of Kung Fu (172)]
+PHASE: Sisay's Declare Attackers Step
+COMBAT: Sisay assigned Volatile Stormdrake (93), The Queen of Dale (186), Human Soldier Token (411), Human Soldier Token (413), Human Soldier Token (415), Human Soldier Token (419), Human Soldier Token (421), Human Soldier Token (424), Human Soldier Token (426) and Human Soldier Token (428) to attack Kinnan.
+MANA: Multiversal Passage (64) - {T}: Add {G}.
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Botanical Sanctum (10) - {T}: Add {G} or {U}.
+MANA: Yavimaya Coast (99) - {T}: Add {C}.
+MANA: Forest (37) - {T}: Add {G}.
+MANA: Tropical Island (90) - {T}: Add {U}.
+LAND: Kinnan, Bonder Prodigy (100) picked {G}
+LAND: Kinnan, Bonder Prodigy (100) picked {G}
+LAND: Kinnan, Bonder Prodigy (100) picked {G}
+MANA: Kinnan, Bonder Prodigy (100) - {T}: Add one mana of any color.
+LAND: Marvin, Murderous Mimic (58) picked {G}
+LAND: Marvin, Murderous Mimic (58) picked {G}
+LAND: Marvin, Murderous Mimic (58) picked {G}
+MANA: Marvin, Murderous Mimic (58) - {T}: Add one mana of any color.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (100) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Circle of Dreams Druid (16)]
+PHASE: Sisay's Declare Blockers Step
+COMBAT: Kinnan didn't block Volatile Stormdrake (93). / Kinnan assigned Enduring Vitality (29) to block The Queen of Dale (186). / Kinnan assigned Spellskite (82) to block Human Soldier Token (411). / Kinnan didn't block Human Soldier Token (413). / Kinnan didn't block Human Soldier Token (415). / Kinnan didn't block Human Soldier Token (419). / Kinnan didn't block Human Soldier Token (421). / Kinnan didn't block Human Soldier Token (424). / Kinnan didn't block Human Soldier Token (426). / Kinnan didn't block Human Soldier Token (428).
+PHASE: Sisay's Combat Damage Step
+DAMAGE: Volatile Stormdrake (93) deals 3 combat damage to Kinnan.
+DAMAGE: The Queen of Dale (186) deals 2 damage to Enduring Vitality (29).
+DAMAGE: Human Soldier Token (411) deals 1 damage to Spellskite (82).
+DAMAGE: Human Soldier Token (413) deals 1 combat damage to Kinnan.
+DAMAGE: Human Soldier Token (415) deals 1 combat damage to Kinnan.
+DAMAGE: Human Soldier Token (419) deals 1 combat damage to Kinnan.
+DAMAGE: Human Soldier Token (421) deals 1 combat damage to Kinnan.
+DAMAGE: Human Soldier Token (424) deals 1 combat damage to Kinnan.
+DAMAGE: Human Soldier Token (426) deals 1 combat damage to Kinnan.
+DAMAGE: Human Soldier Token (428) deals 1 combat damage to Kinnan.
+DAMAGE: Enduring Vitality (29) deals 3 damage to The Queen of Dale (186).
+LIFE: Life: Kinnan 10 > 0
+ZONE_CHANGE: The Queen of Dale (186) was put into Graveyard from Battlefield.
+TURN: Turn 8 (Yuriko)
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Yuriko, the Tiger's Shadow (302), Changeling Outcast (207), Thassa's Oracle (292) and Shadow of Mortality (275) to attack RogSi.
+STACK_ADD: RogSi cast Snapback targeting [Shadow of Mortality (275)]
+LIFE: Life: Yuriko 28 > 27
+STACK_ADD: Yuriko cast Force of Will targeting [Return target creature to its owner's hand. (You may exile a blue card from your hand rather than pay this spell's mana cost.) ]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Force of Will (235) - Counter Snapback (382).
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: RogSi didn't block Yuriko, the Tiger's Shadow (302). / RogSi didn't block Changeling Outcast (207). / RogSi didn't block Thassa's Oracle (292). / RogSi assigned Rograkh, Son of Rohgahh (404) to block Shadow of Mortality (275).
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Yuriko, the Tiger's Shadow (302) deals 1 combat damage to RogSi.
+DAMAGE: Changeling Outcast (207) deals 1 combat damage to RogSi.
+DAMAGE: Thassa's Oracle (292) deals 1 combat damage to RogSi.
+DAMAGE: Shadow of Mortality (275) deals 7 damage to Rograkh, Son of Rohgahh (404).
+LIFE: Life: RogSi 9 > 6
+ZONE_CHANGE: Rograkh, Son of Rohgahh (404) was put into Graveyard from Battlefield.
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: RogSi 6 > 5
+LIFE: Life: Sisay 1 > 0
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, the Tiger's Shadow (302), Damaged: RogSi, Amount: 1]
+LIFE: Life: RogSi 5 > 4
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Changeling Outcast (207), Damaged: RogSi, Amount: 1]
+PHASE: Yuriko's Main phase, postcombat
+MANA: Sea Gate, Reborn (274) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Mothdust Changeling
+STACK_RESOLVE: Mothdust Changeling - Creature 1 / 1
+TURN: Turn 8 (RogSi)
+PHASE: RogSi's Main phase, precombat
+MANA: Underground Sea (391) - {T}: Add {B}.
+LAND: RogSi picked {U}
+MANA: Command Tower (321) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: RogSi cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 9 (Yuriko)
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Yuriko, the Tiger's Shadow (302), Changeling Outcast (207), Thassa's Oracle (292), Shadow of Mortality (275) and Mothdust Changeling (259) to attack RogSi.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: RogSi didn't block Yuriko, the Tiger's Shadow (302). / RogSi didn't block Changeling Outcast (207). / RogSi didn't block Thassa's Oracle (292). / RogSi assigned Rograkh, Son of Rohgahh (404) to block Shadow of Mortality (275). / RogSi didn't block Mothdust Changeling (259).
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Yuriko, the Tiger's Shadow (302) deals 1 combat damage to RogSi.
+DAMAGE: Changeling Outcast (207) deals 1 combat damage to RogSi.
+DAMAGE: Thassa's Oracle (292) deals 1 combat damage to RogSi.
+DAMAGE: Shadow of Mortality (275) deals 7 damage to Rograkh, Son of Rohgahh (404).
+DAMAGE: Mothdust Changeling (259) deals 1 combat damage to RogSi.
+LIFE: Life: RogSi 4 > 0
+PLAYER_CONTROL: Kinnan has restored control over themself
+PLAYER_CONTROL: Sisay has restored control over themself
+PLAYER_CONTROL: Yuriko has restored control over themself
+PLAYER_CONTROL: RogSi has restored control over themself
+GAME_OUTCOME: Match Duration 29m : 51s
+GAME_OUTCOME: Kinnan has lost because life total reached 0
+GAME_OUTCOME: Sisay has lost because life total reached 0
+GAME_OUTCOME: Yuriko has won because all opponents have lost
+GAME_OUTCOME: RogSi has lost because life total reached 0
+MATCH_RESULTS: Kinnan: 0 Sisay: 0 Yuriko: 1 RogSi: 0

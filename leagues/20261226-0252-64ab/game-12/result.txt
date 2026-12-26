@@ -1,0 +1,14 @@
+Winner: Kinnan Turn 10.
+Kinnan has won because all opponents have lost
+Sisay has lost because life total reached 0
+RogSi has lost because life total reached 0
+Yuriko has lost because life total reached 0
+OUTCOME P0 Kinnan: win
+OUTCOME P1 Sisay: loss
+OUTCOME P2 RogSi: loss
+OUTCOME P3 Yuriko: loss
+
+P0 Kinnan: decisions 125, tokens executed 229, timeouts 0
+P1 Sisay: decisions 101, tokens executed 131, timeouts 0
+P2 RogSi: decisions 52, tokens executed 51, timeouts 0
+P3 Yuriko: decisions 138, tokens executed 178, timeouts 0

@@ -1,0 +1,517 @@
+MULLIGAN: BlueFarm has mulliganed down to 7 cards.
+MULLIGAN: RogSi has mulliganed down to 7 cards.
+MULLIGAN: RogThras has mulliganed down to 7 cards.
+MULLIGAN: RogThras has mulliganed down to 6 cards.
+MULLIGAN: BlueFarm has kept a hand of 7 cards
+MULLIGAN: RogSi has kept a hand of 7 cards
+MULLIGAN: RogThras has kept a hand of 6 cards
+MULLIGAN: Winota has kept a hand of 7 cards
+TURN: Turn 1 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+EFFECT_REPLACED: As Cavern of Souls enters, choose a creature type.
+LAND: BlueFarm played Cavern of Souls (13)
+TURN: Turn 1 (RogSi)
+PHASE: RogSi's Main phase, precombat
+LAND: RogSi played Exotic Orchard (130)
+STACK_ADD: RogSi cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+MANA: Exotic Orchard (130) - {T}: Add one mana of any color that a land an opponent controls could produce.
+STACK_ADD: RogSi cast Imperial Seal
+LIFE: Life: RogSi 40 > 38
+STACK_RESOLVE: Imperial Seal (146) - RogSi searches their library for a card, reveals it, puts it, then shuffles. RogSi loses 2 life.
+TURN: Turn 1 (RogThras)
+PHASE: RogThras' Main phase, precombat
+LAND: RogThras played Wooded Foothills (300)
+LIFE: Life: RogThras 40 > 39
+ZONE_CHANGE: Wooded Foothills (300) was put into Graveyard from Battlefield.
+STACK_ADD: RogThras activated Wooded Foothills
+STACK_RESOLVE: Wooded Foothills (300) - RogThras searches their library for a Mountain or Forest card, puts it onto the battlefield, then shuffles.
+MANA: Tropical Island (292) - {T}: Add {G}.
+STACK_ADD: RogThras cast Sol Ring
+STACK_RESOLVE: Sol Ring
+MANA: Sol Ring (280) - {T}: Add {C}{C}.
+DISCARD: RogThras discards Cloud of Faeries (218).
+STACK_ADD: RogThras activated Cloud of Faeries
+STACK_RESOLVE: Cloud of Faeries (218) - RogThras draws a card.
+STACK_ADD: RogThras cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 1 (Winota)
+PHASE: Winota's Main phase, precombat
+EFFECT_REPLACED: Spectator Seating enters tapped unless you have two or more opponents.
+LAND: Winota played Spectator Seating (391)
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+MANA: Spectator Seating (391) - {T}: Add {R} or {W}.
+STACK_ADD: Winota cast Sol Ring
+STACK_RESOLVE: Sol Ring
+TURN: Turn 2 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+LAND: BlueFarm played Command Tower (17)
+TURN: Turn 2 (RogSi)
+PHASE: RogSi's Main phase, precombat
+LAND: RogSi played Misty Rainforest (157)
+LIFE: Life: RogSi 38 > 37
+ZONE_CHANGE: Misty Rainforest (157) was put into Graveyard from Battlefield.
+STACK_ADD: RogSi activated Misty Rainforest
+STACK_RESOLVE: Misty Rainforest (157) - RogSi searches their library for a Forest or Island card, puts it onto the battlefield, then shuffles.
+MANA: Exotic Orchard (130) - {T}: Add one mana of any color that a land an opponent controls could produce.
+MANA: Underground Sea (189) - {T}: Add {U}.
+STACK_ADD: RogSi cast Grim Monolith
+STACK_RESOLVE: Grim Monolith
+TURN: Turn 2 (RogThras)
+PHASE: RogThras' Main phase, precombat
+LAND: RogThras played Island (246)
+MANA: Island (246) - {T}: Add {U}.
+MANA: Sol Ring (280) - {T}: Add {C}{C}.
+STACK_ADD: RogThras cast Rhystic Study
+LAND: BlueFarm picked {R}
+LAND: BlueFarm picked {R}
+LAND: BlueFarm picked {R}
+MANA: Command Tower (17) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: BlueFarm cast Red Elemental Blast
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Red Elemental Blast (69) - Counter target blue spell. (Targeting: Rhystic Study (272))
+TURN: Turn 2 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Command Tower (324)
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+MANA: Spectator Seating (391) - {T}: Add {R} or {W}.
+MANA: Sol Ring (389) - {T}: Add {C}{C}.
+STACK_ADD: Winota cast Ethersworn Canonist
+STACK_RESOLVE: Ethersworn Canonist - Creature 2 / 2
+TURN: Turn 3 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+LAND: BlueFarm played Misty Rainforest (52)
+LIFE: Life: BlueFarm 40 > 39
+ZONE_CHANGE: Misty Rainforest (52) was put into Graveyard from Battlefield.
+STACK_ADD: BlueFarm activated Misty Rainforest
+STACK_RESOLVE: Misty Rainforest (52) - BlueFarm searches their library for a Forest or Island card, puts it onto the battlefield, then shuffles.
+LAND: Cavern of Souls (13) picked {B}
+LAND: Cavern of Souls (13) picked {B}
+LAND: Cavern of Souls (13) picked {B}
+MANA: Cavern of Souls (13) - {T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.
+LAND: BlueFarm picked {W}
+LAND: BlueFarm picked {W}
+LAND: BlueFarm picked {W}
+MANA: Command Tower (17) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Volcanic Island (95) - {T}: Add {U}.
+STACK_ADD: BlueFarm cast Tymna the Weaver
+STACK_RESOLVE: Tymna the Weaver - Creature 2 / 2
+PHASE: BlueFarm's Main phase, postcombat
+STACK_ADD: BlueFarm triggered Tymna the Weaver
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: BlueFarm]
+TURN: Turn 3 (RogSi)
+PHASE: RogSi's Main phase, precombat
+MANA: Underground Sea (189) - {T}: Add {B}.
+MANA: Exotic Orchard (130) - {T}: Add one mana of any color that a land an opponent controls could produce.
+MANA: Grim Monolith (143) - {T}: Add {C}{C}{C}.
+STACK_ADD: RogSi cast Ad Nauseam
+LIFE: Life: RogSi 37 > 36
+LIFE: Life: RogSi 36 > 35
+LIFE: Life: RogSi 35 > 32
+LIFE: Life: RogSi 32 > 27
+LIFE: Life: RogSi 27 > 26
+LIFE: Life: RogSi 26 > 19
+STACK_RESOLVE: Ad Nauseam (102) - Reveal the top card of your library and put that card into your hand. You lose life equal to its mana value. You may repeat this process any number of times.
+LAND: RogSi played Volcanic Island (195)
+PHASE: RogSi's Cleanup step
+DISCARD: RogSi discards Grinding Station (144).
+DISCARD: RogSi discards Mystic Remora (162).
+DISCARD: RogSi discards Birgi, God of Storytelling (109).
+DISCARD: RogSi discards Misdirection (156).
+DISCARD: RogSi discards Commandeer (120).
+TURN: Turn 3 (RogThras)
+PHASE: RogThras' Main phase, precombat
+EFFECT_REPLACED: Shifting Woodland enters tapped unless you control a Forest.
+LAND: RogThras played Shifting Woodland (277)
+MANA: Shifting Woodland (277) - {T}: Add {G}.
+MANA: Island (246) - {T}: Add {U}.
+STACK_ADD: RogThras cast Thrasios, Triton Hero
+MANA: Volcanic Island (195) - {T}: Add {R}.
+STACK_ADD: RogSi cast Red Elemental Blast
+MANA: Sol Ring (280) - {T}: Add {C}{C}.
+DISCARD: RogThras discards Step Through (285).
+STACK_ADD: RogThras activated Step Through
+STACK_RESOLVE: Step Through (285) - RogThras searches their library for a Wizard card, reveals it, puts it into their hand, then shuffles.
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Red Elemental Blast (174) - Counter target blue spell. (Targeting: Thrasios, Triton Hero (303))
+TURN: Turn 3 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Mountain (358)
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+MANA: Spectator Seating (391) - {T}: Add {R} or {W}.
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+MANA: Command Tower (324) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Sol Ring (389) - {T}: Add {C}{C}.
+STACK_ADD: Winota cast Sanctum Prelate
+EFFECT_REPLACED: As Sanctum Prelate enters, choose a number.
+STACK_RESOLVE: Sanctum Prelate - Creature 2 / 2
+TURN: Turn 4 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+STACK_ADD: BlueFarm cast Mox Amber
+STACK_RESOLVE: Mox Amber
+MANA: Volcanic Island (95) - {T}: Add {U}.
+MANA: Mox Amber (55) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+LAND: BlueFarm picked {W}
+LAND: BlueFarm picked {W}
+LAND: BlueFarm picked {W}
+MANA: Command Tower (17) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Cavern of Souls (13) - {T}: Add {C}.
+STACK_ADD: BlueFarm cast Mockingbird
+EFFECT_REPLACED: You may have Sanctum Prelate enter the battlefield as a copy of any creature on the battlefield with mana value less than or equal to the amount of mana spent to cast Sanctum Prelate, except it's a Bird in addition to its other types and it has flying.
+EFFECT_REPLACED: As Sanctum Prelate enters, choose a number.
+STACK_RESOLVE: Mockingbird - Creature 1 / 1 (X=3)
+PHASE: BlueFarm's Main phase, postcombat
+STACK_ADD: BlueFarm triggered Tymna the Weaver
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: BlueFarm]
+TURN: Turn 4 (RogSi)
+PHASE: RogSi's Main phase, precombat
+LAND: RogSi played Flooded Strand (136)
+LIFE: Life: RogSi 19 > 18
+ZONE_CHANGE: Flooded Strand (136) was put into Graveyard from Battlefield.
+STACK_ADD: RogSi activated Flooded Strand
+EFFECT_REPLACED: As Watery Grave enters, you may pay 2 life. If you don't, it enters tapped.
+STACK_RESOLVE: Flooded Strand (136) - RogSi searches their library for a Plains or Island card, puts it onto the battlefield, then shuffles.
+MANA: Underground Sea (189) - {T}: Add {B}.
+MANA: Volcanic Island (195) - {T}: Add {U}.
+MANA: Exotic Orchard (130) - {T}: Add one mana of any color that a land an opponent controls could produce.
+STACK_ADD: RogSi cast Silas Renn, Seeker Adept
+STACK_RESOLVE: Silas Renn, Seeker Adept - Creature 2 / 2
+TURN: Turn 4 (RogThras)
+PHASE: RogThras' Main phase, precombat
+MANA: Island (246) - {T}: Add {U}.
+MANA: Sol Ring (280) - {T}: Add {C}{C}.
+STACK_ADD: RogThras cast Spellseeker
+STACK_RESOLVE: Spellseeker - Creature 1 / 1
+STACK_ADD: RogThras triggered Spellseeker
+STACK_RESOLVE: When Spellseeker enters, you may search your library for an instant or sorcery card with mana value 2 or less, reveal it, put it into your hand, then shuffle. [Zone Changer: Spellseeker (282)]
+TURN: Turn 4 (Winota)
+PHASE: Winota's Main phase, precombat
+MANA: Mountain (358) - {T}: Add {R}.
+MANA: Sol Ring (389) - {T}: Add {C}{C}.
+STACK_ADD: Winota cast Legion Warboss
+STACK_RESOLVE: Legion Warboss - Creature 2 / 2
+PHASE: Winota's Beginning of Combat Step
+STACK_ADD: Winota triggered Legion Warboss
+STACK_RESOLVE: At the beginning of combat on your turn, create a 1/1 red Goblin creature token. That token gains haste until end of turn and attacks this combat if able. [Phase: Winota]
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Goblin Token (407) to attack BlueFarm.
+PHASE: Winota's Declare Blockers Step
+COMBAT: BlueFarm assigned Sanctum Prelate (54) to block Goblin Token (407).
+PHASE: Winota's Combat Damage Step
+DAMAGE: Goblin Token (407) deals 1 damage to Sanctum Prelate (54).
+DAMAGE: Sanctum Prelate (54) deals 2 damage to Goblin Token (407).
+ZONE_CHANGE: Goblin Token (407) was put into Graveyard from Battlefield.
+TURN: Turn 5 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+MANA: Mox Amber (55) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+MANA: Volcanic Island (95) - {T}: Add {R}.
+STACK_ADD: BlueFarm cast Tataru Taru
+STACK_RESOLVE: Tataru Taru - Creature 0 / 3
+STACK_ADD: BlueFarm triggered Tataru Taru
+STACK_RESOLVE: When Tataru Taru enters, you draw a card and target opponent may draw a card. (Targeting: [[Winota]]) [Zone Changer: Tataru Taru (85)]
+STACK_ADD: BlueFarm triggered Tataru Taru
+STACK_RESOLVE: Scions' Secretary — Whenever an opponent draws a card, if it isn't that player's turn, create a tapped Treasure token. This ability triggers only once each turn. [Player: Winota]
+PHASE: BlueFarm's Main phase, postcombat
+STACK_ADD: BlueFarm triggered Tymna the Weaver
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: BlueFarm]
+TURN: Turn 5 (RogSi)
+PHASE: RogSi's Main phase, precombat
+LAND: RogSi played City of Traitors (118)
+MANA: Exotic Orchard (130) - {T}: Add one mana of any color that a land an opponent controls could produce.
+MANA: Underground Sea (189) - {T}: Add {B}.
+MANA: Watery Grave (196) - {T}: Add {B}.
+STACK_ADD: RogSi cast Necropotence
+STACK_ADD: RogThras cast Pact of Negation targeting [Necropotence]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Pact of Negation (267) - Counter Necropotence (164). At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game.
+PHASE: RogSi's Declare Attackers Step
+COMBAT: RogSi assigned Silas Renn, Seeker Adept (200) to attack RogThras.
+PHASE: RogSi's Declare Blockers Step
+COMBAT: RogThras didn't block Silas Renn, Seeker Adept (200).
+PHASE: RogSi's Combat Damage Step
+DAMAGE: Silas Renn, Seeker Adept (200) deals 2 combat damage to RogThras.
+LIFE: Life: RogThras 39 > 37
+STACK_ADD: RogSi triggered Silas Renn, Seeker Adept targeting [Grinding Station (144)]
+STACK_RESOLVE: Whenever Silas Renn, Seeker Adept deals combat damage to a player, choose target artifact card in your graveyard. You may cast that card this turn. (Targeting: [[Grinding Station (144)]]) [Damage Source: Silas Renn, Seeker Adept (200), Damaged: RogThras, Amount: 2]
+TURN: Turn 5 (RogThras)
+PHASE: RogThras' Upkeep step
+STACK_ADD: RogThras triggered Pact of Negation
+MANA: Island (246) - {T}: Add {U}.
+MANA: Tropical Island (292) - {T}: Add {U}.
+MANA: Sol Ring (280) - {T}: Add {C}{C}.
+MANA: Shifting Woodland (277) - {T}: Add {G}.
+STACK_RESOLVE: At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game. [Phase: RogThras]
+PHASE: RogThras' Main phase, precombat
+LAND: RogThras played Polluted Delta (269)
+TURN: Turn 5 (Winota)
+PHASE: Winota's Main phase, precombat
+EFFECT_REPLACED: Inspiring Vantage enters tapped unless you control two or fewer other lands.
+LAND: Winota played Inspiring Vantage (345)
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+MANA: Spectator Seating (391) - {T}: Add {R} or {W}.
+MANA: Mountain (358) - {T}: Add {R}.
+MANA: Sol Ring (389) - {T}: Add {C}{C}.
+STACK_ADD: Winota cast Winota, Joiner of Forces
+STACK_RESOLVE: Winota, Joiner of Forces - Creature 4 / 4
+PHASE: Winota's Beginning of Combat Step
+STACK_ADD: Winota triggered Legion Warboss
+STACK_RESOLVE: At the beginning of combat on your turn, create a 1/1 red Goblin creature token. That token gains haste until end of turn and attacks this combat if able. [Phase: Winota]
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Goblin Token (413) and Legion Warboss (348) to attack RogSi.
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Legion Warboss targeting [Goblin Token (413)]
+STACK_RESOLVE: Mentor (Whenever this creature attacks, put a +1/+1 counter on target attacking creature with lesser power.) (Targeting: [[Goblin Token (413)]]) [Attacker: Legion Warboss (348)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Goblin Token (413)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Legion Warboss (348)]
+STACK_ADD: Winota triggered Witch Enchanter targeting [Grim Monolith (143)]
+ZONE_CHANGE: Grim Monolith (143) was put into Graveyard from Battlefield.
+STACK_RESOLVE: When Witch Enchanter enters, destroy target artifact or enchantment an opponent controls. (Targeting: [[Grim Monolith (143)]]) [Zone Changer: Witch Enchanter (401)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: RogSi assigned Rograkh, Son of Rohgahh (202) to block Goblin Token (413). / RogSi didn't block Legion Warboss (348). / RogSi didn't block Magus of the Moon (352). / RogSi didn't block Witch Enchanter (401).
+PHASE: Winota's Combat Damage Step
+DAMAGE: Goblin Token (413) deals 2 damage to Rograkh, Son of Rohgahh (202).
+DAMAGE: Legion Warboss (348) deals 2 combat damage to RogSi.
+DAMAGE: Magus of the Moon (352) deals 2 combat damage to RogSi.
+DAMAGE: Witch Enchanter (401) deals 2 combat damage to RogSi.
+LIFE: Life: RogSi 18 > 12
+ZONE_CHANGE: Rograkh, Son of Rohgahh (202) was put into Graveyard from Battlefield.
+TURN: Turn 6 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+ZONE_CHANGE: Treasure Token (410) was put into Graveyard from Battlefield.
+LAND: Treasure Token (410) picked {U}
+LAND: Treasure Token (410) picked {U}
+LAND: Treasure Token (410) picked {U}
+MANA: Treasure Token (410) - {T}, Sacrifice this token: Add one mana of any color.
+MANA: Cavern of Souls (13) - {T}: Add {R}.
+MANA: Command Tower (17) - {T}: Add {R}.
+MANA: Volcanic Island (95) - {T}: Add {R}.
+MANA: Mox Amber (55) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+STACK_ADD: BlueFarm cast Kraum, Ludevic's Opus
+LIFE: Life: RogSi 12 > 11
+STACK_ADD: RogSi cast Force of Will targeting [Kraum, Ludevic's Opus - Creature 4 / 4]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Force of Will (139) - Counter Kraum, Ludevic's Opus (99).
+PHASE: BlueFarm's Declare Attackers Step
+COMBAT: BlueFarm assigned Tymna the Weaver (101) and Sanctum Prelate (54) to attack RogSi.
+PHASE: BlueFarm's Declare Blockers Step
+COMBAT: RogSi didn't block Tymna the Weaver (101). / RogSi didn't block Sanctum Prelate (54).
+PHASE: BlueFarm's Combat Damage Step
+DAMAGE: Tymna the Weaver (101) deals 2 combat damage to RogSi.
+LIFE: Life: BlueFarm 39 > 41
+DAMAGE: Sanctum Prelate (54) deals 2 combat damage to RogSi.
+LIFE: Life: RogSi 11 > 7
+PHASE: BlueFarm's Main phase, postcombat
+STACK_ADD: BlueFarm triggered Tymna the Weaver
+LIFE: Life: BlueFarm 41 > 40
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: BlueFarm]
+PHASE: BlueFarm's Cleanup step
+DISCARD: BlueFarm discards Rain of Filth (67).
+TURN: Turn 6 (RogSi)
+PHASE: RogSi's Main phase, precombat
+MANA: Exotic Orchard (130) - {T}: Add {R}.
+MANA: Underground Sea (189) - {T}: Add {R}.
+STACK_ADD: RogSi cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 6 (RogThras)
+TURN: Turn 6 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Gemstone Caverns (336)
+MANA: Spectator Seating (391) - {T}: Add {R}.
+MANA: Command Tower (324) - {T}: Add {R}.
+MANA: Sol Ring (389) - {T}: Add {C}{C}.
+MANA: Mountain (358) - {T}: Add {R}.
+MANA: Inspiring Vantage (345) - {T}: Add {R}.
+MANA: Gemstone Caverns (336) - {T}: Add {R}.
+STACK_ADD: Winota cast Angrath's Marauders
+STACK_RESOLVE: Angrath's Marauders - Creature 4 / 4
+PHASE: Winota's Beginning of Combat Step
+STACK_ADD: Winota triggered Legion Warboss
+STACK_RESOLVE: At the beginning of combat on your turn, create a 1/1 red Goblin creature token. That token gains haste until end of turn and attacks this combat if able. [Phase: Winota]
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Goblin Token (416), Goblin Token (413), Legion Warboss (348), Winota, Joiner of Forces (403), Magus of the Moon (352), Witch Enchanter (401), Ethersworn Canonist (333) and Sanctum Prelate (385) to attack RogSi.
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Legion Warboss targeting [Goblin Token (416)]
+STACK_RESOLVE: Mentor (Whenever this creature attacks, put a +1/+1 counter on target attacking creature with lesser power.) (Targeting: [[Goblin Token (416)]]) [Attacker: Legion Warboss (348)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Goblin Token (416)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Goblin Token (413)]
+STACK_ADD: Winota triggered Ranger-Captain of Eos
+STACK_RESOLVE: When Ranger-Captain of Eos enters, you may search your library for a creature card with mana value 1 or less, reveal that card, reveal it, put it into your hand, then shuffle. [Zone Changer: Ranger-Captain of Eos (379)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Legion Warboss (348)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: RogSi assigned Silas Renn, Seeker Adept (200) to block Goblin Token (416). / RogSi didn't block Goblin Token (413). / RogSi didn't block Legion Warboss (348). / RogSi assigned Rograkh, Son of Rohgahh (202) to block Winota, Joiner of Forces (403). / RogSi didn't block Magus of the Moon (352). / RogSi didn't block Witch Enchanter (401). / RogSi didn't block Ethersworn Canonist (333). / RogSi didn't block Sanctum Prelate (385). / RogSi didn't block Blade Historian (315). / RogSi didn't block Ranger-Captain of Eos (379). / RogSi didn't block Combat Celebrant (323).
+PHASE: Winota's First Strike Damage Step
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+DAMAGE: Goblin Token (416) deals 4 damage to Silas Renn, Seeker Adept (200).
+DAMAGE: Goblin Token (413) deals 4 combat damage to RogSi.
+DAMAGE: Legion Warboss (348) deals 4 combat damage to RogSi.
+DAMAGE: Winota, Joiner of Forces (403) deals 8 damage to Rograkh, Son of Rohgahh (202).
+DAMAGE: Magus of the Moon (352) deals 4 combat damage to RogSi.
+DAMAGE: Witch Enchanter (401) deals 4 combat damage to RogSi.
+DAMAGE: Ethersworn Canonist (333) deals 4 combat damage to RogSi.
+DAMAGE: Sanctum Prelate (385) deals 4 combat damage to RogSi.
+DAMAGE: Blade Historian (315) deals 4 combat damage to RogSi.
+DAMAGE: Ranger-Captain of Eos (379) deals 6 combat damage to RogSi.
+DAMAGE: Combat Celebrant (323) deals 8 combat damage to RogSi.
+LIFE: Life: RogSi 7 > -35
+TURN: Turn 7 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+MANA: Cavern of Souls (13) - {T}: Add {R}.
+MANA: Command Tower (17) - {T}: Add {R}.
+MANA: Volcanic Island (95) - {T}: Add {R}.
+STACK_ADD: BlueFarm cast Birgi, God of Storytelling
+STACK_RESOLVE: Birgi, God of Storytelling - Creature 3 / 3
+PHASE: BlueFarm's Declare Attackers Step
+COMBAT: BlueFarm assigned Tymna the Weaver (101) and Sanctum Prelate (54) to attack RogThras.
+PHASE: BlueFarm's Declare Blockers Step
+COMBAT: RogThras didn't block Tymna the Weaver (101). / RogThras didn't block Sanctum Prelate (54).
+PHASE: BlueFarm's Combat Damage Step
+DAMAGE: Tymna the Weaver (101) deals 2 combat damage to RogThras.
+LIFE: Life: BlueFarm 40 > 42
+DAMAGE: Sanctum Prelate (54) deals 2 combat damage to RogThras.
+LIFE: Life: RogThras 37 > 33
+PHASE: BlueFarm's Main phase, postcombat
+STACK_ADD: BlueFarm triggered Tymna the Weaver
+LIFE: Life: BlueFarm 42 > 41
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: BlueFarm]
+LAND: BlueFarm played Exotic Orchard (26)
+TURN: Turn 7 (RogThras)
+PHASE: RogThras' Main phase, precombat
+LAND: RogThras played Mana Confluence (253)
+MANA: Island (246) - {T}: Add {U}.
+MANA: Sol Ring (280) - {T}: Add {C}{C}.
+MANA: Tropical Island (292) - {T}: Add {R}.
+STACK_ADD: RogThras cast Mockingbird
+EFFECT_REPLACED: You may have Tymna the Weaver enter the battlefield as a copy of any creature on the battlefield with mana value less than or equal to the amount of mana spent to cast Tymna the Weaver, except it's a Bird in addition to its other types and it has flying.
+STACK_RESOLVE: Mockingbird - Creature 1 / 1 (X=3)
+PHASE: RogThras' Main phase, postcombat
+STACK_ADD: RogThras triggered Tymna the Weaver
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: RogThras]
+TURN: Turn 7 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Flooded Strand (334)
+PHASE: Winota's Beginning of Combat Step
+STACK_ADD: Winota triggered Legion Warboss
+STACK_RESOLVE: At the beginning of combat on your turn, create a 1/1 red Goblin creature token. That token gains haste until end of turn and attacks this combat if able. [Phase: Winota]
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Winota, Joiner of Forces (403), Angrath's Marauders (307), Blade Historian (315), Legion Warboss (348), Ethersworn Canonist (333), Sanctum Prelate (385) and Witch Enchanter (401) to attack BlueFarm. / Winota assigned Combat Celebrant (323), Ranger-Captain of Eos (379), Magus of the Moon (352), Goblin Token (413), Goblin Token (416) and Goblin Token (419) to attack RogThras.
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Legion Warboss targeting [Goblin Token (419)]
+STACK_ADD: Winota triggered Combat Celebrant
+STACK_RESOLVE: When you do, untap all other creatures you control and after this phase, there is an additional combat phase.
+STACK_RESOLVE: Mentor (Whenever this creature attacks, put a +1/+1 counter on target attacking creature with lesser power.) (Targeting: [[Goblin Token (419)]]) [Attacker: Legion Warboss (348)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Legion Warboss (348)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Goblin Token (413)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Goblin Token (416)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Goblin Token (419)]
+STACK_ADD: Winota triggered Imperial Recruiter
+STACK_RESOLVE: When Imperial Recruiter enters, search your library for a creature card with power 2 or less, reveal it, put it into your hand, then shuffle. [Zone Changer: Imperial Recruiter (344)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: BlueFarm assigned Birgi, God of Storytelling (8) to block Winota, Joiner of Forces (403). / BlueFarm assigned Tataru Taru (85) to block Angrath's Marauders (307). / BlueFarm didn't block Blade Historian (315). / BlueFarm didn't block Legion Warboss (348). / BlueFarm didn't block Ethersworn Canonist (333). / BlueFarm didn't block Sanctum Prelate (385). / BlueFarm didn't block Witch Enchanter (401). / BlueFarm didn't block Loyal Apprentice (351). / BlueFarm didn't block Imperial Recruiter (344).
+COMBAT: RogThras assigned Tymna the Weaver (260) to block Combat Celebrant (323). / RogThras didn't block Ranger-Captain of Eos (379). / RogThras didn't block Magus of the Moon (352). / RogThras didn't block Goblin Token (413). / RogThras didn't block Goblin Token (416). / RogThras didn't block Goblin Token (419). / RogThras didn't block Drannith Magistrate (328). / RogThras didn't block Grand Abolisher (340).
+PHASE: Winota's First Strike Damage Step
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+DAMAGE: Winota, Joiner of Forces (403) deals 8 damage to Birgi, God of Storytelling (8).
+DAMAGE: Angrath's Marauders (307) deals 8 damage to Tataru Taru (85).
+DAMAGE: Blade Historian (315) deals 4 combat damage to BlueFarm.
+DAMAGE: Legion Warboss (348) deals 4 combat damage to BlueFarm.
+DAMAGE: Ethersworn Canonist (333) deals 4 combat damage to BlueFarm.
+DAMAGE: Sanctum Prelate (385) deals 4 combat damage to BlueFarm.
+DAMAGE: Witch Enchanter (401) deals 4 combat damage to BlueFarm.
+DAMAGE: Loyal Apprentice (351) deals 4 combat damage to BlueFarm.
+DAMAGE: Imperial Recruiter (344) deals 2 combat damage to BlueFarm.
+DAMAGE: Combat Celebrant (323) deals 8 damage to Tymna the Weaver (260).
+DAMAGE: Ranger-Captain of Eos (379) deals 6 combat damage to RogThras.
+DAMAGE: Magus of the Moon (352) deals 4 combat damage to RogThras.
+DAMAGE: Goblin Token (413) deals 4 combat damage to RogThras.
+DAMAGE: Goblin Token (416) deals 4 combat damage to RogThras.
+DAMAGE: Goblin Token (419) deals 4 combat damage to RogThras.
+DAMAGE: Drannith Magistrate (328) deals 2 combat damage to RogThras.
+DAMAGE: Grand Abolisher (340) deals 4 combat damage to RogThras.
+LIFE: Life: BlueFarm 41 > 15
+LIFE: Life: RogThras 33 > 5
+ZONE_CHANGE: Tataru Taru (85) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Birgi, God of Storytelling (8) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Tymna the Weaver (260) was put into Graveyard from Battlefield.
+PHASE: Winota's Combat Damage Step
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+DAMAGE: Blade Historian (315) deals 4 combat damage to BlueFarm.
+DAMAGE: Legion Warboss (348) deals 4 combat damage to BlueFarm.
+DAMAGE: Ethersworn Canonist (333) deals 4 combat damage to BlueFarm.
+DAMAGE: Sanctum Prelate (385) deals 4 combat damage to BlueFarm.
+DAMAGE: Witch Enchanter (401) deals 4 combat damage to BlueFarm.
+DAMAGE: Loyal Apprentice (351) deals 4 combat damage to BlueFarm.
+DAMAGE: Imperial Recruiter (344) deals 2 combat damage to BlueFarm.
+DAMAGE: Ranger-Captain of Eos (379) deals 6 combat damage to RogThras.
+DAMAGE: Magus of the Moon (352) deals 4 combat damage to RogThras.
+DAMAGE: Goblin Token (413) deals 4 combat damage to RogThras.
+DAMAGE: Goblin Token (416) deals 4 combat damage to RogThras.
+DAMAGE: Goblin Token (419) deals 4 combat damage to RogThras.
+DAMAGE: Drannith Magistrate (328) deals 2 combat damage to RogThras.
+DAMAGE: Grand Abolisher (340) deals 4 combat damage to RogThras.
+LIFE: Life: BlueFarm 15 > -11
+LIFE: Life: RogThras 5 > -23
+PLAYER_CONTROL: BlueFarm has restored control over themself
+PLAYER_CONTROL: RogSi has restored control over themself
+PLAYER_CONTROL: RogThras has restored control over themself
+PLAYER_CONTROL: Winota has restored control over themself
+GAME_OUTCOME: Match Duration 19m : 43s
+GAME_OUTCOME: BlueFarm has lost because life total reached 0
+GAME_OUTCOME: RogSi has lost because life total reached 0
+GAME_OUTCOME: RogThras has lost because life total reached 0
+GAME_OUTCOME: Winota has won because all opponents have lost
+MATCH_RESULTS: BlueFarm: 0 RogSi: 0 RogThras: 0 Winota: 1

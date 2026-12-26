@@ -1,0 +1,14 @@
+Winner: Winota Turn 7.
+BlueFarm has lost because life total reached 0
+RogSi has lost because life total reached 0
+RogThras has lost because life total reached 0
+Winota has won because all opponents have lost
+OUTCOME P0 BlueFarm: loss
+OUTCOME P1 RogSi: loss
+OUTCOME P2 RogThras: loss
+OUTCOME P3 Winota: win
+
+P0 BlueFarm: decisions 53, tokens executed 66, timeouts 0
+P1 RogSi: decisions 76, tokens executed 102, timeouts 0
+P2 RogThras: decisions 48, tokens executed 62, timeouts 0
+P3 Winota: decisions 65, tokens executed 102, timeouts 0

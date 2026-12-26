@@ -1,0 +1,13 @@
+game,seat1,seat2,seat3,seat4,sits_out,result,turn,seed
+1,pilot-08/blue-farm,pilot-03/winota,pilot-02/yuriko,pilot-05/kinnan,,P0 BlueFarm,5,92476703644546
+2,pilot-06/yuriko,pilot-01/kinnan,pilot-07/winota,pilot-04/blue-farm,,P2 Winota,8,197446363781639
+7,pilot-37/winota,pilot-19/rog-thras,pilot-26/sisay,pilot-12/rog-si,,P0 Winota,7,48774957586455
+9,pilot-08/blue-farm,pilot-11/rog-si,pilot-20/rog-thras,pilot-36/winota,,P3 Winota,7,254011622376440
+3,pilot-29/kinnan,pilot-21/sisay,pilot-31/yuriko,pilot-10/rog-si,,P2 Yuriko,9,151773407323625
+11,pilot-40/blue-farm,pilot-17/rog-thras,pilot-03/winota,pilot-05/kinnan,,P2 Winota,11,153757438537651
+4,pilot-07/winota,pilot-22/sisay,pilot-09/rog-si,pilot-02/yuriko,,P3 Yuriko,9,31362709162013
+5,pilot-01/kinnan,pilot-32/yuriko,pilot-15/rog-thras,pilot-39/blue-farm,,P1 Yuriko,11,218208462599801
+12,pilot-30/kinnan,pilot-24/sisay,pilot-13/rog-si,pilot-33/yuriko,,P0 Kinnan,10,149392806385352
+10,pilot-06/yuriko,pilot-04/blue-farm,pilot-27/kinnan,pilot-18/rog-thras,,P1 BlueFarm,6,31034510985083
+8,pilot-35/winota,pilot-14/rog-si,pilot-16/rog-thras,pilot-25/sisay,,P3 Sisay,10,253360100521659
+6,pilot-34/yuriko,pilot-23/sisay,pilot-28/kinnan,pilot-38/blue-farm,,draw,18,100871487827234

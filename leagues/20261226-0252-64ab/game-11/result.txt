@@ -1,0 +1,14 @@
+Winner: Winota Turn 11.
+BlueFarm has lost because life total reached 0
+RogThras has lost because life total reached 0
+Winota has won because all opponents have lost
+Kinnan has lost because life total reached 0
+OUTCOME P0 BlueFarm: loss
+OUTCOME P1 RogThras: loss
+OUTCOME P2 Winota: win
+OUTCOME P3 Kinnan: loss
+
+P0 BlueFarm: decisions 57, tokens executed 96, timeouts 0
+P1 RogThras: decisions 112, tokens executed 148, timeouts 0
+P2 Winota: decisions 111, tokens executed 188, timeouts 0
+P3 Kinnan: decisions 75, tokens executed 121, timeouts 0

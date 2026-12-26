@@ -1,0 +1,1055 @@
+MULLIGAN: Winota has mulliganed down to 7 cards.
+MULLIGAN: RogSi has mulliganed down to 7 cards.
+MULLIGAN: Sisay has mulliganed down to 7 cards.
+MULLIGAN: Winota has kept a hand of 7 cards
+MULLIGAN: RogSi has kept a hand of 7 cards
+MULLIGAN: RogThras has kept a hand of 7 cards
+MULLIGAN: Sisay has kept a hand of 7 cards
+TURN: Turn 1 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Gemstone Caverns (33)
+TURN: Turn 1 (RogSi)
+PHASE: RogSi's Main phase, precombat
+LAND: RogSi played Scalding Tarn (177)
+LIFE: Life: RogSi 40 > 39
+ZONE_CHANGE: Scalding Tarn (177) was put into Graveyard from Battlefield.
+STACK_ADD: RogSi activated Scalding Tarn
+STACK_RESOLVE: Scalding Tarn (177) - RogSi searches their library for an Island or Mountain card, puts it onto the battlefield, then shuffles.
+STACK_ADD: RogSi cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 1 (RogThras)
+PHASE: RogThras' Main phase, precombat
+LAND: RogThras played Misty Rainforest (259)
+LIFE: Life: RogThras 40 > 39
+ZONE_CHANGE: Misty Rainforest (259) was put into Graveyard from Battlefield.
+STACK_ADD: RogThras activated Misty Rainforest
+STACK_RESOLVE: Misty Rainforest (259) - RogThras searches their library for a Forest or Island card, puts it onto the battlefield, then shuffles.
+STACK_ADD: RogThras cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+MANA: Taiga (288) - {T}: Add {G}.
+STACK_ADD: RogThras cast Springleaf Drum
+STACK_RESOLVE: Springleaf Drum
+LAND: Springleaf Drum (284) picked {U}
+LAND: Springleaf Drum (284) picked {U}
+LAND: Springleaf Drum (284) picked {U}
+MANA: Springleaf Drum (284) - {T}, Tap an untapped creature you control: Add one mana of any color.
+STACK_ADD: RogThras cast Candelabra of Tawnos
+STACK_RESOLVE: Candelabra of Tawnos
+TURN: Turn 1 (Sisay)
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Plains (368)
+MANA: Plains (368) - {T}: Add {W}.
+STACK_ADD: Sisay cast Esper Sentinel
+STACK_RESOLVE: Esper Sentinel - Creature 1 / 1
+TURN: Turn 2 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Plains (65)
+TURN: Turn 2 (RogSi)
+PHASE: RogSi's Main phase, precombat
+LAND: RogSi played Arid Mesa (106)
+LIFE: Life: RogSi 39 > 38
+ZONE_CHANGE: Arid Mesa (106) was put into Graveyard from Battlefield.
+STACK_ADD: RogSi activated Arid Mesa
+STACK_RESOLVE: Arid Mesa (106) - RogSi searches their library for a Mountain or Plains card, puts it onto the battlefield, then shuffles.
+MANA: Underground Sea (189) - {T}: Add {U}.
+MANA: Badlands (107) - {T}: Add {B}.
+STACK_ADD: RogSi cast Arcane Signet
+STACK_ADD: Sisay triggered Esper Sentinel
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Arcane Signet (105), Activator: RogSi, SpellAbility: Arcane Signet]
+STACK_RESOLVE: Arcane Signet
+TURN: Turn 2 (RogThras)
+PHASE: RogThras' Main phase, precombat
+LAND: RogThras played Volcanic Island (298)
+MANA: Taiga (288) - {T}: Add {G}.
+MANA: Volcanic Island (298) - {T}: Add {U}.
+STACK_ADD: RogThras cast Thrasios, Triton Hero
+STACK_RESOLVE: Thrasios, Triton Hero - Creature 1 / 3
+TURN: Turn 2 (Sisay)
+PHASE: Sisay's Main phase, precombat
+EFFECT_REPLACED: As Cavern of Souls enters, choose a creature type.
+LAND: Sisay played Cavern of Souls (319)
+MANA: Plains (368) - {T}: Add {W}.
+MANA: Cavern of Souls (319) - {T}: Add {C}.
+STACK_ADD: Sisay cast Tataru Taru
+STACK_RESOLVE: Tataru Taru - Creature 0 / 3
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: When Tataru Taru enters, you draw a card and target opponent may draw a card. (Targeting: [[Winota]]) [Zone Changer: Tataru Taru (384)]
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: Scions' Secretary — Whenever an opponent draws a card, if it isn't that player's turn, create a tapped Treasure token. This ability triggers only once each turn. [Player: Winota]
+TURN: Turn 3 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Plains (68)
+MANA: Gemstone Caverns (33) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+MANA: Plains (65) - {T}: Add {W}.
+STACK_ADD: Winota cast Cursed Totem
+STACK_ADD: Sisay triggered Esper Sentinel
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Cursed Totem (22), Activator: Winota, SpellAbility: Cursed Totem]
+STACK_RESOLVE: Cursed Totem
+TURN: Turn 3 (RogSi)
+PHASE: RogSi's Main phase, precombat
+LAND: RogSi played City of Brass (117)
+MANA: Underground Sea (189) - {T}: Add {B}.
+LAND: RogSi picked {B}
+LAND: RogSi picked {B}
+LAND: RogSi picked {B}
+MANA: Arcane Signet (105) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: RogSi cast Demonic Tutor
+STACK_ADD: Sisay triggered Esper Sentinel
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Demonic Tutor (127), Activator: RogSi, SpellAbility: Search your library for a card, put that card into your hand, then shuffle.]
+STACK_RESOLVE: Demonic Tutor (127) - Search your library for a card, put that card into your hand, then shuffle.
+MANA: Badlands (107) - {T}: Add {B}.
+LAND: City of Brass (117) picked {B}
+LAND: City of Brass (117) picked {B}
+LAND: City of Brass (117) picked {B}
+MANA: City of Brass (117) - {T}: Add one mana of any color.
+STACK_ADD: RogSi cast Fellwar Stone
+STACK_ADD: RogSi triggered City of Brass
+DAMAGE: City of Brass (117) deals 1 non-combat damage to RogSi.
+LIFE: Life: RogSi 38 > 37
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (117)]
+STACK_RESOLVE: Fellwar Stone
+TURN: Turn 3 (RogThras)
+PHASE: RogThras' Main phase, precombat
+LAND: RogThras played Minamo, School at Water's Edge (257)
+MANA: Taiga (288) - {T}: Add {G}.
+STACK_ADD: RogThras cast Mana Vault
+STACK_ADD: Sisay triggered Esper Sentinel
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Mana Vault (254), Activator: RogThras, SpellAbility: Mana Vault]
+STACK_RESOLVE: Mana Vault
+MANA: Mana Vault (254) - {T}: Add {C}{C}{C}.
+STACK_ADD: RogThras cast Relic of Legends
+STACK_RESOLVE: Relic of Legends
+TURN: Turn 3 (Sisay)
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Gaea's Cradle (341)
+STACK_ADD: Sisay cast Mox Diamond
+DISCARD: Sisay discards Flooded Strand (337).
+EFFECT_REPLACED: If Mox Diamond would enter, you may discard a land card instead. If you do, put Mox Diamond onto the battlefield. If you don't, put it into its owner's graveyard.
+STACK_RESOLVE: Mox Diamond
+MANA: Plains (368) - {T}: Add {W}.
+LAND: Mox Diamond (363) picked {W}
+LAND: Mox Diamond (363) picked {W}
+LAND: Mox Diamond (363) picked {W}
+MANA: Mox Diamond (363) - {T}: Add one mana of any color.
+MANA: Cavern of Souls (319) - {T}: Add {C}.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+STACK_ADD: Sisay cast Linvala, Keeper of Silence
+STACK_RESOLVE: Linvala, Keeper of Silence - Creature 3 / 4
+DISCARD: Sisay discards Boseiju, Who Endures (314).
+STACK_ADD: Sisay activated Boseiju, Who Endures targeting [Cursed Totem (22)]
+ZONE_CHANGE: Cursed Totem (22) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Boseiju, Who Endures (314) - Destroy Cursed Totem (22). Winota may search their library for a land card, put it onto the battlefield, then shuffle.
+ZONE_CHANGE: Treasure Token (406) was put into Graveyard from Battlefield.
+LAND: Treasure Token (406) picked {G}
+LAND: Treasure Token (406) picked {G}
+LAND: Treasure Token (406) picked {G}
+MANA: Treasure Token (406) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: Sisay cast Magus of the Candelabra
+STACK_RESOLVE: Magus of the Candelabra - Creature 1 / 2
+TURN: Turn 4 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played City of Brass (18)
+TURN: Turn 4 (RogSi)
+PHASE: RogSi's Main phase, precombat
+LAND: RogSi played Flooded Strand (136)
+MANA: Underground Sea (189) - {T}: Add {B}.
+MANA: Badlands (107) - {T}: Add {B}.
+LAND: RogSi picked {B}
+LAND: RogSi picked {B}
+LAND: RogSi picked {B}
+MANA: Arcane Signet (105) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: RogSi cast Necropotence
+STACK_ADD: Sisay triggered Esper Sentinel
+MANA: Minamo, School at Water's Edge (257) - {T}: Add {U}.
+MANA: Volcanic Island (298) - {T}: Add {U}.
+LAND: Relic of Legends (271) picked {U}
+LAND: Relic of Legends (271) picked {U}
+LAND: Relic of Legends (271) picked {U}
+MANA: Relic of Legends (271) - {T}: Add one mana of any color.
+STACK_ADD: RogThras cast Louisoix's Sacrifice targeting [Necropotence]
+STACK_ADD: Sisay triggered Esper Sentinel
+LAND: City of Brass (117) picked {B}
+LAND: City of Brass (117) picked {B}
+LAND: City of Brass (117) picked {B}
+MANA: City of Brass (117) - {T}: Add one mana of any color.
+MANA: Fellwar Stone (131) - {T}: Add one mana of any color that a land an opponent controls could produce.
+STACK_ADD: RogSi cast Tainted Pact
+STACK_ADD: RogSi triggered City of Brass
+DAMAGE: City of Brass (117) deals 1 non-combat damage to RogSi.
+LIFE: Life: RogSi 37 > 36
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (117)]
+STACK_RESOLVE: Tainted Pact (187) - Exile the top card of your library. You may put that card into your hand unless it has the same name as another card exiled this way. Repeat this process until you put a card into your hand or you exile two cards with the same name, whichever comes first.
+LAND: Springleaf Drum (284) picked {U}
+LAND: Springleaf Drum (284) picked {U}
+LAND: Springleaf Drum (284) picked {U}
+MANA: Springleaf Drum (284) - {T}, Tap an untapped creature you control: Add one mana of any color.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Louisoix's Sacrifice (251), Activator: RogThras, SpellAbility: Counter target activated ability, triggered ability, or noncreature spell. (Additional cost: {2})]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Louisoix's Sacrifice (251) - Counter Necropotence (164).
+LIFE: Life: RogSi 36 > 35
+ZONE_CHANGE: Flooded Strand (136) was put into Graveyard from Battlefield.
+STACK_ADD: RogSi activated Flooded Strand
+EFFECT_REPLACED: As Watery Grave enters, you may pay 2 life. If you don't, it enters tapped.
+STACK_RESOLVE: Flooded Strand (136) - RogSi searches their library for a Plains or Island card, puts it onto the battlefield, then shuffles.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Necropotence (164), Activator: RogSi, SpellAbility: Necropotence]
+TURN: Turn 4 (RogThras)
+PHASE: RogThras' Upkeep step
+STACK_ADD: RogThras triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: RogThras]
+PHASE: RogThras' Draw step
+STACK_ADD: RogThras triggered Mana Vault
+DAMAGE: Mana Vault (254) deals 1 non-combat damage to RogThras.
+LIFE: Life: RogThras 39 > 38
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: RogThras]
+PHASE: RogThras' Main phase, precombat
+LAND: RogThras played Mana Confluence (253)
+TURN: Turn 4 (Sisay)
+PHASE: Sisay's Main phase, precombat
+MANA: Plains (368) - {T}: Add {W}.
+LAND: Cavern of Souls (319) picked {G}
+LAND: Cavern of Souls (319) picked {G}
+LAND: Cavern of Souls (319) picked {G}
+MANA: Cavern of Souls (319) - {T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+STACK_ADD: Sisay cast Captain Sisay
+STACK_RESOLVE: Captain Sisay - Creature 2 / 2
+STACK_ADD: Sisay cast Shang-Chi, Master of Kung Fu
+STACK_RESOLVE: Shang-Chi, Master of Kung Fu - Creature 2 / 2
+STACK_ADD: Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (403) - Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+LAND: Shang-Chi, Master of Kung Fu (374) picked {G}
+LAND: Shang-Chi, Master of Kung Fu (374) picked {G}
+LAND: Shang-Chi, Master of Kung Fu (374) picked {G}
+MANA: Shang-Chi, Master of Kung Fu (374) - {T}: Add two mana of any one color. Spend this mana only to activate abilities of creature sources.
+STACK_ADD: Sisay activated Magus of the Candelabra targeting [Gaea's Cradle (341), Cavern of Souls (319)]
+STACK_RESOLVE: Magus of the Candelabra (358) - Untap Gaea's Cradle (341) and Cavern of Souls (319). (X=2)
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+STACK_ADD: Sisay cast Ashaya, Soul of the Wild
+MANA: Gemstone Caverns (33) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+MANA: Plains (65) - {T}: Add {W}.
+MANA: Plains (68) - {T}: Add {W}.
+STACK_ADD: Winota cast Aven Interrupter
+STACK_RESOLVE: Aven Interrupter - Creature 2 / 2
+STACK_ADD: Winota triggered Aven Interrupter targeting [Ashaya, Soul of the Wild - Creature * / *]
+STACK_RESOLVE: Winota has plotted Ashaya, Soul of the Wild (308)
+STACK_RESOLVE: When Aven Interrupter enters, exile target spell. It becomes plotted. (Its owner may cast it as a sorcery on a later turn without paying its mana cost.) (Targeting: [[Ashaya, Soul of the Wild - Creature * / *]]) [Zone Changer: Aven Interrupter (9)]
+LAND: Cavern of Souls (319) picked {W}
+LAND: Cavern of Souls (319) picked {W}
+LAND: Cavern of Souls (319) picked {W}
+MANA: Cavern of Souls (319) - {T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.
+STACK_ADD: Sisay cast The Queen of Dale
+STACK_RESOLVE: The Queen of Dale - Creature 2 / 1
+LAND: Mox Diamond (363) picked {G}
+LAND: Mox Diamond (363) picked {G}
+LAND: Mox Diamond (363) picked {G}
+MANA: Mox Diamond (363) - {T}: Add one mana of any color.
+STACK_ADD: Sisay cast Arbor Elf
+STACK_RESOLVE: Arbor Elf - Creature 1 / 1
+TURN: Turn 5 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Needleverge Pathway (60)
+MANA: Needleverge Pathway (60) - {T}: Add {R}.
+STACK_ADD: Winota cast Gamble
+STACK_ADD: Sisay triggered The Queen of Dale
+STACK_ADD: Sisay triggered Esper Sentinel
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Gamble (32), Activator: Winota, SpellAbility: Search your library for a card, put that card into your hand, discard a card at random, then shuffle.  ]
+DISCARD: Sisay discards Legolas's Quick Reflexes (352).
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, you recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.) [Card: Gamble (32), Activator: Winota, SpellAbility: Search your library for a card, put that card into your hand, discard a card at random, then shuffle.  ]
+DISCARD: Winota discards Jeska's Will (43).
+STACK_RESOLVE: Gamble (32) - Winota searches their library for a card, reveals it, puts it into their hand, then shuffles. Winota discards a card at random. Winota shuffles their library.
+MANA: Plateau (71) - {T}: Add {R}.
+MANA: Plains (65) - {T}: Add {W}.
+MANA: Gemstone Caverns (33) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+LAND: City of Brass (18) picked {W}
+LAND: City of Brass (18) picked {W}
+LAND: City of Brass (18) picked {W}
+MANA: City of Brass (18) - {T}: Add one mana of any color.
+STACK_ADD: Winota cast Winota, Joiner of Forces
+STACK_ADD: Winota triggered City of Brass
+DAMAGE: City of Brass (18) deals 1 non-combat damage to Winota.
+LIFE: Life: Winota 40 > 39
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (18)]
+STACK_RESOLVE: Winota, Joiner of Forces - Creature 4 / 4
+TURN: Turn 5 (RogSi)
+PHASE: RogSi's Main phase, precombat
+LAND: RogSi picked {B}
+LAND: RogSi picked {B}
+LAND: RogSi picked {B}
+MANA: Arcane Signet (105) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Badlands (107) - {T}: Add {B}.
+ZONE_CHANGE: Rograkh, Son of Rohgahh (202) was put into Graveyard from Battlefield.
+STACK_ADD: RogSi cast Diabolic Intent
+STACK_ADD: Sisay triggered The Queen of Dale
+STACK_ADD: Sisay triggered Esper Sentinel
+MANA: Watery Grave (196) - {T}: Add {U}.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Diabolic Intent (128), Activator: RogSi, SpellAbility: As an additional cost to cast this spell, sacrifice a creature. / Search your library for a card, put that card into your hand, then shuffle.]
+DISCARD: Sisay discards Snow-Covered Plains (378).
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, you recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.) [Card: Diabolic Intent (128), Activator: RogSi, SpellAbility: As an additional cost to cast this spell, sacrifice a creature. / Search your library for a card, put that card into your hand, then shuffle.]
+STACK_RESOLVE: Diabolic Intent (128) - RogSi searches their library for a card, reveals it, puts it into their hand, then shuffles.
+MANA: Fellwar Stone (131) - {T}: Add one mana of any color that a land an opponent controls could produce.
+STACK_ADD: RogSi cast Imperial Seal
+LIFE: Life: RogSi 35 > 33
+STACK_RESOLVE: Imperial Seal (146) - RogSi searches their library for a card, reveals it, puts it, then shuffles. RogSi loses 2 life.
+MANA: Underground Sea (189) - {T}: Add {U}.
+LAND: City of Brass (117) picked {B}
+LAND: City of Brass (117) picked {B}
+LAND: City of Brass (117) picked {B}
+MANA: City of Brass (117) - {T}: Add one mana of any color.
+STACK_ADD: RogSi cast Rograkh, Son of Rohgahh
+STACK_ADD: RogSi triggered City of Brass
+DAMAGE: City of Brass (117) deals 1 non-combat damage to RogSi.
+LIFE: Life: RogSi 33 > 32
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (117)]
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 5 (RogThras)
+PHASE: RogThras' Upkeep step
+STACK_ADD: RogThras triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: RogThras]
+PHASE: RogThras' Draw step
+STACK_ADD: RogThras triggered Mana Vault
+DAMAGE: Mana Vault (254) deals 1 non-combat damage to RogThras.
+LIFE: Life: RogThras 38 > 37
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: RogThras]
+PHASE: RogThras' Main phase, precombat
+MANA: Taiga (288) - {T}: Add {G}.
+LIFE: Life: RogThras 37 > 36
+LAND: Mana Confluence (253) picked {G}
+LAND: Mana Confluence (253) picked {G}
+LAND: Mana Confluence (253) picked {G}
+MANA: Mana Confluence (253) - {T}, Pay 1 life: Add one mana of any color.
+MANA: Volcanic Island (298) - {T}: Add {U}.
+MANA: Minamo, School at Water's Edge (257) - {T}: Add {U}.
+LAND: Relic of Legends (271) picked {G}
+LAND: Relic of Legends (271) picked {G}
+LAND: Relic of Legends (271) picked {G}
+MANA: Relic of Legends (271) - {T}: Add one mana of any color.
+STACK_ADD: RogThras cast Finale of Devastation
+STACK_ADD: Sisay triggered The Queen of Dale
+STACK_ADD: Sisay triggered Esper Sentinel
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Finale of Devastation (233), Activator: RogThras, SpellAbility: Search your library and/or graveyard for a creature card with mana value X or less and put it onto the battlefield. If you search your library this way, shuffle. If X is 10 or more, creatures you control get +X/+X and gain haste until end of turn.]
+DISCARD: Sisay discards Awakening (311).
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, you recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.) [Card: Finale of Devastation (233), Activator: RogThras, SpellAbility: Search your library and/or graveyard for a creature card with mana value X or less and put it onto the battlefield. If you search your library this way, shuffle. If X is 10 or more, creatures you control get +X/+X and gain haste until end of turn.]
+STACK_RESOLVE: Finale of Devastation (233) - RogThras searches their library and/or graveyard for a creature card, puts it onto the battlefield, then shuffles if they searched their library. If X is 10 or more, creatures you control get +X/+X and gain haste until end of turn. (X=3)
+STACK_ADD: RogThras triggered Eternal Witness targeting [Louisoix's Sacrifice (251)]
+STACK_ADD: Sisay cast Endurance
+STACK_RESOLVE: Endurance (Evoked)
+STACK_ADD: Sisay triggered Endurance
+STACK_ADD: Sisay triggered Endurance targeting [RogThras]
+STACK_RESOLVE: When Endurance enters, up to one target player puts all the cards from their graveyard on the bottom of their library in a random order. (Targeting: [[RogThras]]) [Zone Changer: Endurance (332)]
+ZONE_CHANGE: Endurance (332) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Evoke (You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters.) [Zone Changer: Endurance (332)]
+STACK_RESOLVE: Eternal Witness ability fizzles.
+TURN: Turn 5 (Sisay)
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Savannah (371)
+MANA: Plains (368) - {T}: Add {W}.
+MANA: Savannah (371) - {T}: Add {G}.
+STACK_ADD: Sisay cast Ashaya, Soul of the Wild
+STACK_ADD: RogSi cast Pact of Negation targeting [Ashaya, Soul of the Wild - Creature * / * (without paying its mana cost)]
+STACK_ADD: Sisay triggered The Queen of Dale
+STACK_ADD: Sisay triggered Esper Sentinel
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+STACK_ADD: Sisay cast Veil of Summer
+STACK_RESOLVE: Veil of Summer (391) - Draw a card if an opponent has cast a blue or black spell this turn. Spells you control can't be countered this turn. You and permanents you control gain hexproof from blue and from black until end of turn. Plains (368), Esper Sentinel (334), Cavern of Souls (319), Tataru Taru (384), Gaea's Cradle (341), Mox Diamond (363), Linvala, Keeper of Silence (354), Magus of the Candelabra (358), Captain Sisay (403), Shang-Chi, Master of Kung Fu (374), The Queen of Dale (388), Arbor Elf (306), Human Soldier Token (410), Human Soldier Token (412), Savannah (371) and Sisay gain hexproof black and hexproof blue until end of turn.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Pact of Negation (167), Activator: RogSi, SpellAbility: Counter target spell. At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game. ]
+DISCARD: Sisay discards Utopia Sprawl (390).
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, you recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.) [Card: Pact of Negation (167), Activator: RogSi, SpellAbility: Counter target spell. At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game. ]
+STACK_RESOLVE: Pact of Negation (167) - Counter Ashaya, Soul of the Wild (308). At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game.
+STACK_RESOLVE: Ashaya, Soul of the Wild - Creature * / * (Plotted)
+STACK_ADD: Sisay activated Captain Sisay
+MANA: Plains (68) - {T}: Add {W}.
+STACK_ADD: Winota cast Swords to Plowshares targeting [Ashaya, Soul of the Wild (308)]
+STACK_ADD: Sisay triggered The Queen of Dale
+STACK_ADD: Sisay triggered Esper Sentinel
+STACK_ADD: Sisay cast Chord of Calling
+STACK_RESOLVE: Chord of Calling (320) - Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle. (X=4)
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Swords to Plowshares (90), Activator: Winota, SpellAbility: Exile target creature. Its controller gains life equal to its power.]
+DISCARD: Sisay discards Chrome Mox (321).
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, you recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.) [Card: Swords to Plowshares (90), Activator: Winota, SpellAbility: Exile target creature. Its controller gains life equal to its power.]
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Human Soldier Token (418)]
+MANA: Esper Sentinel (334) - {T}: Add {G}.
+MANA: Tataru Taru (384) - {T}: Add {G}.
+MANA: Linvala, Keeper of Silence (354) - {T}: Add {G}.
+MANA: The Queen of Dale (388) - {T}: Add {G}.
+MANA: Arbor Elf (306) - {T}: Add {G}.
+MANA: Emiel the Blessed (331) - {T}: Add {G}.
+MANA: Shang-Chi, Master of Kung Fu (374) - {T}: Add {G}.
+STACK_ADD: Sisay activated Magus of the Candelabra targeting [Gaea's Cradle (341)]
+STACK_RESOLVE: Magus of the Candelabra (358) - Untap Gaea's Cradle (341). (X=1)
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Ashaya, Soul of the Wild (308)]
+ZONE_CHANGE: Ashaya, Soul of the Wild (308) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Ashaya, Soul of the Wild (308). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Ashaya, Soul of the Wild (308)]
+STACK_RESOLVE: Swords to Plowshares ability fizzles.
+STACK_RESOLVE: Captain Sisay (403) - Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+LAND: Mox Diamond (363) picked {W}
+LAND: Mox Diamond (363) picked {W}
+LAND: Mox Diamond (363) picked {W}
+MANA: Mox Diamond (363) - {T}: Add one mana of any color.
+STACK_ADD: Sisay cast Kutzil, Malamet Exemplar
+STACK_RESOLVE: Kutzil, Malamet Exemplar - Creature 3 / 3
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Kutzil, Malamet Exemplar (351)]
+STACK_ADD: Sisay cast Karn, the Great Creator
+EFFECT_REPLACED: Karn, the Great Creator enters with five loyalty counters on it.
+STACK_RESOLVE: Karn, the Great Creator
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Tataru Taru (384)]
+ZONE_CHANGE: Tataru Taru (384) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Tataru Taru (384). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: When Tataru Taru enters, you draw a card and target opponent may draw a card. (Targeting: [[Winota]]) [Zone Changer: Tataru Taru (384)]
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: Scions' Secretary — Whenever an opponent draws a card, if it isn't that player's turn, create a tapped Treasure token. This ability triggers only once each turn. [Player: Winota]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Tataru Taru (384)]
+STACK_ADD: Sisay cast Seedborn Muse
+STACK_RESOLVE: Seedborn Muse - Creature 2 / 4
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Seedborn Muse (372)]
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Tataru Taru (384)]
+ZONE_CHANGE: Tataru Taru (384) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Tataru Taru (384). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: When Tataru Taru enters, you draw a card and target opponent may draw a card. (Targeting: [[Winota]]) [Zone Changer: Tataru Taru (384)]
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: Scions' Secretary — Whenever an opponent draws a card, if it isn't that player's turn, create a tapped Treasure token. This ability triggers only once each turn. [Player: Winota]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Tataru Taru (384)]
+STACK_ADD: Sisay cast Sol Ring
+STACK_RESOLVE: Sol Ring
+MANA: Sol Ring (379) - {T}: Add {C}{C}.
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Tataru Taru (384)]
+ZONE_CHANGE: Tataru Taru (384) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Tataru Taru (384). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: When Tataru Taru enters, you draw a card and target opponent may draw a card. (Targeting: [[Winota]]) [Zone Changer: Tataru Taru (384)]
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: Scions' Secretary — Whenever an opponent draws a card, if it isn't that player's turn, create a tapped Treasure token. This ability triggers only once each turn. [Player: Winota]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Tataru Taru (384)]
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Tataru Taru (384)]
+ZONE_CHANGE: Tataru Taru (384) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Tataru Taru (384). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: When Tataru Taru enters, you draw a card and target opponent may draw a card. (Targeting: [[Winota]]) [Zone Changer: Tataru Taru (384)]
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: Scions' Secretary — Whenever an opponent draws a card, if it isn't that player's turn, create a tapped Treasure token. This ability triggers only once each turn. [Player: Winota]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Tataru Taru (384)]
+STACK_ADD: Sisay cast Llanowar Elves
+STACK_RESOLVE: Llanowar Elves - Creature 1 / 1
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Llanowar Elves (355)]
+STACK_ADD: Sisay activated Karn, the Great Creator targeting []
+STACK_RESOLVE: Karn, the Great Creator (350) - It has base power and toughness 0/0 and becomes an artifact creature until your next turn.
+TURN: Turn 6 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Command Tower (21)
+MANA: Gemstone Caverns (33) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_ADD: Winota cast Sol Ring
+STACK_ADD: Sisay triggered The Queen of Dale
+STACK_ADD: Sisay triggered Esper Sentinel
+MANA: Needleverge Pathway (60) - {T}: Add {R}.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Sol Ring (86), Activator: Winota, SpellAbility: Sol Ring]
+DISCARD: Sisay discards Bridgeworks Battle (316).
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, you recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.) [Card: Sol Ring (86), Activator: Winota, SpellAbility: Sol Ring]
+STACK_ADD: Sisay triggered Emiel the Blessed
+MANA: Plains (368) - {T}: Add {W}.
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Human Soldier Token (428)]
+STACK_RESOLVE: Sol Ring
+MANA: Plains (65) - {T}: Add {W}.
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+MANA: Command Tower (21) - {T}: Add one mana of any color in your commander's color identity.
+LAND: City of Brass (18) picked {W}
+LAND: City of Brass (18) picked {W}
+LAND: City of Brass (18) picked {W}
+MANA: City of Brass (18) - {T}: Add one mana of any color.
+MANA: Plateau (71) - {T}: Add {W}.
+STACK_ADD: Winota cast Myrel, Shield of Argive
+STACK_ADD: Winota triggered City of Brass
+DAMAGE: City of Brass (18) deals 1 non-combat damage to Winota.
+LIFE: Life: Winota 39 > 38
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (18)]
+STACK_RESOLVE: Myrel, Shield of Argive - Creature 3 / 4
+STACK_ADD: Winota cast Ornithopter
+STACK_RESOLVE: Ornithopter - Creature 0 / 2
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Aven Interrupter (9) to attack Karn, the Great Creator (350).
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Aven Interrupter (9)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: Sisay didn't block Aven Interrupter (9). / Sisay assigned Human Soldier Token (410) to block Blade Historian (12).
+PHASE: Winota's First Strike Damage Step
+DAMAGE: Blade Historian (12) deals 2 damage to Human Soldier Token (410).
+ZONE_CHANGE: Human Soldier Token (410) was put into Graveyard from Battlefield.
+TURN: Turn 6 (RogSi)
+PHASE: RogSi's Upkeep step
+STACK_ADD: RogSi triggered Pact of Negation
+MANA: Underground Sea (189) - {T}: Add {U}.
+MANA: Watery Grave (196) - {T}: Add {U}.
+MANA: Badlands (107) - {T}: Add {B}.
+LAND: City of Brass (117) picked {U}
+LAND: City of Brass (117) picked {U}
+LAND: City of Brass (117) picked {U}
+MANA: City of Brass (117) - {T}: Add one mana of any color.
+STACK_RESOLVE: At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game. [Phase: RogSi]
+TURN: Turn 6 (RogThras)
+PHASE: RogThras' Upkeep step
+STACK_ADD: RogThras triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: RogThras]
+PHASE: RogThras' Draw step
+STACK_ADD: RogThras triggered Mana Vault
+DAMAGE: Mana Vault (254) deals 1 non-combat damage to RogThras.
+LIFE: Life: RogThras 36 > 35
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: RogThras]
+PHASE: RogThras' Main phase, precombat
+MANA: Minamo, School at Water's Edge (257) - {T}: Add {U}.
+STACK_ADD: RogThras cast Mystic Remora
+STACK_ADD: Sisay triggered The Queen of Dale
+STACK_ADD: Sisay triggered Esper Sentinel
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Mystic Remora (263), Activator: RogThras, SpellAbility: Mystic Remora]
+DISCARD: Sisay discards Emergence Zone (330).
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, you recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.) [Card: Mystic Remora (263), Activator: RogThras, SpellAbility: Mystic Remora]
+STACK_RESOLVE: Mystic Remora
+TURN: Turn 6 (Sisay)
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Verdant Catacombs (392)
+MANA: Sol Ring (379) - {T}: Add {C}{C}.
+MANA: Plains (368) - {T}: Add {W}.
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Tataru Taru (384)]
+ZONE_CHANGE: Tataru Taru (384) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Tataru Taru (384). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: When Tataru Taru enters, you draw a card and target opponent may draw a card. (Targeting: [[Winota]]) [Zone Changer: Tataru Taru (384)]
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: Scions' Secretary — Whenever an opponent draws a card, if it isn't that player's turn, create a tapped Treasure token. This ability triggers only once each turn. [Player: Winota]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Tataru Taru (384)]
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Tataru Taru (384)]
+ZONE_CHANGE: Tataru Taru (384) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Tataru Taru (384). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: When Tataru Taru enters, you draw a card and target opponent may draw a card. (Targeting: [[Winota]]) [Zone Changer: Tataru Taru (384)]
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: Scions' Secretary — Whenever an opponent draws a card, if it isn't that player's turn, create a tapped Treasure token. This ability triggers only once each turn. [Player: Winota]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Tataru Taru (384)]
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Tataru Taru (384)]
+ZONE_CHANGE: Tataru Taru (384) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Tataru Taru (384). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: When Tataru Taru enters, you draw a card and target opponent may draw a card. (Targeting: [[RogThras]]) [Zone Changer: Tataru Taru (384)]
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: Scions' Secretary — Whenever an opponent draws a card, if it isn't that player's turn, create a tapped Treasure token. This ability triggers only once each turn. [Player: RogThras]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Tataru Taru (384)]
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Tataru Taru (384)]
+ZONE_CHANGE: Tataru Taru (384) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Tataru Taru (384). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: When Tataru Taru enters, you draw a card and target opponent may draw a card. (Targeting: [[Winota]]) [Zone Changer: Tataru Taru (384)]
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: Scions' Secretary — Whenever an opponent draws a card, if it isn't that player's turn, create a tapped Treasure token. This ability triggers only once each turn. [Player: Winota]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Tataru Taru (384)]
+STACK_ADD: Sisay cast Toph, the Blind Bandit
+STACK_RESOLVE: Toph, the Blind Bandit - Creature * / 3
+STACK_ADD: Sisay triggered Toph, the Blind Bandit targeting [Savannah (371)]
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Savannah (371)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: Sisay cast Formidable Speaker
+STACK_RESOLVE: Formidable Speaker - Creature 2 / 4
+STACK_ADD: Sisay triggered Formidable Speaker
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Formidable Speaker (339)]
+DISCARD: Sisay discards Lush Portico (357).
+STACK_RESOLVE: When this creature enters, you may discard a card. If you do, search your library for a creature card, reveal it, put it into your hand, then shuffle. [Zone Changer: Formidable Speaker (339)]
+STACK_ADD: Sisay cast Marvin, Murderous Mimic
+STACK_RESOLVE: Marvin, Murderous Mimic - Creature 2 / 2
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Marvin, Murderous Mimic (361)]
+ZONE_CHANGE: Treasure Token (420) was put into Graveyard from Battlefield.
+LAND: Treasure Token (420) picked {G}
+LAND: Treasure Token (420) picked {G}
+MANA: Treasure Token (420) - {T}, Sacrifice this token: Add one mana of any color.
+LAND: Shang-Chi, Master of Kung Fu (374) picked {G}
+LAND: Shang-Chi, Master of Kung Fu (374) picked {G}
+MANA: Shang-Chi, Master of Kung Fu (374) - {T}: Add two mana of any one color. Spend this mana only to activate abilities of creature sources.
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Tataru Taru (384)]
+ZONE_CHANGE: Tataru Taru (384) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Tataru Taru (384). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: When Tataru Taru enters, you draw a card and target opponent may draw a card. (Targeting: [[RogThras]]) [Zone Changer: Tataru Taru (384)]
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: Scions' Secretary — Whenever an opponent draws a card, if it isn't that player's turn, create a tapped Treasure token. This ability triggers only once each turn. [Player: RogThras]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Tataru Taru (384)]
+LAND: Mox Diamond (363) picked {G}
+LAND: Mox Diamond (363) picked {G}
+MANA: Mox Diamond (363) - {T}: Add one mana of any color.
+STACK_ADD: Sisay cast Elvish Mystic
+STACK_RESOLVE: Elvish Mystic - Creature 1 / 1
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Elvish Mystic (328)]
+PHASE: Sisay's Declare Attackers Step
+COMBAT: Sisay assigned Ashaya, Soul of the Wild (308) to attack Winota.
+PHASE: Sisay's Declare Blockers Step
+COMBAT: Winota assigned Ornithopter (62) to block Ashaya, Soul of the Wild (308).
+PHASE: Sisay's Combat Damage Step
+DAMAGE: Ashaya, Soul of the Wild (308) deals 22 damage to Ornithopter (62).
+ZONE_CHANGE: Ornithopter (62) was put into Graveyard from Battlefield.
+TURN: Turn 7 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Plains (66)
+MANA: Plains (66) - {T}: Add {W}.
+MANA: Gemstone Caverns (33) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+MANA: Needleverge Pathway (60) - {T}: Add {R}.
+STACK_ADD: Winota cast Eidolon of Rhetoric
+STACK_RESOLVE: Eidolon of Rhetoric - Creature 1 / 4
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Aven Interrupter (9), Myrel, Shield of Argive (59), Blade Historian (12) and Winota, Joiner of Forces (100) to attack Karn, the Great Creator (350).
+STACK_ADD: Winota triggered Myrel, Shield of Argive
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Aven Interrupter (9)]
+STACK_RESOLVE: Whenever Myrel, Shield of Argive attacks, create X 1/1 colorless Soldier artifact creature tokens, where X is the number of Soldiers you control. [Attacker: Myrel, Shield of Argive (59)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: Sisay didn't block Aven Interrupter (9). / Sisay didn't block Myrel, Shield of Argive (59). / Sisay didn't block Blade Historian (12). / Sisay assigned Ashaya, Soul of the Wild (308) to block Winota, Joiner of Forces (100). / Sisay didn't block Boromir, Warden of the Tower (15).
+PHASE: Winota's First Strike Damage Step
+DAMAGE: Winota, Joiner of Forces (100) deals 4 damage to Ashaya, Soul of the Wild (308).
+ZONE_CHANGE: Karn, the Great Creator (350) was put into Graveyard from Battlefield.
+PHASE: Winota's Combat Damage Step
+DAMAGE: Winota, Joiner of Forces (100) deals 4 damage to Ashaya, Soul of the Wild (308).
+DAMAGE: Ashaya, Soul of the Wild (308) deals 22 damage to Winota, Joiner of Forces (100).
+ZONE_CHANGE: Winota, Joiner of Forces (100) was put into Graveyard from Battlefield.
+TURN: Turn 7 (RogThras)
+PHASE: RogThras' Upkeep step
+STACK_ADD: RogThras triggered Mystic Remora
+STACK_ADD: RogThras triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: RogThras]
+MANA: Taiga (288) - {T}: Add {G}.
+STACK_RESOLVE: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.) [Phase: RogThras]
+PHASE: RogThras' Draw step
+STACK_ADD: RogThras triggered Mana Vault
+DAMAGE: Mana Vault (254) deals 1 non-combat damage to RogThras.
+LIFE: Life: RogThras 35 > 34
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: RogThras]
+TURN: Turn 7 (Sisay)
+PHASE: Sisay's Main phase, precombat
+MANA: Plains (368) - {T}: Add {W}.
+STACK_ADD: Sisay cast Swords to Plowshares targeting [Thrasios, Triton Hero (303)]
+STACK_ADD: RogThras triggered Mystic Remora
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Swords to Plowshares (381), Activator: Sisay, SpellAbility: Exile target creature. Its controller gains life equal to its power.]
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: Scions' Secretary — Whenever an opponent draws a card, if it isn't that player's turn, create a tapped Treasure token. This ability triggers only once each turn. [Player: RogThras]
+ZONE_CHANGE: Thrasios, Triton Hero (303) was put into Exile from Battlefield.
+LIFE: Life: RogThras 34 > 35
+STACK_RESOLVE: Swords to Plowshares (381) - Exile Thrasios, Triton Hero (303). RogThras gains life equal to its power.
+LAND: Sisay played Windswept Heath (397)
+LIFE: Life: Sisay 40 > 39
+ZONE_CHANGE: Windswept Heath (397) was put into Graveyard from Battlefield.
+STACK_ADD: Sisay activated Windswept Heath
+STACK_RESOLVE: Windswept Heath (397) - Sisay searches their library for a Forest or Plains card, puts it onto the battlefield, then shuffles.
+ZONE_CHANGE: Treasure Token (422) was put into Graveyard from Battlefield.
+LAND: Treasure Token (422) picked {G}
+LAND: Treasure Token (422) picked {G}
+MANA: Treasure Token (422) - {T}, Sacrifice this token: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (424) was put into Graveyard from Battlefield.
+LAND: Treasure Token (424) picked {G}
+LAND: Treasure Token (424) picked {G}
+MANA: Treasure Token (424) - {T}, Sacrifice this token: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (426) was put into Graveyard from Battlefield.
+LAND: Treasure Token (426) picked {G}
+LAND: Treasure Token (426) picked {G}
+MANA: Treasure Token (426) - {T}, Sacrifice this token: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (430) was put into Graveyard from Battlefield.
+LAND: Treasure Token (430) picked {G}
+LAND: Treasure Token (430) picked {G}
+MANA: Treasure Token (430) - {T}, Sacrifice this token: Add one mana of any color.
+MANA: Sol Ring (379) - {T}: Add {C}{C}.
+ZONE_CHANGE: Treasure Token (432) was put into Graveyard from Battlefield.
+LAND: Treasure Token (432) picked {G}
+LAND: Treasure Token (432) picked {G}
+MANA: Treasure Token (432) - {T}, Sacrifice this token: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (434) was put into Graveyard from Battlefield.
+LAND: Treasure Token (434) picked {G}
+LAND: Treasure Token (434) picked {G}
+MANA: Treasure Token (434) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Toph, the Blind Bandit targeting [Verdant Catacombs (392)]
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Verdant Catacombs (392)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: Sisay activated Marvin, Murderous Mimic targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Marvin, Murderous Mimic (361) - Exile Toph, the Blind Bandit (389). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Toph, the Blind Bandit targeting [Forest (338)]
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Forest (338)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Treasure Token (436) was put into Graveyard from Battlefield.
+LAND: Treasure Token (436) picked {G}
+LAND: Treasure Token (436) picked {G}
+MANA: Treasure Token (436) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Toph, the Blind Bandit targeting [Cavern of Souls (319)]
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Cavern of Souls (319)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+PHASE: Sisay's Declare Attackers Step
+COMBAT: Sisay assigned Esper Sentinel (334), Cavern of Souls (319), Linvala, Keeper of Silence (354), Magus of the Candelabra (358), Captain Sisay (403), Shang-Chi, Master of Kung Fu (374), The Queen of Dale (388), Arbor Elf (306), Human Soldier Token (412), Savannah (371), Human Soldier Token (416), Emiel the Blessed (331), Human Soldier Token (418), Ashaya, Soul of the Wild (308), Kutzil, Malamet Exemplar (351), Seedborn Muse (372), Llanowar Elves (355), Human Soldier Token (428), Verdant Catacombs (392), Formidable Speaker (339), Marvin, Murderous Mimic (361), Elvish Mystic (328) and Forest (338) to attack RogThras.
+PHASE: Sisay's Declare Blockers Step
+COMBAT: RogThras didn't block Esper Sentinel (334). / RogThras didn't block Cavern of Souls (319). / RogThras didn't block Linvala, Keeper of Silence (354). / RogThras didn't block Magus of the Candelabra (358). / RogThras didn't block Captain Sisay (403). / RogThras didn't block Shang-Chi, Master of Kung Fu (374). / RogThras didn't block The Queen of Dale (388). / RogThras didn't block Arbor Elf (306). / RogThras didn't block Human Soldier Token (412). / RogThras didn't block Savannah (371). / RogThras didn't block Human Soldier Token (416). / RogThras didn't block Emiel the Blessed (331). / RogThras didn't block Human Soldier Token (418). / RogThras didn't block Ashaya, Soul of the Wild (308). / RogThras didn't block Kutzil, Malamet Exemplar (351). / RogThras didn't block Seedborn Muse (372). / RogThras didn't block Llanowar Elves (355). / RogThras didn't block Human Soldier Token (428). / RogThras didn't block Verdant Catacombs (392). / RogThras didn't block Formidable Speaker (339). / RogThras didn't block Marvin, Murderous Mimic (361). / RogThras didn't block Elvish Mystic (328). / RogThras didn't block Forest (338).
+PHASE: Sisay's Combat Damage Step
+DAMAGE: Esper Sentinel (334) deals 1 combat damage to RogThras.
+DAMAGE: Cavern of Souls (319) deals 2 combat damage to RogThras.
+DAMAGE: Linvala, Keeper of Silence (354) deals 3 combat damage to RogThras.
+DAMAGE: Magus of the Candelabra (358) deals 1 combat damage to RogThras.
+DAMAGE: Captain Sisay (403) deals 2 combat damage to RogThras.
+DAMAGE: Shang-Chi, Master of Kung Fu (374) deals 2 combat damage to RogThras.
+DAMAGE: The Queen of Dale (388) deals 2 combat damage to RogThras.
+DAMAGE: Arbor Elf (306) deals 1 combat damage to RogThras.
+DAMAGE: Human Soldier Token (412) deals 1 combat damage to RogThras.
+DAMAGE: Savannah (371) deals 2 combat damage to RogThras.
+DAMAGE: Human Soldier Token (416) deals 1 combat damage to RogThras.
+DAMAGE: Emiel the Blessed (331) deals 4 combat damage to RogThras.
+DAMAGE: Human Soldier Token (418) deals 1 combat damage to RogThras.
+DAMAGE: Ashaya, Soul of the Wild (308) deals 23 combat damage to RogThras.
+DAMAGE: Kutzil, Malamet Exemplar (351) deals 3 combat damage to RogThras.
+DAMAGE: Seedborn Muse (372) deals 2 combat damage to RogThras.
+DAMAGE: Llanowar Elves (355) deals 1 combat damage to RogThras.
+DAMAGE: Human Soldier Token (428) deals 2 combat damage to RogThras.
+DAMAGE: Verdant Catacombs (392) deals 2 combat damage to RogThras.
+DAMAGE: Formidable Speaker (339) deals 2 combat damage to RogThras.
+DAMAGE: Marvin, Murderous Mimic (361) deals 2 combat damage to RogThras.
+DAMAGE: Elvish Mystic (328) deals 1 combat damage to RogThras.
+DAMAGE: Forest (338) deals 2 combat damage to RogThras.
+LIFE: Life: RogThras 35 > -28
+STACK_ADD: Sisay triggered Kutzil, Malamet Exemplar
+STACK_RESOLVE: Whenever one or more creatures you control each with power greater than its base power deals combat damage to a player, draw a card. [Damaged: RogThras, Amount: 10]
+TURN: Turn 8 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Battlefield Forge (11)
+MANA: Plateau (71) - {T}: Add {R}.
+MANA: Plains (65) - {T}: Add {W}.
+MANA: Gemstone Caverns (33) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+MANA: Needleverge Pathway (60) - {T}: Add {R}.
+LAND: Winota picked {W}
+MANA: Command Tower (21) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Plains (66) - {T}: Add {W}.
+STACK_ADD: Winota cast Winota, Joiner of Forces
+STACK_RESOLVE: Winota, Joiner of Forces - Creature 4 / 4
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Aven Interrupter (9), Myrel, Shield of Argive (59), Eidolon of Rhetoric (26), Soldier Token (440) and Soldier Token (441) to attack Sisay.
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Myrel, Shield of Argive
+STACK_RESOLVE: Whenever Myrel, Shield of Argive attacks, create X 1/1 colorless Soldier artifact creature tokens, where X is the number of Soldiers you control. [Attacker: Myrel, Shield of Argive (59)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Aven Interrupter (9)]
+STACK_ADD: Winota triggered Recruiter of the Guard
+STACK_RESOLVE: When Recruiter of the Guard enters, you may search your library for a creature card with toughness 2 or less, reveal it, put it into your hand, then shuffle. [Zone Changer: Recruiter of the Guard (77)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Eidolon of Rhetoric (26)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Soldier Token (440)]
+STACK_ADD: Winota triggered Ranger-Captain of Eos
+STACK_RESOLVE: When Ranger-Captain of Eos enters, you may search your library for a creature card with mana value 1 or less, reveal that card, reveal it, put it into your hand, then shuffle. [Zone Changer: Ranger-Captain of Eos (76)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Soldier Token (441)]
+STACK_ADD: Winota triggered Imperial Recruiter
+STACK_RESOLVE: When Imperial Recruiter enters, search your library for a creature card with power 2 or less, reveal it, put it into your hand, then shuffle. [Zone Changer: Imperial Recruiter (41)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: Sisay didn't block Aven Interrupter (9). / Sisay assigned Ashaya, Soul of the Wild (308) to block Myrel, Shield of Argive (59). / Sisay assigned Human Soldier Token (412) to block Eidolon of Rhetoric (26). / Sisay assigned Human Soldier Token (416) to block Soldier Token (440). / Sisay assigned Human Soldier Token (418) to block Soldier Token (441). / Sisay assigned Savannah (371) to block Recruiter of the Guard (77). / Sisay assigned Forest (338) to block Angrath's Marauders (4). / Sisay assigned Verdant Catacombs (392) to block Ranger-Captain of Eos (76). / Sisay assigned Cavern of Souls (319) to block Imperial Recruiter (41).
+PHASE: Winota's First Strike Damage Step
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+DAMAGE: Aven Interrupter (9) deals 4 combat damage to Sisay.
+DAMAGE: Myrel, Shield of Argive (59) deals 6 damage to Ashaya, Soul of the Wild (308).
+DAMAGE: Eidolon of Rhetoric (26) deals 2 damage to Human Soldier Token (412).
+DAMAGE: Soldier Token (440) deals 2 damage to Human Soldier Token (416).
+DAMAGE: Soldier Token (441) deals 2 damage to Human Soldier Token (418).
+DAMAGE: Recruiter of the Guard (77) deals 2 damage to Savannah (371).
+DAMAGE: Angrath's Marauders (4) deals 8 damage to Forest (338).
+DAMAGE: Ranger-Captain of Eos (76) deals 6 damage to Verdant Catacombs (392).
+DAMAGE: Imperial Recruiter (41) deals 2 damage to Cavern of Souls (319).
+LIFE: Life: Sisay 39 > 35
+ZONE_CHANGE: Cavern of Souls (319) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Human Soldier Token (412) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Savannah (371) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Human Soldier Token (416) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Human Soldier Token (418) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Verdant Catacombs (392) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Forest (338) was put into Graveyard from Battlefield.
+STACK_ADD: Sisay triggered Toph, the Blind Bandit
+STACK_ADD: Sisay triggered Toph, the Blind Bandit
+STACK_ADD: Sisay triggered Toph, the Blind Bandit
+STACK_ADD: Sisay triggered Toph, the Blind Bandit
+EFFECT_REPLACED: As Cavern of Souls enters, choose a creature type.
+STACK_RESOLVE: When it dies or is exiled, return it to the battlefield tapped. ([Cavern of Souls (319)]) [Zone Changer: Cavern of Souls (319)]
+STACK_RESOLVE: When it dies or is exiled, return it to the battlefield tapped. ([Savannah (371)]) [Zone Changer: Savannah (371)]
+STACK_RESOLVE: When it dies or is exiled, return it to the battlefield tapped. ([Verdant Catacombs (392)]) [Zone Changer: Verdant Catacombs (392)]
+STACK_RESOLVE: When it dies or is exiled, return it to the battlefield tapped. ([Forest (338)]) [Zone Changer: Forest (338)]
+PHASE: Winota's Combat Damage Step
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+DAMAGE: Aven Interrupter (9) deals 4 combat damage to Sisay.
+DAMAGE: Myrel, Shield of Argive (59) deals 6 damage to Ashaya, Soul of the Wild (308).
+DAMAGE: Ashaya, Soul of the Wild (308) deals 23 damage to Myrel, Shield of Argive (59).
+LIFE: Life: Sisay 35 > 31
+ZONE_CHANGE: Myrel, Shield of Argive (59) was put into Graveyard from Battlefield.
+PHASE: Winota's Cleanup step
+DISCARD: Winota discards Thorn of Amethyst (94).
+DISCARD: Winota discards Witch Enchanter (98).
+DISCARD: Winota discards Wheel of Fortune (96).
+TURN: Turn 8 (Sisay)
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Eiganjo, Seat of the Empire (326)
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Toph, the Blind Bandit targeting [Cavern of Souls (319)]
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Cavern of Souls (319)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: Sisay activated Marvin, Murderous Mimic targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Marvin, Murderous Mimic (361) - Exile Toph, the Blind Bandit (389). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Toph, the Blind Bandit targeting [Savannah (371)]
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Savannah (371)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Toph, the Blind Bandit targeting [Verdant Catacombs (392)]
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: Sisay activated Marvin, Murderous Mimic targeting [Toph, the Blind Bandit (389)]
+MANA: Forest (338) - {T}: Add {G}.
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Marvin, Murderous Mimic (361) - Exile Toph, the Blind Bandit (389). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Toph, the Blind Bandit targeting [Eiganjo, Seat of the Empire (326)]
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Eiganjo, Seat of the Empire (326)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Verdant Catacombs (392)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+MANA: Plains (368) - {T}: Add {W}.
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Toph, the Blind Bandit targeting [Cavern of Souls (319)]
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Cavern of Souls (319)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+PHASE: Sisay's Declare Attackers Step
+COMBAT: Sisay assigned Esper Sentinel (334), Linvala, Keeper of Silence (354), Magus of the Candelabra (358), Captain Sisay (403), Shang-Chi, Master of Kung Fu (374), The Queen of Dale (388), Arbor Elf (306), Emiel the Blessed (331), Ashaya, Soul of the Wild (308), Kutzil, Malamet Exemplar (351), Seedborn Muse (372), Formidable Speaker (339), Marvin, Murderous Mimic (361), Human Soldier Token (428), Cavern of Souls (319), Savannah (371), Verdant Catacombs (392) and Eiganjo, Seat of the Empire (326) to attack Winota.
+PHASE: Sisay's Declare Blockers Step
+COMBAT: Winota didn't block Esper Sentinel (334). / Winota didn't block Linvala, Keeper of Silence (354). / Winota didn't block Magus of the Candelabra (358). / Winota assigned Winota, Joiner of Forces (100) to block Captain Sisay (403). / Winota assigned Soldier Token (447) to block Shang-Chi, Master of Kung Fu (374). / Winota assigned Blade Historian (12) to block The Queen of Dale (388). / Winota didn't block Arbor Elf (306). / Winota assigned Soldier Token (446) to block Emiel the Blessed (331). / Winota assigned Soldier Token (445) to block Ashaya, Soul of the Wild (308). / Winota assigned Soldier Token (448) to block Kutzil, Malamet Exemplar (351). / Winota didn't block Seedborn Muse (372). / Winota didn't block Formidable Speaker (339). / Winota assigned Boromir, Warden of the Tower (15) to block Marvin, Murderous Mimic (361). / Winota didn't block Human Soldier Token (428). / Winota didn't block Cavern of Souls (319). / Winota didn't block Savannah (371). / Winota didn't block Verdant Catacombs (392). / Winota didn't block Eiganjo, Seat of the Empire (326).
+PHASE: Sisay's Combat Damage Step
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+DAMAGE: Esper Sentinel (334) deals 1 combat damage to Winota.
+DAMAGE: Linvala, Keeper of Silence (354) deals 3 combat damage to Winota.
+DAMAGE: Magus of the Candelabra (358) deals 1 combat damage to Winota.
+DAMAGE: Captain Sisay (403) deals 2 damage to Winota, Joiner of Forces (100).
+DAMAGE: Shang-Chi, Master of Kung Fu (374) deals 2 damage to Soldier Token (447).
+DAMAGE: The Queen of Dale (388) deals 2 damage to Blade Historian (12).
+DAMAGE: Arbor Elf (306) deals 1 combat damage to Winota.
+DAMAGE: Emiel the Blessed (331) deals 4 damage to Soldier Token (446).
+DAMAGE: Ashaya, Soul of the Wild (308) deals 24 damage to Soldier Token (445).
+DAMAGE: Kutzil, Malamet Exemplar (351) deals 3 damage to Soldier Token (448).
+DAMAGE: Seedborn Muse (372) deals 2 combat damage to Winota.
+DAMAGE: Formidable Speaker (339) deals 2 combat damage to Winota.
+DAMAGE: Marvin, Murderous Mimic (361) deals 2 damage to Boromir, Warden of the Tower (15).
+DAMAGE: Human Soldier Token (428) deals 2 combat damage to Winota.
+DAMAGE: Cavern of Souls (319) deals 4 combat damage to Winota.
+DAMAGE: Savannah (371) deals 2 combat damage to Winota.
+DAMAGE: Verdant Catacombs (392) deals 2 combat damage to Winota.
+DAMAGE: Eiganjo, Seat of the Empire (326) deals 2 combat damage to Winota.
+DAMAGE: Blade Historian (12) deals 4 damage to The Queen of Dale (388).
+DAMAGE: Winota, Joiner of Forces (100) deals 8 damage to Captain Sisay (403).
+DAMAGE: Boromir, Warden of the Tower (15) deals 6 damage to Marvin, Murderous Mimic (361).
+DAMAGE: Soldier Token (445) deals 2 damage to Ashaya, Soul of the Wild (308).
+DAMAGE: Soldier Token (446) deals 2 damage to Emiel the Blessed (331).
+DAMAGE: Soldier Token (447) deals 2 damage to Shang-Chi, Master of Kung Fu (374).
+DAMAGE: Soldier Token (448) deals 2 damage to Kutzil, Malamet Exemplar (351).
+LIFE: Life: Winota 38 > 16
+ZONE_CHANGE: Captain Sisay (403) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Shang-Chi, Master of Kung Fu (374) was put into Graveyard from Battlefield.
+ZONE_CHANGE: The Queen of Dale (388) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Marvin, Murderous Mimic (361) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Soldier Token (445) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Soldier Token (446) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Soldier Token (447) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Soldier Token (448) was put into Graveyard from Battlefield.
+STACK_ADD: Sisay triggered Kutzil, Malamet Exemplar
+STACK_RESOLVE: Whenever one or more creatures you control each with power greater than its base power deals combat damage to a player, draw a card. [Damaged: Winota, Amount: 12]
+PHASE: Sisay's Main phase, postcombat
+LAND: Mox Diamond (363) picked {W}
+MANA: Mox Diamond (363) - {T}: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (443) was put into Graveyard from Battlefield.
+LAND: Treasure Token (443) picked {W}
+MANA: Treasure Token (443) - {T}, Sacrifice this token: Add one mana of any color.
+MANA: Sol Ring (379) - {T}: Add {C}{C}.
+MANA: Tataru Taru (384) - {T}: Add {G}.
+STACK_ADD: Sisay cast Solitude
+STACK_RESOLVE: Solitude - Creature 3 / 2
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Solitude targeting [Winota, Joiner of Forces (100)]
+ZONE_CHANGE: Winota, Joiner of Forces (100) was put into Exile from Battlefield.
+LIFE: Life: Winota 16 > 20
+STACK_RESOLVE: When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. (Targeting: [[Winota, Joiner of Forces (100)]]) [Zone Changer: Solitude (380)]
+MANA: Elvish Mystic (328) - {T}: Add {G}.
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Solitude (380)]
+TURN: Turn 9 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Mana Confluence (50)
+MANA: Plains (65) - {T}: Add {W}.
+MANA: Gemstone Caverns (33) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_ADD: Winota cast Hushbringer
+STACK_RESOLVE: Hushbringer - Creature 1 / 2
+TURN: Turn 9 (Sisay)
+PHASE: Sisay's Main phase, precombat
+MANA: Plains (368) - {T}: Add {W}.
+MANA: Llanowar Elves (355) - {T}: Add {G}.
+MANA: Sol Ring (379) - {T}: Add {C}{C}.
+LAND: Mox Diamond (363) picked {G}
+MANA: Mox Diamond (363) - {T}: Add one mana of any color.
+MANA: Elvish Mystic (328) - {T}: Add {G}.
+STACK_ADD: Sisay cast Captain Sisay
+STACK_RESOLVE: Captain Sisay - Creature 2 / 2
+PHASE: Sisay's Declare Attackers Step
+COMBAT: Sisay assigned Esper Sentinel (334), Linvala, Keeper of Silence (354), Magus of the Candelabra (358), Arbor Elf (306), Emiel the Blessed (331), Ashaya, Soul of the Wild (308), Kutzil, Malamet Exemplar (351), Seedborn Muse (372), Human Soldier Token (428), Formidable Speaker (339), Cavern of Souls (319), Savannah (371), Verdant Catacombs (392), Eiganjo, Seat of the Empire (326), Toph, the Blind Bandit (389) and Solitude (380) to attack Winota.
+PHASE: Sisay's Declare Blockers Step
+COMBAT: Winota didn't block Esper Sentinel (334). / Winota assigned Aven Interrupter (9) to block Linvala, Keeper of Silence (354). / Winota didn't block Magus of the Candelabra (358). / Winota didn't block Arbor Elf (306). / Winota assigned Angrath's Marauders (4) to block Emiel the Blessed (331). / Winota assigned Soldier Token (440) to block Ashaya, Soul of the Wild (308). / Winota assigned Eidolon of Rhetoric (26) to block Kutzil, Malamet Exemplar (351). / Winota assigned Recruiter of the Guard (77) to block Seedborn Muse (372). / Winota assigned Soldier Token (441) to block Human Soldier Token (428). / Winota assigned Imperial Recruiter (41) to block Formidable Speaker (339). / Winota assigned Ranger-Captain of Eos (76) to block Cavern of Souls (319). / Winota assigned Hushbringer (40) to block Savannah (371). / Winota didn't block Verdant Catacombs (392). / Winota didn't block Eiganjo, Seat of the Empire (326). / Winota assigned Boromir, Warden of the Tower (15) to block Toph, the Blind Bandit (389). / Winota assigned Blade Historian (12) to block Solitude (380).
+PHASE: Sisay's Combat Damage Step
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+DAMAGE: Esper Sentinel (334) deals 1 combat damage to Winota.
+DAMAGE: Linvala, Keeper of Silence (354) deals 3 damage to Aven Interrupter (9).
+DAMAGE: Magus of the Candelabra (358) deals 1 combat damage to Winota.
+DAMAGE: Arbor Elf (306) deals 1 combat damage to Winota.
+DAMAGE: Emiel the Blessed (331) deals 4 damage to Angrath's Marauders (4).
+DAMAGE: Ashaya, Soul of the Wild (308) deals 22 damage to Soldier Token (440).
+DAMAGE: Kutzil, Malamet Exemplar (351) deals 3 damage to Eidolon of Rhetoric (26).
+DAMAGE: Seedborn Muse (372) deals 2 damage to Recruiter of the Guard (77).
+DAMAGE: Human Soldier Token (428) deals 2 damage to Soldier Token (441).
+DAMAGE: Formidable Speaker (339) deals 2 damage to Imperial Recruiter (41).
+DAMAGE: Cavern of Souls (319) deals 4 damage to Ranger-Captain of Eos (76).
+DAMAGE: Savannah (371) deals 2 damage to Hushbringer (40).
+DAMAGE: Verdant Catacombs (392) deals 2 combat damage to Winota.
+DAMAGE: Eiganjo, Seat of the Empire (326) deals 2 combat damage to Winota.
+DAMAGE: Toph, the Blind Bandit (389) deals 13 damage to Boromir, Warden of the Tower (15).
+DAMAGE: Solitude (380) deals 4 damage to Blade Historian (12).
+LIFE: Life: Sisay 31 > 35
+DAMAGE: Soldier Token (440) deals 2 damage to Ashaya, Soul of the Wild (308).
+DAMAGE: Boromir, Warden of the Tower (15) deals 6 damage to Toph, the Blind Bandit (389).
+DAMAGE: Angrath's Marauders (4) deals 8 damage to Emiel the Blessed (331).
+DAMAGE: Ranger-Captain of Eos (76) deals 6 damage to Cavern of Souls (319).
+DAMAGE: Blade Historian (12) deals 4 damage to Solitude (380).
+DAMAGE: Eidolon of Rhetoric (26) deals 2 damage to Kutzil, Malamet Exemplar (351).
+DAMAGE: Aven Interrupter (9) deals 4 damage to Linvala, Keeper of Silence (354).
+DAMAGE: Recruiter of the Guard (77) deals 2 damage to Seedborn Muse (372).
+DAMAGE: Soldier Token (441) deals 2 damage to Human Soldier Token (428).
+DAMAGE: Imperial Recruiter (41) deals 2 damage to Formidable Speaker (339).
+DAMAGE: Hushbringer (40) deals 2 damage to Savannah (371).
+LIFE: Life: Winota 20 > 22
+LIFE: Life: Winota 22 > 15
+ZONE_CHANGE: Linvala, Keeper of Silence (354) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Emiel the Blessed (331) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Human Soldier Token (428) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Cavern of Souls (319) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Savannah (371) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Solitude (380) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Aven Interrupter (9) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Blade Historian (12) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Boromir, Warden of the Tower (15) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Soldier Token (440) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Soldier Token (441) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Recruiter of the Guard (77) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Angrath's Marauders (4) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Ranger-Captain of Eos (76) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Imperial Recruiter (41) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Hushbringer (40) was put into Graveyard from Battlefield.
+STACK_ADD: Sisay triggered Kutzil, Malamet Exemplar
+STACK_RESOLVE: Whenever one or more creatures you control each with power greater than its base power deals combat damage to a player, draw a card. [Damaged: Winota, Amount: 4]
+PHASE: Sisay's Main phase, postcombat
+LAND: Sisay played Gemstone Caverns (343)
+PHASE: Sisay's Cleanup step
+DISCARD: Sisay discards Flash Thompson, Spider-Fan (336).
+TURN: Turn 10 (Winota)
+PHASE: Winota's Main phase, precombat
+MANA: Needleverge Pathway (60) - {T}: Add {R}.
+MANA: Plateau (71) - {T}: Add {R}.
+MANA: Sol Ring (86) - {T}: Add {C}{C}.
+LAND: City of Brass (18) picked {W}
+MANA: City of Brass (18) - {T}: Add one mana of any color.
+STACK_ADD: Winota cast Port Razer
+STACK_ADD: Winota triggered City of Brass
+DAMAGE: City of Brass (18) deals 1 non-combat damage to Winota.
+LIFE: Life: Winota 15 > 14
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (18)]
+STACK_RESOLVE: Port Razer - Creature 4 / 4
+TURN: Turn 10 (Sisay)
+PHASE: Sisay's Declare Attackers Step
+COMBAT: Sisay assigned Esper Sentinel (334), Magus of the Candelabra (358), Arbor Elf (306), Ashaya, Soul of the Wild (308), Kutzil, Malamet Exemplar (351), Seedborn Muse (372), Llanowar Elves (355), Formidable Speaker (339), Elvish Mystic (328), Verdant Catacombs (392), Eiganjo, Seat of the Empire (326) and Captain Sisay (403) to attack Winota.
+PHASE: Sisay's Declare Blockers Step
+COMBAT: Winota didn't block Esper Sentinel (334). / Winota didn't block Magus of the Candelabra (358). / Winota didn't block Arbor Elf (306). / Winota didn't block Ashaya, Soul of the Wild (308). / Winota assigned Port Razer (72) to block Kutzil, Malamet Exemplar (351). / Winota didn't block Seedborn Muse (372). / Winota didn't block Llanowar Elves (355). / Winota didn't block Formidable Speaker (339). / Winota didn't block Elvish Mystic (328). / Winota assigned Eidolon of Rhetoric (26) to block Verdant Catacombs (392). / Winota didn't block Eiganjo, Seat of the Empire (326). / Winota didn't block Captain Sisay (403).
+PHASE: Sisay's Combat Damage Step
+DAMAGE: Esper Sentinel (334) deals 1 combat damage to Winota.
+DAMAGE: Magus of the Candelabra (358) deals 1 combat damage to Winota.
+DAMAGE: Arbor Elf (306) deals 1 combat damage to Winota.
+DAMAGE: Ashaya, Soul of the Wild (308) deals 17 combat damage to Winota.
+DAMAGE: Kutzil, Malamet Exemplar (351) deals 3 damage to Port Razer (72).
+DAMAGE: Seedborn Muse (372) deals 2 combat damage to Winota.
+DAMAGE: Llanowar Elves (355) deals 1 combat damage to Winota.
+DAMAGE: Formidable Speaker (339) deals 2 combat damage to Winota.
+DAMAGE: Elvish Mystic (328) deals 1 combat damage to Winota.
+DAMAGE: Verdant Catacombs (392) deals 2 damage to Eidolon of Rhetoric (26).
+DAMAGE: Eiganjo, Seat of the Empire (326) deals 2 combat damage to Winota.
+DAMAGE: Captain Sisay (403) deals 2 combat damage to Winota.
+DAMAGE: Port Razer (72) deals 4 damage to Kutzil, Malamet Exemplar (351).
+DAMAGE: Eidolon of Rhetoric (26) deals 1 damage to Verdant Catacombs (392).
+LIFE: Life: Winota 14 > -16
+PLAYER_CONTROL: Winota has restored control over themself
+PLAYER_CONTROL: RogSi has restored control over themself
+PLAYER_CONTROL: RogThras has restored control over themself
+PLAYER_CONTROL: Sisay has restored control over themself
+GAME_OUTCOME: Match Duration 48m : 49s
+GAME_OUTCOME: Winota has lost because life total reached 0
+GAME_OUTCOME: RogSi has lost due to effect of spell 'Pact of Negation'
+GAME_OUTCOME: RogThras has lost because life total reached 0
+GAME_OUTCOME: Sisay has won because all opponents have lost
+MATCH_RESULTS: Winota: 0 RogSi: 0 RogThras: 0 Sisay: 1

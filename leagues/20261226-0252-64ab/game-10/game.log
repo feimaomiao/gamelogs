@@ -1,0 +1,654 @@
+MULLIGAN: Yuriko has mulliganed down to 7 cards.
+MULLIGAN: BlueFarm has mulliganed down to 7 cards.
+MULLIGAN: Kinnan has mulliganed down to 7 cards.
+MULLIGAN: Kinnan has mulliganed down to 6 cards.
+MULLIGAN: Yuriko has kept a hand of 7 cards
+MULLIGAN: BlueFarm has kept a hand of 7 cards
+MULLIGAN: Kinnan has kept a hand of 6 cards
+MULLIGAN: RogThras has kept a hand of 7 cards
+TURN: Turn 1 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Snow-Covered Island (79)
+TURN: Turn 1 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+LAND: BlueFarm played Flooded Strand (132)
+LIFE: Life: BlueFarm 40 > 39
+ZONE_CHANGE: Flooded Strand (132) was put into Graveyard from Battlefield.
+STACK_ADD: BlueFarm activated Flooded Strand
+STACK_RESOLVE: Flooded Strand (132) - BlueFarm searches their library for a Plains or Island card, puts it onto the battlefield, then shuffles.
+MANA: Volcanic Island (196) - {T}: Add {U}.
+STACK_ADD: BlueFarm cast Mana Vault
+STACK_RESOLVE: Mana Vault
+TURN: Turn 1 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+EFFECT_REPLACED: Rejuvenating Springs enters tapped unless you have two or more opponents.
+LAND: Kinnan played Rejuvenating Springs (276)
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Rejuvenating Springs (276) - {T}: Add {G} or {U}.
+STACK_ADD: Kinnan cast Elvish Mystic
+STACK_RESOLVE: Elvish Mystic - Creature 1 / 1
+TURN: Turn 1 (RogThras)
+PHASE: RogThras' Main phase, precombat
+LAND: RogThras played Talon Gates of Madara (390)
+STACK_ADD: RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (390)]
+MANA: Talon Gates of Madara (390) - {T}: Add {C}.
+STACK_ADD: RogThras cast Sol Ring
+STACK_RESOLVE: Sol Ring
+MANA: Elvish Spirit Guide (327) - Exile Elvish Spirit Guide from your hand: Add {G}.
+MANA: Sol Ring (381) - {T}: Add {C}{C}.
+STACK_ADD: RogThras cast Six
+STACK_RESOLVE: Six - Creature 2 / 4
+STACK_ADD: RogThras cast Rograkh, Son of Rohgahh
+STACK_ADD: Yuriko cast Mindbreak Trap targeting [Rograkh, Son of Rohgahh - Creature 0 / 1]
+STACK_RESOLVE: Mindbreak Trap (51) - Exile any number of target spells. (Targeting: Rograkh, Son of Rohgahh (402))
+TURN: Turn 2 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Shizo, Death's Storehouse (74)
+TURN: Turn 2 (BlueFarm)
+PHASE: BlueFarm's Upkeep step
+STACK_ADD: BlueFarm triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: BlueFarm]
+PHASE: BlueFarm's Main phase, precombat
+LAND: BlueFarm played Marsh Flats (151)
+LIFE: Life: BlueFarm 39 > 38
+ZONE_CHANGE: Marsh Flats (151) was put into Graveyard from Battlefield.
+STACK_ADD: BlueFarm activated Marsh Flats
+STACK_RESOLVE: Marsh Flats (151) - BlueFarm searches their library for a Plains or Swamp card, puts it onto the battlefield, then shuffles.
+STACK_ADD: BlueFarm cast Lotus Petal
+STACK_RESOLVE: Lotus Petal
+MANA: Mana Vault (150) - {T}: Add {C}{C}{C}.
+MANA: Volcanic Island (196) - {T}: Add {R}.
+ZONE_CHANGE: Lotus Petal (148) was put into Graveyard from Battlefield.
+LAND: Lotus Petal (148) picked {U}
+LAND: Lotus Petal (148) picked {U}
+LAND: Lotus Petal (148) picked {U}
+MANA: Lotus Petal (148) - {T}, Sacrifice Lotus Petal: Add one mana of any color.
+STACK_ADD: BlueFarm cast Kraum, Ludevic's Opus
+STACK_RESOLVE: Kraum, Ludevic's Opus - Creature 4 / 4
+MANA: Scrubland (176) - {T}: Add {W}.
+STACK_ADD: BlueFarm cast Enlightened Tutor
+STACK_RESOLVE: Enlightened Tutor (125) - BlueFarm searches their library for an artifact or enchantment card, reveals it, puts it, then shuffles.
+PHASE: BlueFarm's Declare Attackers Step
+COMBAT: BlueFarm assigned Kraum, Ludevic's Opus (200) to attack Kinnan.
+PHASE: BlueFarm's Declare Blockers Step
+COMBAT: Kinnan didn't block Kraum, Ludevic's Opus (200).
+PHASE: BlueFarm's Combat Damage Step
+DAMAGE: Kraum, Ludevic's Opus (200) deals 4 combat damage to Kinnan.
+LIFE: Life: Kinnan 40 > 36
+TURN: Turn 2 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Command Tower (223)
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Rejuvenating Springs (276) - {T}: Add {G} or {U}.
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: Kinnan cast Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+MANA: Elvish Mystic (229) - {T}: Add {G}.
+STACK_ADD: Kinnan cast Shang-Chi, Master of Kung Fu
+STACK_ADD: BlueFarm triggered Kraum, Ludevic's Opus
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Shang-Chi, Master of Kung Fu (281), Activator: Kinnan, SpellAbility: Shang-Chi, Master of Kung Fu - Creature 2 / 2]
+STACK_RESOLVE: Shang-Chi, Master of Kung Fu - Creature 2 / 2
+TURN: Turn 2 (RogThras)
+PHASE: RogThras' Main phase, precombat
+EFFECT_REPLACED: As Cavern of Souls enters, choose a creature type.
+LAND: RogThras played Cavern of Souls (314)
+LAND: Cavern of Souls (314) picked {G}
+LAND: Cavern of Souls (314) picked {G}
+LAND: Cavern of Souls (314) picked {G}
+MANA: Cavern of Souls (314) - {T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.
+MANA: Sol Ring (381) - {T}: Add {C}{C}.
+LAND: Talon Gates of Madara (390) picked {U}
+LAND: Talon Gates of Madara (390) picked {U}
+LAND: Talon Gates of Madara (390) picked {U}
+MANA: Talon Gates of Madara (390) - {1}, {T}: Add one mana of any color.
+STACK_ADD: RogThras cast Thrasios, Triton Hero
+STACK_RESOLVE: Thrasios, Triton Hero - Creature 1 / 3
+PHASE: RogThras' Declare Attackers Step
+COMBAT: RogThras assigned Six (379) to attack Kinnan.
+STACK_ADD: RogThras triggered Six
+MANA: Shizo, Death's Storehouse (74) - {T}: Add {B}.
+LIFE: Life: Yuriko 40 > 38
+MANA: Snow-Covered Island (79) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Dismember targeting [Thrasios, Triton Hero (404)]
+STACK_RESOLVE: Dismember (17) - Thrasios, Triton Hero (404) gets -5/-5 until end of turn.
+ZONE_CHANGE: Thrasios, Triton Hero (404) was put into Graveyard from Battlefield.
+ZONE_CHANGE: RogThras milled Gaea's Cradle (341), Biomancer's Familiar (306) and Lotus Petal (351).
+STACK_RESOLVE: Whenever Six attacks, mill three cards. You may put a land card from among them into your hand. [Attacker: Six (379)]
+PHASE: RogThras' Declare Blockers Step
+COMBAT: Kinnan assigned Shang-Chi, Master of Kung Fu (281) to block Six (379).
+PHASE: RogThras' Combat Damage Step
+DAMAGE: Six (379) deals 2 damage to Shang-Chi, Master of Kung Fu (281).
+DAMAGE: Shang-Chi, Master of Kung Fu (281) deals 2 damage to Six (379).
+ZONE_CHANGE: Shang-Chi, Master of Kung Fu (281) was put into Graveyard from Battlefield.
+TURN: Turn 3 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Otawara, Soaring City (64)
+TURN: Turn 3 (BlueFarm)
+PHASE: BlueFarm's Upkeep step
+STACK_ADD: BlueFarm triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: BlueFarm]
+PHASE: BlueFarm's Draw step
+STACK_ADD: BlueFarm triggered Mana Vault
+DAMAGE: Mana Vault (150) deals 1 non-combat damage to BlueFarm.
+LIFE: Life: BlueFarm 38 > 37
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: BlueFarm]
+PHASE: BlueFarm's Main phase, precombat
+EFFECT_REPLACED: As Cavern of Souls enters, choose a creature type.
+LAND: BlueFarm played Cavern of Souls (114)
+MANA: Scrubland (176) - {T}: Add {W}.
+LAND: Cavern of Souls (114) picked {B}
+LAND: Cavern of Souls (114) picked {B}
+LAND: Cavern of Souls (114) picked {B}
+MANA: Cavern of Souls (114) - {T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.
+MANA: Volcanic Island (196) - {T}: Add {U}.
+STACK_ADD: BlueFarm cast Tymna the Weaver
+STACK_RESOLVE: Tymna the Weaver - Creature 2 / 2
+PHASE: BlueFarm's Declare Attackers Step
+COMBAT: BlueFarm assigned Kraum, Ludevic's Opus (200) to attack Kinnan.
+PHASE: BlueFarm's Declare Blockers Step
+COMBAT: Kinnan didn't block Kraum, Ludevic's Opus (200).
+PHASE: BlueFarm's Combat Damage Step
+DAMAGE: Kraum, Ludevic's Opus (200) deals 4 combat damage to Kinnan.
+LIFE: Life: Kinnan 36 > 32
+PHASE: BlueFarm's Main phase, postcombat
+STACK_ADD: BlueFarm triggered Tymna the Weaver
+LIFE: Life: BlueFarm 37 > 36
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: BlueFarm]
+TURN: Turn 3 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Rejuvenating Springs (276) - {T}: Add {G} or {U}.
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Elvish Mystic (229) - {T}: Add {G}.
+STACK_ADD: Kinnan cast Circle of Dreams Druid
+STACK_RESOLVE: Circle of Dreams Druid - Creature 2 / 1
+TURN: Turn 3 (RogThras)
+PHASE: RogThras' Main phase, precombat
+LAND: RogThras played Gaea's Cradle (341)
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Sol Ring (381) - {T}: Add {C}{C}.
+STACK_ADD: RogThras cast Marwyn, the Preserver
+STACK_RESOLVE: Marwyn, the Preserver - Creature 3 / 2
+MANA: Cavern of Souls (314) - {T}: Add {C}.
+LAND: Talon Gates of Madara (390) picked {G}
+LAND: Talon Gates of Madara (390) picked {G}
+LAND: Talon Gates of Madara (390) picked {G}
+MANA: Talon Gates of Madara (390) - {1}, {T}: Add one mana of any color.
+STACK_ADD: RogThras cast Carnivorous Cultivator
+STACK_ADD: BlueFarm triggered Kraum, Ludevic's Opus
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Carnivorous Cultivator (313), Activator: RogThras, SpellAbility: Carnivorous Cultivator - Creature 2 / 3]
+EFFECT_REPLACED: This creature enters prepared.
+STACK_RESOLVE: Carnivorous Cultivator - Creature 2 / 3
+TURN: Turn 4 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Marsh Flats (48)
+LIFE: Life: Yuriko 38 > 37
+ZONE_CHANGE: Marsh Flats (48) was put into Graveyard from Battlefield.
+STACK_ADD: Yuriko activated Marsh Flats
+STACK_RESOLVE: Marsh Flats (48) - Yuriko searches their library for a Plains or Swamp card, puts it onto the battlefield, then shuffles.
+MANA: Underground Sea (93) - {T}: Add {B}.
+MANA: Otawara, Soaring City (64) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Tainted Pact
+STACK_RESOLVE: Tainted Pact (88) - Exile the top card of your library. You may put that card into your hand unless it has the same name as another card exiled this way. Repeat this process until you put a card into your hand or you exile two cards with the same name, whichever comes first.
+MANA: Snow-Covered Island (79) - {T}: Add {U}.
+MANA: Shizo, Death's Storehouse (74) - {T}: Add {B}.
+STACK_ADD: Yuriko cast Lim-Dûl's Vault
+STACK_ADD: BlueFarm triggered Kraum, Ludevic's Opus
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Lim-Dûl's Vault (46), Activator: Yuriko, SpellAbility: Look at the top five cards of your library. As many times as you choose, you may pay 1 life, put those cards on the bottom of your library in any order, then look at the top five cards of your library. Then shuffle and put the last cards you looked at this way on top in any order.    ]
+STACK_RESOLVE: Lim-Dûl's Vault (46) - Look at the top five cards of your library. As many times as you choose, you may pay 1 life, put those cards on the bottom of your library in any order, then look at the top five cards of your library. Then shuffle and put the last cards you looked at this way on top in any order.
+TURN: Turn 4 (BlueFarm)
+PHASE: BlueFarm's Upkeep step
+STACK_ADD: BlueFarm triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: BlueFarm]
+PHASE: BlueFarm's Draw step
+STACK_ADD: BlueFarm triggered Mana Vault
+DAMAGE: Mana Vault (150) deals 1 non-combat damage to BlueFarm.
+LIFE: Life: BlueFarm 36 > 35
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: BlueFarm]
+PHASE: BlueFarm's Main phase, precombat
+LAND: BlueFarm played Command Tower (118)
+PHASE: BlueFarm's Declare Attackers Step
+COMBAT: BlueFarm assigned Kraum, Ludevic's Opus (200) to attack RogThras.
+PHASE: BlueFarm's Declare Blockers Step
+COMBAT: RogThras didn't block Kraum, Ludevic's Opus (200).
+PHASE: BlueFarm's Combat Damage Step
+DAMAGE: Kraum, Ludevic's Opus (200) deals 4 combat damage to RogThras.
+LIFE: Life: RogThras 40 > 36
+PHASE: BlueFarm's Main phase, postcombat
+STACK_ADD: BlueFarm triggered Tymna the Weaver
+LIFE: Life: BlueFarm 35 > 34
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: BlueFarm]
+PHASE: BlueFarm's Cleanup step
+DISCARD: BlueFarm discards Rain of Filth (168).
+DISCARD: BlueFarm discards Necrodominance (161).
+TURN: Turn 4 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Elvish Mystic (229) - {T}: Add {G}.
+STACK_ADD: Kinnan cast Biomancer's Familiar
+STACK_RESOLVE: Biomancer's Familiar - Creature 2 / 2
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Rejuvenating Springs (276) - {T}: Add {G} or {U}.
+MANA: Circle of Dreams Druid (218) - {T}: Add {G} for each creature you control.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_ADD: Kinnan cast Arcane Signet
+STACK_ADD: BlueFarm triggered Kraum, Ludevic's Opus
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Arcane Signet (204), Activator: Kinnan, SpellAbility: Arcane Signet]
+STACK_RESOLVE: Arcane Signet
+PHASE: Kinnan's End step
+MANA: Scrubland (176) - {T}: Add {B}.
+STACK_ADD: BlueFarm cast Vampiric Tutor
+LIFE: Life: BlueFarm 34 > 32
+STACK_RESOLVE: Vampiric Tutor (193) - BlueFarm searches their library for a card, reveals it, puts it, then shuffles. BlueFarm loses 2 life.
+TURN: Turn 4 (RogThras)
+PHASE: RogThras' Main phase, precombat
+LAND: RogThras played Flooded Strand (336)
+LIFE: Life: RogThras 36 > 35
+ZONE_CHANGE: Flooded Strand (336) was put into Graveyard from Battlefield.
+STACK_ADD: RogThras activated Flooded Strand
+STACK_RESOLVE: Flooded Strand (336) - RogThras searches their library for a Plains or Island card, puts it onto the battlefield, then shuffles.
+LAND: Cavern of Souls (314) picked {G}
+LAND: Cavern of Souls (314) picked {G}
+LAND: Cavern of Souls (314) picked {G}
+MANA: Cavern of Souls (314) - {T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.
+MANA: Island (347) - {T}: Add {U}.
+MANA: Sol Ring (381) - {T}: Add {C}{C}.
+STACK_ADD: RogThras cast Thrasios, Triton Hero
+STACK_RESOLVE: Thrasios, Triton Hero - Creature 1 / 3
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+STACK_ADD: RogThras cast Formidable Speaker
+STACK_ADD: BlueFarm triggered Kraum, Ludevic's Opus
+MANA: Talon Gates of Madara (390) - {T}: Add {C}.
+STACK_ADD: RogThras activated Marwyn, the Preserver targeting [Flooded Strand (336)]
+STACK_RESOLVE: Marwyn, the Preserver (356) - Return Flooded Strand (336) from the graveyard to its owner's hand.
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Formidable Speaker (340), Activator: RogThras, SpellAbility: Formidable Speaker - Creature 2 / 4]
+STACK_RESOLVE: Formidable Speaker - Creature 2 / 4
+STACK_ADD: RogThras triggered Formidable Speaker
+DISCARD: RogThras discards Nature's Rhythm (365).
+STACK_RESOLVE: When this creature enters, you may discard a card. If you do, search your library for a creature card, reveal it, put it into your hand, then shuffle. [Zone Changer: Formidable Speaker (340)]
+PHASE: RogThras' End step
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Rejuvenating Springs (276) - {T}: Add {G} or {U}.
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Circle of Dreams Druid (218) - {T}: Add {G} for each creature you control.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Arcane Signet (204) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+TURN: Turn 5 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Bloodstained Mire (2)
+LIFE: Life: Yuriko 37 > 36
+ZONE_CHANGE: Bloodstained Mire (2) was put into Graveyard from Battlefield.
+STACK_ADD: Yuriko activated Bloodstained Mire
+STACK_RESOLVE: Bloodstained Mire (2) - Yuriko searches their library for a Swamp or Mountain card, puts it onto the battlefield, then shuffles.
+MANA: Snow-Covered Island (79) - {T}: Add {U}.
+MANA: Swamp (87) - {T}: Add {B}.
+MANA: Shizo, Death's Storehouse (74) - {T}: Add {B}.
+STACK_ADD: Yuriko cast Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Yuriko, the Tiger's Shadow - Creature 1 / 3
+PHASE: Yuriko's End step
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Rejuvenating Springs (276) - {T}: Add {G} or {U}.
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Circle of Dreams Druid (218) - {T}: Add {G} for each creature you control.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Arcane Signet (204) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_ADD: Kinnan triggered Formidable Speaker
+DISCARD: Kinnan discards Summoner's Pact (289).
+STACK_RESOLVE: When this creature enters, you may discard a card. If you do, search your library for a creature card, reveal it, put it into your hand, then shuffle. [Zone Changer: Formidable Speaker (240)]
+MANA: Elvish Mystic (229) - {T}: Add {G}.
+STACK_ADD: Kinnan activated Incubation Druid
+STACK_RESOLVE: Incubation Druid (249) - Adapt 3
+TURN: Turn 5 (BlueFarm)
+PHASE: BlueFarm's Upkeep step
+STACK_ADD: BlueFarm triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: BlueFarm]
+PHASE: BlueFarm's Draw step
+STACK_ADD: BlueFarm triggered Mana Vault
+DAMAGE: Mana Vault (150) deals 1 non-combat damage to BlueFarm.
+LIFE: Life: BlueFarm 32 > 31
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: BlueFarm]
+PHASE: BlueFarm's Main phase, precombat
+LAND: BlueFarm played Underground Sea (190)
+MANA: Simian Spirit Guide (179) - Exile Simian Spirit Guide from your hand: Add {R}.
+MANA: Cavern of Souls (114) - {T}: Add {C}.
+STACK_ADD: BlueFarm cast Underworld Breach
+STACK_ADD: Yuriko cast Fierce Guardianship targeting [Underworld Breach]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Fierce Guardianship (26) - Counter Underworld Breach (191).
+MANA: Scrubland (176) - {T}: Add {B}.
+MANA: Volcanic Island (196) - {T}: Add {U}.
+STACK_ADD: BlueFarm cast Wishclaw Talisman
+EFFECT_REPLACED: Wishclaw Talisman enters with three wish counters on it.
+STACK_RESOLVE: Wishclaw Talisman
+LAND: BlueFarm picked {B}
+LAND: BlueFarm picked {B}
+LAND: BlueFarm picked {B}
+MANA: Command Tower (118) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: BlueFarm activated Wishclaw Talisman
+STACK_RESOLVE: Wishclaw Talisman (199) - Yuriko searches their library for a card, reveals it, puts it into their hand, then shuffles. BlueFarm chooses a player. BlueFarm gains control of Wishclaw Talisman (199).
+PHASE: BlueFarm's Main phase, postcombat
+STACK_ADD: BlueFarm triggered Tymna the Weaver
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: BlueFarm]
+PHASE: BlueFarm's End step
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Rejuvenating Springs (276) - {T}: Add {G} or {U}.
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Circle of Dreams Druid (218) - {T}: Add {G} for each creature you control.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+EFFECT_REPLACED: You may have Sphinx of the Second Sun enter as a copy of any creature on the battlefield, except it has vanishing 3 if that creature doesn't have vanishing. (A permanent with vanishing 3 enters with three time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)
+EFFECT_REPLACED: Vanishing 3 (This permanent enters with three time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Arcane Signet (204) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+LIFE: Life: Yuriko 36 > 32
+STACK_ADD: Yuriko cast Snuff Out targeting [Kinnan, Bonder Prodigy (302)]
+STACK_ADD: BlueFarm triggered Kraum, Ludevic's Opus
+STACK_ADD: Kinnan cast Flusterstorm targeting [Destroy target nonblack creature. It can't be regenerated. (If you control a Swamp, you may pay 4 life rather than pay this spell's mana cost.) ]
+STACK_ADD: Kinnan triggered Flusterstorm
+STACK_ADD: Kinnan cast Flusterstorm targeting [Destroy target nonblack creature. It can't be regenerated. (If you control a Swamp, you may pay 4 life rather than pay this spell's mana cost.) ]
+STACK_ADD: Kinnan cast Flusterstorm targeting [Destroy target nonblack creature. It can't be regenerated. (If you control a Swamp, you may pay 4 life rather than pay this spell's mana cost.) ]
+STACK_ADD: Kinnan cast Flusterstorm targeting [Destroy target nonblack creature. It can't be regenerated. (If you control a Swamp, you may pay 4 life rather than pay this spell's mana cost.) ]
+STACK_ADD: Kinnan cast Flusterstorm targeting [Destroy target nonblack creature. It can't be regenerated. (If you control a Swamp, you may pay 4 life rather than pay this spell's mana cost.) ]
+STACK_RESOLVE: Storm (When you cast this spell, copy it for each other spell that was cast before it this turn. You may choose new targets for the copies.) [Card: Flusterstorm (236), Activator: Kinnan, SpellAbility: Counter target instant or sorcery spell unless its controller pays {1}.]
+MANA: Otawara, Soaring City (64) - {T}: Add {U}.
+STACK_RESOLVE: Flusterstorm (410) - Counter Snuff Out (81) unless its controller pays {1}.
+MANA: Underground Sea (93) - {T}: Add {B}.
+STACK_RESOLVE: Flusterstorm (411) - Counter Snuff Out (81) unless its controller pays {1}.
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Flusterstorm (412) - Counter Snuff Out (81) unless its controller pays {1}.
+STACK_RESOLVE: Flusterstorm ability fizzles.
+STACK_RESOLVE: Flusterstorm ability fizzles.
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Snuff Out (81), Activator: Yuriko, SpellAbility: Destroy target nonblack creature. It can't be regenerated. (If you control a Swamp, you may pay 4 life rather than pay this spell's mana cost.) ]
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+MANA: Elvish Mystic (229) - {T}: Add {G}.
+STACK_ADD: Kinnan activated Ulvenwald Oddity
+STACK_RESOLVE: Ulvenwald Behemoth (293) - Transform Ulvenwald Behemoth (293).
+MANA: Incubation Druid (249) - {T}: Add one mana of any type that a land you control could produce. If Incubation Druid has a +1/+1 counter on it, add three mana of that type instead.
+STACK_ADD: Kinnan activated Formidable Speaker targeting [Circle of Dreams Druid (218)]
+STACK_RESOLVE: Formidable Speaker (240) - Untap Circle of Dreams Druid (218).
+MANA: Circle of Dreams Druid (218) - {T}: Add {G} for each creature you control.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_ADD: Kinnan triggered Badgermole Cub targeting [Command Tower (223)]
+LAND: Gene Pollinator (244) picked {U}
+LAND: Gene Pollinator (244) picked {U}
+LAND: Gene Pollinator (244) picked {U}
+MANA: Gene Pollinator (244) - {T}, Tap an untapped Permanent you control: Add one mana of any color.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+EFFECT_REPLACED: You may have Sphinx of the Second Sun enter as a copy of any creature on the battlefield, except it's an Illusion in addition to its other types and it has "When this creature becomes the target of a spell or ability, sacrifice it."
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_ADD: Kinnan triggered Volatile Stormdrake targeting [Thrasios, Triton Hero (404)]
+STACK_RESOLVE: When Volatile Stormdrake enters, exchange control of Volatile Stormdrake and target creature an opponent controls. If you do, you get {E}{E}{E}{E}, then sacrifice that creature unless you pay an amount of {E} equal to its mana value. (Targeting: [[Thrasios, Triton Hero (404)]]) [Zone Changer: Volatile Stormdrake (295)]
+STACK_ADD: Kinnan activated Thrasios, Triton Hero
+STACK_RESOLVE: Kinnan scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (404) - Kinnan scries 1. Kinnan reveals the top card of their library. Kinnan draws a card.
+STACK_RESOLVE: When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Command Tower (223)]]) [Zone Changer: Badgermole Cub (206)]
+TURN: Turn 5 (Kinnan)
+PHASE: Kinnan's Upkeep step
+STACK_ADD: Kinnan triggered Sphinx of the Second Sun
+STACK_RESOLVE: At the beginning of your upkeep, if Sphinx of the Second Sun has a time counter on it, remove a time counter from it. [Phase: Kinnan]
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Forest (239)
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Rejuvenating Springs (276) - {T}: Add {G} or {U}.
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Arcane Signet (204) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Circle of Dreams Druid (218) - {T}: Add {G} for each creature you control.
+STACK_ADD: Kinnan cast Clever Impersonator
+STACK_ADD: Yuriko cast Submerge targeting [Ulvenwald Behemoth (293)]
+STACK_ADD: Kinnan activated Thrasios, Triton Hero
+STACK_RESOLVE: Kinnan scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (404) - Kinnan scries 1. Kinnan reveals the top card of their library. Kinnan draws a card.
+STACK_RESOLVE: Submerge (86) - Put Ulvenwald Behemoth (293) on top of its owner's library.
+EFFECT_REPLACED: You may have Sphinx of the Second Sun enter as a copy of any nonland permanent on the battlefield.
+STACK_RESOLVE: Clever Impersonator - Creature 0 / 0
+STACK_ADD: Kinnan cast Nyxbloom Ancient
+STACK_ADD: BlueFarm triggered Kraum, Ludevic's Opus
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Nyxbloom Ancient (268), Activator: Kinnan, SpellAbility: Nyxbloom Ancient - Creature 5 / 5]
+STACK_RESOLVE: Nyxbloom Ancient - Creature 5 / 5
+STACK_ADD: Kinnan cast Brutalizer Exarch
+STACK_RESOLVE: Brutalizer Exarch - Creature 3 / 3
+STACK_ADD: Kinnan triggered Brutalizer Exarch
+STACK_RESOLVE: When Brutalizer Exarch enters, put target noncreature permanent on the bottom of its owner's library. (Targeting: Sol Ring (381)) [Zone Changer: Brutalizer Exarch (214)]
+PHASE: Kinnan's Declare Attackers Step
+COMBAT: Kinnan assigned Sphinx of the Second Sun (285), Sphinx of the Second Sun (235) and Sphinx of the Second Sun (272) to attack BlueFarm.
+PHASE: Kinnan's Declare Blockers Step
+COMBAT: BlueFarm assigned Kraum, Ludevic's Opus (200) to block Sphinx of the Second Sun (285). / BlueFarm didn't block Sphinx of the Second Sun (235). / BlueFarm didn't block Sphinx of the Second Sun (272).
+PHASE: Kinnan's Combat Damage Step
+DAMAGE: Sphinx of the Second Sun (285) deals 6 damage to Kraum, Ludevic's Opus (200).
+DAMAGE: Sphinx of the Second Sun (235) deals 6 combat damage to BlueFarm.
+DAMAGE: Sphinx of the Second Sun (272) deals 6 combat damage to BlueFarm.
+DAMAGE: Kraum, Ludevic's Opus (200) deals 4 damage to Sphinx of the Second Sun (285).
+LIFE: Life: BlueFarm 31 > 19
+ZONE_CHANGE: Kraum, Ludevic's Opus (200) was put into Graveyard from Battlefield.
+PHASE: Kinnan's Main phase, postcombat
+STACK_ADD: Kinnan triggered Sphinx of the Second Sun
+STACK_ADD: Kinnan triggered Sphinx of the Second Sun
+STACK_ADD: Kinnan triggered Sphinx of the Second Sun
+STACK_ADD: Kinnan triggered Sphinx of the Second Sun
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, there is an additional beginning phase after this phase. (The beginning phase includes the untap, upkeep, and draw steps.) [Phase: Kinnan]
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, there is an additional beginning phase after this phase. (The beginning phase includes the untap, upkeep, and draw steps.) [Phase: Kinnan]
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, there is an additional beginning phase after this phase. (The beginning phase includes the untap, upkeep, and draw steps.) [Phase: Kinnan]
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, there is an additional beginning phase after this phase. (The beginning phase includes the untap, upkeep, and draw steps.) [Phase: Kinnan]
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+EFFECT_REPLACED: If you tap a permanent for mana, it produces three times as much of that mana instead.
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+EFFECT_REPLACED: If you tap a permanent for mana, it produces three times as much of that mana instead.
+MANA: Forest (239) - {T}: Add {G}.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+EFFECT_REPLACED: If you tap a permanent for mana, it produces three times as much of that mana instead.
+MANA: Incubation Druid (249) - {T}: Add one mana of any type that a land you control could produce. If Incubation Druid has a +1/+1 counter on it, add three mana of that type instead.
+STACK_ADD: Kinnan activated Ulvenwald Oddity
+STACK_RESOLVE: Ulvenwald Behemoth (293) - Transform Ulvenwald Behemoth (293).
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+EFFECT_REPLACED: If you tap a permanent for mana, it produces three times as much of that mana instead.
+MANA: Elvish Mystic (229) - {T}: Add {G}.
+STACK_ADD: Kinnan cast Knacksaw Clique
+STACK_ADD: RogThras cast Mindbreak Trap targeting [Knacksaw Clique - Creature 1 / 4]
+STACK_ADD: Kinnan activated Thrasios, Triton Hero
+STACK_RESOLVE: Kinnan scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (404) - Kinnan scries 1. Kinnan reveals the top card of their library. Kinnan draws a card.
+STACK_RESOLVE: Mindbreak Trap (359) - Exile any number of target spells. (Targeting: Knacksaw Clique (253))
+STACK_ADD: Kinnan cast Llanowar Elves
+STACK_RESOLVE: Llanowar Elves - Creature 1 / 1
+PHASE: Kinnan's Upkeep step
+STACK_ADD: Kinnan triggered Sphinx of the Second Sun
+STACK_RESOLVE: At the beginning of your upkeep, if Sphinx of the Second Sun has a time counter on it, remove a time counter from it. [Phase: Kinnan]
+PHASE: Kinnan's Upkeep step
+STACK_ADD: Kinnan triggered Sphinx of the Second Sun
+STACK_RESOLVE: At the beginning of your upkeep, if Sphinx of the Second Sun has a time counter on it, remove a time counter from it. [Phase: Kinnan]
+STACK_ADD: Kinnan triggered Sphinx of the Second Sun
+ZONE_CHANGE: Sphinx of the Second Sun (235) was put into Graveyard from Battlefield.
+STACK_RESOLVE: When the last time counter is removed from Sphinx of the Second Sun, sacrifice it. [Removed from: Sphinx of the Second Sun (235)]
+TURN: Turn 5 (RogThras)
+PHASE: RogThras' Main phase, precombat
+LAND: RogThras played Flooded Strand (336)
+MANA: Island (347) - {T}: Add {U}.
+MANA: Cavern of Souls (314) - {T}: Add {C}.
+STACK_ADD: RogThras cast Oboro Breezecaller
+STACK_RESOLVE: Oboro Breezecaller - Creature 1 / 1
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+STACK_ADD: RogThras cast Nature's Rhythm
+STACK_RESOLVE: Nature's Rhythm (365) - Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle. (X=2)
+EFFECT_REPLACED: Harmonize {X}{G}{G}{G}{G} (You may cast this card from your graveyard for its harmonize cost. You may tap a creature you control to reduce that cost by {X}, where X is its power. Then exile this spell.)
+LIFE: Life: RogThras 35 > 34
+ZONE_CHANGE: Flooded Strand (336) was put into Graveyard from Battlefield.
+STACK_ADD: RogThras activated Flooded Strand
+STACK_RESOLVE: Flooded Strand (336) - RogThras searches their library for a Plains or Island card, puts it onto the battlefield, then shuffles.
+MANA: Talon Gates of Madara (390) - {T}: Add {C}.
+MANA: Tropical Island (393) - {T}: Add {U}.
+STACK_ADD: RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (341)]
+STACK_RESOLVE: Oboro Breezecaller (366) - Untap Gaea's Cradle (341).
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+STACK_ADD: RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (390) - RogThras puts Talon Gates of Madara (390) from their hand onto the battlefield.
+STACK_ADD: RogThras triggered Talon Gates of Madara targeting [Nyxbloom Ancient (268)]
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[Nyxbloom Ancient (268)]]) [Zone Changer: Talon Gates of Madara (390)]
+STACK_ADD: RogThras activated Formidable Speaker targeting [Gaea's Cradle (341)]
+STACK_RESOLVE: Formidable Speaker (340) - Untap Gaea's Cradle (341).
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+STACK_ADD: RogThras activated Oboro Breezecaller targeting [Tropical Island (393)]
+STACK_RESOLVE: Oboro Breezecaller (366) - Untap Tropical Island (393).
+MANA: Tropical Island (393) - {T}: Add {U}.
+STACK_ADD: RogThras activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (348) - RogThras looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+MANA: Talon Gates of Madara (390) - {T}: Add {C}.
+STACK_ADD: RogThras activated Marwyn, the Preserver targeting [Flooded Strand (336)]
+STACK_RESOLVE: Marwyn, the Preserver (356) - Return Flooded Strand (336) from the graveyard to its owner's hand.
+PHASE: RogThras' End step
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Rejuvenating Springs (276) - {T}: Add {G} or {U}.
+MANA: Forest (239) - {T}: Add {G}.
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Arcane Signet (204) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Llanowar Elves (255) - {T}: Add {G}.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_ADD: Kinnan triggered Woodland Bellower
+STACK_RESOLVE: When Woodland Bellower enters, you may search your library for a nonlegendary green creature card with mana value 3 or less, put it onto the battlefield, then shuffle. [Zone Changer: Woodland Bellower (299)]
+LAND: Badgermole Cub (206) picked {U}
+LAND: Badgermole Cub (206) picked {U}
+LAND: Badgermole Cub (206) picked {U}
+MANA: Badgermole Cub (206) - {T}: Add one mana of any color.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+LAND: Elvish Mystic (229) picked {U}
+LAND: Elvish Mystic (229) picked {U}
+LAND: Elvish Mystic (229) picked {U}
+MANA: Elvish Mystic (229) - {T}: Add one mana of any color.
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_ADD: Kinnan triggered Great Oak Guardian targeting [Kinnan]
+STACK_RESOLVE: When Great Oak Guardian enters, creatures target player controls get +2/+2 until end of turn. Untap them. (Targeting: [[Kinnan]]) [Zone Changer: Great Oak Guardian (247)]
+LAND: Badgermole Cub (206) picked {U}
+LAND: Badgermole Cub (206) picked {U}
+LAND: Badgermole Cub (206) picked {U}
+MANA: Badgermole Cub (206) - {T}: Add one mana of any color.
+MANA: Llanowar Elves (255) - {T}: Add {G}.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+EFFECT_REPLACED: You may have Sphinx of the Second Sun enter as a copy of any creature on the battlefield, except it has "{X}: This creature has base power and toughness of X/X."
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+TURN: Turn 6 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+MANA: Swamp (87) - {T}: Add {B}.
+MANA: Underground Sea (93) - {T}: Add {B}.
+MANA: Snow-Covered Island (79) - {T}: Add {U}.
+MANA: Otawara, Soaring City (64) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Crippling Fear
+STACK_RESOLVE: Crippling Fear (11) - Yuriko chooses a creature type.
+ZONE_CHANGE: Elvish Mystic (229) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Command Tower (223) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Circle of Dreams Druid (218) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Biomancer's Familiar (208) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Gene Pollinator (244) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Badgermole Cub (206) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Llanowar Elves (255) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Volatile Stormdrake (295) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Marwyn, the Preserver (356) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Carnivorous Cultivator (313) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Oboro Breezecaller (366) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Sowing Mycospawn (382) was put into Graveyard from Battlefield.
+STACK_ADD: Kinnan triggered Badgermole Cub
+STACK_RESOLVE: When it dies or is exiled, return it to the battlefield tapped. ([Command Tower (223)]) [Zone Changer: Command Tower (223)]
+TURN: Turn 6 (BlueFarm)
+PHASE: BlueFarm's Upkeep step
+STACK_ADD: BlueFarm triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: BlueFarm]
+PHASE: BlueFarm's Draw step
+STACK_ADD: BlueFarm triggered Mana Vault
+DAMAGE: Mana Vault (150) deals 1 non-combat damage to BlueFarm.
+LIFE: Life: BlueFarm 19 > 18
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: BlueFarm]
+PHASE: BlueFarm's Main phase, precombat
+LAND: BlueFarm played Misty Rainforest (153)
+LIFE: Life: BlueFarm 18 > 17
+ZONE_CHANGE: Misty Rainforest (153) was put into Graveyard from Battlefield.
+STACK_ADD: BlueFarm activated Misty Rainforest
+STACK_RESOLVE: Misty Rainforest (153) - BlueFarm searches their library for a Forest or Island card, puts it onto the battlefield, then shuffles.
+MANA: Scrubland (176) - {T}: Add {B}.
+STACK_ADD: BlueFarm cast Demonic Consultation
+STACK_RESOLVE: BlueFarm names Pact of Negation (Demonic Consultation (122)).
+STACK_RESOLVE: Demonic Consultation (122) - BlueFarm names a card. BlueFarm exiles the top six cards of their library. BlueFarm exiles cards from their library until they exile a named card. Put that card into their hand and exile all other cards revealed this way.
+MANA: Volcanic Island (196) - {T}: Add {U}.
+MANA: Tundra (189) - {T}: Add {U}.
+STACK_ADD: BlueFarm cast Thassa's Oracle
+STACK_RESOLVE: Thassa's Oracle - Creature 1 / 3
+STACK_ADD: BlueFarm triggered Thassa's Oracle
+PLAYER_CONTROL: Yuriko has restored control over themself
+PLAYER_CONTROL: BlueFarm has restored control over themself
+PLAYER_CONTROL: Kinnan has restored control over themself
+PLAYER_CONTROL: RogThras has restored control over themself
+GAME_OUTCOME: Match Duration 38m : 25s
+GAME_OUTCOME: Yuriko has lost because an opponent has won by spell 'Thassa's Oracle'
+GAME_OUTCOME: BlueFarm has won due to effect of 'Thassa's Oracle'
+GAME_OUTCOME: Kinnan has lost because an opponent has won by spell 'Thassa's Oracle'
+GAME_OUTCOME: RogThras has lost because an opponent has won by spell 'Thassa's Oracle'
+MATCH_RESULTS: Yuriko: 0 BlueFarm: 1 Kinnan: 0 RogThras: 0
+STACK_RESOLVE: When Thassa's Oracle enters, look at the top X cards of your library, where X is your devotion to blue. Put up to one of them on top of your library and the rest on the bottom of your library in a random order. If X is greater than or equal to the number of cards in your library, you win the game. [Zone Changer: Thassa's Oracle (187)]

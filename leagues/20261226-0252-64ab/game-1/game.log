@@ -1,0 +1,238 @@
+MULLIGAN: BlueFarm has mulliganed down to 7 cards.
+MULLIGAN: Yuriko has mulliganed down to 7 cards.
+MULLIGAN: Kinnan has mulliganed down to 7 cards.
+MULLIGAN: BlueFarm has kept a hand of 7 cards
+MULLIGAN: Winota has kept a hand of 7 cards
+MULLIGAN: Yuriko has kept a hand of 7 cards
+MULLIGAN: Kinnan has kept a hand of 7 cards
+TURN: Turn 1 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+LAND: BlueFarm played Underground Sea (89)
+TURN: Turn 1 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Arid Mesa (109)
+LIFE: Life: Winota 40 > 39
+ZONE_CHANGE: Arid Mesa (109) was put into Graveyard from Battlefield.
+STACK_ADD: Winota activated Arid Mesa
+STACK_RESOLVE: Arid Mesa (109) - Winota searches their library for a Mountain or Plains card, puts it onto the battlefield, then shuffles.
+MANA: Plains (166) - {T}: Add {W}.
+STACK_ADD: Winota cast Sol Ring
+STACK_RESOLVE: Sol Ring
+TURN: Turn 1 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Snow-Covered Island (281)
+TURN: Turn 1 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+EFFECT_REPLACED: Rejuvenating Springs enters tapped unless you have two or more opponents.
+LAND: Kinnan played Rejuvenating Springs (377)
+TURN: Turn 2 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+LAND: BlueFarm played Volcanic Island (95)
+MANA: Underground Sea (89) - {T}: Add {B}.
+MANA: Volcanic Island (95) - {T}: Add {R}.
+STACK_ADD: BlueFarm cast Demonic Tutor
+STACK_RESOLVE: Demonic Tutor (22) - Search your library for a card, put that card into your hand, then shuffle.
+TURN: Turn 2 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Wooded Foothills (200)
+LIFE: Life: Winota 39 > 38
+ZONE_CHANGE: Wooded Foothills (200) was put into Graveyard from Battlefield.
+STACK_ADD: Winota activated Wooded Foothills
+STACK_RESOLVE: Wooded Foothills (200) - Winota searches their library for a Mountain or Forest card, puts it onto the battlefield, then shuffles.
+STACK_ADD: Winota cast Chrome Mox
+STACK_RESOLVE: Chrome Mox
+STACK_ADD: Winota triggered Chrome Mox
+STACK_ADD: Kinnan cast Force of Vigor targeting [Sol Ring (187), Chrome Mox (118)]
+ZONE_CHANGE: Sol Ring (187) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Chrome Mox (118) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Force of Vigor (339) - Destroy Sol Ring (187) and Chrome Mox (118).
+STACK_RESOLVE: Imprint — When Chrome Mox enters, you may exile a nonartifact, nonland card from your hand. [Zone Changer: Chrome Mox (118)]
+MANA: Plains (166) - {T}: Add {W}.
+MANA: Mountain (154) - {T}: Add {R}.
+STACK_ADD: Winota cast Drannith Magistrate
+STACK_RESOLVE: Drannith Magistrate - Creature 1 / 3
+TURN: Turn 2 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Swamp (289)
+TURN: Turn 2 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Otawara, Soaring City (370)
+PHASE: Kinnan's End step
+MANA: Snow-Covered Island (281) - {T}: Add {U}.
+MANA: Swamp (289) - {T}: Add {B}.
+STACK_ADD: Yuriko cast Lim-Dûl's Vault
+STACK_RESOLVE: Lim-Dûl's Vault (248) - Look at the top five cards of your library. As many times as you choose, you may pay 1 life, put those cards on the bottom of your library in any order, then look at the top five cards of your library. Then shuffle and put the last cards you looked at this way on top in any order.
+TURN: Turn 3 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+LAND: BlueFarm played Badlands (6)
+MANA: Badlands (6) - {T}: Add {B}.
+STACK_ADD: BlueFarm cast Demonic Consultation
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Rejuvenating Springs (377) - {T}: Add {G} or {U}.
+STACK_ADD: Kinnan cast An Offer You Can't Refuse targeting [Choose a card name. Exile the top six cards of your library, then reveal cards from the top of your library until you reveal a card with the chosen name. Put that card into your hand and exile all other cards revealed this way.  ]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: An Offer You Can't Refuse (304) - Counter Demonic Consultation (21). Its controller creates two Treasure tokens.
+ZONE_CHANGE: Treasure Token (406) was put into Graveyard from Battlefield.
+LAND: Treasure Token (406) picked {B}
+LAND: Treasure Token (406) picked {B}
+LAND: Treasure Token (406) picked {B}
+MANA: Treasure Token (406) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: BlueFarm cast Imperial Seal
+LIFE: Life: BlueFarm 40 > 38
+STACK_RESOLVE: Imperial Seal (40) - BlueFarm searches their library for a card, reveals it, puts it, then shuffles. BlueFarm loses 2 life.
+MANA: Underground Sea (89) - {T}: Add {B}.
+MANA: Volcanic Island (95) - {T}: Add {R}.
+STACK_ADD: BlueFarm cast Arcane Signet
+STACK_RESOLVE: Arcane Signet
+LAND: BlueFarm picked {U}
+LAND: BlueFarm picked {U}
+LAND: BlueFarm picked {U}
+MANA: Arcane Signet (4) - {T}: Add one mana of any color in your commander's color identity.
+ZONE_CHANGE: Treasure Token (407) was put into Graveyard from Battlefield.
+LAND: Treasure Token (407) picked {U}
+LAND: Treasure Token (407) picked {U}
+LAND: Treasure Token (407) picked {U}
+MANA: Treasure Token (407) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: BlueFarm cast Samut, Tyrant of Naktamun
+STACK_RESOLVE: Samut, Tyrant of Naktamun - Creature 2 / 1
+TURN: Turn 3 (Winota)
+PHASE: Winota's Main phase, precombat
+MANA: Mountain (154) - {T}: Add {R}.
+STACK_ADD: Winota cast Gamble
+DISCARD: Winota discards Orim's Chant (162).
+STACK_RESOLVE: Gamble (133) - Winota searches their library for a card, reveals it, puts it into their hand, then shuffles. Winota discards a card at random. Winota shuffles their library.
+EFFECT_REPLACED: Inspiring Vantage enters tapped unless you control two or fewer other lands.
+LAND: Winota played Inspiring Vantage (143)
+PHASE: Winota's End step
+MANA: Otawara, Soaring City (370) - {T}: Add {U}.
+STACK_ADD: Kinnan cast Chain of Vapor targeting [Drannith Magistrate (126)]
+LAND: Winota picked {R}
+LAND: Winota picked {R}
+LAND: Winota picked {R}
+MANA: Inspiring Vantage (143) - {T}: Add {R} or {W}.
+STACK_ADD: Winota cast Red Elemental Blast
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Red Elemental Blast (179) - Counter target blue spell. (Targeting: Chain of Vapor (316))
+TURN: Turn 3 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Scalding Tarn (273)
+LIFE: Life: Yuriko 40 > 39
+ZONE_CHANGE: Scalding Tarn (273) was put into Graveyard from Battlefield.
+STACK_ADD: Yuriko activated Scalding Tarn
+STACK_RESOLVE: Scalding Tarn (273) - Yuriko searches their library for an Island or Mountain card, puts it onto the battlefield, then shuffles.
+MANA: Snow-Covered Island (281) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Faerie Seer
+STACK_RESOLVE: Faerie Seer - Creature 1 / 1
+STACK_ADD: Yuriko triggered Faerie Seer
+STACK_RESOLVE: Yuriko scried 2 card(s) to the top of the library
+STACK_RESOLVE: When Faerie Seer enters, scry 2. [Zone Changer: Faerie Seer (225)]
+TURN: Turn 3 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LIFE: Life: Kinnan 40 > 37
+EFFECT_REPLACED: As Soporific Springs enters, you may pay 3 life. If you don't, it enters tapped.
+LAND: Kinnan played Soporific Springs (383)
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Rejuvenating Springs (377) - {T}: Add {G} or {U}.
+MANA: Otawara, Soaring City (370) - {T}: Add {U}.
+MANA: Soporific Springs (383) - {T}: Add {U}.
+STACK_ADD: Kinnan cast Manglehorn
+STACK_RESOLVE: Manglehorn - Creature 2 / 2
+STACK_ADD: Kinnan triggered Manglehorn targeting [Arcane Signet (4)]
+ZONE_CHANGE: Arcane Signet (4) was put into Graveyard from Battlefield.
+STACK_RESOLVE: When Manglehorn enters, you may destroy target artifact. (Targeting: [[Arcane Signet (4)]]) [Zone Changer: Manglehorn (360)]
+TURN: Turn 4 (BlueFarm)
+TURN: Turn 4 (Winota)
+PHASE: Winota's Main phase, precombat
+MANA: Plains (166) - {T}: Add {W}.
+MANA: Mountain (154) - {T}: Add {R}.
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+MANA: Inspiring Vantage (143) - {T}: Add {R} or {W}.
+STACK_ADD: Winota cast Eidolon of Rhetoric
+STACK_RESOLVE: Eidolon of Rhetoric - Creature 1 / 4
+PHASE: Winota's End step
+MANA: Underground Sea (89) - {T}: Add {U}.
+MANA: Badlands (6) - {T}: Add {R}.
+STACK_ADD: BlueFarm cast Snapback targeting [Eidolon of Rhetoric (127)]
+STACK_RESOLVE: Snapback (80) - Return Eidolon of Rhetoric (127) to its owner's hand.
+TURN: Turn 4 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Marsh Flats (250)
+LIFE: Life: Yuriko 39 > 38
+ZONE_CHANGE: Marsh Flats (250) was put into Graveyard from Battlefield.
+STACK_ADD: Yuriko activated Marsh Flats
+LIFE: Life: Yuriko 38 > 36
+EFFECT_REPLACED: As Watery Grave enters, you may pay 2 life. If you don't, it enters tapped.
+STACK_RESOLVE: Marsh Flats (250) - Yuriko searches their library for a Plains or Swamp card, puts it onto the battlefield, then shuffles.
+MANA: Swamp (289) - {T}: Add {B}.
+MANA: Underground Sea (295) - {T}: Add {B}.
+MANA: Snow-Covered Island (281) - {T}: Add {U}.
+MANA: Watery Grave (298) - {T}: Add {B}.
+STACK_ADD: Yuriko cast Crippling Fear
+STACK_RESOLVE: Crippling Fear (213) - Yuriko chooses a creature type.
+ZONE_CHANGE: Manglehorn (360) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Samut, Tyrant of Naktamun (73) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Drannith Magistrate (126) was put into Graveyard from Battlefield.
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Faerie Seer (225) to attack BlueFarm.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: BlueFarm didn't block Faerie Seer (225).
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Faerie Seer (225) deals 1 combat damage to BlueFarm.
+LIFE: Life: BlueFarm 38 > 37
+TURN: Turn 4 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Gaea's Cradle (343)
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Rejuvenating Springs (377) - {T}: Add {G} or {U}.
+MANA: Otawara, Soaring City (370) - {T}: Add {U}.
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Rejuvenating Springs (377) - {T}: Add {G} or {U}.
+MANA: Otawara, Soaring City (370) - {T}: Add {U}.
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Rejuvenating Springs (377) - {T}: Add {G} or {U}.
+MANA: Otawara, Soaring City (370) - {T}: Add {U}.
+STACK_ADD: Kinnan cast Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+MANA: Gaea's Cradle (343) - {T}: Add {G} for each creature you control.
+MANA: Soporific Springs (383) - {T}: Add {U}.
+STACK_ADD: Kinnan cast Pili-Pala
+STACK_RESOLVE: Pili-Pala - Creature 1 / 1
+TURN: Turn 5 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+LAND: BlueFarm played Polluted Delta (65)
+LIFE: Life: BlueFarm 37 > 36
+ZONE_CHANGE: Polluted Delta (65) was put into Graveyard from Battlefield.
+STACK_ADD: BlueFarm activated Polluted Delta
+STACK_RESOLVE: Polluted Delta (65) - BlueFarm searches their library for an Island or Swamp card, puts it onto the battlefield, then shuffles.
+MANA: Volcanic Island (95) - {T}: Add {U}.
+MANA: Tundra (88) - {T}: Add {U}.
+STACK_ADD: BlueFarm cast Thassa's Oracle
+STACK_RESOLVE: Thassa's Oracle - Creature 1 / 3
+STACK_ADD: BlueFarm triggered Thassa's Oracle
+MANA: Badlands (6) - {T}: Add {B}.
+MANA: Underground Sea (89) - {T}: Add {U}.
+STACK_ADD: BlueFarm cast Tainted Pact
+STACK_RESOLVE: Tainted Pact (83) - Exile the top card of your library. You may put that card into your hand unless it has the same name as another card exiled this way. Repeat this process until you put a card into your hand or you exile two cards with the same name, whichever comes first.
+PLAYER_CONTROL: BlueFarm has restored control over themself
+PLAYER_CONTROL: Winota has restored control over themself
+PLAYER_CONTROL: Yuriko has restored control over themself
+PLAYER_CONTROL: Kinnan has restored control over themself
+GAME_OUTCOME: Match Duration 12m : 38s
+GAME_OUTCOME: BlueFarm has won due to effect of 'Thassa's Oracle'
+GAME_OUTCOME: Winota has lost because an opponent has won by spell 'Thassa's Oracle'
+GAME_OUTCOME: Yuriko has lost because an opponent has won by spell 'Thassa's Oracle'
+GAME_OUTCOME: Kinnan has lost because an opponent has won by spell 'Thassa's Oracle'
+MATCH_RESULTS: BlueFarm: 1 Winota: 0 Yuriko: 0 Kinnan: 0
+STACK_RESOLVE: When Thassa's Oracle enters, look at the top X cards of your library, where X is your devotion to blue. Put up to one of them on top of your library and the rest on the bottom of your library in a random order. If X is greater than or equal to the number of cards in your library, you win the game. [Zone Changer: Thassa's Oracle (86)]

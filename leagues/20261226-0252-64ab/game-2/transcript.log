@@ -1,0 +1,472 @@
+[   2.3] P0 HAND: Sol Ring; Thassa's Oracle; Wingcrafter; Contagion; Verdant Catacombs; Doomsday; Snow-Covered Swamp
+[  31.2] P0 REASON: Mulligan plan. Hand: Verdant Catacombs, Snow-Covered Swamp, Sol Ring, Wingcrafter, Thassa's Oracle, Contagion, Doomsday. Two lands, and neither makes blue, so Wingcrafter, Oracle and the Yuriko ninjutsu {U}{B} are all dead until I draw an Island or a blue source. On the play with no draw on turn 1, I have no turn 2 Ninja. Doomsday needs BBB and a full pile, far off. No real plan by turn 3 and nothing stops a faster opponent. Kinnan and Blue Farm both go off early. Mulligan, which is free.
+[  31.4] P0: Yuriko, you are going first! / Do you want to keep your hand? -> cancel [Mulligan]
+[  31.6] P1 HAND: Marvin, Murderous Mimic; Delighted Halfling; Forbidden Orchard; Forest; Sphinx of the Second Sun; Fyndhorn Elves; Chain of Vapor
+[  36.4] P1 REASON: Hand: Forest, Forbidden Orchard, Fyndhorn Elves, Delighted Halfling, Marvin, Chain of Vapor, Sphinx. Plan: T1 Forest and Elves, T2 Orchard and Halfling plus Marvin (3 mana from Forest, Elves, Orchard), T3 with 5 or more mana. Kinnan is not in hand, so I need to find him with Green Sun's Zenith, Worldly Tutor or Formidable Speaker, which is slow. Win turn is about turn 4 to 5 with Kinnan drawn. Threats: BlueFarm turbo and Yuriko ninjutsu. Chain of Vapor answers a lock piece. Keep, because a six-card hand is worse than this mana start. Nothing stops a turn 2 Breach or Oracle, so I need to watch BlueFarm.
+[  36.7] P1: Yuriko is going first. / Kinnan, you are going 2nd. / Do you want to keep your hand? -> ok [Keep]
+[  36.7] P2 HAND: Bloodstained Mire; Thalia, Heretic Cathar; Cursed Totem; Gemstone Caverns; Lotus Petal; Battlefield Forge; Mountain
+[  45.5] P2 REASON: Keep. Hand: Bloodstained Mire, Battlefield Forge, Mountain, Gemstone Caverns, Lotus Petal, Cursed Totem, Thalia Heretic Cathar. Plan: T1 Forge, T2 Mountain and Cursed Totem, T3 Mire for a Mountain, then Thalia or Winota with Petal (W from Forge, R from Mountain). Winota on turn 3 needs Forge, Mountain, Mire's Mountain and Petal. Totem turns off Kinnan's activation and mana creatures' tap abilities on turn 2. Thalia makes opposing creatures and nonbasic lands enter tapped. Win turn: not yet named; the hand has no non-Human attacker, so it depends on draws. Winota or Thalia by turn 3-4 is a real plan, and the lock stops the fast decks. Threats: Blue Farm (Ad Nauseam, Necropotence, Breach) and Kinnan (turn 3 activation). Nothing stops a turn-3 Kinnan kill except Totem before it activates. Mulligan is not worth it at seven with two locks.
+[  45.7] P2: Yuriko is going first. / Winota, you are going 3rd. / Do you want to keep your hand? -> ok [Keep]
+[  45.7] P3 HAND: Windswept Heath; Mox Amber; Fierce Guardianship; Dark Ritual; Enlightened Tutor; Rograkh, Son of Rohgahh; Scrubland
+[  55.3] P3 REASON: Mulligan plan. Hand: Scrubland, Windswept Heath, Mox Amber, Dark Ritual, Enlightened Tutor, Fierce Guardianship, Rograkh. Only one real land. Windswept Heath can fetch nothing, since the deck has no other Plains or Forest besides Scrubland, which is in hand. Mox Amber needs a legendary creature I control, and Rograkh is colorless, so it makes nothing. No blue source, so Fierce Guardianship needs a commander on the battlefield first. Commanders cost 3 and 5. No win plan by turn 3, and I cannot name the key piece. Mulligan. The first one is free. Nothing in hand stops a faster opponent, so I need a hand with lands and an answer.
+[  55.5] P3: Yuriko is going first. / BlueFarm, you are going 4th. / Do you want to keep your hand? -> cancel [Mulligan]
+[  55.7] P0 HAND: Underground River; Ornithopter; Force of Negation; Mockingbird; Island; Wonder; Contagion
+[  62.7] P0 REASON: Keep six: Underground River, Island, Ornithopter, Mockingbird, Force of Negation, Wonder, Contagion. Plan: turn 1 Underground River, cast Ornithopter for 0. Turn 2 play Island, attack with Ornithopter, and if it is unblocked, commander ninjutsu Yuriko with {U}{B} from River and Island, returning Ornithopter. Yuriko hits and the trigger draws a card. Then recast Ornithopter for 0 next turn. Turn 3 needs a third land for Mockingbird or Force of Negation. Win by turn 5 to 7 with Ninja hits and the top card. Risk: I have only two lands, and I lose if Kinnan or Blue Farm wins before turn 5. Force of Negation covers noncreature spells on their turns only if I exile a blue card, and my blue cards are few. Nothing stops a turn 3 Blue Farm combo, so this keep is a bet on drawing lands.
+[  63.0] P0: Yuriko, you are going first! / Do you want to keep your hand? -> ok [Keep]
+[  63.0] P3 HAND: Mystic Remora; Scalding Tarn; Rite of Flame; Lion's Eye Diamond; Cavern of Souls; Last Chance; Gamble
+[  74.9] P3 REASON: Keep, though the hand is weak. Cards: Scalding Tarn, Cavern of Souls, Mystic Remora, Gamble, Rite of Flame, Last Chance, Lion's Eye Diamond. Two lands. Tarn fetches an Island or a Mountain. Plan: turn 1 Tarn for a Mountain or an Island, then Remora or Gamble when I have the colors. Gamble finds Demonic Consultation, Thassa's Oracle, or a piece of the Breach line, and LED turns the hand into three mana at instant speed. Realistic win on turn 5 to 6, with Remora drawing off the opponents' noncreature spells, or by finding Breach with Gamble and LED. Nothing in hand stops a faster opponent. A six-card hand is not better on average, and I have no counterspell to find. The risk is that Gamble discards at random, so I cast it with a good hand.
+[  75.1] P3: Yuriko is going first. / BlueFarm, you are going 4th. / Do you want to keep your hand? -> ok [Keep]
+[  81.3] P2: Choose cards to activate from opening hand and their order [Activate first] -> 0 [Gemstone Caverns #235 (Hand)]
+[  81.4] P2 HAND: Bloodstained Mire; Thalia, Heretic Cathar; Cursed Totem; Lotus Petal; Battlefield Forge; Mountain
+[  82.4] P2: Gemstone Caverns (235) /  - If you do, exile a card from your hand. / Select a card from your hand -> #256 [Mountain]
+[  82.6] P0 HAND: Underground River; Ornithopter; Force of Negation; Mockingbird; Island; Wonder; Contagion; Yuriko, Hope from the Shadows
+[  86.4] P0 -> #92.0 [Play land Underground River] #63.0 [Ornithopter] ok
+[  86.7] P0 HAND: Force of Negation; Mockingbird; Island; Wonder; Contagion; Yuriko, Hope from the Shadows
+[  89.9] P0 -> yield
+[  90.2] P1 HAND: Marvin, Murderous Mimic; Delighted Halfling; Forbidden Orchard; Forest; Sphinx of the Second Sun; Fyndhorn Elves; Chain of Vapor; Riptide Shapeshifter
+[  92.9] P1 -> #138.0 [Play land Forest] #140.0 [Fyndhorn Elves] ok hold
+[  93.0] P1 HAND: Marvin, Murderous Mimic; Delighted Halfling; Forbidden Orchard; Sphinx of the Second Sun; Chain of Vapor; Riptide Shapeshifter
+[  94.1] P1 -> resolve
+[  96.3] P0 -> yield
+[  98.3] P1 -> nextturn
+[  98.6] P2 HAND: Bloodstained Mire; Thalia, Heretic Cathar; Cursed Totem; Lotus Petal; Battlefield Forge; Ornithopter
+[ 103.7] P2 -> #213.0 [Play land Battlefield Forge] #264.0 [Ornithopter] ok
+[ 105.2] P0 -> yield
+[ 105.3] P2 HAND: Bloodstained Mire; Thalia, Heretic Cathar; Cursed Totem; Lotus Petal
+[ 108.3] P2 REASON: Turn 1 (my first turn, P2). Mana: Gemstone Caverns with its luck counter (any colour) and Battlefield Forge (C or R/W), so 2 mana, colour free. I cannot win this turn. Line: Forge played, Ornithopter cast for 0, now Cursed Totem for 2 with Caverns and Forge. Totem stops Yuriko's pilot Kinnan's activation and the Fyndhorn Elves tap ability at once, and Kinnan is the turn-2 or turn-3 threat. Next turn: Mire for a Mountain, Lotus Petal and Forge for Winota on turn 2 (2RW: Forge W, Mountain R, Caverns, Petal). No public say needed now.
+[ 108.6] P2 -> #224.0 [Cast Cursed Totem] ok
+[ 112.0] P0 -> yield
+[ 112.0] P2 HAND: Bloodstained Mire; Thalia, Heretic Cathar; Lotus Petal
+[ 114.4] P2 -> yield
+[ 114.7] P3 HAND: Mystic Remora; Scalding Tarn; Rite of Flame; Lion's Eye Diamond; Cavern of Souls; Last Chance; Gamble; Intuition
+[ 122.2] P3 REASON: Turn 1 (my first turn). Mana: none yet. Hand: Scalding Tarn, Cavern of Souls, Mystic Remora, Gamble, Rite of Flame, Last Chance, Lion's Eye Diamond, Intuition. Cannot win this turn. Line: Tarn fetches an Island so that Remora can come down now. Red is missing for Gamble, but Remora taxes the noncreature spells that Yuriko, Winota and Kinnan will cast. Winota has Cursed Totem out, which stops only creature abilities, so LED and Breach still work. Nothing to say to the table yet.
+[ 122.5] P3 -> #377.0 [Play land Scalding Tarn]
+[ 122.5] P3 HAND: Mystic Remora; Rite of Flame; Lion's Eye Diamond; Cavern of Souls; Last Chance; Gamble; Intuition
+[ 124.3] P3 -> #377.0 [Activate Scalding Tarn]
+[ 125.3] P3: Pay 1 life? -> ok [Yes]
+[ 126.3] P0 -> yield
+[ 127.7] P3: Select a card from your library -> 1 [Plateau #367]
+[ 147.1] P3 REASON: Turn 1, my first turn. Mana: Plateau, which makes R or W. The fetch found Plateau, not an Island, so I have no blue yet. Hand: Remora, Rite, LED, Cavern, Last Chance, Gamble, Intuition. My only land drop left is Cavern. Line: cast Gamble now with Plateau's R, to find Volcanic Island. That gives blue and red for turn 2, and Intuition or Remora becomes castable on turn 2 with Volcanic, Plateau and Cavern. Gamble's random discard costs me a card, which is acceptable. Cannot win this turn. Table talk: none yet.
+[ 147.5] P3 -> #338.0 [Cast Gamble]
+[ 148.6] P3: Gamble (338) - BlueFarm searches their library for a card, reveals it, puts it into their hand, then shuffles. BlueFarm discards a card at random. BlueFarm shuf… -> #367.m1 [Plateau]
+[ 150.1] P0 -> yield
+[ 150.2] P3 HAND: Mystic Remora; Rite of Flame; Lion's Eye Diamond; Cavern of Souls; Last Chance; Intuition
+[ 152.0] P3: Select a card from your library -> 85 [Volcanic Island]
+[ 152.1] P3 HAND: Mystic Remora; Rite of Flame; Lion's Eye Diamond; Cavern of Souls; Intuition; Volcanic Island
+[ 154.8] P3 -> nextturn
+[ 157.8] P0 -> pass
+[ 157.9] P0 HAND: Force of Negation; Mockingbird; Island; Wonder; Contagion; Yuriko, Hope from the Shadows; Submerge
+[ 163.3] P0 -> #44.0 [Play land Island]
+[ 163.3] P0 HAND: Force of Negation; Mockingbird; Wonder; Contagion; Yuriko, Hope from the Shadows; Submerge
+[ 166.4] P0 -> pass
+[ 170.4] P0: Select creatures to attack Kinnan or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 178.5] P0 -> pass
+[ 182.4] P0 -> pass
+[ 182.5] P1 HAND: Marvin, Murderous Mimic; Delighted Halfling; Forbidden Orchard; Sphinx of the Second Sun; Chain of Vapor; Riptide Shapeshifter; Ulvenwald Oddity
+[ 201.4] P1 -> #136.0 [Play land Forbidden Orchard]
+[ 201.5] P1 HAND: Marvin, Murderous Mimic; Delighted Halfling; Sphinx of the Second Sun; Chain of Vapor; Riptide Shapeshifter; Ulvenwald Oddity
+[ 217.6] P1 -> #114.0 [Cast Chain of Vapor]
+[ 217.6] P1 HAND: Marvin, Murderous Mimic; Delighted Halfling; Sphinx of the Second Sun; Riptide Shapeshifter; Ulvenwald Oddity
+[ 218.7] P1: Chain of Vapor (114) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may … -> #224 [Cursed Totem]
+[ 219.8] P1: Chain of Vapor (114) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may … -> #136.m0 [Forbidden Orchard]
+[ 223.0] P1: Forbidden Orchard (136) - Whenever you tap Forbidden Orchard for mana, target opponent creates a 1/1 colorless Spirit creature token. [Tapped for Mana: Forbidde… -> p0 [Yuriko]
+[ 228.3] P2 -> pass
+[ 238.2] P0 REASON: Kinnan (P1) on its turn 2 casts Chain of Vapor on Winota's Cursed Totem. Winota's Totem is the one card on the table that stops Kinnan's activations and Fyndhorn Elves. Kinnan is the fastest threat seen (Elves turn 1, Forbidden Orchard, Chain). I am on two lands and need time. Force of Negation alt cost (exile a blue card from hand, free on their turn) counters Chain and keeps the Totem on the battlefield. I exile Mockingbird, my weakest blue card. The cost is one card and the Ninja plan is not affected. Keep Yuriko Hope and Wonder for later. Table talk: none needed, Winota's side benefits too, so I say nothing.
+[ 238.5] P0 -> #32.1 [Cast Force of Negation]
+[ 238.6] P0 HAND: Mockingbird; Wonder; Contagion; Yuriko, Hope from the Shadows; Submerge
+[ 240.7] P0: Select target noncreature spell -> ok
+[ 241.8] P0: Force of Negation (32) /  - Counter target noncreature spell. If that spell is countered this way, exile it instead of putting it into its owner's graveyard. (I… -> #54 [Mockingbird] ok
+[ 245.0] TALK P0 has answered P1's Chain of Vapor with Force of Negation. This opens a conversation (P1's turn 2, Main phase, precombat, Force of Negation on the stack).
+[ 245.0] TALK P1 Kinnan: "nothing"
+[ 245.0] P0 HAND: Wonder; Contagion; Yuriko, Hope from the Shadows; Submerge
+[ 247.3] TALK The conversation ends (nobody has more to say). The game goes on.
+[ 249.5] P0 -> pass
+[ 251.8] P1 -> #125.0 [Cast Delighted Halfling] ok
+[ 255.2] P0 -> pass
+[ 255.2] P1 HAND: Marvin, Murderous Mimic; Sphinx of the Second Sun; Riptide Shapeshifter; Ulvenwald Oddity
+[ 258.1] P1 REASON: My turn 1 in the trip count. Winota cast Cursed Totem on her turn 1, which stops my Elves and Halfling and Kinnan's activation. I bounced it with Chain of Vapor paid by Forbidden Orchard. Yuriko answered with Force of Negation, exiling Chain, so Totem stays. I had Kinnan castable for GU, but cast Chain first, so I could not do both. Cast Delighted Halfling with my last Forest mana. Nothing else is possible this turn. Talk: I said nothing, since Yuriko's FoN was a clean one-for-one that cost them a card. Next turn I need a plan to remove Totem: Manglehorn or Boseiju are not in hand, so Kinnan is my threat and Totem blocks his activation.
+[ 258.4] P1 -> nextturn
+[ 261.7] P0 -> #99.0 [Cast Yuriko, Hope from the Shadows]
+[ 262.9] P0: Yuriko, Hope from the Shadows - Creature 1 / 1 / Pay Mana Cost: {U} -> ok [pay automatically using [Island#44]]
+[ 263.0] P0 HAND: Wonder; Contagion; Submerge
+[ 264.2] P0: Yuriko activated Yuriko, Hope from the Shadows - Choose a mode -> 1 [Yuriko, Hope from the Shadows: Surveil 2. (Look at the top two cards of your lib…]
+[ 265.3] P0 -> pass
+[ 274.4] P0: Select cards to be put into the graveyard [Cards to put in the graveyard] -> 1 [Tainted Pact #88]
+[ 276.9] P0 -> nextturn
+[ 277.0] P2 HAND: Bloodstained Mire; Thalia, Heretic Cathar; Lotus Petal; Silence
+[ 284.7] P2 -> #216.0 [Play land Bloodstained Mire]
+[ 284.7] P2 HAND: Thalia, Heretic Cathar; Lotus Petal; Silence
+[ 287.0] P2 -> #216.0 [Activate Bloodstained Mire]
+[ 288.1] P2: Pay 1 life? -> ok [Yes]
+[ 291.3] P2: Select a card from your library -> 2 [Plateau #273]
+[ 294.6] P2 -> #249.0 [Cast Lotus Petal] ok
+[ 294.7] P2 HAND: Thalia, Heretic Cathar; Silence
+[ 298.7] P2 -> #302.0 [Cast Winota, Joiner of Forces [from Command]] #273.m1 [Plateau] #213.m1 [Battlefield Forge] #235.m0 [Gemstone Caverns] #249.m0 [Lotus Petal]
+[ 298.7] P2 !! This decision needs numbers, not '#249.m0'.
+[ 301.5] P2: Select Mana to Produce -> r
+[ 303.8] P2: Winota, Joiner of Forces - Creature 4 / 4 / Pay Mana Cost: {1} -> ok [pay automatically using [Lotus Petal#249, Plateau#273, Battlefield Forge#213, Ge…]
+[ 306.2] P2 -> pass
+[ 308.4] P2: Select creatures to attack BlueFarm or select player/card you wish to attack. -> #264 [Ornithopter] ok
+[ 313.0] P2: Choose card(s) to put into battlefield -> 2 [Adeline, Resplendent Cathar #203]
+[ 316.6] P2: Winota, Joiner of Forces (302) /  -    / Choose which defender to attack with Adeline, Resplendent Cathar -> p0 [Yuriko]
+[ 321.1] P0: Select creatures to block Adeline, Resplendent Cathar (203) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[ 321.4] P3 HAND: Mystic Remora; Rite of Flame; Lion's Eye Diamond; Cavern of Souls; Intuition; Volcanic Island; Command Tower
+[ 342.0] P3 REASON: Turn 2 (my second turn). Mana: Plateau (R or W) on the battlefield, plus the land drop. Hand: Remora, Rite, LED, Cavern, Intuition, Volcanic, Command Tower. Board: Winota 4/4 and Adeline 3/4 (both summoning sick now, they will attack next turn), Ornithopter, Cursed Totem, Yuriko Hope from the Shadows, Ornithopter, Spirit token, Kinnan with Halfling and Elves. Winota is at 2 cards, Yuriko at 3, Kinnan at 4. None of them has a win ready this turn. My line: play Volcanic Island and cast Remora with its U, since I have nothing else to use two mana on. Their noncreature spells (Yuriko, Kinnan, Winota) pay 4 or give me a card. Turn 3 upkeep costs 1 for Remora. I then play Command Tower and cast Intuition on turn 4, or turn 3 if I skip the upkeep payment. Cannot win now. Nothing to say to the table.
+[ 342.4] P3 -> #398.0 [Play land Volcanic Island] #361.0 [Mystic Remora] ok
+[ 342.6] P3 HAND: Rite of Flame; Lion's Eye Diamond; Cavern of Souls; Intuition; Command Tower
+[ 346.0] P3 -> nextturn
+[ 357.3] P0 -> pass
+[ 357.4] P0 HAND: Wonder; Contagion; Submerge; Ingenious Infiltrator
+[ 361.9] P0 -> pass
+[ 365.8] P0: Select creatures to attack Kinnan or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 382.8] P0 REASON: My turn 3 (my third trip). Error: I answered the declare-attackers prompt with ok and never picked #63, so Ornithopter did not attack and no ninjutsu chance came. Lesson: pick the attacker code first, then ok. Now: Winota is 4/4 and Adeline 3/4 on their side. Their Ornithopter is tapped only until their untap. Submerge is free for me (I control an Island, they control a Forest), but Mystic Remora (BlueFarm) draws them a card on each noncreature spell of mine unless I pay 4, so Submerge gives them a card. I hold it for Kinnan or a bigger threat. No land drawn, so I have only two lands and cannot cast Infiltrator except via ninjutsu. Table talk: none. Plan: keep UB open, next turn attack with a flyer if unblocked.
+[ 383.2] P0 -> nextturn
+[ 383.3] P1 HAND: Marvin, Murderous Mimic; Sphinx of the Second Sun; Riptide Shapeshifter; Ulvenwald Oddity; Gene Pollinator
+[ 397.4] P1 REASON: My turn 2 in trip count (Forge turn 3). My mana: Forest G and Forbidden Orchard for any color, 2 total. Elves and Halfling are dead because Cursed Totem is still in play. Winota is now on the battlefield as a 4/4 and fetched Adeline, which is a 3/4 that makes a token each time they attack. My hand: Marvin, Gene Pollinator, Oddity, Riptide, Sphinx, and no answer to Totem. Line: cast Kinnan from the command zone for G and U now. It costs no tax and uses my mana efficiently, and it is my win engine once Totem leaves. Winota's attack this turn comes from a non-Human with 0 power, so the Human it finds is the main threat. Kinnan is Human, so Winota does not trigger on him. Risk: spot removal on Kinnan (Swords or Snuff Out). Accepting that, as he is better in play than in the command zone once my mana is back. Talk: nothing so far. Watch Yuriko's ninjutsu next turn.
+[ 397.8] P1 -> #201.0 [Cast Kinnan, Bonder Prodigy [from Command]] #138.m0 [Forest] #136.m0 [Forbidden Orchard] p3 [BlueFarm]
+[ 400.3] P1 -> nextturn
+[ 404.8] P2 -> pass
+[ 404.9] P2 HAND: Thalia, Heretic Cathar; Silence; Needleverge Pathway
+[ 418.0] P2 -> #262.1 [Play land Needleverge Pathway]
+[ 418.0] P2 HAND: Thalia, Heretic Cathar; Silence
+[ 421.3] P2 REASON: My third turn (P2). Mana: Plateau (R or W), Pillarverge Pathway (W), Gemstone Caverns (any colour), Battlefield Forge (C, R or W): 4 mana, and I played the Pathway before writing this note, which is a slip. I cannot win this turn. Line: cast Thalia, Heretic Cathar (Plateau W, Caverns, Forge C), keeping Pathway open for Silence on their turn, which is the answer to a Breach or Necropotence turn. Attack with Adeline (vigilance, makes a Human token each attack), Ornithopter (for Winota's trigger) and Winota. Blue Farm has Mystic Remora and 5 cards; Yuriko has 4 and Kinnan 5, so Thalia may meet a counter. Their Totem-blanked Kinnan and Elves cannot make mana. Public: nothing said yet.
+[ 421.8] P2 -> #295.0 [Cast Thalia, Heretic Cathar] #273.m0 [Plateau] #235.m0 [Gemstone Caverns] #213.m0 [Battlefield Forge] ok
+[ 421.8] P2 !! This decision needs numbers, not '#213.m0'. Dropped the rest of your sequence: ok
+[ 421.8] P2 HAND: Silence
+[ 424.8] P2: Select Mana to Produce -> w
+[ 427.8] P2: Thalia, Heretic Cathar - Creature 3 / 2 / Pay Mana Cost: {1} -> #213.m0 [Battlefield Forge]
+[ 429.4] P2 -> pass
+[ 435.1] P2: Select creatures to attack BlueFarm or select player/card you wish to attack. -> #264 [Ornithopter] #203 [Adeline, Resplendent Cathar] ok
+[ 436.2] P2: Select order for simultaneous abilities [first in your list = Resolve first] -> 0,1 [Adeline, Resplendent Cathar: Whenever you attack, for each opponent, create a 1/…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…]
+[ 437.4] P2 -> pass
+[ 439.1] P2 -> pass
+[ 443.3] P2: Choose card(s) to put into battlefield -> 0 [Esper Sentinel #231]
+[ 445.0] P2: Winota, Joiner of Forces (302) /  -    / Choose which defender to attack with Esper Sentinel -> p1 [Kinnan]
+[ 452.6] P3: Select creatures to block Adeline, Resplendent Cathar (203) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[ 456.8] P0: Select creatures to block Human Token (412) or select another attacker to declare blockers for. -> #63 [Ornithopter] ok
+[ 466.7] P1: Select creatures to block Human Token (414) or select another attacker to declare blockers for. -> #201 [Kinnan, Bonder Prodigy] ok
+[ 467.8] P2 -> pass
+[ 473.6] P2 -> yield
+[ 488.5] P3 -> pass
+[ 490.3] P2 -> yield
+[ 491.5] P3: Cumulative upkeep for Mystic Remora (361) / Mystic Remora (361) -  / Pay Mana Cost: {1} -> ok [pay automatically using [Plateau#367]]
+[ 491.6] P3 HAND: Rite of Flame; Lion's Eye Diamond; Cavern of Souls; Intuition; Command Tower; Deflecting Swat
+[ 495.8] P3 REASON: Turn 3 (my third turn). Mana: Plateau is tapped, and Volcanic gives one mana. I paid Remora's 1 upkeep with Plateau, which costs nothing because I have nothing to cast on this turn with one mana. Thalia, Heretic Cathar is out, so my nonbasic lands enter tapped. I play Command Tower now, tapped. I cannot win this turn. Winota's board is Winota 4/4, Adeline (7/4 with the creature count), Thalia, Esper Sentinel and tokens, and it hit me for 8 this turn, so I am at 30. Next turn I have three untapped lands for Intuition or Deflecting Swat, if Remora's upkeep of 2 is not paid. Remora costs 2 more at my next upkeep, which I should not pay, unless it draws off their noncreature spells on their turn 4. Esper Sentinel means my first noncreature spell each turn costs 1 more or gives Winota a card. I will remember that. Nothing to say to the table.
+[ 496.2] P3 -> #320.0 [Play land Command Tower]
+[ 496.3] P3 HAND: Rite of Flame; Lion's Eye Diamond; Cavern of Souls; Intuition; Deflecting Swat
+[ 498.1] P3 -> nextturn
+[ 503.9] P0 -> pass
+[ 504.0] P0 HAND: Wonder; Contagion; Submerge; Ingenious Infiltrator; Sakashima's Student
+[ 507.4] P0 -> pass
+[ 509.8] P0: Select creatures to attack Kinnan or select player/card you wish to attack. -> #63 [Ornithopter] ok
+[ 512.7] P0 -> #100.0 [Activate Yuriko, the Tiger's Shadow [from Command]]
+[ 513.9] P0: Yuriko, the Tiger's Shadow (100) - Commander Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from … -> ok [pay automatically using [Underground River#92, Island#44]]
+[ 515.1] P0: Yuriko, the Tiger's Shadow (100) /  - Commander Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield fr… -> #63 [Ornithopter] ok
+[ 522.2] P2 -> yield
+[ 522.3] P0 HAND: Wonder; Contagion; Submerge; Ingenious Infiltrator; Sakashima's Student; Ornithopter
+[ 523.9] P0 -> pass
+[ 525.1] P0 -> pass
+[ 526.7] P2 -> pass
+[ 526.8] P0 HAND: Wonder; Contagion; Submerge; Ingenious Infiltrator; Sakashima's Student; Ornithopter; Gemstone Caverns
+[ 530.3] P0 -> #35.0 [Play land Gemstone Caverns] #63.0 [Ornithopter] ok
+[ 534.4] P2 -> pass
+[ 534.4] P0 HAND: Wonder; Contagion; Submerge; Ingenious Infiltrator; Sakashima's Student
+[ 538.4] P0 -> yield
+[ 541.2] P2 -> yield
+[ 541.3] P1 HAND: Marvin, Murderous Mimic; Sphinx of the Second Sun; Riptide Shapeshifter; Ulvenwald Oddity; Gene Pollinator; Flusterstorm
+[ 552.6] P1 REASON: My turn in Forge turn 4, my second turn in the trip count. Mana: Forest G and Forbidden Orchard any, 2 total, since Totem still stops Elves and Halfling. Board: Kinnan 2/2 on my side, and Yuriko's ninja took 1 from him. BlueFarm is at 30 after Adeline's 8. Winota's board is very big: Winota 4/4, Adeline (power equal to creatures), Thalia (my creatures enter tapped), Esper Sentinel, Ornithopter and tokens. My hand has no answer to Totem or to Winota. Flusterstorm is in hand and only stops instants and sorceries, but it can save Kinnan from Swords. Plan: cast Gene Pollinator with Forest, and keep Orchard up for Flusterstorm. Use yield, not nextturn, so I am asked when an opponent casts something. Spirit gifts from Orchard are a cost. I will not say anything to the table yet.
+[ 553.0] P1 -> #143.0 [Cast Gene Pollinator] #138.m0 [Forest] ok
+[ 554.9] P2 -> yield
+[ 556.7] P0 -> yield
+[ 556.7] P1 HAND: Marvin, Murderous Mimic; Sphinx of the Second Sun; Riptide Shapeshifter; Ulvenwald Oddity; Flusterstorm
+[ 558.7] P1 -> yield
+[ 560.5] P2 -> pass
+[ 560.6] P2 HAND: Silence; Imperial Recruiter
+[ 569.3] P2 -> #243.0 [Cast Imperial Recruiter] #273.m1 [Plateau] #235.m0 [Gemstone Caverns] r #213.m0 [Battlefield Forge]
+[ 571.6] P0 -> yield
+[ 571.6] P2 HAND: Silence
+[ 572.7] P2 -> pass
+[ 574.0] P0 -> yield
+[ 581.7] P2: Select a card from your library -> 5 [Drannith Magistrate]
+[ 581.7] P2 HAND: Silence; Drannith Magistrate
+[ 587.9] P2 -> pass
+[ 590.8] P2: Select creatures to attack BlueFarm or select player/card you wish to attack. -> #264 [Ornithopter] #203 [Adeline, Resplendent Cathar] #295 [Thalia, Heretic Cathar] #410 [Human Token] #412 [Human Token] #231 [Esper Sentinel] ok
+[ 592.5] P2 -> pass
+[ 595.7] P0 -> yield
+[ 596.9] P2 -> pass
+[ 598.9] P2: Choose card(s) to put into battlefield -> 0 [Loyal Apprentice #250]
+[ 599.9] P2: Winota, Joiner of Forces (302) /  -    / Choose which defender to attack with Loyal Apprentice -> p3 [BlueFarm]
+[ 603.6] P3: Select creatures to block Adeline, Resplendent Cathar (203) or select another attacker to declare blockers for. -> #408 [Spirit Token] #203 [Adeline, Resplendent Cathar] ok
+[ 607.3] P0: Select creatures to block Human Token (418) or select another attacker to declare blockers for. -> #406 [Spirit Token] ok
+[ 611.5] P1: Select creatures to block Human Token (420) or select another attacker to declare blockers for. -> #201 [Kinnan, Bonder Prodigy] ok
+[ 612.6] P2 -> pass
+[ 616.6] P2 -> yield
+[ 643.9] P3 REASON: Turn 4 (my fourth trip). Life 21 after chumping Adeline with the Spirit. Mana: Plateau, Volcanic and Command Tower, which makes any of W, U, B or R. Remora's upkeep is now 2 and it has drawn nothing. Paying 2 would leave one mana, so I let Remora go. Their board is Winota 4/4, Adeline (10 power and rising), Thalia, Loyal Apprentice, Esper Sentinel, Imperial Recruiter, three Human tokens, and Ornithopter. The attack next turn is about 24 or more, against my 21 life with no blockers. I cannot win this turn: my hand holds Intuition, Deflecting Swat, Rite, LED and Cavern, and no complete win line. Plan: keep three mana open and cast Intuition at instant speed in their end step, so that my lands untap and pay for the card I find on my turn. Declining Remora's payment. Nothing to say to the table yet.
+[ 644.3] P3 -> pass
+[ 646.8] P0 -> yield
+[ 648.5] P2 -> yield
+[ 649.6] P3: Cumulative upkeep for Mystic Remora (361) / Mystic Remora (361) -  / Pay Mana Cost: {2} -> cancel [do not pay]
+[ 651.6] P3 -> pass
+[ 651.6] P3 HAND: Rite of Flame; Lion's Eye Diamond; Cavern of Souls; Intuition; Deflecting Swat; Mockingbird
+[ 674.8] P3 REASON: Turn 4 main phase. Life 21. Mana: Plateau (W or R), Volcanic (U or R), Command Tower (any of W, U, B, R). That is 3 mana and no land drop, because Cavern enters tapped under Thalia. I drew Mockingbird. Their attack next turn is about 27. Their creatures: Winota, Adeline at about 10 power, Thalia, Loyal Apprentice, Esper Sentinel, Recruiter, three tokens, and Ornithopter. Blocking Adeline is the largest prevention I can get. Two options with 3 mana: Mockingbird as a copy of Adeline (a 1/4 that dies to Adeline), or Tymna from the command zone (a 2/2 lifelink, which gains 2 when it blocks). I choose Tymna. Lifelink on a block gives life, and with Tymna on the battlefield Deflecting Swat is free, so next turn I can cast Mockingbird as Adeline for 3 and keep Swat up. Turn plan: no win this turn, since no win line is in hand. Nothing to say to the table.
+[ 675.2] P3 -> #404.0 [Cast Tymna the Weaver [from Command]] ok
+[ 681.2] P0 -> yield
+[ 685.3] P2 -> pass
+[ 689.6] P3 -> #316.0 [Play land Cavern of Souls]
+[ 690.7] P3: Select order for replacement effects -> 0,1 [Thalia, Heretic Cathar (295) - Creatures and nonbasic lands your opponents contr…; Cavern of Souls (316) - As Cavern of Souls enters, choose a creature type.]
+[ 692.8] P3: Choose a creature type -> =Bird
+[ 692.9] P3 HAND: Rite of Flame; Lion's Eye Diamond; Intuition; Deflecting Swat; Mockingbird
+[ 694.5] P3 -> yield
+[ 695.8] P0 -> yield
+[ 697.3] P2 -> yield
+[ 699.0] P3: Pay 0 life? -> cancel [No]
+[ 710.5] P0 -> pass
+[ 710.6] P0 HAND: Wonder; Contagion; Submerge; Ingenious Infiltrator; Sakashima's Student; Fierce Guardianship
+[ 713.8] P0 -> pass
+[ 715.8] P0: Select creatures to attack Kinnan or select player/card you wish to attack. -> #63 [Ornithopter] ok
+[ 719.2] P0 -> #41.0 [Activate Ingenious Infiltrator]
+[ 720.5] P0: Ingenious Infiltrator (41) - Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped… -> ok [pay automatically using [Underground River#92, Island#44]]
+[ 721.8] P0: Ingenious Infiltrator (41) /  - Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tap… -> #63 [Ornithopter] ok
+[ 727.7] P2 -> pass
+[ 729.7] P3 -> pass
+[ 729.7] P0 HAND: Wonder; Contagion; Submerge; Sakashima's Student; Fierce Guardianship; Ornithopter
+[ 730.9] P0 -> pass
+[ 732.9] P0: Select order for simultaneous abilities [first in your list = Resolve first] -> 0,1 [Yuriko, the Tiger's Shadow: Whenever a Ninja you control deals combat damage to …; Ingenious Infiltrator: Whenever a Ninja you control deals combat damage to a pla…]
+[ 734.2] P0 -> pass
+[ 735.3] P2 -> pass
+[ 737.1] P3 -> yield
+[ 737.2] P0 HAND: Wonder; Contagion; Submerge; Sakashima's Student; Fierce Guardianship; Ornithopter; Morphic Pool
+[ 738.3] P0 -> pass
+[ 741.5] P2 -> pass
+[ 741.6] P0 HAND: Wonder; Contagion; Submerge; Sakashima's Student; Fierce Guardianship; Ornithopter; Morphic Pool; Lotus Petal
+[ 750.9] P0 -> #56.0 [Play land Morphic Pool] #63.0 [Ornithopter] ok
+[ 750.9] P0 !! This decision needs numbers, not '#63.0'. Dropped the rest of your sequence: ok
+[ 752.3] P0: Select order for replacement effects -> 0,1 [Morphic Pool (56) - Morphic Pool enters tapped unless you have two or more oppon…; Thalia, Heretic Cathar (295) - Creatures and nonbasic lands your opponents contr…]
+[ 752.3] P0 HAND: Wonder; Contagion; Submerge; Sakashima's Student; Fierce Guardianship; Ornithopter; Lotus Petal
+[ 753.5] P0 -> #63.0 [Cast Ornithopter] ok
+[ 754.9] P2 -> pass
+[ 756.5] P3 -> yield
+[ 756.5] P0 HAND: Wonder; Contagion; Submerge; Sakashima's Student; Fierce Guardianship; Lotus Petal
+[ 759.8] P0 REASON: My turn 5 (my fifth trip). Mana: Underground River, Island, Gemstone Caverns (colorless only), Morphic Pool. Their Ornithopter is tapped, so my Ornithopter was unblockable. I ninjutsued Ingenious Infiltrator for UB, returning Ornithopter. It hit Kinnan for 2, drew a card and Yuriko's trigger revealed Morphic Pool (MV 0). I then played Morphic Pool and recast Ornithopter for 0. Winota's side (Adeline, Winota, Thalia) is attacking BlueFarm and Kinnan, so BlueFarm is at 21. Winota's Drannith Magistrate is in their hand, which stops casting from the command zone and graveyard. Yuriko is not a threat to cast from there. Hand: Wonder, Contagion, Submerge, Sakashima's Student, Fierce Guardianship, Lotus Petal. Fierce Guardianship costs nothing with my commander, so I hold it for their noncreature spells. Next turn: 4 mana plus Petal, enough for Wonder or Student. Table talk: none.
+[ 760.2] P0 -> yield
+[ 761.8] P2 -> yield
+[ 761.9] P1 HAND: Marvin, Murderous Mimic; Sphinx of the Second Sun; Riptide Shapeshifter; Ulvenwald Oddity; Flusterstorm; Volatile Stormdrake
+[ 775.2] P1 -> #194.0 [Cast Volatile Stormdrake]
+[ 777.2] P1: Volatile Stormdrake - Creature 3 / 2 / Pay Mana Cost: {1}{U} -> ok [pay automatically using [Forbidden Orchard#136, Forest#138]]
+[ 777.2] P1 HAND: Marvin, Murderous Mimic; Sphinx of the Second Sun; Riptide Shapeshifter; Ulvenwald Oddity; Flusterstorm
+[ 778.5] P1: Forbidden Orchard (136) - Whenever you tap Forbidden Orchard for mana, target opponent creates a 1/1 colorless Spirit creature token. [Tapped for Mana: Forbidde… -> p0 [Yuriko]
+[ 784.3] P2 -> pass
+[ 800.5] P3 REASON: Kinnan cast Volatile Stormdrake on their turn 5. Its exchange trigger will target Tymna, my only creature. If it resolves, Kinnan takes Tymna and pays 3 energy to keep her, and I get a 3/2 flier with hexproof from abilities. I could redirect the trigger with Deflecting Swat, which is free while I control Tymna. Redirecting only to a creature of Yuriko's or Winota's would hand a flier to one of them. So I let it resolve. Stormdrake on my side is a blocker against their swarm. Nothing to say to the table. My mana on this turn is spent, so the land stays available for my turn.
+[ 800.8] P3 -> pass
+[ 806.6] P0 -> pass
+[ 809.3] P2 -> pass
+[ 811.3] P3 -> pass
+[ 813.0] P0 -> pass
+[ 817.4] P1: Volatile Stormdrake (194) - When Volatile Stormdrake enters, exchange control of Volatile Stormdrake and target creature an opponent controls. If you do, you ge… -> #302 [Winota, Joiner of Forces]
+[ 821.6] P2 -> pass
+[ 837.4] P3 REASON: The Stormdrake exchange trigger now targets Winota, not Tymna. If it resolves, Kinnan gets Winota and must pay 4 energy, which he has, and Winota's controller gets the Stormdrake flier. Winota is the card that turns their attacks into Humans and hits me hardest, so losing her from P2's side is good for me. Winota under Kinnan can attack only from their next turn. I considered redirecting with Deflecting Swat to Adeline or Tymna. Adeline is their largest attacker, but Kinnan would then control a 10-power creature, and Winota would stay with P2 to keep attacking. Taking Winota away is better than redirecting, so I let it resolve. Nothing to say to the table.
+[ 837.8] P3 -> pass
+[ 852.0] P0 -> pass
+[ 853.6] P1: Do you want to spend 4 Energy counter? -> ok [Yes]
+[ 866.7] P1 REASON: My turn (Forge turn 5). Mana: Forest and Forbidden Orchard, 2 total, both now tapped. I cast Volatile Stormdrake for {1}{U} and exchanged it for Winota, Joiner of Forces, paying 4 energy so Winota stays. Winota is now mine; Stormdrake went to P2 (Winota's old controller). Reason: Winota is the engine of their board, and the Stormdrake ETB was the best steal available (Winota MV 4 with 4 energy gained). Totem (controlled by P2) still stops my mana creatures and Kinnan's activation. Attack: I decided not to attack this turn. Winota is summoning sick, and Adeline 10/4, Stormdrake, Recruiter and Yuriko blockers would eat my small creatures. Next turn Winota's trigger on my non-Humans can find me Humans if my dorks can attack safely. Opponents still hold: Yuriko has Force of Negation style answers, BlueFarm has Tymna, and Winota has Drannith Magistrate in hand. Talk: none for now.
+[ 867.1] P1 -> yield
+[ 872.9] P2 -> yield
+[ 877.3] P0 -> #86.1 [Cast Submerge]
+[ 877.4] P0 HAND: Wonder; Contagion; Sakashima's Student; Fierce Guardianship; Lotus Petal
+[ 882.1] P0: Submerge (86) - Put target creature on top of its owner's library. (If an opponent controls a Forest and you control an Island, you may cast this spell without … -> #302 [Winota, Joiner of Forces] ok
+[ 882.1] P0 !! An opponent acted, so the rest of your sequence was dropped: ok
+[ 885.0] P0 -> pass
+[ 889.4] TALK P1 Kinnan opens a conversation (P1's turn 5, End step, Esper Sentinel on the stack).
+[ 889.4] TALK P1 Kinnan: "P0, please take back Submerge. I have no mana open to answer it."
+[ 889.4] TALK P1 ASKS P0 TO TAKE BACK Submerge. Only P0 decides.
+[ 896.1] TALK P0 Yuriko: "No takeback."
+[ 896.1] TALK P0 REFUSES P1's request that P0 take back Submerge.
+[ 896.1] TALK NO DEAL: P1's request that P0 take back Submerge fails, because P0 did not agree. The game goes on.
+[ 897.4] TALK P1 Kinnan: "nothing"
+[ 898.7] TALK The conversation ends (nobody has more to say). P1 now has to decide.
+[ 899.8] P1 -> resolve
+[ 901.4] P2 -> pass
+[ 919.8] P3 REASON: Yuriko cast Submerge on Winota, which is now controlled by Kinnan. It would put her on top of P2's library, so P2 draws and recasts her, sick, for 4 mana. P2 would still keep Adeline, which is 10 or more power and makes a token on each attack. I can redirect Submerge with Deflecting Swat, which is free because I control Tymna. Adeline to the top of P2's library means P2 draws and recasts her for 3, sick, and cannot attack me next turn. That removes 10 or more damage from P2's next attack, against about 12 from Winota recast. Winota stays under Kinnan, who cannot attack before my turn. Kinnan can attack me with her from turn 6 on, and I will deal with that then. I redirect to Adeline. Life is 21, and I need a blocker and a turn. Table: nothing to add yet.
+[ 920.2] P3 -> #323.1 [Cast Deflecting Swat]
+[ 920.3] P3 HAND: Rite of Flame; Lion's Eye Diamond; Intuition; Mockingbird
+[ 925.7] P3: Select target spell or ability -> s90 [Submerge (86) - Put Winota, Joiner of Forces (302) on top of its owner's library…]
+[ 932.0] TALK P3 has answered P0's Submerge with Deflecting Swat. This opens a conversation (P1's turn 5, End step, Esper Sentinel on the stack).
+[ 932.0] TALK P1 Kinnan: "nothing"
+[ 934.9] TALK The conversation ends (nobody has more to say). The game goes on.
+[ 937.6] P0 -> #26.1 [Cast Fierce Guardianship]
+[ 937.7] P0 HAND: Wonder; Contagion; Sakashima's Student; Lotus Petal
+[ 939.0] P0: Select target noncreature spell -> ok
+[ 942.9] P2 -> pass
+[ 944.0] P2 -> pass
+[ 945.3] P3: Esper Sentinel (231) / Esper Sentinel (231) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[ 945.3] P2 HAND: Silence; Drannith Magistrate; Spirit of the Labyrinth
+[ 947.5] P2 -> pass
+[ 949.4] P0: Esper Sentinel (231) / Esper Sentinel (231) -  / Pay Mana Cost: {1} -> ok [pay automatically using [Gemstone Caverns#35]]
+[ 950.6] P2 -> pass
+[ 954.2] P2: Apply replacement effect of Commander Effect? / If a commander would be put into its owner's hand or library from anywhere, its owner may put it into the comman… -> cancel [No]
+[ 958.0] P2 -> yield
+[ 960.2] P2 -> pass
+[ 963.2] P2: Apply replacement effect of Commander Effect? / If a commander would be put into its owner's hand or library from anywhere, its owner may put it into the comman… -> cancel [No]
+[ 963.3] P2 HAND: Silence; Drannith Magistrate; Spirit of the Labyrinth; Winota, Joiner of Forces
+[1003.6] P2 REASON: My fifth turn (P2, global turn 5), after Submerge put Winota on top of my library and I drew her. My mana: Gemstone Caverns (any colour, luck counter), Battlefield Forge (C/R/W), Plateau (R/W), Pillarverge Pathway (W): 4 mana, no land in hand. Board: Adeline (vigilance, power grows with creatures, makes a token per attack), Thalia, Stormdrake (stolen back from Kinnan's Volatile Stormdrake exchange, so Kinnan took Winota), Esper Sentinel, Recruiter, Loyal Apprentice, tokens, Ornithopter. Opponents: all their lands are tapped, so only free spells can answer this turn. BlueFarm is at 21 with Tymna and 4 cards, and Kraum in its command zone. I cannot kill any player this turn: the untapped blockers are about 5 small creatures. Winota now would use all my mana and leave no W for Silence on their turn, while an Oracle plus Consultation turn needs Silence cast before the second spell. Line: Drannith Magistrate now (stops Kraum and command-zone casts), keep Plateau and Pathway open for Silence on their turn, and attack BlueFarm with everything except Winota-less triggers. Winota comes next turn from hand with 4 mana. Public note: nothing said now.
+[1004.0] P2 -> #227.0 [Cast Drannith Magistrate] #213.m1 [Battlefield Forge] #235.m0 [Gemstone Caverns] w ok
+[1004.2] P2 HAND: Silence; Spirit of the Labyrinth; Winota, Joiner of Forces
+[1006.1] P2 -> pass
+[1012.3] P2: Select creatures to attack BlueFarm or select player/card you wish to attack. -> #203 [Adeline, Resplendent Cathar] #295 [Thalia, Heretic Cathar] #410 [Human Token] #412 [Human Token] #416 [Human Token] #243 [Imperial Recruiter] #250 [Loyal Apprentice] #194 [Volatile Stormdrake] ok
+[1013.4] P2 -> pass
+[1019.6] P0: Select creatures to block Human Token (426) or select another attacker to declare blockers for. -> #100 [Yuriko, the Tiger's Shadow] ok
+[1023.8] P1: Select creatures to block Human Token (428) or select another attacker to declare blockers for. -> #201 [Kinnan, Bonder Prodigy] ok
+[1024.9] P2 -> pass
+[1028.1] P2 -> pass
+[1029.3] P2 -> pass
+[1033.6] P0 -> pass
+[1033.7] P0 HAND: Wonder; Contagion; Sakashima's Student; Lotus Petal; Mausoleum Wanderer
+[1057.6] P0 REASON: My turn 6. BlueFarm is out after the Winota side's attack. Mana by colour: Underground River (U/B/C), Island (U), Morphic Pool (U/B), Gemstone Caverns (C), Lotus Petal (any, one use). Their untapped flyers: Winota's Ornithopter only (Stormdrake is tapped). Kinnan's side has no flyers. My plan: attack Kinnan with Ornithopter (cannot be blocked) and the ninjas. Then ninjutsu Sakashima's Student for {1}{U} from Caverns and Island, returning Ornithopter. Student enters as a copy of Adeline (power = my creature count, plus a Human token on each attack), and Yuriko's trigger fires on its hit. Then Mausoleum Wanderer for U with the rest. Win line: Yuriko's triggers and Adeline's damage over the next turns. Their side threatens me with Adeline 12/4 and a wide board, and P2 has Winota back in hand next draw. Table talk: none yet.
+[1058.0] P0 -> pass
+[1061.2] P0: Select creatures to attack Kinnan or select player/card you wish to attack. -> #63 [Ornithopter] #41 [Ingenious Infiltrator] #100 [Yuriko, the Tiger's Shadow] #422 [Spirit Token] #99 [Yuriko, Hope from the Shadows] ok
+[1073.4] P1: Select creatures to block Ingenious Infiltrator (41) or select another attacker to declare blockers for. -> #140 [Fyndhorn Elves] #99 [Yuriko, Hope from the Shadows] #201 [Kinnan, Bonder Prodigy] #100 [Yuriko, the Tiger's Shadow] #143 [Gene Pollinator] #422 [Spirit Token] #125 [Delighted Halfling] ok
+[1076.7] P0 -> #69.0 [Activate Sakashima's Student]
+[1080.0] P0: Sakashima's Student (69) - Ninjutsu {1}{U} ({1}{U}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped a… -> #44.m0 [Island] #35.m0 [Gemstone Caverns]
+[1081.2] P0: Sakashima's Student (69) /  - Ninjutsu {1}{U} ({1}{U}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tappe… -> #63 [Ornithopter] ok
+[1084.0] P2 -> pass
+[1084.0] P0 HAND: Wonder; Contagion; Sakashima's Student; Lotus Petal; Mausoleum Wanderer; Ornithopter
+[1087.8] P0: Sakashima's Student (69) /  - You may have Sakashima's Student enter as a copy of any creature on the battlefield, except it's a Ninja in addition to its other … -> #203 [Adeline, Resplendent Cathar]
+[1090.1] P2 -> pass
+[1090.1] P0 HAND: Wonder; Contagion; Lotus Petal; Mausoleum Wanderer; Ornithopter; Fourth Bridge Prowler
+[1094.4] P0 -> pass
+[1096.6] P2 -> yield
+[1096.7] P0 HAND: Wonder; Contagion; Lotus Petal; Mausoleum Wanderer; Ornithopter; Fourth Bridge Prowler; Shadow of Mortality
+[1102.3] P0 -> #34.0 [Cast Fourth Bridge Prowler] ok
+[1105.7] P2 -> pass
+[1105.7] P0 HAND: Wonder; Contagion; Lotus Petal; Mausoleum Wanderer; Ornithopter; Shadow of Mortality
+[1110.4] P0: Fourth Bridge Prowler (34) - When Fourth Bridge Prowler enters, you may have target creature get -1/-1 until end of turn. [Zone Changer: Fourth Bridge Prowler (… -> #201 [Kinnan, Bonder Prodigy]
+[1111.6] P0 -> pass
+[1112.8] P2 -> yield
+[1114.0] P0: Use triggered ability of Fourth Bridge Prowler (34)? / Triggered by: Fourth Bridge Prowler (34) -> ok [Yes]
+[1117.1] P1: Kinnan, Bonder Prodigy: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked, … -> ok [Yes]
+[1120.4] P0 -> #49.0 [Cast Mausoleum Wanderer] ok #63.0 [Ornithopter] ok
+[1120.5] P0 !! '#63.0' is not an available action now. Dropped the rest of your sequence: ok
+[1120.5] P0 HAND: Wonder; Contagion; Lotus Petal; Ornithopter; Shadow of Mortality
+[1122.7] P0 -> pass
+[1125.7] P2 -> yield
+[1127.9] P0 -> #63.0 [Cast Ornithopter] ok
+[1129.2] P2 -> yield
+[1129.2] P0 HAND: Wonder; Contagion; Lotus Petal; Shadow of Mortality
+[1139.8] P0 -> yield
+[1139.9] P1 HAND: Marvin, Murderous Mimic; Sphinx of the Second Sun; Riptide Shapeshifter; Ulvenwald Oddity; Flusterstorm; Flesh Duplicate
+[1146.6] P1 REASON: My turn (Forge turn 6). BlueFarm was eliminated by Winota's combat damage, so this is now three players. Kinnan died to Fourth Bridge Prowler's -1/-1 after blocks went badly: Yuriko's Adeline copy and Infiltrator got through. I moved Kinnan to the command zone. Drannith Magistrate (P2) now means I can cast Kinnan only from hand, so he is stuck until he is in hand. Mana: Forest and Forbidden Orchard, two total. Totem still stops Halfling and Pollinator. Hand: Marvin, Flusterstorm, Flesh Duplicate, Oddity, Riptide, Sphinx. Plan: cast Marvin as a blocker with both lands. I have no line to win soon, so I am now thinking about whether a draw is better than losing. Talk: none yet.
+[1147.1] P1 -> #159.0 [Cast Marvin, Murderous Mimic] #138.m0 [Forest] #136.m0 [Forbidden Orchard] p0 [Yuriko] ok
+[1147.3] P1 !! This decision needs numbers, not 'p0'. Dropped the rest of your sequence: ok
+[1147.3] P1 HAND: Sphinx of the Second Sun; Riptide Shapeshifter; Ulvenwald Oddity; Flusterstorm; Flesh Duplicate
+[1149.6] P1: Select Mana to Produce -> u
+[1150.8] P1: Forbidden Orchard (136) - Whenever you tap Forbidden Orchard for mana, target opponent creates a 1/1 colorless Spirit creature token. [Tapped for Mana: Forbidde… -> p2 [Winota]
+[1154.4] P2 -> pass
+[1158.4] P0 -> yield
+[1159.5] P2 -> yield
+[1162.6] P1 -> yield
+[1183.4] P2 -> pass
+[1183.5] P2 HAND: Silence; Spirit of the Labyrinth; Winota, Joiner of Forces; Windswept Heath
+[1188.4] P2 REASON: My sixth turn (P2). BlueFarm is out after my attack. Yuriko (34 life) and Kinnan (30, commander in command zone, tax 2) remain. Mana: Caverns (any), Forge (C/R/W), Plateau (R/W), Pathway (W), and Windswept Heath, which I play now to fetch a Plains. That is 5 mana. I cannot win this turn: Yuriko's creatures are all tapped, but Kinnan has Halfling and Pollinator as blockers, and I have about 32 power against 64 life. Line: play Heath for Plains, cast Winota with Plateau R, Pathway W, Forge and Caverns, and keep the fetched Plains for Silence on their turn. That is the answer to a Doomsday or Oracle turn, which needs two casts. Attack Yuriko with Adeline and most tokens, and Kinnan with the rest. Winota can't attack this turn, but Ornithopter and Stormdrake trigger her. Their lands are all tapped, so only free spells can counter Winota (Force of Will, or Fierce Guardianship on a noncreature). Public: nothing said.
+[1188.7] P2 -> #299.0 [Play land Windswept Heath]
+[1188.8] P2 HAND: Silence; Spirit of the Labyrinth; Winota, Joiner of Forces
+[1190.3] P2 -> #299.0 [Activate Windswept Heath] ok
+[1192.3] P0 -> yield
+[1193.5] P2: Select a card from your library -> 0 [Plains #267]
+[1195.8] P2 -> #302.0 [Cast Winota, Joiner of Forces] #273.m1 [Plateau] #262.m0 [Pillarverge Pathway] #213.m0 [Battlefield Forge] #235.m0 [Gemstone Caverns] w ok
+[1197.9] P0 -> yield
+[1197.9] P2 HAND: Silence; Spirit of the Labyrinth
+[1203.0] P2 -> pass
+[1204.6] P2 -> pass
+[1206.0] P0 -> yield
+[1208.7] P2: Select creatures to attack Yuriko or select player/card you wish to attack. -> #203 [Adeline, Resplendent Cathar] #295 [Thalia, Heretic Cathar] #410 [Human Token] #412 [Human Token] #416 [Human Token] #194 [Volatile Stormdrake] #432 [Thopter Token] p1 [Kinnan] #250 [Loyal Apprentice] #243 [Imperial Recruiter] #264 [Ornithopter] #430 [Spirit Token] #424 [Human Token] ok
+[1210.4] P2: Select order for simultaneous abilities [first in your list = Resolve first] -> 0,1,2,3,4 [Adeline, Resplendent Cathar: Whenever you attack, for each opponent, create a 1/…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…]
+[1212.0] P2 -> pass
+[1222.8] P0 -> pass
+[1223.9] P2 -> pass
+[1229.6] P0 -> pass
+[1240.0] P2: Choose card(s) to put into battlefield -> 0 [Voice of Victory #297]
+[1242.8] P2: Winota, Joiner of Forces (302) /  -    / Choose which defender to attack with Voice of Victory -> p1 [Kinnan]
+[1244.4] P2 -> pass
+[1247.7] P2: Choose card(s) to put into battlefield -> 0 [Magus of the Moon #251]
+[1249.8] P2: Winota, Joiner of Forces (302) /  -    / Choose which defender to attack with Magus of the Moon -> p0 [Yuriko]
+[1251.0] P2 -> pass
+[1252.1] P2: Choose card(s) to put into battlefield -> 0 [Sanctum Prelate #284]
+[1261.8] P2: Choose a number -> 2
+[1263.0] P2: Winota, Joiner of Forces (302) /  -    / Choose which defender to attack with Sanctum Prelate -> p1 [Kinnan]
+[1264.1] P2 -> pass
+[1271.2] P1: Select creatures to block Loyal Apprentice (250) or select another attacker to declare blockers for. -> #424 [Human Token] #125 [Delighted Halfling] #243 [Imperial Recruiter] #143 [Gene Pollinator] ok
+[1274.7] P2 -> pass
+[1281.0] P2 -> upkeep:on yield
+[1286.0] P0 REASON: Their combat on turn 6 took me from 34 to 1. Adeline is 18/4 with a wide board, and Winota's Human pulls add attackers. My creatures were all tapped (Thalia makes them enter tapped), so I had no blockers. Magus of the Moon turns my nonbasic lands into Mountains, so Underground River, Morphic Pool and Caverns make no blue now. I cannot block or survive their next attack, and no card in hand stops it: Wonder, Contagion and Petal. Kinnan is at 23 and out of its creatures' mana. BlueFarm is out. I propose a draw. It scores 1 point against a loss at 0. Contagion alt cost would exile Shadow and buy only a turn, so I keep it. Table talk: the draw offer only.
+[1286.7] TALK P0 Yuriko opens a conversation (P0's turn 7, Upkeep step).
+[1286.7] TALK P0 Yuriko: "I am at 1 life with no blockers, and their next attack is lethal. I cannot stop it, so I propose a draw. If you refuse, I will keep playing for the win."
+[1286.7] TALK P0 PROPOSES A DRAW. It needs a yes from every player in the match, those knocked out included: P1, P2, P3.
+[1286.7] P3 HAND: empty
+[1290.4] TALK P3 AGREES to P0's proposal of a draw.
+[1290.4] TALK P1 Kinnan: "I agree to the draw. My board is far behind Winota's and I have no answer to Totem or the attack."
+[1290.4] TALK P1 AGREES to P0's proposal of a draw.
+[1290.4] TALK P2 Winota: "No draw. I have the board, and you are at 1 life, so I win on my next attack."
+[1290.4] TALK P2 REFUSES P0's proposal of a draw.
+[1290.4] TALK NO DEAL: P0's proposal of a draw fails, because P2 did not agree. The game goes on.
+[1300.1] TALK The conversation ends (nobody has more to say). P0 now has to decide.
+[1301.8] P0 -> pass
+[1305.6] P2 -> #286.0 [Cast Silence] ok yield
+[1308.1] P0 -> pass
+[1308.2] P0 HAND: Wonder; Contagion; Lotus Petal; Shadow of Mortality; Sol Ring
+[1310.4] P0: Select creatures to attack Kinnan or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1310.6] P1 HAND: Sphinx of the Second Sun; Riptide Shapeshifter; Ulvenwald Oddity; Flusterstorm; Flesh Duplicate; An Offer You Can't Refuse
+[1317.1] P1 -> yield
+[1319.0] P0 -> yield
+[1324.6] P0 -> pass
+[1324.7] P0 HAND: Wonder; Contagion; Lotus Petal; Shadow of Mortality; Sol Ring; Splinter's Technique
+[1330.4] P0 -> #82.0 [Cast Sol Ring] ok
+[1330.6] P0 HAND: Wonder; Contagion; Lotus Petal; Shadow of Mortality; Splinter's Technique
+[1334.1] P0 -> pass
+[1335.6] P0: Esper Sentinel (231) / Esper Sentinel (231) -  / Pay Mana Cost: {1} -> ok [pay automatically using [Gemstone Caverns#35]]
+[1336.9] P0 -> pass
+[1339.9] P0 -> #98.0 [Cast Wonder] #44.m0 [Island] #82.m0 [Sol Ring] #56.m0 [Morphic Pool] ok
+[1340.1] P0 HAND: Contagion; Lotus Petal; Shadow of Mortality; Splinter's Technique
+[1342.2] P0 -> pass
+[1343.5] P0: Select creatures to attack Kinnan or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1344.8] P0 -> yield
+[1345.0] P1 HAND: Sphinx of the Second Sun; Riptide Shapeshifter; Ulvenwald Oddity; Flusterstorm; Flesh Duplicate; An Offer You Can't Refuse; Llanowar Elves
+[1350.7] P1 REASON: My turn (Forge turn 8). Board: Halfling, Pollinator, Marvin, all still under Totem. Kinnan is in the command zone and cannot be cast because of Drannith Magistrate. Hand: Llanowar Elves (drew), An Offer You Can't Refuse, Flusterstorm, Flesh Duplicate, Oddity, Riptide, Sphinx. Mana: Forest and Orchard, two. Winota (P2) has a board of about 35 power with Adeline at 19 and Silence used. I am at 23, Yuriko at 1. I refused no draw; P2 refused the draw offered by Yuriko, and I agreed. I cannot win from here, so I will block to survive. Plan: cast Llanowar Elves with Forest as a blocker and hold Orchard for Offer on a noncreature spell. Talk: nothing.
+[1351.1] P1 -> #154.0 [Cast Llanowar Elves] #138.m0 [Forest] ok yield
+[1352.6] P0 -> yield
+[1352.9] P2 HAND: Spirit of the Labyrinth; Combat Celebrant; Deafening Silence
+[1364.0] P2 REASON: My eighth-turn-around (P2, global turn 8). Yuriko is at 1 life and Kinnan at 23 with the commander in the command zone. Yuriko's pilot proposed a draw at 1 life; I refused, and Kinnan and BlueFarm (out) agreed. My mana: 5 (Caverns, Forge, Plateau, Pathway, Plains), all untapped. I hold Spirit of the Labyrinth, Combat Celebrant and Deafening Silence. Voice of Victory is on my side, so opponents cannot cast spells during my turn: no counterspells, no free Force of Will or Fierce Guardianship. Their untapped blockers: about six creatures on the Yuriko side (Yuriko, Infiltrator, Adeline copy, Prowler, Wanderer, Ornithopter, Wonder is sick but can block) and Kinnan's Halfling, Pollinator, Marvin and Llanowar Elves. Plan: send at least seven attackers at Yuriko, which is 1 damage away from dead, with the rest at Kinnan. Winota can attack now. Public: nothing said yet.
+[1364.4] P2 -> pass
+[1371.3] P2: Select creatures to attack Yuriko or select player/card you wish to attack. -> #295 [Thalia, Heretic Cathar] #410 [Human Token] #412 [Human Token] #416 [Human Token] #434 [Human Token] #436 [Human Token] #194 [Volatile Stormdrake] #432 [Thopter Token] #439 [Thopter Token] #441 [Thopter Token] #251 [Magus of the Moon] #297 [Voice of Victory] #284 [Sanctum Prelate] p1 [Kinnan] #250 [Loyal Apprentice] #430 [Spirit Token] #264 [Ornithopter] #231 [Esper Sentinel] #227 [Drannith Magistrate] ok
+[1372.8] P2: Select order for simultaneous abilities [first in your list = Resolve first] -> 0,1,2,3,4,5,6,7 [Adeline, Resplendent Cathar: Whenever you attack, for each opponent, create a 1/…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Voice of Victory: Mobilize 2 (When this creature attacks, create two tapped and …; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…]
+[1374.8] P2: Choose card(s) to put into battlefield -> 0 [Boromir, Warden of the Tower #217]
+[1376.0] P2: Winota, Joiner of Forces (302) /  -    / Choose which defender to attack with Boromir, Warden of the Tower -> p0 [Yuriko]
+[1378.5] P2: Choose card(s) to put into battlefield -> 0 [Ethersworn Canonist #232]
+[1379.6] P2: Winota, Joiner of Forces (302) /  -    / Choose which defender to attack with Ethersworn Canonist -> p0 [Yuriko]
+[1381.9] P2: Choose card(s) to put into battlefield -> 0 [Blade Historian #214]
+[1383.8] P2: Winota, Joiner of Forces (302) /  -    / Choose which defender to attack with Blade Historian -> p0 [Yuriko]
+[1386.1] P2: Choose card(s) to put into battlefield -> 0 [Grand Abolisher #239]
+[1387.3] P2: Winota, Joiner of Forces (302) /  -    / Choose which defender to attack with Grand Abolisher -> p0 [Yuriko]
+[1388.7] P2: Voice of Victory (297) / Choose which defender to attack with Warrior Token -> p0 [Yuriko]
+[1389.9] P2: Voice of Victory (297) / Choose which defender to attack with Warrior Token -> p0 [Yuriko]
+[1391.2] P2: Choose card(s) to put into battlefield -> 0 [Myrel, Shield of Argive #261]
+[1392.6] P2: Winota, Joiner of Forces (302) /  -    / Choose which defender to attack with Myrel, Shield of Argive -> p0 [Yuriko]
+[1394.1] P2: Choose card(s) to put into battlefield -> 0 [Angrath's Marauders #206]
+[1395.4] P2: Winota, Joiner of Forces (302) /  -    / Choose which defender to attack with Angrath's Marauders -> p1 [Kinnan]
+[1397.8] P0: Select creatures to block Thalia, Heretic Cathar (295) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[1397.8] P1 HAND: Sphinx of the Second Sun; Riptide Shapeshifter; Ulvenwald Oddity; Flusterstorm; Flesh Duplicate; An Offer You Can't Refuse
+[1401.0] P1: Select creatures to block Loyal Apprentice (250) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[1401.2] GAME OVER Winner: Winota Turn 8.
+Yuriko has lost because life total reached 0
+Kinnan has lost because life total reached 0
+Winota has won because all opponents have lost
+BlueFarm has lost because life total reached 0
+OUTCOME P0 Yuriko: loss
+OUTCOME P1 Kinnan: loss
+OUTCOME P2 Winota: win
+OUTCOME P3 BlueFarm: loss
+
+P0 Yuriko: decisions 111, tokens executed 139, timeouts 0
+P1 Kinnan: decisions 35, tokens executed 63, timeouts 0
+P2 Winota: decisions 129, tokens executed 205, timeouts 0
+P3 BlueFarm: decisions 36, tokens executed 41, timeouts 0
+

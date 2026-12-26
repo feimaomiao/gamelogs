@@ -1,0 +1,1950 @@
+MULLIGAN: Yuriko has mulliganed down to 7 cards.
+MULLIGAN: Kinnan has mulliganed down to 7 cards.
+MULLIGAN: Yuriko has mulliganed down to 6 cards.
+MULLIGAN: Yuriko has mulliganed down to 5 cards.
+MULLIGAN: Yuriko has kept a hand of 5 cards
+MULLIGAN: Sisay has kept a hand of 7 cards
+MULLIGAN: Kinnan has kept a hand of 7 cards
+MULLIGAN: BlueFarm has kept a hand of 7 cards
+TURN: Turn 1 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played City of Brass (7)
+LAND: City of Brass (7) picked {U}
+LAND: City of Brass (7) picked {U}
+LAND: City of Brass (7) picked {U}
+MANA: City of Brass (7) - {T}: Add one mana of any color.
+STACK_ADD: Yuriko cast Wingcrafter
+STACK_ADD: Yuriko triggered City of Brass
+DAMAGE: City of Brass (7) deals 1 non-combat damage to Yuriko.
+LIFE: Life: Yuriko 40 > 39
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (7)]
+STACK_RESOLVE: Wingcrafter - Creature 1 / 1
+TURN: Turn 1 (Sisay)
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Savannah (169)
+MANA: Savannah (169) - {T}: Add {G}.
+STACK_ADD: Sisay cast Delighted Halfling
+STACK_RESOLVE: Delighted Halfling - Creature 1 / 2
+TURN: Turn 1 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Misty Rainforest (263)
+LIFE: Life: Kinnan 40 > 39
+ZONE_CHANGE: Misty Rainforest (263) was put into Graveyard from Battlefield.
+STACK_ADD: Kinnan activated Misty Rainforest
+STACK_RESOLVE: Misty Rainforest (263) - Kinnan searches their library for a Forest or Island card, puts it onto the battlefield, then shuffles.
+MANA: Forest (239) - {T}: Add {G}.
+STACK_ADD: Kinnan cast Delighted Halfling
+STACK_RESOLVE: Delighted Halfling - Creature 1 / 2
+TURN: Turn 1 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+LAND: BlueFarm played Flooded Strand (334)
+TURN: Turn 2 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LIFE: Life: Yuriko 39 > 36
+EFFECT_REPLACED: As Hydroelectric Laboratory enters, you may pay 3 life. If you don't, it enters tapped.
+LAND: Yuriko played Hydroelectric Laboratory (39)
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Wingcrafter (97) to attack Kinnan.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: Kinnan assigned Delighted Halfling (226) to block Wingcrafter (97).
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Wingcrafter (97) deals 1 damage to Delighted Halfling (226).
+DAMAGE: Delighted Halfling (226) deals 1 damage to Wingcrafter (97).
+ZONE_CHANGE: Wingcrafter (97) was put into Graveyard from Battlefield.
+PHASE: Yuriko's Main phase, postcombat
+LAND: City of Brass (7) picked {B}
+LAND: City of Brass (7) picked {B}
+LAND: City of Brass (7) picked {B}
+MANA: City of Brass (7) - {T}: Add one mana of any color.
+MANA: Hydroelectric Laboratory (39) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Tainted Pact
+STACK_ADD: Yuriko triggered City of Brass
+DAMAGE: City of Brass (7) deals 1 non-combat damage to Yuriko.
+LIFE: Life: Yuriko 36 > 35
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (7)]
+STACK_RESOLVE: Tainted Pact (88) - Exile the top card of your library. You may put that card into your hand unless it has the same name as another card exiled this way. Repeat this process until you put a card into your hand or you exile two cards with the same name, whichever comes first.
+TURN: Turn 2 (Sisay)
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Wooded Foothills (196)
+LIFE: Life: Sisay 40 > 39
+ZONE_CHANGE: Wooded Foothills (196) was put into Graveyard from Battlefield.
+STACK_ADD: Sisay activated Wooded Foothills
+STACK_RESOLVE: Wooded Foothills (196) - Sisay searches their library for a Mountain or Forest card, puts it onto the battlefield, then shuffles.
+MANA: Forest (136) - {T}: Add {G}.
+MANA: Savannah (169) - {T}: Add {W}.
+MANA: Delighted Halfling (123) - {T}: Add {C}.
+STACK_ADD: Sisay cast Formidable Speaker
+STACK_ADD: Yuriko cast Disrupting Shoal targeting [Formidable Speaker - Creature 2 / 4]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Disrupting Shoal (18) - Counter Formidable Speaker (137). (X=3)
+TURN: Turn 2 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Otawara, Soaring City (269)
+MANA: Forest (239) - {T}: Add {G}.
+LAND: Delighted Halfling (226) picked {U}
+LAND: Delighted Halfling (226) picked {U}
+LAND: Delighted Halfling (226) picked {U}
+MANA: Delighted Halfling (226) - {T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered.
+STACK_ADD: Kinnan cast Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+TURN: Turn 2 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+LAND: BlueFarm played Verdant Catacombs (396)
+LIFE: Life: BlueFarm 40 > 39
+ZONE_CHANGE: Verdant Catacombs (396) was put into Graveyard from Battlefield.
+STACK_ADD: BlueFarm activated Verdant Catacombs
+STACK_RESOLVE: Verdant Catacombs (396) - BlueFarm searches their library for a Swamp or Forest card, puts it onto the battlefield, then shuffles.
+LIFE: Life: BlueFarm 39 > 38
+ZONE_CHANGE: Flooded Strand (334) was put into Graveyard from Battlefield.
+STACK_ADD: BlueFarm activated Flooded Strand
+STACK_RESOLVE: Flooded Strand (334) - BlueFarm searches their library for a Plains or Island card, puts it onto the battlefield, then shuffles.
+TURN: Turn 3 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: City of Brass (7) picked {B}
+LAND: City of Brass (7) picked {B}
+LAND: City of Brass (7) picked {B}
+MANA: City of Brass (7) - {T}: Add one mana of any color.
+STACK_ADD: Yuriko cast Dark Ritual
+STACK_ADD: Yuriko triggered City of Brass
+DAMAGE: City of Brass (7) deals 1 non-combat damage to Yuriko.
+LIFE: Life: Yuriko 35 > 34
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (7)]
+STACK_RESOLVE: Dark Ritual (13) - Yuriko adds {B}{B}{B}.
+MANA: Hydroelectric Laboratory (39) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Crippling Fear
+STACK_RESOLVE: Crippling Fear (11) - Yuriko chooses a creature type.
+ZONE_CHANGE: Kinnan, Bonder Prodigy (302) was put into Graveyard from Battlefield.
+PHASE: Yuriko's End step
+MANA: Underground Sea (392) - {T}: Add {B}.
+MANA: Volcanic Island (398) - {T}: Add {U}.
+STACK_ADD: BlueFarm cast Tainted Pact
+STACK_RESOLVE: Tainted Pact (386) - Exile the top card of your library. You may put that card into your hand unless it has the same name as another card exiled this way. Repeat this process until you put a card into your hand or you exile two cards with the same name, whichever comes first.
+TURN: Turn 3 (Sisay)
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Misty Rainforest (160)
+LIFE: Life: Sisay 39 > 38
+ZONE_CHANGE: Misty Rainforest (160) was put into Graveyard from Battlefield.
+STACK_ADD: Sisay activated Misty Rainforest
+EFFECT_REPLACED: As Temple Garden enters, you may pay 2 life. If you don't, it enters tapped.
+STACK_RESOLVE: Misty Rainforest (160) - Sisay searches their library for a Forest or Island card, puts it onto the battlefield, then shuffles.
+MANA: Forest (136) - {T}: Add {G}.
+STACK_ADD: Sisay cast Sol Ring
+STACK_RESOLVE: Sol Ring
+LAND: Delighted Halfling (123) picked {W}
+LAND: Delighted Halfling (123) picked {W}
+LAND: Delighted Halfling (123) picked {W}
+MANA: Delighted Halfling (123) - {T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered.
+MANA: Savannah (169) - {T}: Add {G}.
+MANA: Sol Ring (177) - {T}: Add {C}{C}.
+STACK_ADD: Sisay cast Captain Sisay
+STACK_RESOLVE: Captain Sisay - Creature 2 / 2
+TURN: Turn 3 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LIFE: Life: Kinnan 39 > 36
+EFFECT_REPLACED: As Soporific Springs enters, you may pay 3 life. If you don't, it enters tapped.
+LAND: Kinnan played Soporific Springs (282)
+MANA: Forest (239) - {T}: Add {G}.
+MANA: Delighted Halfling (226) - {T}: Add {C}.
+MANA: Soporific Springs (282) - {T}: Add {U}.
+STACK_ADD: Kinnan cast Manglehorn
+STACK_RESOLVE: Manglehorn - Creature 2 / 2
+STACK_ADD: Kinnan triggered Manglehorn targeting [Sol Ring (177)]
+ZONE_CHANGE: Sol Ring (177) was put into Graveyard from Battlefield.
+STACK_RESOLVE: When Manglehorn enters, you may destroy target artifact. (Targeting: [[Sol Ring (177)]]) [Zone Changer: Manglehorn (259)]
+TURN: Turn 3 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+LAND: BlueFarm played Exotic Orchard (329)
+MANA: Volcanic Island (398) - {T}: Add {R}.
+MANA: Underground Sea (392) - {T}: Add {U}.
+MANA: Exotic Orchard (329) - {T}: Add one mana of any color that a land an opponent controls could produce.
+STACK_ADD: BlueFarm cast Birgi, God of Storytelling
+STACK_RESOLVE: Birgi, God of Storytelling - Creature 3 / 3
+TURN: Turn 4 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+MANA: Hydroelectric Laboratory (39) - {T}: Add {U}.
+LAND: City of Brass (7) picked {U}
+LAND: City of Brass (7) picked {U}
+LAND: City of Brass (7) picked {U}
+MANA: City of Brass (7) - {T}: Add one mana of any color.
+STACK_ADD: Yuriko cast Mockingbird
+STACK_ADD: Yuriko triggered City of Brass
+DAMAGE: City of Brass (7) deals 1 non-combat damage to Yuriko.
+LIFE: Life: Yuriko 34 > 33
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (7)]
+EFFECT_REPLACED: You may have Delighted Halfling enter the battlefield as a copy of any creature on the battlefield with mana value less than or equal to the amount of mana spent to cast Delighted Halfling, except it's a Bird in addition to its other types and it has flying.
+STACK_RESOLVE: Mockingbird - Creature 1 / 1 (X=1)
+TURN: Turn 4 (Sisay)
+PHASE: Sisay's Main phase, precombat
+STACK_ADD: Sisay activated Captain Sisay
+MANA: Otawara, Soaring City (269) - {T}: Add {U}.
+STACK_ADD: Kinnan cast Into the Flood Maw targeting [Captain Sisay (201)] []
+STACK_RESOLVE: Into the Flood Maw (250) - Return Captain Sisay (201) to its owner's hand.
+STACK_RESOLVE: Captain Sisay (201) - Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+MANA: Temple Garden (183) - {T}: Add {G}.
+STACK_ADD: Sisay cast Utopia Sprawl targeting [Savannah (169)]
+EFFECT_REPLACED: As Utopia Sprawl enters, choose a color.
+STACK_RESOLVE: Utopia Sprawl (188) - Attach Utopia Sprawl (188) to Savannah (169).
+LAND: Delighted Halfling (123) picked {W}
+LAND: Delighted Halfling (123) picked {W}
+LAND: Delighted Halfling (123) picked {W}
+MANA: Delighted Halfling (123) - {T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered.
+MANA: Forest (136) - {T}: Add {G}.
+MANA: Savannah (169) - {T}: Add {G}.
+STACK_ADD: Sisay cast Captain Sisay
+STACK_RESOLVE: Captain Sisay - Creature 2 / 2
+TURN: Turn 4 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+MANA: Forest (239) - {T}: Add {G}.
+MANA: Otawara, Soaring City (269) - {T}: Add {U}.
+MANA: Soporific Springs (282) - {T}: Add {U}.
+MANA: Delighted Halfling (226) - {T}: Add {C}.
+STACK_ADD: Kinnan cast Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+TURN: Turn 4 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+MANA: Underground Sea (392) - {T}: Add {U}.
+MANA: Volcanic Island (398) - {T}: Add {U}.
+STACK_ADD: BlueFarm cast Arcane Signet
+STACK_ADD: BlueFarm triggered Birgi, God of Storytelling
+STACK_RESOLVE: Whenever you cast a spell, add {R}. Until end of turn, you don't lose this mana as steps and phases end. [Card: Arcane Signet (307), Activator: BlueFarm, SpellAbility: Arcane Signet]
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Arcane Signet
+MANA: Exotic Orchard (329) - {T}: Add one mana of any color that a land an opponent controls could produce.
+STACK_ADD: BlueFarm cast Borne Upon a Wind
+STACK_ADD: BlueFarm triggered Birgi, God of Storytelling
+STACK_RESOLVE: Whenever you cast a spell, add {R}. Until end of turn, you don't lose this mana as steps and phases end. [Card: Borne Upon a Wind (313), Activator: BlueFarm, SpellAbility: You may cast spells this turn as though they had flash. Draw a card.]
+STACK_RESOLVE: Borne Upon a Wind (313) - You may cast spells this turn as though they had flash. BlueFarm draws a card.
+STACK_ADD: BlueFarm cast Gamble
+STACK_ADD: BlueFarm triggered Birgi, God of Storytelling
+STACK_RESOLVE: Whenever you cast a spell, add {R}. Until end of turn, you don't lose this mana as steps and phases end. [Card: Gamble (338), Activator: BlueFarm, SpellAbility: Search your library for a card, put that card into your hand, discard a card at random, then shuffle.  ]
+DISCARD: BlueFarm discards Thassa's Oracle (389).
+STACK_RESOLVE: Gamble (338) - BlueFarm searches their library for a card, reveals it, puts it into their hand, then shuffles. BlueFarm discards a card at random. BlueFarm shuffles their library.
+TURN: Turn 5 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+EFFECT_REPLACED: Morphic Pool enters tapped unless you have two or more opponents.
+LAND: Yuriko played Morphic Pool (56)
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Delighted Halfling (54) to attack Sisay.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: Sisay didn't block Delighted Halfling (54).
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+MANA: Morphic Pool (56) - {T}: Add {U} or {B}.
+MANA: Hydroelectric Laboratory (39) - {T}: Add {U}.
+STACK_ADD: Yuriko activated Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Yuriko, the Tiger's Shadow (100) - Put Yuriko, the Tiger's Shadow (100) onto the battlefield.
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Yuriko, the Tiger's Shadow (100) deals 1 combat damage to Sisay.
+LIFE: Life: Sisay 38 > 37
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: Sisay 37 > 36
+LIFE: Life: Kinnan 36 > 35
+LIFE: Life: BlueFarm 38 > 37
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, the Tiger's Shadow (100), Damaged: Sisay, Amount: 1]
+TURN: Turn 5 (Sisay)
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Nykthos, Shrine to Nyx (164)
+STACK_ADD: Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (201) - Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+LAND: Delighted Halfling (123) picked {G}
+LAND: Delighted Halfling (123) picked {G}
+LAND: Delighted Halfling (123) picked {G}
+MANA: Delighted Halfling (123) - {T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered.
+MANA: Forest (136) - {T}: Add {G}.
+MANA: Savannah (169) - {T}: Add {G}.
+MANA: Temple Garden (183) - {T}: Add {W}.
+STACK_ADD: Sisay cast Ashaya, Soul of the Wild
+STACK_RESOLVE: Ashaya, Soul of the Wild - Creature * / *
+PHASE: Sisay's End step
+LAND: City of Brass (7) picked {B}
+LAND: City of Brass (7) picked {B}
+LAND: City of Brass (7) picked {B}
+MANA: City of Brass (7) - {T}: Add one mana of any color.
+STACK_ADD: Yuriko cast Vampiric Tutor
+STACK_ADD: Yuriko triggered City of Brass
+DAMAGE: City of Brass (7) deals 1 non-combat damage to Yuriko.
+LIFE: Life: Yuriko 33 > 32
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (7)]
+LIFE: Life: Yuriko 32 > 30
+STACK_RESOLVE: Vampiric Tutor (94) - Yuriko searches their library for a card, reveals it, puts it, then shuffles. Yuriko loses 2 life.
+TURN: Turn 5 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Verdant Catacombs (294)
+LIFE: Life: Kinnan 35 > 34
+ZONE_CHANGE: Verdant Catacombs (294) was put into Graveyard from Battlefield.
+STACK_ADD: Kinnan activated Verdant Catacombs
+STACK_RESOLVE: Verdant Catacombs (294) - Kinnan searches their library for a Swamp or Forest card, puts it onto the battlefield, then shuffles.
+MANA: Forest (239) - {T}: Add {G}.
+MANA: Delighted Halfling (226) - {T}: Add {C}.
+MANA: Soporific Springs (282) - {T}: Add {U}.
+STACK_ADD: Kinnan cast Gigantoplasm
+EFFECT_REPLACED: You may have Ashaya, Soul of the Wild enter as a copy of any creature on the battlefield, except it has "{X}: This creature has base power and toughness of X/X."
+STACK_RESOLVE: Gigantoplasm - Creature 0 / 0
+TURN: Turn 5 (BlueFarm)
+PHASE: BlueFarm's End step
+MANA: Otawara, Soaring City (269) - {T}: Add {U}.
+MANA: Tropical Island (292) - {T}: Add {G}.
+STACK_ADD: Kinnan cast Chord of Calling
+STACK_RESOLVE: Chord of Calling (216) - Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle. (X=2)
+TURN: Turn 6 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+STACK_ADD: Yuriko cast Deadly Rollick targeting [Captain Sisay (201)]
+MANA: Exotic Orchard (329) - {T}: Add one mana of any color that a land an opponent controls could produce.
+MANA: Volcanic Island (398) - {T}: Add {R}.
+MANA: Underground Sea (392) - {T}: Add {B}.
+STACK_ADD: BlueFarm cast Fierce Guardianship targeting [Exile target creature. (If you control a commander, you may cast this spell without paying its mana cost.) ]
+STACK_ADD: BlueFarm triggered Birgi, God of Storytelling
+STACK_RESOLVE: Whenever you cast a spell, add {R}. Until end of turn, you don't lose this mana as steps and phases end. [Card: Fierce Guardianship (331), Activator: BlueFarm, SpellAbility: Counter target noncreature spell.]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Fierce Guardianship (331) - Counter Deadly Rollick (14).
+MANA: Hydroelectric Laboratory (39) - {T}: Add {U}.
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+MANA: Morphic Pool (56) - {T}: Add {U} or {B}.
+LAND: City of Brass (7) picked {B}
+LAND: City of Brass (7) picked {B}
+LAND: City of Brass (7) picked {B}
+MANA: City of Brass (7) - {T}: Add one mana of any color.
+STACK_ADD: Yuriko cast Mockingbird
+STACK_ADD: Yuriko triggered City of Brass
+DAMAGE: City of Brass (7) deals 1 non-combat damage to Yuriko.
+LIFE: Life: Yuriko 30 > 29
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (7)]
+EFFECT_REPLACED: You may have Birgi, God of Storytelling enter the battlefield as a copy of any creature on the battlefield with mana value less than or equal to the amount of mana spent to cast Birgi, God of Storytelling, except it's a Bird in addition to its other types and it has flying.
+STACK_RESOLVE: Mockingbird - Creature 1 / 1 (X=2)
+TURN: Turn 6 (Sisay)
+PHASE: Sisay's Main phase, precombat
+EFFECT_REPLACED: Lush Portico enters tapped.
+LAND: Sisay played Lush Portico (155)
+STACK_ADD: Sisay triggered Lush Portico
+STACK_RESOLVE: Sisay surveiled 1 card(s) to the graveyard
+STACK_RESOLVE: When Lush Portico enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.) [Zone Changer: Lush Portico (155)]
+STACK_ADD: Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (201) - Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+LAND: Delighted Halfling (123) picked {W}
+LAND: Delighted Halfling (123) picked {W}
+LAND: Delighted Halfling (123) picked {W}
+MANA: Delighted Halfling (123) - {T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered.
+MANA: Temple Garden (183) - {T}: Add {W}.
+MANA: Savannah (169) - {T}: Add {W}.
+STACK_ADD: Sisay cast Linvala, Keeper of Silence
+STACK_RESOLVE: Linvala, Keeper of Silence - Creature 3 / 4
+TURN: Turn 6 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Command Tower (223)
+MANA: Forest (239) - {T}: Add {G}.
+MANA: Tropical Island (292) - {T}: Add {G}.
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Soporific Springs (282) - {T}: Add {U}.
+STACK_ADD: Kinnan cast Finale of Devastation
+EFFECT_REPLACED: You may have Linvala, Keeper of Silence enter as a copy of any creature on the battlefield, except it's an Illusion in addition to its other types and it has "When this creature becomes the target of a spell or ability, sacrifice it."
+STACK_RESOLVE: Finale of Devastation (234) - Kinnan searches their library and/or graveyard for a creature card, puts it onto the battlefield, then shuffles if they searched their library. If X is 10 or more, creatures you control get +X/+X and gain haste until end of turn. (X=2)
+PHASE: Kinnan's Declare Attackers Step
+COMBAT: Kinnan assigned Ashaya, Soul of the Wild (245) to attack Sisay.
+PHASE: Kinnan's Declare Blockers Step
+COMBAT: Sisay assigned Ashaya, Soul of the Wild (106) and Linvala, Keeper of Silence (152) to block Ashaya, Soul of the Wild (245).
+PHASE: Kinnan's Combat Damage Step
+DAMAGE: Ashaya, Soul of the Wild (245) deals 4 damage to Linvala, Keeper of Silence (152).
+DAMAGE: Ashaya, Soul of the Wild (245) deals 7 damage to Ashaya, Soul of the Wild (106).
+DAMAGE: Ashaya, Soul of the Wild (106) deals 9 damage to Ashaya, Soul of the Wild (245).
+DAMAGE: Linvala, Keeper of Silence (152) deals 3 damage to Ashaya, Soul of the Wild (245).
+ZONE_CHANGE: Ashaya, Soul of the Wild (245) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Linvala, Keeper of Silence (152) was put into Graveyard from Battlefield.
+TURN: Turn 6 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+MANA: Volcanic Island (398) - {T}: Add {U}.
+STACK_ADD: BlueFarm cast Into the Flood Maw targeting [Captain Sisay (201)] []
+STACK_ADD: BlueFarm triggered Birgi, God of Storytelling
+STACK_RESOLVE: Whenever you cast a spell, add {R}. Until end of turn, you don't lose this mana as steps and phases end. [Card: Into the Flood Maw (344), Activator: BlueFarm, SpellAbility: Return target creature an opponent controls to its owner's hand. If the gift was promised, instead return target nonland permanent an opponent controls to its owner's hand. ]
+EFFECT_REPLACED: If a commander would be put into its owner's hand or library from anywhere, its owner may put it into the command zone instead.
+STACK_RESOLVE: Into the Flood Maw (344) - Return Captain Sisay (201) to its owner's hand.
+TURN: Turn 7 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+MANA: Hydroelectric Laboratory (39) - {T}: Add {U}.
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+MANA: Morphic Pool (56) - {T}: Add {U} or {B}.
+LAND: City of Brass (7) picked {B}
+LAND: City of Brass (7) picked {B}
+LAND: City of Brass (7) picked {B}
+MANA: City of Brass (7) - {T}: Add one mana of any color.
+STACK_ADD: Yuriko cast Rhystic Study
+STACK_ADD: Yuriko triggered Birgi, God of Storytelling
+STACK_ADD: Yuriko triggered City of Brass
+DAMAGE: City of Brass (7) deals 1 non-combat damage to Yuriko.
+LIFE: Life: Yuriko 29 > 28
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (7)]
+STACK_RESOLVE: Whenever you cast a spell, add {R}. Until end of turn, you don't lose this mana as steps and phases end. [Card: Rhystic Study (68), Activator: Yuriko, SpellAbility: Rhystic Study]
+STACK_RESOLVE: Rhystic Study
+TURN: Turn 7 (Sisay)
+PHASE: Sisay's Main phase, precombat
+MANA: Forest (136) - {T}: Add {G}.
+STACK_ADD: Sisay cast Mana Vault
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Temple Garden (183) - {T}: Add {W}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Mana Vault (157), Activator: Sisay, SpellAbility: Mana Vault]
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Mana Vault
+MANA: Savannah (169) - {T}: Add {W}.
+MANA: Lush Portico (155) - {T}: Add {G}.
+MANA: Nykthos, Shrine to Nyx (164) - {T}: Add {C}.
+STACK_ADD: Sisay cast Emiel the Blessed
+STACK_ADD: Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Emiel the Blessed (129), Activator: Sisay, SpellAbility: Emiel the Blessed - Creature 4 / 4]
+STACK_RESOLVE: Emiel the Blessed - Creature 4 / 4
+TURN: Turn 7 (Kinnan)
+TURN: Turn 7 (BlueFarm)
+PHASE: BlueFarm's End step
+MANA: Forest (239) - {T}: Add {G}.
+MANA: Soporific Springs (282) - {T}: Add {U}.
+MANA: Delighted Halfling (226) - {T}: Add {C}.
+LAND: Shang-Chi, Master of Kung Fu (281) picked {G}
+LAND: Shang-Chi, Master of Kung Fu (281) picked {G}
+LAND: Shang-Chi, Master of Kung Fu (281) picked {G}
+MANA: Shang-Chi, Master of Kung Fu (281) - {T}: Add two mana of any one color. Spend this mana only to activate abilities of creature sources.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+EFFECT_REPLACED: You may have Ashaya, Soul of the Wild enter as a copy of any creature on the battlefield, except it has vanishing 3 if that creature doesn't have vanishing. (A permanent with vanishing 3 enters with three time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)
+EFFECT_REPLACED: Vanishing 3 (This permanent enters with three time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+TURN: Turn 8 (Yuriko)
+PHASE: Yuriko's End step
+MANA: Exotic Orchard (329) - {T}: Add one mana of any color that a land an opponent controls could produce.
+MANA: Volcanic Island (398) - {T}: Add {R}.
+MANA: Underground Sea (392) - {T}: Add {B}.
+STACK_ADD: BlueFarm cast Valley Floodcaller
+STACK_ADD: Yuriko triggered Rhystic Study
+STACK_ADD: BlueFarm triggered Birgi, God of Storytelling
+STACK_RESOLVE: Whenever you cast a spell, add {R}. Until end of turn, you don't lose this mana as steps and phases end. [Card: Valley Floodcaller (394), Activator: BlueFarm, SpellAbility: Valley Floodcaller - Creature 2 / 2]
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Valley Floodcaller (394), Activator: BlueFarm, SpellAbility: Valley Floodcaller - Creature 2 / 2]
+STACK_RESOLVE: Valley Floodcaller - Creature 2 / 2
+TURN: Turn 8 (Sisay)
+PHASE: Sisay's Upkeep step
+STACK_ADD: Sisay triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: Sisay]
+PHASE: Sisay's Draw step
+STACK_ADD: Sisay triggered Mana Vault
+DAMAGE: Mana Vault (157) deals 1 non-combat damage to Sisay.
+LIFE: Life: Sisay 36 > 35
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: Sisay]
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Arid Mesa (105)
+LIFE: Life: Sisay 35 > 34
+ZONE_CHANGE: Arid Mesa (105) was put into Graveyard from Battlefield.
+STACK_ADD: Sisay activated Arid Mesa
+STACK_RESOLVE: Arid Mesa (105) - Sisay searches their library for a Mountain or Plains card, puts it onto the battlefield, then shuffles.
+MANA: Plains (166) - {T}: Add {W}.
+MANA: Forest (136) - {T}: Add {G}.
+LAND: Sisay picked Green
+LAND: Sisay picked Green
+LAND: Sisay picked Green
+MANA: Nykthos, Shrine to Nyx (164) - {2}, {T}: Choose a color. Add an amount of mana of that color equal to your devotion to that color. (Your devotion to a color is the number of mana symbols of that color in the mana costs of permanents you control.)
+MANA: Savannah (169) - {T}: Add {W}.
+STACK_ADD: Sisay cast Chord of Calling
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Otawara, Soaring City (269) - {T}: Add {U}.
+STACK_ADD: Kinnan cast An Offer You Can't Refuse targeting [Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle.]
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Manglehorn (259) - {T}: Add {G}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: An Offer You Can't Refuse (203), Activator: Kinnan, SpellAbility: Counter target noncreature spell. Its controller creates two Treasure tokens. (They're artifacts with "{T}, Sacrifice this token: Add one mana of any color.")]
+ZONE_CHANGE: Send countered spell to Graveyard
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: An Offer You Can't Refuse (203) - Counter Chord of Calling (118). Its controller creates two Treasure tokens.
+MANA: Temple Garden (183) - {T}: Add {G}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Chord of Calling (118), Activator: Sisay, SpellAbility: Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle.]
+TURN: Turn 8 (Kinnan)
+PHASE: Kinnan's Upkeep step
+STACK_ADD: Kinnan triggered Ashaya, Soul of the Wild
+STACK_RESOLVE: At the beginning of your upkeep, if Ashaya, Soul of the Wild has a time counter on it, remove a time counter from it. [Phase: Kinnan]
+PHASE: Kinnan's Main phase, precombat
+MANA: Forest (239) - {T}: Add {G}.
+MANA: Otawara, Soaring City (269) - {T}: Add {U}.
+MANA: Soporific Springs (282) - {T}: Add {U}.
+STACK_ADD: Kinnan cast Formidable Speaker
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Delighted Halfling (226) - {T}: Add {C}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Formidable Speaker (240), Activator: Kinnan, SpellAbility: Formidable Speaker - Creature 2 / 4]
+STACK_RESOLVE: Formidable Speaker - Creature 2 / 4
+STACK_ADD: Kinnan triggered Formidable Speaker
+DISCARD: Kinnan discards Brutalizer Exarch (214).
+STACK_RESOLVE: When this creature enters, you may discard a card. If you do, search your library for a creature card, reveal it, put it into your hand, then shuffle. [Zone Changer: Formidable Speaker (240)]
+MANA: Tropical Island (292) - {T}: Add {U}.
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: Kinnan cast Volatile Stormdrake
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Manglehorn (259) - {T}: Add {G}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Volatile Stormdrake (295), Activator: Kinnan, SpellAbility: Volatile Stormdrake - Creature 3 / 2]
+STACK_RESOLVE: Volatile Stormdrake - Creature 3 / 2
+STACK_ADD: Kinnan triggered Volatile Stormdrake targeting [Ashaya, Soul of the Wild (106)]
+ZONE_CHANGE: Ashaya, Soul of the Wild (106) was put into Graveyard from Battlefield.
+STACK_RESOLVE: When Volatile Stormdrake enters, exchange control of Volatile Stormdrake and target creature an opponent controls. If you do, you get {E}{E}{E}{E}, then sacrifice that creature unless you pay an amount of {E} equal to its mana value. (Targeting: [[Ashaya, Soul of the Wild (106)]]) [Zone Changer: Volatile Stormdrake (295)]
+PHASE: Kinnan's Declare Attackers Step
+COMBAT: Kinnan assigned Ashaya, Soul of the Wild (235) to attack Yuriko.
+PHASE: Kinnan's Declare Blockers Step
+COMBAT: Yuriko assigned Birgi, God of Storytelling (54) to block Ashaya, Soul of the Wild (235).
+PHASE: Kinnan's Combat Damage Step
+DAMAGE: Ashaya, Soul of the Wild (235) deals 12 damage to Birgi, God of Storytelling (54).
+DAMAGE: Birgi, God of Storytelling (54) deals 3 damage to Ashaya, Soul of the Wild (235).
+ZONE_CHANGE: Birgi, God of Storytelling (54) was put into Graveyard from Battlefield.
+TURN: Turn 8 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+MANA: Underground Sea (392) - {T}: Add {B}.
+STACK_ADD: BlueFarm cast Dark Ritual
+STACK_ADD: BlueFarm triggered Valley Floodcaller
+STACK_ADD: BlueFarm triggered Birgi, God of Storytelling
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Volcanic Island (398) - {T}: Add {U}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Dark Ritual (322), Activator: BlueFarm, SpellAbility: Add {B}{B}{B}.]
+LIFE: Life: Kinnan 34 > 32
+STACK_ADD: Kinnan cast Mental Misstep targeting [Add {B}{B}{B}.]
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Formidable Speaker (240) - {T}: Add {G}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Mental Misstep (261), Activator: Kinnan, SpellAbility: Counter target spell with mana value 1.]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Mental Misstep (261) - Counter Dark Ritual (322).
+STACK_RESOLVE: Whenever you cast a spell, add {R}. Until end of turn, you don't lose this mana as steps and phases end. [Card: Dark Ritual (322), Activator: BlueFarm, SpellAbility: Add {B}{B}{B}.]
+STACK_RESOLVE: Whenever you cast a noncreature spell, Birds, Frogs, Otters, and Rats you control get +1/+1 until end of turn. Untap them. [Card: Dark Ritual (322), Activator: BlueFarm, SpellAbility: Add {B}{B}{B}.]
+MANA: Exotic Orchard (329) - {T}: Add one mana of any color that a land an opponent controls could produce.
+LAND: BlueFarm picked {W}
+LAND: BlueFarm picked {W}
+LAND: BlueFarm picked {W}
+MANA: Arcane Signet (307) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: BlueFarm cast Grand Abolisher
+STACK_ADD: BlueFarm triggered Birgi, God of Storytelling
+STACK_ADD: Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Grand Abolisher (341), Activator: BlueFarm, SpellAbility: Grand Abolisher - Creature 2 / 2]
+STACK_RESOLVE: Whenever you cast a spell, add {R}. Until end of turn, you don't lose this mana as steps and phases end. [Card: Grand Abolisher (341), Activator: BlueFarm, SpellAbility: Grand Abolisher - Creature 2 / 2]
+STACK_RESOLVE: Grand Abolisher - Creature 2 / 2
+TURN: Turn 9 (Yuriko)
+PHASE: Yuriko's Main phase, postcombat
+STACK_ADD: Yuriko cast Chrome Mox
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Chrome Mox
+STACK_ADD: Yuriko triggered Chrome Mox
+STACK_RESOLVE: Imprint — When Chrome Mox enters, you may exile a nonartifact, nonland card from your hand. [Zone Changer: Chrome Mox (6)]
+TURN: Turn 9 (Sisay)
+PHASE: Sisay's Upkeep step
+STACK_ADD: Sisay triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: Sisay]
+PHASE: Sisay's Draw step
+STACK_ADD: Sisay triggered Mana Vault
+DAMAGE: Mana Vault (157) deals 1 non-combat damage to Sisay.
+LIFE: Life: Sisay 34 > 33
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: Sisay]
+PHASE: Sisay's Main phase, precombat
+MANA: Savannah (169) - {T}: Add {G}.
+MANA: Forest (136) - {T}: Add {G}.
+MANA: Temple Garden (183) - {T}: Add {G}.
+MANA: Lush Portico (155) - {T}: Add {W}.
+MANA: Plains (166) - {T}: Add {W}.
+ZONE_CHANGE: Treasure Token (412) was put into Graveyard from Battlefield.
+LAND: Treasure Token (412) picked {G}
+LAND: Treasure Token (412) picked {G}
+LAND: Treasure Token (412) picked {G}
+MANA: Treasure Token (412) - {T}, Sacrifice this token: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (413) was put into Graveyard from Battlefield.
+LAND: Treasure Token (413) picked {G}
+LAND: Treasure Token (413) picked {G}
+LAND: Treasure Token (413) picked {G}
+MANA: Treasure Token (413) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: Sisay cast Nature's Rhythm
+STACK_ADD: Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Nature's Rhythm (163), Activator: Sisay, SpellAbility: Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle.]
+STACK_RESOLVE: Nature's Rhythm (163) - Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle. (X=5)
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Solitude targeting [Linvala, Keeper of Silence (272)]
+STACK_ADD: Kinnan triggered Linvala, Keeper of Silence
+ZONE_CHANGE: Linvala, Keeper of Silence (272) was put into Graveyard from Battlefield.
+STACK_RESOLVE: When this creature becomes the target of a spell or ability, sacrifice it. [Source: Solitude (178), Target: Linvala, Keeper of Silence (272)]
+STACK_RESOLVE: Solitude ability fizzles.
+LAND: Delighted Halfling (123) picked {G}
+LAND: Delighted Halfling (123) picked {G}
+LAND: Delighted Halfling (123) picked {G}
+MANA: Delighted Halfling (123) - {T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered.
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Solitude (178)]
+MANA: Nykthos, Shrine to Nyx (164) - {T}: Add {C}.
+STACK_ADD: Sisay cast Marvin, Murderous Mimic
+STACK_ADD: Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Marvin, Murderous Mimic (159), Activator: Sisay, SpellAbility: Marvin, Murderous Mimic - Creature 2 / 2]
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Marvin, Murderous Mimic - Creature 2 / 2
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Marvin, Murderous Mimic (159)]
+PHASE: Sisay's Declare Attackers Step
+COMBAT: Sisay assigned Volatile Stormdrake (295) to attack Yuriko.
+PHASE: Sisay's Declare Blockers Step
+COMBAT: Yuriko didn't block Volatile Stormdrake (295).
+PHASE: Sisay's Combat Damage Step
+DAMAGE: Volatile Stormdrake (295) deals 3 combat damage to Yuriko.
+LIFE: Life: Yuriko 28 > 25
+TURN: Turn 9 (Kinnan)
+PHASE: Kinnan's Upkeep step
+STACK_ADD: Kinnan triggered Ashaya, Soul of the Wild
+STACK_RESOLVE: At the beginning of your upkeep, if Ashaya, Soul of the Wild has a time counter on it, remove a time counter from it. [Phase: Kinnan]
+PHASE: Kinnan's Main phase, precombat
+MANA: Kinnan, Bonder Prodigy (302) - {T}: Add {G}.
+MANA: Otawara, Soaring City (269) - {T}: Add {U}.
+MANA: Forest (239) - {T}: Add {G}.
+MANA: Soporific Springs (282) - {T}: Add {U}.
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Delighted Halfling (226) - {T}: Add {C}.
+MANA: Manglehorn (259) - {T}: Add {G}.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_ADD: Kinnan cast Summoner's Pact
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Marvin, Murderous Mimic (260) - {T}: Add {C}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Summoner's Pact (289), Activator: Kinnan, SpellAbility: Search your library for a green creature card, reveal it, put it into your hand, then shuffle. At the beginning of your next upkeep, pay {2}{G}{G}. If you don't, you lose the game. ]
+STACK_RESOLVE: Summoner's Pact (289) - Kinnan searches their library for a green creature card you own, reveals it, puts it into their hand, then shuffles. At the beginning of your next upkeep, pay {2}{G}{G}. If you don't, you lose the game.
+MANA: Tropical Island (292) - {T}: Add {G}.
+MANA: Ashaya, Soul of the Wild (235) - {T}: Add {G}.
+MANA: Formidable Speaker (240) - {T}: Add {G}.
+STACK_ADD: Kinnan cast Enduring Vitality
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Shang-Chi, Master of Kung Fu (281) - {T}: Add {G}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Enduring Vitality (231), Activator: Kinnan, SpellAbility: Enduring Vitality - Creature 3 / 3]
+STACK_RESOLVE: Enduring Vitality - Creature 3 / 3
+TURN: Turn 9 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+MANA: Exotic Orchard (329) - {T}: Add one mana of any color that a land an opponent controls could produce.
+MANA: Volcanic Island (398) - {T}: Add {R}.
+MANA: Underground Sea (392) - {T}: Add {B}.
+LAND: BlueFarm picked {B}
+LAND: BlueFarm picked {B}
+LAND: BlueFarm picked {B}
+MANA: Arcane Signet (307) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: BlueFarm cast Smothering Tithe
+STACK_ADD: BlueFarm triggered Valley Floodcaller
+STACK_ADD: BlueFarm triggered Birgi, God of Storytelling
+STACK_ADD: Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Smothering Tithe (382), Activator: BlueFarm, SpellAbility: Smothering Tithe]
+STACK_RESOLVE: Whenever you cast a spell, add {R}. Until end of turn, you don't lose this mana as steps and phases end. [Card: Smothering Tithe (382), Activator: BlueFarm, SpellAbility: Smothering Tithe]
+STACK_RESOLVE: Whenever you cast a noncreature spell, Birds, Frogs, Otters, and Rats you control get +1/+1 until end of turn. Untap them. [Card: Smothering Tithe (382), Activator: BlueFarm, SpellAbility: Smothering Tithe]
+STACK_RESOLVE: Smothering Tithe
+TURN: Turn 10 (Yuriko)
+PHASE: Yuriko's Draw step
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Yuriko]
+PHASE: Yuriko's Main phase, precombat
+MANA: Chrome Mox (6) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Hydroelectric Laboratory (39) - {T}: Add {U}.
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+MANA: Morphic Pool (56) - {T}: Add {U} or {B}.
+LAND: City of Brass (7) picked {U}
+LAND: City of Brass (7) picked {U}
+LAND: City of Brass (7) picked {U}
+MANA: City of Brass (7) - {T}: Add one mana of any color.
+STACK_ADD: Yuriko cast Splinter's Technique
+STACK_ADD: Yuriko triggered City of Brass
+DAMAGE: City of Brass (7) deals 1 non-combat damage to Yuriko.
+LIFE: Life: Yuriko 25 > 24
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (7)]
+STACK_RESOLVE: Splinter's Technique (83) - Search your library for a card, put that card into your hand, then shuffle.
+TURN: Turn 10 (Sisay)
+PHASE: Sisay's Upkeep step
+STACK_ADD: Sisay triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: Sisay]
+MANA: Savannah (169) - {T}: Add {W}.
+MANA: Forest (136) - {T}: Add {G}.
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Solitude (178)]
+ZONE_CHANGE: Solitude (178) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (129) - Exile Solitude (178). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Solitude targeting [Kinnan, Bonder Prodigy (302)]
+ZONE_CHANGE: Kinnan, Bonder Prodigy (302) was put into Exile from Battlefield.
+LIFE: Life: Kinnan 32 > 34
+STACK_RESOLVE: When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. (Targeting: [[Kinnan, Bonder Prodigy (302)]]) [Zone Changer: Solitude (178)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Solitude (178)]
+MANA: Temple Garden (183) - {T}: Add {W}.
+MANA: Lush Portico (155) - {T}: Add {W}.
+MANA: Plains (166) - {T}: Add {W}.
+STACK_ADD: Sisay activated Marvin, Murderous Mimic targeting [Solitude (178)]
+ZONE_CHANGE: Solitude (178) was put into Exile from Battlefield.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - Exile Solitude (178). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Solitude targeting [Birgi, God of Storytelling (311)]
+ZONE_CHANGE: Birgi, God of Storytelling (311) was put into Exile from Battlefield.
+LIFE: Life: BlueFarm 37 > 40
+STACK_RESOLVE: When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. (Targeting: [[Birgi, God of Storytelling (311)]]) [Zone Changer: Solitude (178)]
+LAND: Delighted Halfling (123) picked {G}
+LAND: Delighted Halfling (123) picked {G}
+LAND: Delighted Halfling (123) picked {G}
+MANA: Delighted Halfling (123) - {T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered.
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Solitude (178)]
+PHASE: Sisay's Draw step
+STACK_ADD: Sisay triggered Mana Vault
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Sisay]
+DAMAGE: Mana Vault (157) deals 1 non-combat damage to Sisay.
+LIFE: Life: Sisay 33 > 32
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: Sisay]
+PHASE: Sisay's Main phase, precombat
+EFFECT_REPLACED: Bountiful Promenade enters tapped unless you have two or more opponents.
+LAND: Sisay played Bountiful Promenade (113)
+PHASE: Sisay's Declare Attackers Step
+COMBAT: Sisay assigned Volatile Stormdrake (295) to attack Yuriko.
+PHASE: Sisay's Declare Blockers Step
+COMBAT: Yuriko didn't block Volatile Stormdrake (295).
+PHASE: Sisay's Combat Damage Step
+DAMAGE: Volatile Stormdrake (295) deals 3 combat damage to Yuriko.
+LIFE: Life: Yuriko 24 > 21
+TURN: Turn 10 (Kinnan)
+PHASE: Kinnan's Upkeep step
+STACK_ADD: Kinnan triggered Summoner's Pact
+STACK_ADD: Kinnan triggered Ashaya, Soul of the Wild
+STACK_RESOLVE: At the beginning of your upkeep, if Ashaya, Soul of the Wild has a time counter on it, remove a time counter from it. [Phase: Kinnan]
+STACK_ADD: Kinnan triggered Ashaya, Soul of the Wild
+ZONE_CHANGE: Ashaya, Soul of the Wild (235) was put into Graveyard from Battlefield.
+STACK_RESOLVE: When the last time counter is removed from Ashaya, Soul of the Wild, sacrifice it. [Removed from: Ashaya, Soul of the Wild (235)]
+MANA: Forest (239) - {T}: Add {G}.
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Otawara, Soaring City (269) - {T}: Add {U}.
+MANA: Soporific Springs (282) - {T}: Add {U}.
+STACK_RESOLVE: At the beginning of your next upkeep, pay {2}{G}{G}. If you don't, you lose the game. [Phase: Kinnan]
+PHASE: Kinnan's Draw step
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Kinnan]
+PHASE: Kinnan's Main phase, precombat
+MANA: Tropical Island (292) - {T}: Add {U}.
+LAND: Delighted Halfling (226) picked {G}
+LAND: Delighted Halfling (226) picked {G}
+LAND: Delighted Halfling (226) picked {G}
+MANA: Delighted Halfling (226) - {T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered.
+LAND: Manglehorn (259) picked {U}
+LAND: Manglehorn (259) picked {U}
+LAND: Manglehorn (259) picked {U}
+MANA: Manglehorn (259) - {T}: Add one mana of any color.
+LAND: Enduring Vitality (231) picked {G}
+LAND: Enduring Vitality (231) picked {G}
+LAND: Enduring Vitality (231) picked {G}
+MANA: Enduring Vitality (231) - {T}: Add one mana of any color.
+LAND: Shang-Chi, Master of Kung Fu (281) picked {G}
+LAND: Shang-Chi, Master of Kung Fu (281) picked {G}
+LAND: Shang-Chi, Master of Kung Fu (281) picked {G}
+MANA: Shang-Chi, Master of Kung Fu (281) - {T}: Add one mana of any color.
+LAND: Formidable Speaker (240) picked {G}
+LAND: Formidable Speaker (240) picked {G}
+LAND: Formidable Speaker (240) picked {G}
+MANA: Formidable Speaker (240) - {T}: Add one mana of any color.
+STACK_ADD: Kinnan cast Kinnan, Bonder Prodigy
+STACK_ADD: Yuriko triggered Rhystic Study
+LIFE: Life: Yuriko 21 > 20
+STACK_ADD: Yuriko cast Force of Will targeting [Kinnan, Bonder Prodigy - Creature 2 / 2]
+STACK_RESOLVE: Force of Will (33) - Counter Kinnan, Bonder Prodigy (302).
+MANA: Marvin, Murderous Mimic (260) - {T}: Add {C}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Kinnan, Bonder Prodigy (302), Activator: Kinnan, SpellAbility: Kinnan, Bonder Prodigy - Creature 2 / 2]
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+TURN: Turn 10 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+LAND: BlueFarm played Gemstone Caverns (339)
+MANA: Underground Sea (392) - {T}: Add {U}.
+MANA: Volcanic Island (398) - {T}: Add {R}.
+MANA: Gemstone Caverns (339) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+MANA: Exotic Orchard (329) - {T}: Add one mana of any color that a land an opponent controls could produce.
+LAND: BlueFarm picked {B}
+LAND: BlueFarm picked {B}
+LAND: BlueFarm picked {B}
+MANA: Arcane Signet (307) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: BlueFarm cast Kraum, Ludevic's Opus
+STACK_ADD: Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Kraum, Ludevic's Opus (402), Activator: BlueFarm, SpellAbility: Kraum, Ludevic's Opus - Creature 4 / 4]
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Yuriko]
+STACK_RESOLVE: Kraum, Ludevic's Opus - Creature 4 / 4
+ZONE_CHANGE: Treasure Token (417) was put into Graveyard from Battlefield.
+LAND: Treasure Token (417) picked {B}
+LAND: Treasure Token (417) picked {B}
+LAND: Treasure Token (417) picked {B}
+MANA: Treasure Token (417) - {T}, Sacrifice this token: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (420) was put into Graveyard from Battlefield.
+LAND: Treasure Token (420) picked {B}
+LAND: Treasure Token (420) picked {B}
+LAND: Treasure Token (420) picked {B}
+MANA: Treasure Token (420) - {T}, Sacrifice this token: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (423) was put into Graveyard from Battlefield.
+LAND: Treasure Token (423) picked {B}
+LAND: Treasure Token (423) picked {B}
+LAND: Treasure Token (423) picked {B}
+MANA: Treasure Token (423) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: BlueFarm cast Necrodominance
+STACK_ADD: BlueFarm triggered Valley Floodcaller
+STACK_ADD: Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Necrodominance (363), Activator: BlueFarm, SpellAbility: Necrodominance]
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Yuriko]
+STACK_RESOLVE: Whenever you cast a noncreature spell, Birds, Frogs, Otters, and Rats you control get +1/+1 until end of turn. Untap them. [Card: Necrodominance (363), Activator: BlueFarm, SpellAbility: Necrodominance]
+STACK_RESOLVE: Necrodominance
+PHASE: BlueFarm's Declare Attackers Step
+COMBAT: BlueFarm assigned Kraum, Ludevic's Opus (402) to attack Yuriko.
+PHASE: BlueFarm's Declare Blockers Step
+COMBAT: Yuriko didn't block Kraum, Ludevic's Opus (402).
+PHASE: BlueFarm's Combat Damage Step
+DAMAGE: Kraum, Ludevic's Opus (402) deals 4 combat damage to Yuriko.
+LIFE: Life: Yuriko 20 > 16
+PHASE: BlueFarm's End step
+STACK_ADD: BlueFarm triggered Necrodominance
+LIFE: Life: BlueFarm 40 > 37
+STACK_RESOLVE: At the beginning of your end step, you may pay any amount of life. If you do, draw that many cards. [Phase: BlueFarm]
+PHASE: BlueFarm's Cleanup step
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+DISCARD: BlueFarm discards Rain of Filth (370).
+TURN: Turn 11 (Yuriko)
+PHASE: Yuriko's Draw step
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Yuriko]
+PHASE: Yuriko's Main phase, precombat
+MANA: Chrome Mox (6) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Hydroelectric Laboratory (39) - {T}: Add {U}.
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+MANA: Morphic Pool (56) - {T}: Add {U} or {B}.
+LAND: City of Brass (7) picked {U}
+LAND: City of Brass (7) picked {U}
+LAND: City of Brass (7) picked {U}
+MANA: City of Brass (7) - {T}: Add one mana of any color.
+STACK_ADD: Yuriko cast Sakashima's Student
+STACK_ADD: Yuriko triggered City of Brass
+STACK_ADD: BlueFarm cast Pact of Negation targeting [Sakashima's Student - Creature 0 / 0]
+STACK_ADD: Yuriko triggered Rhystic Study
+STACK_ADD: BlueFarm triggered Valley Floodcaller
+STACK_RESOLVE: Whenever you cast a noncreature spell, Birds, Frogs, Otters, and Rats you control get +1/+1 until end of turn. Untap them. [Card: Pact of Negation (366), Activator: BlueFarm, SpellAbility: Counter target spell. At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game. ]
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Pact of Negation (366), Activator: BlueFarm, SpellAbility: Counter target spell. At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game. ]
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Yuriko]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Pact of Negation (366) - Counter Sakashima's Student (69). At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game.
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+DAMAGE: City of Brass (7) deals 1 non-combat damage to Yuriko.
+LIFE: Life: Yuriko 16 > 15
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (7)]
+TURN: Turn 11 (Sisay)
+PHASE: Sisay's Upkeep step
+STACK_ADD: Sisay triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: Sisay]
+MANA: Forest (136) - {T}: Add {G}.
+MANA: Temple Garden (183) - {T}: Add {G}.
+MANA: Lush Portico (155) - {T}: Add {G}.
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Solitude (178)]
+ZONE_CHANGE: Solitude (178) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (129) - Exile Solitude (178). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Solitude targeting [Kraum, Ludevic's Opus (402)]
+ZONE_CHANGE: Kraum, Ludevic's Opus (402) was put into Exile from Battlefield.
+LIFE: Life: BlueFarm 37 > 41
+STACK_RESOLVE: When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. (Targeting: [[Kraum, Ludevic's Opus (402)]]) [Zone Changer: Solitude (178)]
+MANA: Savannah (169) - {T}: Add {W}.
+MANA: Plains (166) - {T}: Add {W}.
+STACK_ADD: Sisay activated Marvin, Murderous Mimic targeting [Solitude (178)]
+ZONE_CHANGE: Solitude (178) was put into Exile from Battlefield.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - Exile Solitude (178). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Solitude targeting [Kinnan, Bonder Prodigy (302)]
+ZONE_CHANGE: Kinnan, Bonder Prodigy (302) was put into Exile from Battlefield.
+LIFE: Life: Kinnan 34 > 36
+STACK_RESOLVE: When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. (Targeting: [[Kinnan, Bonder Prodigy (302)]]) [Zone Changer: Solitude (178)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Solitude (178)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Solitude (178)]
+PHASE: Sisay's Draw step
+STACK_ADD: Sisay triggered Mana Vault
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Sisay]
+DAMAGE: Mana Vault (157) deals 1 non-combat damage to Sisay.
+LIFE: Life: Sisay 32 > 31
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: Sisay]
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay picked {G}
+LAND: Sisay picked {G}
+LAND: Sisay picked {G}
+MANA: Bountiful Promenade (113) - {T}: Add {G} or {W}.
+STACK_ADD: Sisay cast Llanowar Elves
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Delighted Halfling (123) - {T}: Add {C}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Llanowar Elves (153), Activator: Sisay, SpellAbility: Llanowar Elves - Creature 1 / 1]
+STACK_RESOLVE: Llanowar Elves - Creature 1 / 1
+STACK_ADD: Sisay triggered Emiel the Blessed
+MANA: Marvin, Murderous Mimic (159) - {T}: Add {G}.
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Llanowar Elves (153)]
+PHASE: Sisay's Declare Attackers Step
+COMBAT: Sisay assigned Volatile Stormdrake (295) to attack Yuriko.
+PHASE: Sisay's Declare Blockers Step
+COMBAT: Yuriko didn't block Volatile Stormdrake (295).
+PHASE: Sisay's Combat Damage Step
+DAMAGE: Volatile Stormdrake (295) deals 3 combat damage to Yuriko.
+LIFE: Life: Yuriko 15 > 12
+TURN: Turn 11 (Kinnan)
+PHASE: Kinnan's Draw step
+STACK_ADD: BlueFarm triggered Smothering Tithe
+MANA: Forest (239) - {T}: Add {G}.
+MANA: Otawara, Soaring City (269) - {T}: Add {U}.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Kinnan]
+PHASE: Kinnan's Main phase, precombat
+MANA: Tropical Island (292) - {T}: Add {G}.
+MANA: Soporific Springs (282) - {T}: Add {U}.
+STACK_ADD: Kinnan cast Devoted Druid
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Delighted Halfling (226) - {T}: Add {C}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Devoted Druid (227), Activator: Kinnan, SpellAbility: Devoted Druid - Creature 0 / 2]
+STACK_RESOLVE: Devoted Druid - Creature 0 / 2
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+LAND: Manglehorn (259) picked {U}
+LAND: Manglehorn (259) picked {U}
+LAND: Manglehorn (259) picked {U}
+MANA: Manglehorn (259) - {T}: Add one mana of any color.
+MANA: Devoted Druid (227) - {T}: Add {G}.
+STACK_ADD: Kinnan cast Leech Bonder
+STACK_ADD: Yuriko triggered Rhystic Study
+LAND: Enduring Vitality (231) picked {G}
+LAND: Enduring Vitality (231) picked {G}
+LAND: Enduring Vitality (231) picked {G}
+MANA: Enduring Vitality (231) - {T}: Add one mana of any color.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Leech Bonder (254), Activator: Kinnan, SpellAbility: Leech Bonder - Creature 3 / 3]
+EFFECT_REPLACED: Leech Bonder enters with two -1/-1 counters on it.
+STACK_RESOLVE: Leech Bonder - Creature 3 / 3
+TURN: Turn 11 (BlueFarm)
+PHASE: BlueFarm's Upkeep step
+STACK_ADD: BlueFarm triggered Pact of Negation
+MANA: Underground Sea (392) - {T}: Add {U}.
+MANA: Volcanic Island (398) - {T}: Add {U}.
+MANA: Gemstone Caverns (339) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+MANA: Exotic Orchard (329) - {T}: Add one mana of any color that a land an opponent controls could produce.
+LAND: BlueFarm picked {U}
+LAND: BlueFarm picked {U}
+LAND: BlueFarm picked {U}
+MANA: Arcane Signet (307) - {T}: Add one mana of any color in your commander's color identity.
+STACK_RESOLVE: At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game. [Phase: BlueFarm]
+EFFECT_REPLACED: Skip your draw step.
+PHASE: BlueFarm's Main phase, precombat
+ZONE_CHANGE: Treasure Token (439) was put into Exile from Battlefield.
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+LAND: Treasure Token (439) picked {U}
+LAND: Treasure Token (439) picked {U}
+LAND: Treasure Token (439) picked {U}
+MANA: Treasure Token (439) - {T}, Sacrifice this token: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (436) was put into Exile from Battlefield.
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+LAND: Treasure Token (436) picked {B}
+LAND: Treasure Token (436) picked {B}
+LAND: Treasure Token (436) picked {B}
+MANA: Treasure Token (436) - {T}, Sacrifice this token: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (433) was put into Exile from Battlefield.
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+LAND: Treasure Token (433) picked {W}
+LAND: Treasure Token (433) picked {W}
+LAND: Treasure Token (433) picked {W}
+MANA: Treasure Token (433) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: BlueFarm cast Mnemonic Betrayal
+STACK_ADD: BlueFarm triggered Valley Floodcaller
+STACK_ADD: Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Mnemonic Betrayal (356), Activator: BlueFarm, SpellAbility: Exile all card from all opponents' graveyards. You may cast those cards this turn, and you may spend it as though it were mana of any type to cast those spells. At the beginning of the next end step, if any of those cards remain exiled, return them to their owner's graveyards. Exile Mnemonic Betrayal.   ]
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Yuriko]
+STACK_RESOLVE: Whenever you cast a noncreature spell, Birds, Frogs, Otters, and Rats you control get +1/+1 until end of turn. Untap them. [Card: Mnemonic Betrayal (356), Activator: BlueFarm, SpellAbility: Exile all card from all opponents' graveyards. You may cast those cards this turn, and you may spend it as though it were mana of any type to cast those spells. At the beginning of the next end step, if any of those cards remain exiled, return them to their owner's graveyards. Exile Mnemonic Betrayal.   ]
+STACK_RESOLVE: Mnemonic Betrayal (356) - Exile all card from all opponents' graveyards. At the beginning of the next end step, if any of those cards remain exiled, return them to their owner's graveyards. Exile Mnemonic Betrayal (356).
+ZONE_CHANGE: Treasure Token (427) was put into Exile from Battlefield.
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+LAND: Treasure Token (427) picked {U}
+LAND: Treasure Token (427) picked {U}
+LAND: Treasure Token (427) picked {U}
+MANA: Treasure Token (427) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: BlueFarm cast Sol Ring
+STACK_ADD: BlueFarm triggered Valley Floodcaller
+STACK_ADD: Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Sol Ring (177), Activator: BlueFarm, SpellAbility: Sol Ring by Mnemonic Betrayal (356) (may spend mana as though it were mana of any type to cast it)]
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Yuriko]
+STACK_RESOLVE: Whenever you cast a noncreature spell, Birds, Frogs, Otters, and Rats you control get +1/+1 until end of turn. Untap them. [Card: Sol Ring (177), Activator: BlueFarm, SpellAbility: Sol Ring by Mnemonic Betrayal (356) (may spend mana as though it were mana of any type to cast it)]
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Sol Ring
+ZONE_CHANGE: Treasure Token (430) was put into Exile from Battlefield.
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+LAND: Treasure Token (430) picked {B}
+LAND: Treasure Token (430) picked {B}
+LAND: Treasure Token (430) picked {B}
+MANA: Treasure Token (430) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: BlueFarm cast Dark Ritual
+STACK_ADD: BlueFarm triggered Valley Floodcaller
+STACK_ADD: Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Dark Ritual (13), Activator: BlueFarm, SpellAbility: Add {B}{B}{B}. by Mnemonic Betrayal (356) (may spend mana as though it were mana of any type to cast it)]
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Yuriko]
+STACK_RESOLVE: Whenever you cast a noncreature spell, Birds, Frogs, Otters, and Rats you control get +1/+1 until end of turn. Untap them. [Card: Dark Ritual (13), Activator: BlueFarm, SpellAbility: Add {B}{B}{B}. by Mnemonic Betrayal (356) (may spend mana as though it were mana of any type to cast it)]
+STACK_RESOLVE: Dark Ritual (13) - BlueFarm adds {B}{B}{B}.
+STACK_ADD: BlueFarm cast Vampiric Tutor
+STACK_ADD: BlueFarm triggered Valley Floodcaller
+STACK_ADD: Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Vampiric Tutor (94), Activator: BlueFarm, SpellAbility: Search your library for a card, then shuffle and put that card on top. You lose 2 life. by Mnemonic Betrayal (356) (may spend mana as though it were mana of any type to cast it) ]
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Yuriko]
+STACK_RESOLVE: Whenever you cast a noncreature spell, Birds, Frogs, Otters, and Rats you control get +1/+1 until end of turn. Untap them. [Card: Vampiric Tutor (94), Activator: BlueFarm, SpellAbility: Search your library for a card, then shuffle and put that card on top. You lose 2 life. by Mnemonic Betrayal (356) (may spend mana as though it were mana of any type to cast it) ]
+LIFE: Life: BlueFarm 41 > 39
+STACK_RESOLVE: Vampiric Tutor (94) - BlueFarm searches their library for a card, reveals it, puts it, then shuffles. BlueFarm loses 2 life.
+STACK_ADD: BlueFarm cast Tainted Pact
+STACK_ADD: BlueFarm triggered Valley Floodcaller
+STACK_ADD: Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Tainted Pact (88), Activator: BlueFarm, SpellAbility: Exile the top card of your library. You may put that card into your hand unless it has the same name as another card exiled this way. Repeat this process until you put a card into your hand or you exile two cards with the same name, whichever comes first. by Mnemonic Betrayal (356) (may spend mana as though it were mana of any type to cast it)  ]
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Yuriko]
+STACK_RESOLVE: Whenever you cast a noncreature spell, Birds, Frogs, Otters, and Rats you control get +1/+1 until end of turn. Untap them. [Card: Tainted Pact (88), Activator: BlueFarm, SpellAbility: Exile the top card of your library. You may put that card into your hand unless it has the same name as another card exiled this way. Repeat this process until you put a card into your hand or you exile two cards with the same name, whichever comes first. by Mnemonic Betrayal (356) (may spend mana as though it were mana of any type to cast it)  ]
+STACK_RESOLVE: Tainted Pact (88) - Exile the top card of your library. You may put that card into your hand unless it has the same name as another card exiled this way. Repeat this process until you put a card into your hand or you exile two cards with the same name, whichever comes first.
+STACK_ADD: BlueFarm cast Lotus Petal
+STACK_ADD: BlueFarm triggered Valley Floodcaller
+STACK_ADD: Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Lotus Petal (154), Activator: BlueFarm, SpellAbility: Lotus Petal by Mnemonic Betrayal (356) (may spend mana as though it were mana of any type to cast it)]
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Yuriko]
+STACK_RESOLVE: Whenever you cast a noncreature spell, Birds, Frogs, Otters, and Rats you control get +1/+1 until end of turn. Untap them. [Card: Lotus Petal (154), Activator: BlueFarm, SpellAbility: Lotus Petal by Mnemonic Betrayal (356) (may spend mana as though it were mana of any type to cast it)]
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Lotus Petal
+PHASE: BlueFarm's Declare Attackers Step
+COMBAT: BlueFarm assigned Grand Abolisher (341) to attack Yuriko.
+PHASE: BlueFarm's Declare Blockers Step
+COMBAT: Yuriko assigned Yuriko, the Tiger's Shadow (100) to block Grand Abolisher (341).
+PHASE: BlueFarm's Combat Damage Step
+DAMAGE: Grand Abolisher (341) deals 2 damage to Yuriko, the Tiger's Shadow (100).
+DAMAGE: Yuriko, the Tiger's Shadow (100) deals 1 damage to Grand Abolisher (341).
+PHASE: BlueFarm's End step
+STACK_ADD: BlueFarm triggered Mnemonic Betrayal
+STACK_ADD: BlueFarm triggered Necrodominance
+LIFE: Life: BlueFarm 39 > 19
+STACK_RESOLVE: At the beginning of your end step, you may pay any amount of life. If you do, draw that many cards. [Phase: BlueFarm]
+STACK_RESOLVE: At the beginning of the next end step, if any of those cards remain exiled, return them to their owner's graveyards. ([Wingcrafter (97), Tainted Pact (88), Disrupting Shoal (18), Dark Ritual (13), Crippling Fear (11), Vampiric Tutor (94), Deadly Rollick (14), Mockingbird (54), Splinter's Technique (83), Force of Will (33), Sakashima's Student (69), Wooded Foothills (196), Formidable Speaker (137), Misty Rainforest (160), Sol Ring (177), Lotus Petal (154), Linvala, Keeper of Silence (152), Arid Mesa (105), Chord of Calling (118), Ashaya, Soul of the Wild (106), Nature's Rhythm (163), Misty Rainforest (263), Into the Flood Maw (250), Verdant Catacombs (294), Chord of Calling (216), Finale of Devastation (234), Gigantoplasm (245), An Offer You Can't Refuse (203), Brutalizer Exarch (214), Mental Misstep (261), Phantasmal Image (272), Summoner's Pact (289), Flesh Duplicate (235)]) [Phase: BlueFarm]
+PHASE: BlueFarm's Cleanup step
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+DISCARD: BlueFarm discards Ranger-Captain of Eos (371).
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+DISCARD: BlueFarm discards Intuition (345).
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+DISCARD: BlueFarm discards Chain of Vapor (317).
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+DISCARD: BlueFarm discards Flare of Duplication (333).
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+DISCARD: BlueFarm discards Wheel of Fortune (399).
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+DISCARD: BlueFarm discards Ad Nauseam (304).
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+DISCARD: BlueFarm discards Mental Misstep (354).
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+DISCARD: BlueFarm discards Command Tower (320).
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+DISCARD: BlueFarm discards Gleaming Splendor (340).
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+DISCARD: BlueFarm discards Tarnished Citadel (387).
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+DISCARD: BlueFarm discards An Offer You Can't Refuse (305).
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+DISCARD: BlueFarm discards Misty Rainforest (355).
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+DISCARD: BlueFarm discards Snapback (383).
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+DISCARD: BlueFarm discards Wishclaw Talisman (401).
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+DISCARD: BlueFarm discards Final Fortune (332).
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+DISCARD: BlueFarm discards Scalding Tarn (377).
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+DISCARD: BlueFarm discards Simian Spirit Guide (381).
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+DISCARD: BlueFarm discards Esper Sentinel (328).
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+DISCARD: BlueFarm discards Diabolic Intent (326).
+TURN: Turn 12 (Yuriko)
+PHASE: Yuriko's Draw step
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Yuriko]
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Underground River (92)
+MANA: Chrome Mox (6) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: Yuriko cast Faerie Dreamthief
+STACK_RESOLVE: Faerie Dreamthief - Creature 1 / 1
+STACK_ADD: Yuriko triggered Faerie Dreamthief
+STACK_RESOLVE: Yuriko surveiled 1 card(s) to the graveyard
+STACK_RESOLVE: When Faerie Dreamthief enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.) [Zone Changer: Faerie Dreamthief (22)]
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+MANA: Morphic Pool (56) - {T}: Add {U} or {B}.
+MANA: Hydroelectric Laboratory (39) - {T}: Add {U}.
+LAND: City of Brass (7) picked {U}
+LAND: City of Brass (7) picked {U}
+LAND: City of Brass (7) picked {U}
+MANA: City of Brass (7) - {T}: Add one mana of any color.
+MANA: Underground River (92) - {T}: Add {C}.
+DISCARD: Yuriko discards Misdirection (52).
+DISCARD: Yuriko discards Commandeer (9).
+DISCARD: Yuriko discards Signal Pest (75).
+STACK_ADD: Yuriko cast Insidious Dreams
+STACK_ADD: Yuriko triggered City of Brass
+DAMAGE: City of Brass (7) deals 1 non-combat damage to Yuriko.
+LIFE: Life: Yuriko 12 > 11
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (7)]
+STACK_RESOLVE: Insidious Dreams (42) - Yuriko searches their library for up to three cards, reveals them, puts them, then shuffles.
+TURN: Turn 12 (Sisay)
+PHASE: Sisay's Upkeep step
+STACK_ADD: Sisay triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: Sisay]
+PHASE: Sisay's Draw step
+STACK_ADD: Sisay triggered Mana Vault
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Sisay]
+DAMAGE: Mana Vault (157) deals 1 non-combat damage to Sisay.
+LIFE: Life: Sisay 31 > 30
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: Sisay]
+PHASE: Sisay's Main phase, precombat
+MANA: Forest (136) - {T}: Add {G}.
+MANA: Temple Garden (183) - {T}: Add {G}.
+MANA: Lush Portico (155) - {T}: Add {G}.
+MANA: Savannah (169) - {T}: Add {W}.
+STACK_ADD: Sisay cast Karn, the Great Creator
+STACK_ADD: Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Karn, the Great Creator (148), Activator: Sisay, SpellAbility: Karn, the Great Creator]
+EFFECT_REPLACED: Karn, the Great Creator enters with five loyalty counters on it.
+STACK_RESOLVE: Karn, the Great Creator
+STACK_ADD: Sisay activated Karn, the Great Creator targeting [Treasure Token (443)]
+STACK_RESOLVE: Karn, the Great Creator (148) - Treasure Token (443) has base power and toughness 0/0 and becomes an artifact creature until your next turn.
+ZONE_CHANGE: Treasure Token (443) was put into Exile from Battlefield.
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+LAND: Sisay picked {W}
+LAND: Sisay picked {W}
+LAND: Sisay picked {W}
+MANA: Bountiful Promenade (113) - {T}: Add {G} or {W}.
+MANA: Delighted Halfling (123) - {T}: Add {C}.
+MANA: Llanowar Elves (153) - {T}: Add {G}.
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Solitude (178)]
+ZONE_CHANGE: Solitude (178) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (129) - Exile Solitude (178). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Solitude targeting [Yuriko, the Tiger's Shadow (100)]
+ZONE_CHANGE: Yuriko, the Tiger's Shadow (100) was put into Exile from Battlefield.
+LIFE: Life: Yuriko 11 > 12
+STACK_RESOLVE: When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. (Targeting: [[Yuriko, the Tiger's Shadow (100)]]) [Zone Changer: Solitude (178)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Solitude (178)]
+PHASE: Sisay's Declare Attackers Step
+COMBAT: Sisay assigned Volatile Stormdrake (295) to attack BlueFarm.
+PHASE: Sisay's Declare Blockers Step
+COMBAT: BlueFarm didn't block Volatile Stormdrake (295).
+PHASE: Sisay's Combat Damage Step
+DAMAGE: Volatile Stormdrake (295) deals 3 combat damage to BlueFarm.
+LIFE: Life: BlueFarm 19 > 16
+TURN: Turn 12 (Kinnan)
+PHASE: Kinnan's Draw step
+STACK_ADD: BlueFarm triggered Smothering Tithe
+MANA: Forest (239) - {T}: Add {G}.
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Tropical Island (292) - {T}: Add {G}.
+STACK_ADD: Kinnan cast Archdruid's Charm
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Plains (166) - {T}: Add {W}.
+MANA: Marvin, Murderous Mimic (159) - {T}: Add {C}.
+MANA: Nykthos, Shrine to Nyx (164) - {T}: Add {C}.
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Solitude (178)]
+ZONE_CHANGE: Solitude (178) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (129) - Exile Solitude (178). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Solitude targeting []
+STACK_RESOLVE: When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. (Targeting: [[]]) [Zone Changer: Solitude (178)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Solitude (178)]
+MANA: Otawara, Soaring City (269) - {T}: Add {U}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Archdruid's Charm (205), Activator: Kinnan, SpellAbility: Choose one — / • Search your library for a creature or land card and reveal it. Put it onto the battlefield tapped if it's a land card. Otherwise, put it into your hand. Then shuffle. / • Put a +1/+1 counter on target creature you control. Then that creature deals damage equal to its power to target creature you don't control. / • Exile target artifact or enchantment. /  Put a +1/+1 counter on target creature you control. Then that creature deals damage equal to its power to target creature you don't control. ]
+STACK_RESOLVE: Archdruid's Charm (205) - Put a +1/+1 counter on Formidable Speaker (240). Then Formidable Speaker (240) deals damage equal to its power to that card.
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Kinnan]
+PHASE: Kinnan's Main phase, precombat
+MANA: Soporific Springs (282) - {T}: Add {U}.
+LAND: Manglehorn (259) picked {G}
+LAND: Manglehorn (259) picked {G}
+LAND: Manglehorn (259) picked {G}
+MANA: Manglehorn (259) - {T}: Add one mana of any color.
+LAND: Enduring Vitality (231) picked {G}
+LAND: Enduring Vitality (231) picked {G}
+LAND: Enduring Vitality (231) picked {G}
+MANA: Enduring Vitality (231) - {T}: Add one mana of any color.
+LAND: Shang-Chi, Master of Kung Fu (281) picked {G}
+LAND: Shang-Chi, Master of Kung Fu (281) picked {G}
+LAND: Shang-Chi, Master of Kung Fu (281) picked {G}
+MANA: Shang-Chi, Master of Kung Fu (281) - {T}: Add one mana of any color.
+LAND: Delighted Halfling (226) picked {G}
+LAND: Delighted Halfling (226) picked {G}
+LAND: Delighted Halfling (226) picked {G}
+MANA: Delighted Halfling (226) - {T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered.
+LAND: Leech Bonder (254) picked {G}
+LAND: Leech Bonder (254) picked {G}
+LAND: Leech Bonder (254) picked {G}
+MANA: Leech Bonder (254) - {T}: Add one mana of any color.
+MANA: Devoted Druid (227) - {T}: Add {G}.
+LAND: Formidable Speaker (240) picked {G}
+LAND: Formidable Speaker (240) picked {G}
+LAND: Formidable Speaker (240) picked {G}
+MANA: Formidable Speaker (240) - {T}: Add one mana of any color.
+STACK_ADD: Kinnan cast Kinnan, Bonder Prodigy
+STACK_ADD: Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Kinnan, Bonder Prodigy (302), Activator: Kinnan, SpellAbility: Kinnan, Bonder Prodigy - Creature 2 / 2]
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Yuriko]
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+TURN: Turn 12 (BlueFarm)
+PHASE: BlueFarm's Upkeep step
+MANA: Underground Sea (392) - {T}: Add {B}.
+MANA: Volcanic Island (398) - {T}: Add {U}.
+STACK_ADD: BlueFarm cast Demonic Tutor
+STACK_ADD: BlueFarm triggered Valley Floodcaller
+STACK_ADD: Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Demonic Tutor (325), Activator: BlueFarm, SpellAbility: Search your library for a card, put that card into your hand, then shuffle.]
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Yuriko]
+STACK_RESOLVE: Whenever you cast a noncreature spell, Birds, Frogs, Otters, and Rats you control get +1/+1 until end of turn. Untap them. [Card: Demonic Tutor (325), Activator: BlueFarm, SpellAbility: Search your library for a card, put that card into your hand, then shuffle.]
+STACK_RESOLVE: Demonic Tutor (325) - Search your library for a card, put that card into your hand, then shuffle.
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+MANA: Exotic Orchard (329) - {T}: Add one mana of any color that a land an opponent controls could produce.
+STACK_ADD: BlueFarm cast Demonic Consultation
+STACK_ADD: BlueFarm triggered Valley Floodcaller
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Gemstone Caverns (339) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Demonic Consultation (324), Activator: BlueFarm, SpellAbility: Choose a card name. Exile the top six cards of your library, then reveal cards from the top of your library until you reveal a card with the chosen name. Put that card into your hand and exile all other cards revealed this way.  ]
+STACK_RESOLVE: Whenever you cast a noncreature spell, Birds, Frogs, Otters, and Rats you control get +1/+1 until end of turn. Untap them. [Card: Demonic Consultation (324), Activator: BlueFarm, SpellAbility: Choose a card name. Exile the top six cards of your library, then reveal cards from the top of your library until you reveal a card with the chosen name. Put that card into your hand and exile all other cards revealed this way.  ]
+STACK_RESOLVE: BlueFarm names Birgi, God of Storytelling (Demonic Consultation (324)).
+STACK_RESOLVE: Demonic Consultation (324) - BlueFarm names a card. BlueFarm exiles the top six cards of their library. BlueFarm exiles cards from their library until they exile a named card. Put that card into their hand and exile all other cards revealed this way.
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+EFFECT_REPLACED: Skip your draw step.
+PHASE: BlueFarm's Declare Attackers Step
+COMBAT: BlueFarm assigned Valley Floodcaller (394) and Grand Abolisher (341) to attack Karn, the Great Creator (148).
+PHASE: BlueFarm's Declare Blockers Step
+COMBAT: Sisay didn't block Valley Floodcaller (394). / Sisay assigned Emiel the Blessed (129) to block Grand Abolisher (341).
+PHASE: BlueFarm's Combat Damage Step
+DAMAGE: Grand Abolisher (341) deals 2 damage to Emiel the Blessed (129).
+DAMAGE: Emiel the Blessed (129) deals 4 damage to Grand Abolisher (341).
+ZONE_CHANGE: Grand Abolisher (341) was put into Exile from Battlefield.
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+PHASE: BlueFarm's End step
+STACK_ADD: BlueFarm triggered Necrodominance
+STACK_RESOLVE: At the beginning of your end step, you may pay any amount of life. If you do, draw that many cards. [Phase: BlueFarm]
+TURN: Turn 13 (Yuriko)
+PHASE: Yuriko's Draw step
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Yuriko]
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Island (44)
+STACK_ADD: Yuriko cast Submerge targeting [Emiel the Blessed (129)]
+STACK_RESOLVE: Submerge (86) - Put Emiel the Blessed (129) on top of its owner's library.
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+MANA: Morphic Pool (56) - {T}: Add {U} or {B}.
+LAND: City of Brass (7) picked {B}
+LAND: City of Brass (7) picked {B}
+LAND: City of Brass (7) picked {B}
+MANA: City of Brass (7) - {T}: Add one mana of any color.
+STACK_ADD: Yuriko cast Shadow of Mortality
+STACK_ADD: Yuriko triggered City of Brass
+DAMAGE: City of Brass (7) deals 1 non-combat damage to Yuriko.
+LIFE: Life: Yuriko 12 > 11
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (7)]
+STACK_RESOLVE: Shadow of Mortality - Creature 7 / 7
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+DAMAGE: Underground River (92) deals 1 non-combat damage to Yuriko.
+LIFE: Life: Yuriko 11 > 10
+MANA: Underground River (92) - {T}: Add {U} or {B}. Underground River deals 1 damage to you.
+MANA: Hydroelectric Laboratory (39) - {T}: Add {U}.
+MANA: Island (44) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Yuriko, the Tiger's Shadow - Creature 1 / 3
+TURN: Turn 13 (Sisay)
+PHASE: Sisay's Upkeep step
+STACK_ADD: Sisay triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: Sisay]
+PHASE: Sisay's Draw step
+STACK_ADD: Sisay triggered Mana Vault
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Sisay]
+DAMAGE: Mana Vault (157) deals 1 non-combat damage to Sisay.
+LIFE: Life: Sisay 30 > 29
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: Sisay]
+PHASE: Sisay's Main phase, precombat
+LAND: Delighted Halfling (123) picked {W}
+LAND: Delighted Halfling (123) picked {W}
+LAND: Delighted Halfling (123) picked {W}
+MANA: Delighted Halfling (123) - {T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered.
+MANA: Plains (166) - {T}: Add {W}.
+MANA: Nykthos, Shrine to Nyx (164) - {T}: Add {C}.
+MANA: Forest (136) - {T}: Add {G}.
+STACK_ADD: Sisay cast Emiel the Blessed
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Marvin, Murderous Mimic (159) - {T}: Add {C}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Emiel the Blessed (129), Activator: Sisay, SpellAbility: Emiel the Blessed - Creature 4 / 4]
+STACK_RESOLVE: Emiel the Blessed - Creature 4 / 4
+STACK_ADD: Sisay activated Karn, the Great Creator targeting [Treasure Token (447)]
+STACK_RESOLVE: Karn, the Great Creator (148) - Treasure Token (447) has base power and toughness 0/0 and becomes an artifact creature until your next turn.
+ZONE_CHANGE: Treasure Token (447) was put into Exile from Battlefield.
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+LAND: Sisay picked {W}
+LAND: Sisay picked {W}
+LAND: Sisay picked {W}
+MANA: Bountiful Promenade (113) - {T}: Add {G} or {W}.
+MANA: Temple Garden (183) - {T}: Add {G}.
+MANA: Lush Portico (155) - {T}: Add {G}.
+MANA: Llanowar Elves (153) - {T}: Add {G}.
+MANA: Savannah (169) - {T}: Add {G}.
+STACK_ADD: Sisay cast Captain Sisay
+STACK_ADD: Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Captain Sisay (201), Activator: Sisay, SpellAbility: Captain Sisay - Creature 2 / 2]
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Yuriko]
+STACK_RESOLVE: Captain Sisay - Creature 2 / 2
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Captain Sisay (201)]
+PHASE: Sisay's Declare Attackers Step
+COMBAT: Sisay assigned Volatile Stormdrake (295) to attack Yuriko.
+PHASE: Sisay's Declare Blockers Step
+COMBAT: Yuriko assigned Faerie Dreamthief (22) to block Volatile Stormdrake (295).
+PHASE: Sisay's Combat Damage Step
+DAMAGE: Volatile Stormdrake (295) deals 3 damage to Faerie Dreamthief (22).
+DAMAGE: Faerie Dreamthief (22) deals 1 damage to Volatile Stormdrake (295).
+ZONE_CHANGE: Faerie Dreamthief (22) was put into Graveyard from Battlefield.
+TURN: Turn 13 (Kinnan)
+PHASE: Kinnan's Draw step
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Kinnan]
+PHASE: Kinnan's Main phase, precombat
+MANA: Forest (239) - {T}: Add {G}.
+MANA: Otawara, Soaring City (269) - {T}: Add {U}.
+STACK_ADD: Kinnan cast Incubation Druid
+STACK_ADD: Yuriko triggered Rhystic Study
+LAND: Leech Bonder (254) picked {U}
+LAND: Leech Bonder (254) picked {U}
+LAND: Leech Bonder (254) picked {U}
+MANA: Leech Bonder (254) - {T}: Add one mana of any color.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Incubation Druid (249), Activator: Kinnan, SpellAbility: Incubation Druid - Creature 0 / 2]
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Soporific Springs (282) - {T}: Add {U}.
+MANA: Tropical Island (292) - {T}: Add {G}.
+LAND: Manglehorn (259) picked {G}
+LAND: Manglehorn (259) picked {G}
+LAND: Manglehorn (259) picked {G}
+MANA: Manglehorn (259) - {T}: Add one mana of any color.
+LAND: Enduring Vitality (231) picked {G}
+LAND: Enduring Vitality (231) picked {G}
+LAND: Enduring Vitality (231) picked {G}
+MANA: Enduring Vitality (231) - {T}: Add one mana of any color.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_ADD: Kinnan triggered Woodland Bellower
+STACK_RESOLVE: When Woodland Bellower enters, you may search your library for a nonlegendary green creature card with mana value 3 or less, put it onto the battlefield, then shuffle. [Zone Changer: Woodland Bellower (299)]
+STACK_RESOLVE: Incubation Druid - Creature 0 / 2
+TURN: Turn 13 (BlueFarm)
+PHASE: BlueFarm's Upkeep step
+EFFECT_REPLACED: Skip your draw step.
+PHASE: BlueFarm's Main phase, precombat
+MANA: Volcanic Island (398) - {T}: Add {R}.
+MANA: Gemstone Caverns (339) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_ADD: BlueFarm cast Underworld Breach
+STACK_ADD: BlueFarm triggered Valley Floodcaller
+STACK_ADD: Yuriko triggered Rhystic Study
+STACK_ADD: Yuriko cast Force of Negation targeting [Underworld Breach]
+ZONE_CHANGE: Send countered spell to Exile
+STACK_RESOLVE: Force of Negation (32) - Counter target noncreature spell. If that spell is countered this way, exile it instead of putting it into its owner's graveyard. (Targeting: Underworld Breach (393))
+MANA: Exotic Orchard (329) - {T}: Add one mana of any color that a land an opponent controls could produce.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Underworld Breach (393), Activator: BlueFarm, SpellAbility: Underworld Breach]
+STACK_RESOLVE: Whenever you cast a noncreature spell, Birds, Frogs, Otters, and Rats you control get +1/+1 until end of turn. Untap them. [Card: Underworld Breach (393), Activator: BlueFarm, SpellAbility: Underworld Breach]
+PHASE: BlueFarm's Declare Attackers Step
+COMBAT: BlueFarm assigned Valley Floodcaller (394) to attack Karn, the Great Creator (148).
+PHASE: BlueFarm's Declare Blockers Step
+COMBAT: Sisay assigned Emiel the Blessed (129) to block Valley Floodcaller (394).
+PHASE: BlueFarm's Combat Damage Step
+DAMAGE: Valley Floodcaller (394) deals 3 damage to Emiel the Blessed (129).
+DAMAGE: Emiel the Blessed (129) deals 4 damage to Valley Floodcaller (394).
+ZONE_CHANGE: Valley Floodcaller (394) was put into Exile from Battlefield.
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+PHASE: BlueFarm's End step
+STACK_ADD: BlueFarm triggered Necrodominance
+STACK_RESOLVE: At the beginning of your end step, you may pay any amount of life. If you do, draw that many cards. [Phase: BlueFarm]
+TURN: Turn 14 (Yuriko)
+PHASE: Yuriko's Draw step
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Yuriko]
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Flooded Strand (29)
+LIFE: Life: Yuriko 10 > 9
+ZONE_CHANGE: Flooded Strand (29) was put into Graveyard from Battlefield.
+STACK_ADD: Yuriko activated Flooded Strand
+STACK_RESOLVE: Flooded Strand (29) - Yuriko searches their library for a Plains or Island card, puts it onto the battlefield, then shuffles.
+MANA: Island (44) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Harrier Strix
+STACK_RESOLVE: Harrier Strix - Creature 1 / 1
+STACK_ADD: Yuriko triggered Harrier Strix targeting [Woodland Bellower (299)]
+STACK_RESOLVE: When Harrier Strix enters, tap target permanent. (Targeting: [[Woodland Bellower (299)]]) [Zone Changer: Harrier Strix (38)]
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Yuriko, the Tiger's Shadow (100) to attack BlueFarm.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: BlueFarm didn't block Yuriko, the Tiger's Shadow (100).
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Yuriko, the Tiger's Shadow (100) deals 1 combat damage to BlueFarm.
+LIFE: Life: BlueFarm 16 > 15
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: Sisay 29 > 27
+LIFE: Life: Kinnan 36 > 34
+LIFE: Life: BlueFarm 15 > 13
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, the Tiger's Shadow (100), Damaged: BlueFarm, Amount: 1]
+TURN: Turn 14 (Sisay)
+PHASE: Sisay's Upkeep step
+STACK_ADD: Sisay triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: Sisay]
+PHASE: Sisay's Draw step
+STACK_ADD: Sisay triggered Mana Vault
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Sisay]
+DAMAGE: Mana Vault (157) deals 1 non-combat damage to Sisay.
+LIFE: Life: Sisay 27 > 26
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: Sisay]
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Eiganjo, Seat of the Empire (124)
+STACK_ADD: Sisay activated Karn, the Great Creator targeting [Treasure Token (450)]
+STACK_RESOLVE: Karn, the Great Creator (148) - Treasure Token (450) has base power and toughness 0/0 and becomes an artifact creature until your next turn.
+ZONE_CHANGE: Treasure Token (450) was put into Exile from Battlefield.
+EFFECT_REPLACED: If a card or token would be put into your graveyard from anywhere, exile it instead.
+MANA: Nykthos, Shrine to Nyx (164) - {T}: Add {C}.
+MANA: Delighted Halfling (123) - {T}: Add {C}.
+MANA: Llanowar Elves (153) - {T}: Add {G}.
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Solitude (178)]
+ZONE_CHANGE: Solitude (178) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (129) - Exile Solitude (178). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Solitude targeting [Shadow of Mortality (73)]
+ZONE_CHANGE: Shadow of Mortality (73) was put into Exile from Battlefield.
+LIFE: Life: Yuriko 9 > 16
+STACK_RESOLVE: When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. (Targeting: [[Shadow of Mortality (73)]]) [Zone Changer: Solitude (178)]
+STACK_ADD: Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (201) - Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+MANA: Plains (166) - {T}: Add {W}.
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Solitude (178)]
+MANA: Forest (136) - {T}: Add {G}.
+MANA: Temple Garden (183) - {T}: Add {G}.
+MANA: Eiganjo, Seat of the Empire (124) - {T}: Add {W}.
+STACK_ADD: Sisay cast Selvala, Heart of the Wilds
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Lush Portico (155) - {T}: Add {G}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Selvala, Heart of the Wilds (171), Activator: Sisay, SpellAbility: Selvala, Heart of the Wilds - Creature 2 / 3]
+STACK_RESOLVE: Selvala, Heart of the Wilds - Creature 2 / 3
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Selvala, Heart of the Wilds (171)]
+PHASE: Sisay's Declare Attackers Step
+COMBAT: Sisay assigned Volatile Stormdrake (295) to attack Yuriko.
+PHASE: Sisay's Declare Blockers Step
+COMBAT: Yuriko assigned Harrier Strix (38) to block Volatile Stormdrake (295).
+PHASE: Sisay's Combat Damage Step
+DAMAGE: Volatile Stormdrake (295) deals 3 damage to Harrier Strix (38).
+DAMAGE: Harrier Strix (38) deals 1 damage to Volatile Stormdrake (295).
+ZONE_CHANGE: Harrier Strix (38) was put into Graveyard from Battlefield.
+TURN: Turn 14 (Kinnan)
+PHASE: Kinnan's Draw step
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Kinnan]
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Tarnished Citadel (291)
+MANA: Otawara, Soaring City (269) - {T}: Add {U}.
+MANA: Forest (239) - {T}: Add {G}.
+MANA: Soporific Springs (282) - {T}: Add {U}.
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Tropical Island (292) - {T}: Add {G}.
+MANA: Tarnished Citadel (291) - {T}: Add {C}.
+LAND: Collector Ouphe (222) picked {G}
+LAND: Collector Ouphe (222) picked {G}
+LAND: Collector Ouphe (222) picked {G}
+MANA: Collector Ouphe (222) - {T}: Add one mana of any color.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_ADD: Kinnan triggered Disciple of Freyalise
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Disciple of Freyalise (228)]
+STACK_RESOLVE: When Disciple of Freyalise enters, you may sacrifice another creature. If you do, you gain X life and draw X cards, where X is that creature's power. [Zone Changer: Disciple of Freyalise (228)]
+PHASE: Kinnan's Declare Attackers Step
+COMBAT: Kinnan assigned Woodland Bellower (299) to attack BlueFarm.
+PHASE: Kinnan's Declare Blockers Step
+COMBAT: BlueFarm didn't block Woodland Bellower (299).
+PHASE: Kinnan's Combat Damage Step
+DAMAGE: Woodland Bellower (299) deals 6 combat damage to BlueFarm.
+LIFE: Life: BlueFarm 13 > 7
+TURN: Turn 14 (BlueFarm)
+PHASE: BlueFarm's Upkeep step
+EFFECT_REPLACED: Skip your draw step.
+PHASE: BlueFarm's End step
+STACK_ADD: BlueFarm triggered Necrodominance
+STACK_RESOLVE: At the beginning of your end step, you may pay any amount of life. If you do, draw that many cards. [Phase: BlueFarm]
+TURN: Turn 15 (Yuriko)
+PHASE: Yuriko's Draw step
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Yuriko]
+PHASE: Yuriko's Main phase, precombat
+MANA: Hydroelectric Laboratory (39) - {T}: Add {U}.
+MANA: Island (44) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Fblthp, Impossibly Lost
+STACK_RESOLVE: Fblthp, Impossibly Lost - Creature 1 / 1
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Fblthp, Impossibly Lost (24)]
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Yuriko, the Tiger's Shadow (100) to attack BlueFarm.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: BlueFarm didn't block Yuriko, the Tiger's Shadow (100).
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Yuriko, the Tiger's Shadow (100) deals 1 combat damage to BlueFarm.
+LIFE: Life: BlueFarm 7 > 6
+STACK_ADD: Yuriko triggered Fblthp, Impossibly Lost
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: Sisay 26 > 23
+LIFE: Life: Kinnan 34 > 31
+LIFE: Life: BlueFarm 6 > 3
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, the Tiger's Shadow (100), Damaged: BlueFarm, Amount: 1]
+STACK_RESOLVE: When one or more of your opponents are dealt combat damage during your turn, draw two cards. If your library has no cards in it, you win the game. Fblthp's owner shuffles him into their library. (If you draw from an empty library this way, you still win the game.) [Damage Source: [Yuriko, the Tiger's Shadow (100)], Damaged: [BlueFarm], Amount: 1]
+STACK_ADD: BlueFarm triggered Smothering Tithe
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Yuriko]
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Yuriko]
+PHASE: Yuriko's Main phase, postcombat
+EFFECT_REPLACED: As Sea Gate, Reborn enters, you may pay 3 life. If you don't, it enters tapped.
+LAND: Yuriko played Sea Gate, Reborn (72)
+MANA: Underground Sea (93) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Mothdust Changeling
+STACK_RESOLVE: Mothdust Changeling - Creature 1 / 1
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Mothdust Changeling (57)]
+TURN: Turn 15 (Sisay)
+PHASE: Sisay's Upkeep step
+STACK_ADD: Sisay triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: Sisay]
+PHASE: Sisay's Draw step
+STACK_ADD: Sisay triggered Mana Vault
+STACK_ADD: BlueFarm triggered Smothering Tithe
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: Sisay]
+DAMAGE: Mana Vault (157) deals 1 non-combat damage to Sisay.
+LIFE: Life: Sisay 23 > 22
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: Sisay]
+PHASE: Sisay's Main phase, precombat
+MANA: Plains (166) - {T}: Add {W}.
+STACK_ADD: Sisay cast Path to Exile targeting [Mothdust Changeling (57)]
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Eiganjo, Seat of the Empire (124) - {T}: Add {W}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Path to Exile (165), Activator: Sisay, SpellAbility: Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle. ]
+ZONE_CHANGE: Mothdust Changeling (57) was put into Exile from Battlefield.
+STACK_RESOLVE: Path to Exile (165) - Exile Mothdust Changeling (57). Yuriko may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle their library.
+PHASE: Sisay's Declare Attackers Step
+COMBAT: Sisay assigned Volatile Stormdrake (295) to attack BlueFarm.
+PHASE: Sisay's Declare Blockers Step
+COMBAT: BlueFarm didn't block Volatile Stormdrake (295).
+PHASE: Sisay's Combat Damage Step
+DAMAGE: Volatile Stormdrake (295) deals 3 combat damage to BlueFarm.
+LIFE: Life: BlueFarm 3 > 0
+ZONE_CHANGE: Sol Ring (177) was put into Exile from Battlefield.
+ZONE_CHANGE: Lotus Petal (154) was put into Exile from Battlefield.
+PHASE: Sisay's Main phase, postcombat
+STACK_ADD: Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (201) - Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+LAND: Delighted Halfling (123) picked {W}
+LAND: Delighted Halfling (123) picked {W}
+MANA: Delighted Halfling (123) - {T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered.
+MANA: Forest (136) - {T}: Add {G}.
+LAND: Sisay picked {W}
+LAND: Sisay picked {W}
+MANA: Bountiful Promenade (113) - {T}: Add {G} or {W}.
+MANA: Temple Garden (183) - {T}: Add {G}.
+STACK_ADD: Sisay cast Sigarda, Font of Blessings
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Lush Portico (155) - {T}: Add {G}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Sigarda, Font of Blessings (173), Activator: Sisay, SpellAbility: Sigarda, Font of Blessings - Creature 4 / 4]
+STACK_RESOLVE: Sigarda, Font of Blessings - Creature 4 / 4
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: Sisay triggered Emiel the Blessed
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+MANA: Morphic Pool (56) - {T}: Add {U} or {B}.
+LAND: City of Brass (7) picked {B}
+LAND: City of Brass (7) picked {B}
+MANA: City of Brass (7) - {T}: Add one mana of any color.
+MANA: Underground River (92) - {T}: Add {C}.
+STACK_ADD: Yuriko cast Dismember targeting [Sigarda, Font of Blessings (173)]
+STACK_ADD: Yuriko triggered City of Brass
+MANA: Nykthos, Shrine to Nyx (164) - {T}: Add {C}.
+MANA: Llanowar Elves (153) - {T}: Add {G}.
+MANA: Savannah (169) - {T}: Add {W}.
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Sigarda, Font of Blessings (173)]
+ZONE_CHANGE: Sigarda, Font of Blessings (173) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (129) - Exile Sigarda, Font of Blessings (173). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Sigarda, Font of Blessings (173)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Sigarda, Font of Blessings (173)]
+DAMAGE: City of Brass (7) deals 1 non-combat damage to Yuriko.
+LIFE: Life: Yuriko 16 > 15
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (7)]
+STACK_RESOLVE: Dismember ability fizzles.
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Sigarda, Font of Blessings (173)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Sigarda, Font of Blessings (173)]
+TURN: Turn 15 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+MANA: Otawara, Soaring City (269) - {T}: Add {U}.
+MANA: Forest (239) - {T}: Add {G}.
+MANA: Soporific Springs (282) - {T}: Add {U}.
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Tropical Island (292) - {T}: Add {G}.
+MANA: Tarnished Citadel (291) - {T}: Add {C}.
+LAND: Collector Ouphe (222) picked {G}
+LAND: Collector Ouphe (222) picked {G}
+MANA: Collector Ouphe (222) - {T}: Add one mana of any color.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Nyxbloom Ancient (268)]
+LAND: Nyxbloom Ancient (268) picked {U}
+LAND: Nyxbloom Ancient (268) picked {U}
+EFFECT_REPLACED: If you tap a permanent for mana, it produces three times as much of that mana instead.
+MANA: Nyxbloom Ancient (268) - {T}: Add one mana of any color.
+LAND: Manglehorn (259) picked {G}
+LAND: Manglehorn (259) picked {G}
+EFFECT_REPLACED: If you tap a permanent for mana, it produces three times as much of that mana instead.
+MANA: Manglehorn (259) - {T}: Add one mana of any color.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+EFFECT_REPLACED: You may have Sigarda, Font of Blessings enter as a copy of any nonland permanent on the battlefield.
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Sigarda, Font of Blessings (221)]
+PHASE: Kinnan's Declare Attackers Step
+COMBAT: Kinnan assigned Woodland Bellower (299), Disciple of Freyalise (228) and Formidable Speaker (240) to attack Yuriko.
+PHASE: Kinnan's Declare Blockers Step
+COMBAT: Yuriko didn't block Woodland Bellower (299). / Yuriko didn't block Disciple of Freyalise (228). / Yuriko didn't block Formidable Speaker (240).
+PHASE: Kinnan's Combat Damage Step
+DAMAGE: Woodland Bellower (299) deals 6 combat damage to Yuriko.
+DAMAGE: Disciple of Freyalise (228) deals 3 combat damage to Yuriko.
+DAMAGE: Formidable Speaker (240) deals 3 combat damage to Yuriko.
+LIFE: Life: Yuriko 15 > 3
+TURN: Turn 16 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+MANA: Hydroelectric Laboratory (39) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Faerie Seer
+STACK_RESOLVE: Faerie Seer - Creature 1 / 1
+STACK_ADD: Yuriko triggered Faerie Seer
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Faerie Seer (23)]
+STACK_RESOLVE: Yuriko scried 2 card(s) to the bottom of the library
+STACK_RESOLVE: When Faerie Seer enters, scry 2. [Zone Changer: Faerie Seer (23)]
+MANA: Island (44) - {T}: Add {U}.
+MANA: Sea Gate, Reborn (72) - {T}: Add {U}.
+MANA: Swamp (87) - {T}: Add {B}.
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+MANA: Morphic Pool (56) - {T}: Add {U} or {B}.
+STACK_ADD: Yuriko cast Wonder
+STACK_RESOLVE: Wonder - Creature 2 / 2
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Wonder (98)]
+MANA: Underground Sea (93) - {T}: Add {B}.
+MANA: Underground River (92) - {T}: Add {C}.
+STACK_ADD: Yuriko cast Demonic Tutor
+STACK_RESOLVE: Demonic Tutor (16) - Search your library for a card, put that card into your hand, then shuffle.
+TURN: Turn 16 (Sisay)
+PHASE: Sisay's Upkeep step
+STACK_ADD: Sisay triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: Sisay]
+PHASE: Sisay's Draw step
+STACK_ADD: Sisay triggered Mana Vault
+DAMAGE: Mana Vault (157) deals 1 non-combat damage to Sisay.
+LIFE: Life: Sisay 22 > 21
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: Sisay]
+PHASE: Sisay's Main phase, precombat
+MANA: Nykthos, Shrine to Nyx (164) - {T}: Add {C}.
+MANA: Llanowar Elves (153) - {T}: Add {G}.
+MANA: Plains (166) - {T}: Add {W}.
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Solitude (178)]
+ZONE_CHANGE: Solitude (178) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (129) - Exile Solitude (178). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Solitude targeting [Sigarda, Font of Blessings (221)]
+ZONE_CHANGE: Sigarda, Font of Blessings (221) was put into Exile from Battlefield.
+LIFE: Life: Kinnan 31 > 35
+STACK_RESOLVE: When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. (Targeting: [[Sigarda, Font of Blessings (221)]]) [Zone Changer: Solitude (178)]
+MANA: Forest (136) - {T}: Add {G}.
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Solitude (178)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Solitude (178)]
+STACK_ADD: Sisay activated Karn, the Great Creator targeting [Chrome Mox (6)]
+STACK_RESOLVE: Karn, the Great Creator (148) - Chrome Mox (6) has base power and toughness 0/0 and becomes an artifact creature until your next turn.
+ZONE_CHANGE: Chrome Mox (6) was put into Graveyard from Battlefield.
+STACK_ADD: Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (201) - Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+MANA: Lush Portico (155) - {T}: Add {W}.
+MANA: Temple Garden (183) - {T}: Add {G}.
+STACK_ADD: Sisay cast Voice of Victory
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Eiganjo, Seat of the Empire (124) - {T}: Add {W}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Voice of Victory (191), Activator: Sisay, SpellAbility: Voice of Victory - Creature 1 / 3]
+STACK_RESOLVE: Voice of Victory - Creature 1 / 3
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Voice of Victory (191)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Voice of Victory (191)]
+PHASE: Sisay's Declare Attackers Step
+COMBAT: Sisay assigned Volatile Stormdrake (295) and Sigarda, Font of Blessings (173) to attack Yuriko.
+PHASE: Sisay's Declare Blockers Step
+COMBAT: Yuriko assigned Wonder (98) to block Volatile Stormdrake (295). / Yuriko assigned Faerie Seer (23) to block Sigarda, Font of Blessings (173).
+PHASE: Sisay's Combat Damage Step
+DAMAGE: Volatile Stormdrake (295) deals 3 damage to Wonder (98).
+DAMAGE: Sigarda, Font of Blessings (173) deals 5 damage to Faerie Seer (23).
+DAMAGE: Wonder (98) deals 2 damage to Volatile Stormdrake (295).
+DAMAGE: Faerie Seer (23) deals 1 damage to Sigarda, Font of Blessings (173).
+ZONE_CHANGE: Volatile Stormdrake (295) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Faerie Seer (23) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Wonder (98) was put into Graveyard from Battlefield.
+TURN: Turn 16 (Kinnan)
+PHASE: Kinnan's Declare Attackers Step
+COMBAT: Kinnan assigned Woodland Bellower (299), Disciple of Freyalise (228), Formidable Speaker (240), Enduring Vitality (231) and Nyxbloom Ancient (268) to attack Yuriko.
+PHASE: Kinnan's Declare Blockers Step
+COMBAT: Yuriko assigned Yuriko, the Tiger's Shadow (100) to block Woodland Bellower (299). / Yuriko didn't block Disciple of Freyalise (228). / Yuriko didn't block Formidable Speaker (240). / Yuriko didn't block Enduring Vitality (231). / Yuriko didn't block Nyxbloom Ancient (268).
+PHASE: Kinnan's Combat Damage Step
+DAMAGE: Woodland Bellower (299) deals 6 damage to Yuriko, the Tiger's Shadow (100).
+DAMAGE: Disciple of Freyalise (228) deals 3 combat damage to Yuriko.
+DAMAGE: Formidable Speaker (240) deals 3 combat damage to Yuriko.
+DAMAGE: Enduring Vitality (231) deals 3 combat damage to Yuriko.
+DAMAGE: Nyxbloom Ancient (268) deals 5 combat damage to Yuriko.
+DAMAGE: Yuriko, the Tiger's Shadow (100) deals 1 damage to Woodland Bellower (299).
+LIFE: Life: Yuriko 3 > -11
+PHASE: Kinnan's End step
+LAND: Delighted Halfling (123) picked {W}
+MANA: Delighted Halfling (123) - {T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered.
+LAND: Sisay picked {G}
+MANA: Bountiful Promenade (113) - {T}: Add {G} or {W}.
+LAND: Sisay picked {W}{G}{G}{G}{G}
+MANA: Selvala, Heart of the Wilds (171) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control.
+STACK_ADD: Sisay cast Gandalf the White
+STACK_RESOLVE: Gandalf the White - Creature 4 / 5
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Gandalf the White (140)]
+MANA: Savannah (169) - {T}: Add {G}.
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Gandalf the White (140)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Gandalf the White (140)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Gandalf the White (140)]
+TURN: Turn 17 (Sisay)
+PHASE: Sisay's Upkeep step
+STACK_ADD: Sisay triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: Sisay]
+PHASE: Sisay's Draw step
+STACK_ADD: Sisay triggered Mana Vault
+DAMAGE: Mana Vault (157) deals 1 non-combat damage to Sisay.
+LIFE: Life: Sisay 21 > 20
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: Sisay]
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Emergence Zone (128)
+MANA: Emergence Zone (128) - {T}: Add {C}.
+MANA: Nykthos, Shrine to Nyx (164) - {T}: Add {C}.
+MANA: Llanowar Elves (153) - {T}: Add {G}.
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Solitude (178)]
+ZONE_CHANGE: Solitude (178) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (129) - Exile Solitude (178). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Solitude targeting [Nyxbloom Ancient (268)]
+ZONE_CHANGE: Nyxbloom Ancient (268) was put into Exile from Battlefield.
+LIFE: Life: Kinnan 35 > 40
+STACK_RESOLVE: When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. (Targeting: [[Nyxbloom Ancient (268)]]) [Zone Changer: Solitude (178)]
+MANA: Forest (136) - {T}: Add {G}.
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Solitude (178)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Solitude (178)]
+STACK_ADD: Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (201) - Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+MANA: Plains (166) - {T}: Add {W}.
+MANA: Eiganjo, Seat of the Empire (124) - {T}: Add {W}.
+MANA: Temple Garden (183) - {T}: Add {W}.
+MANA: Lush Portico (155) - {T}: Add {W}.
+STACK_ADD: Sisay cast The One Ring
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: The One Ring
+STACK_ADD: Sisay triggered The One Ring
+STACK_ADD: Sisay triggered The One Ring
+STACK_RESOLVE: When The One Ring enters, if you cast it, you gain protection from everything until your next turn. [Zone Changer: The One Ring (185)]
+STACK_RESOLVE: When The One Ring enters, if you cast it, you gain protection from everything until your next turn. [Zone Changer: The One Ring (185)]
+MANA: Savannah (169) - {T}: Add {G}.
+LAND: Sisay picked {W}
+MANA: Bountiful Promenade (113) - {T}: Add {G} or {W}.
+STACK_ADD: Sisay cast Yisan, the Wanderer Bard
+STACK_RESOLVE: Yisan, the Wanderer Bard - Creature 2 / 3
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Yisan, the Wanderer Bard (200)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Yisan, the Wanderer Bard (200)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Yisan, the Wanderer Bard (200)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Yisan, the Wanderer Bard (200)]
+STACK_ADD: Sisay activated Karn, the Great Creator targeting [The One Ring (185)]
+STACK_RESOLVE: Karn, the Great Creator (148) - The One Ring (185) has base power and toughness 4/4 and becomes an artifact creature until your next turn.
+PHASE: Sisay's Declare Attackers Step
+COMBAT: Sisay assigned Sigarda, Font of Blessings (173) to attack Kinnan.
+PHASE: Sisay's Declare Blockers Step
+COMBAT: Kinnan didn't block Sigarda, Font of Blessings (173).
+PHASE: Sisay's Combat Damage Step
+DAMAGE: Sigarda, Font of Blessings (173) deals 5 combat damage to Kinnan.
+LIFE: Life: Kinnan 40 > 35
+TURN: Turn 17 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+EFFECT_REPLACED: This land enters tapped unless it's your first, second, or third turn of the game.
+LAND: Kinnan played Starting Town (287)
+MANA: Otawara, Soaring City (269) - {T}: Add {U}.
+MANA: Forest (239) - {T}: Add {G}.
+MANA: Soporific Springs (282) - {T}: Add {U}.
+LAND: Kinnan picked {U}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Tropical Island (292) - {T}: Add {G}.
+MANA: Tarnished Citadel (291) - {T}: Add {C}.
+LAND: Collector Ouphe (222) picked {G}
+MANA: Collector Ouphe (222) - {T}: Add one mana of any color.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_ADD: Kinnan triggered Great Oak Guardian targeting [Kinnan]
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Great Oak Guardian (247)]
+STACK_RESOLVE: When Great Oak Guardian enters, creatures target player controls get +2/+2 until end of turn. Untap them. (Targeting: [[Kinnan]]) [Zone Changer: Great Oak Guardian (247)]
+PHASE: Kinnan's Declare Attackers Step
+COMBAT: Kinnan assigned Woodland Bellower (299), Formidable Speaker (240), Enduring Vitality (231) and Disciple of Freyalise (228) to attack Karn, the Great Creator (148).
+PHASE: Kinnan's Declare Blockers Step
+COMBAT: Sisay assigned Marvin, Murderous Mimic (159) to block Woodland Bellower (299). / Sisay didn't block Formidable Speaker (240). / Sisay assigned Gandalf the White (140) to block Enduring Vitality (231). / Sisay didn't block Disciple of Freyalise (228).
+PHASE: Kinnan's Combat Damage Step
+DAMAGE: Woodland Bellower (299) deals 8 damage to Marvin, Murderous Mimic (159).
+DAMAGE: Enduring Vitality (231) deals 5 damage to Gandalf the White (140).
+DAMAGE: Marvin, Murderous Mimic (159) deals 2 damage to Woodland Bellower (299).
+DAMAGE: Gandalf the White (140) deals 6 damage to Enduring Vitality (231).
+ZONE_CHANGE: Karn, the Great Creator (148) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Enduring Vitality (231) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Marvin, Murderous Mimic (159) was put into Graveyard from Battlefield.
+STACK_ADD: Kinnan triggered Enduring Vitality
+STACK_RESOLVE: When Enduring Vitality dies, if it was a creature, return it to the battlefield under its owner's control. It's an enchantment. (It's not a creature.) [Zone Changer: Enduring Vitality (231)]
+TURN: Turn 18 (Sisay)
+PHASE: Sisay's Upkeep step
+STACK_ADD: Sisay triggered The One Ring
+STACK_ADD: Sisay triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: Sisay]
+STACK_RESOLVE: At the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring. [Phase: Sisay]
+PHASE: Sisay's Draw step
+STACK_ADD: Sisay triggered Mana Vault
+DAMAGE: Mana Vault (157) deals 1 non-combat damage to Sisay.
+LIFE: Life: Sisay 20 > 19
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: Sisay]
+PHASE: Sisay's Main phase, precombat
+MANA: Emergence Zone (128) - {T}: Add {C}.
+MANA: Nykthos, Shrine to Nyx (164) - {T}: Add {C}.
+MANA: Llanowar Elves (153) - {T}: Add {G}.
+STACK_ADD: Sisay activated Emiel the Blessed targeting [Solitude (178)]
+ZONE_CHANGE: Solitude (178) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (129) - Exile Solitude (178). Sisay puts from their all onto the battlefield.
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Solitude targeting [Collector Ouphe (222)]
+ZONE_CHANGE: Collector Ouphe (222) was put into Exile from Battlefield.
+LIFE: Life: Kinnan 35 > 37
+STACK_RESOLVE: When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. (Targeting: [[Collector Ouphe (222)]]) [Zone Changer: Solitude (178)]
+STACK_ADD: Sisay activated The One Ring
+STACK_RESOLVE: The One Ring (185) - Sisay puts a burden counter on The One Ring (185). Sisay draws a card for each burden counter on The One Ring.
+MANA: Forest (136) - {T}: Add {G}.
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Solitude (178)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Solitude (178)]
+MANA: Temple Garden (183) - {T}: Add {G}.
+MANA: Lush Portico (155) - {T}: Add {W}.
+MANA: Plains (166) - {T}: Add {W}.
+STACK_ADD: Sisay activated Yisan, the Wanderer Bard
+STACK_RESOLVE: Yisan, the Wanderer Bard (200) - Search your library for a creature card with mana value equal to the number of verse counters on Yisan, put it onto the battlefield, then shuffle.
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: Sisay triggered Emiel the Blessed
+MANA: Eiganjo, Seat of the Empire (124) - {T}: Add {W}.
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Birds of Paradise (111)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Birds of Paradise (111)]
+STACK_ADD: Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (201) - Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+LAND: Delighted Halfling (123) picked {G}
+MANA: Delighted Halfling (123) - {T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered.
+LAND: Sisay picked {G}
+MANA: Bountiful Promenade (113) - {T}: Add {G} or {W}.
+MANA: Savannah (169) - {T}: Add {G}.
+STACK_ADD: Sisay cast Toph, the Blind Bandit
+STACK_RESOLVE: Toph, the Blind Bandit - Creature * / 3
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Emiel the Blessed
+STACK_ADD: Sisay triggered Toph, the Blind Bandit targeting [Emergence Zone (128)]
+STACK_ADD: Sisay triggered Toph, the Blind Bandit targeting [Forest (136)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Forest (136)]]) [Zone Changer: Toph, the Blind Bandit (187)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Emergence Zone (128)]]) [Zone Changer: Toph, the Blind Bandit (187)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (187)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (187)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (187)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (187)]
+PHASE: Sisay's Declare Attackers Step
+COMBAT: Sisay assigned Sigarda, Font of Blessings (173) and Gandalf the White (140) to attack Kinnan.
+PHASE: Sisay's Declare Blockers Step
+COMBAT: Kinnan didn't block Sigarda, Font of Blessings (173). / Kinnan didn't block Gandalf the White (140).
+PHASE: Sisay's Combat Damage Step
+DAMAGE: Sigarda, Font of Blessings (173) deals 5 combat damage to Kinnan.
+DAMAGE: Gandalf the White (140) deals 6 combat damage to Kinnan.
+LIFE: Life: Kinnan 37 > 26
+TURN: Turn 18 (Kinnan)
+PHASE: Kinnan's Upkeep step

@@ -1,0 +1,14 @@
+Winner: Yuriko Turn 9.
+Winota has lost because life total reached 0
+Sisay has lost because life total reached 0
+RogSi has lost because life total reached 0
+Yuriko has won because all opponents have lost
+OUTCOME P0 Winota: loss
+OUTCOME P1 Sisay: loss
+OUTCOME P2 RogSi: loss
+OUTCOME P3 Yuriko: win
+
+P0 Winota: decisions 168, tokens executed 208, timeouts 0
+P1 Sisay: decisions 123, tokens executed 149, timeouts 0
+P2 RogSi: decisions 133, tokens executed 154, timeouts 0
+P3 Yuriko: decisions 130, tokens executed 184, timeouts 0

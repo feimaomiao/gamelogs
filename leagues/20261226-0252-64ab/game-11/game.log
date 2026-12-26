@@ -1,0 +1,776 @@
+MULLIGAN: BlueFarm has mulliganed down to 7 cards.
+MULLIGAN: RogThras has mulliganed down to 7 cards.
+MULLIGAN: Winota has mulliganed down to 7 cards.
+MULLIGAN: BlueFarm has kept a hand of 7 cards
+MULLIGAN: RogThras has kept a hand of 7 cards
+MULLIGAN: Winota has kept a hand of 7 cards
+MULLIGAN: Kinnan has kept a hand of 7 cards
+TURN: Turn 1 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+LAND: BlueFarm played Bloodstained Mire (9)
+LIFE: Life: BlueFarm 40 > 39
+ZONE_CHANGE: Bloodstained Mire (9) was put into Graveyard from Battlefield.
+STACK_ADD: BlueFarm activated Bloodstained Mire
+STACK_RESOLVE: Bloodstained Mire (9) - BlueFarm searches their library for a Swamp or Mountain card, puts it onto the battlefield, then shuffles.
+MANA: Badlands (6) - {T}: Add {B}.
+STACK_ADD: BlueFarm cast Imperial Seal
+LIFE: Life: BlueFarm 39 > 37
+STACK_RESOLVE: Imperial Seal (40) - BlueFarm searches their library for a card, reveals it, puts it, then shuffles. BlueFarm loses 2 life.
+TURN: Turn 1 (RogThras)
+PHASE: RogThras' Main phase, precombat
+EFFECT_REPLACED: As Breeding Pool enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: RogThras played Breeding Pool (109)
+STACK_ADD: RogThras cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 1 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Plains (268)
+MANA: Plains (268) - {T}: Add {W}.
+STACK_ADD: Winota cast Sol Ring
+STACK_RESOLVE: Sol Ring
+MANA: Sol Ring (288) - {T}: Add {C}{C}.
+STACK_ADD: Winota cast Gingerbrute
+STACK_RESOLVE: Gingerbrute - Creature 1 / 1
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Gingerbrute (236) to attack RogThras.
+PHASE: Winota's Declare Blockers Step
+COMBAT: RogThras didn't block Gingerbrute (236).
+PHASE: Winota's Combat Damage Step
+DAMAGE: Gingerbrute (236) deals 1 combat damage to RogThras.
+LIFE: Life: RogThras 40 > 39
+PHASE: Winota's End step
+STACK_ADD: Kinnan cast Force of Vigor targeting [Sol Ring (288), Gingerbrute (236)]
+ZONE_CHANGE: Sol Ring (288) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Gingerbrute (236) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Force of Vigor (339) - Destroy Sol Ring (288) and Gingerbrute (236).
+TURN: Turn 1 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+EFFECT_REPLACED: Rejuvenating Springs enters tapped unless you have two or more opponents.
+LAND: Kinnan played Rejuvenating Springs (377)
+STACK_ADD: Kinnan cast Lotus Petal
+STACK_RESOLVE: Lotus Petal
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Rejuvenating Springs (377) - {T}: Add {G} or {U}.
+ZONE_CHANGE: Lotus Petal (358) was put into Graveyard from Battlefield.
+LAND: Lotus Petal (358) picked {G}
+LAND: Lotus Petal (358) picked {G}
+LAND: Lotus Petal (358) picked {G}
+MANA: Lotus Petal (358) - {T}, Sacrifice Lotus Petal: Add one mana of any color.
+STACK_ADD: Kinnan cast Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+STACK_ADD: Kinnan cast Mox Amber
+STACK_RESOLVE: Mox Amber
+MANA: Mox Amber (365) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+STACK_ADD: Kinnan cast Arcane Signet
+STACK_RESOLVE: Arcane Signet
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Arcane Signet (305) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: Kinnan cast Loam Dryad
+STACK_RESOLVE: Loam Dryad - Creature 1 / 2
+TURN: Turn 2 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+LAND: BlueFarm played Volcanic Island (95)
+MANA: Badlands (6) - {T}: Add {R}.
+STACK_ADD: BlueFarm cast Sol Ring
+STACK_RESOLVE: Sol Ring
+TURN: Turn 2 (RogThras)
+PHASE: RogThras' Main phase, precombat
+LAND: RogThras played Command Tower (118)
+MANA: Breeding Pool (109) - {T}: Add {G}.
+LAND: RogThras picked {U}
+LAND: RogThras picked {U}
+LAND: RogThras picked {U}
+MANA: Command Tower (118) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: RogThras cast Badgermole Cub
+STACK_RESOLVE: Badgermole Cub - Creature 2 / 2
+STACK_ADD: RogThras triggered Badgermole Cub targeting [Breeding Pool (109)]
+STACK_RESOLVE: When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Breeding Pool (109)]]) [Zone Changer: Badgermole Cub (103)]
+TURN: Turn 2 (Winota)
+PHASE: Winota's Main phase, precombat
+EFFECT_REPLACED: Inspiring Vantage enters tapped unless you control two or fewer other lands.
+LAND: Winota played Inspiring Vantage (244)
+MANA: Plains (268) - {T}: Add {W}.
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+MANA: Inspiring Vantage (244) - {T}: Add {R} or {W}.
+STACK_ADD: Winota cast Voice of Victory
+STACK_RESOLVE: Voice of Victory - Creature 1 / 3
+TURN: Turn 2 (Kinnan)
+TURN: Turn 3 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+LAND: BlueFarm played Exotic Orchard (26)
+MANA: Badlands (6) - {T}: Add {R}.
+MANA: Volcanic Island (95) - {T}: Add {U}.
+MANA: Sol Ring (81) - {T}: Add {C}{C}.
+MANA: Exotic Orchard (26) - {T}: Add one mana of any color that a land an opponent controls could produce.
+STACK_ADD: BlueFarm cast Kraum, Ludevic's Opus
+STACK_RESOLVE: Kraum, Ludevic's Opus - Creature 4 / 4
+STACK_ADD: BlueFarm cast Lotus Petal
+STACK_RESOLVE: Lotus Petal
+ZONE_CHANGE: Lotus Petal (47) was put into Graveyard from Battlefield.
+LAND: Lotus Petal (47) picked {R}
+LAND: Lotus Petal (47) picked {R}
+LAND: Lotus Petal (47) picked {R}
+MANA: Lotus Petal (47) - {T}, Sacrifice Lotus Petal: Add one mana of any color.
+STACK_ADD: BlueFarm cast Gamble
+DISCARD: BlueFarm discards Force of Will (34).
+STACK_RESOLVE: Gamble (35) - BlueFarm searches their library for a card, reveals it, puts it into their hand, then shuffles. BlueFarm discards a card at random. BlueFarm shuffles their library.
+PHASE: BlueFarm's Declare Attackers Step
+COMBAT: BlueFarm assigned Kraum, Ludevic's Opus (99) to attack Kinnan.
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Rejuvenating Springs (377) - {T}: Add {G} or {U}.
+MANA: Mox Amber (365) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Arcane Signet (305) - {T}: Add one mana of any color in your commander's color identity.
+LAND: Loam Dryad (357) picked {U}
+LAND: Loam Dryad (357) picked {U}
+LAND: Loam Dryad (357) picked {U}
+MANA: Loam Dryad (357) - {T}, Tap an untapped creature you control: Add one mana of any color.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+EFFECT_REPLACED: You may have Kraum, Ludevic's Opus enter as a copy of any nonland permanent on the battlefield.
+STACK_RESOLVE: Kinnan, Bonder Prodigy (403) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+PHASE: BlueFarm's Declare Blockers Step
+COMBAT: Kinnan assigned Kraum, Ludevic's Opus (322) to block Kraum, Ludevic's Opus (99).
+PHASE: BlueFarm's Combat Damage Step
+DAMAGE: Kraum, Ludevic's Opus (99) deals 4 damage to Kraum, Ludevic's Opus (322).
+DAMAGE: Kraum, Ludevic's Opus (322) deals 4 damage to Kraum, Ludevic's Opus (99).
+ZONE_CHANGE: Kraum, Ludevic's Opus (99) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Kraum, Ludevic's Opus (322) was put into Graveyard from Battlefield.
+TURN: Turn 3 (RogThras)
+PHASE: RogThras' Main phase, precombat
+LAND: RogThras played Wooded Foothills (199)
+LIFE: Life: RogThras 39 > 38
+ZONE_CHANGE: Wooded Foothills (199) was put into Graveyard from Battlefield.
+STACK_ADD: RogThras activated Wooded Foothills
+STACK_RESOLVE: Wooded Foothills (199) - RogThras searches their library for a Mountain or Forest card, puts it onto the battlefield, then shuffles.
+MANA: Breeding Pool (109) - {T}: Add {G}.
+LAND: RogThras picked {U}
+LAND: RogThras picked {U}
+LAND: RogThras picked {U}
+MANA: Command Tower (118) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: RogThras cast Thrasios, Triton Hero
+STACK_RESOLVE: Thrasios, Triton Hero - Creature 1 / 3
+MANA: Taiga (187) - {T}: Add {R}.
+STACK_ADD: RogThras cast Samut, Hazoret's Champion
+STACK_RESOLVE: Samut, Hazoret's Champion - Creature 2 / 2
+TURN: Turn 3 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played City of Traitors (221)
+MANA: Plains (268) - {T}: Add {W}.
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+MANA: Inspiring Vantage (244) - {T}: Add {R} or {W}.
+MANA: City of Traitors (221) - {T}: Add {C}{C}.
+STACK_ADD: Winota cast Linvala, Keeper of Silence
+STACK_RESOLVE: Linvala, Keeper of Silence - Creature 3 / 4
+TURN: Turn 3 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Tarnished Citadel (392)
+MANA: Mox Amber (365) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+MANA: Tarnished Citadel (392) - {T}: Add {C}.
+STACK_ADD: Kinnan cast Volatile Stormdrake
+STACK_RESOLVE: Volatile Stormdrake - Creature 3 / 2
+STACK_ADD: Kinnan triggered Volatile Stormdrake targeting [Linvala, Keeper of Silence (248)]
+STACK_RESOLVE: When Volatile Stormdrake enters, exchange control of Volatile Stormdrake and target creature an opponent controls. If you do, you get {E}{E}{E}{E}, then sacrifice that creature unless you pay an amount of {E} equal to its mana value. (Targeting: [[Linvala, Keeper of Silence (248)]]) [Zone Changer: Volatile Stormdrake (396)]
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Rejuvenating Springs (377) - {T}: Add {G} or {U}.
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Arcane Signet (305) - {T}: Add one mana of any color in your commander's color identity.
+LAND: Loam Dryad (357) picked {U}
+LAND: Loam Dryad (357) picked {U}
+LAND: Loam Dryad (357) picked {U}
+MANA: Loam Dryad (357) - {T}, Tap an untapped creature you control: Add one mana of any color.
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Rejuvenating Springs (377) - {T}: Add {G} or {U}.
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Arcane Signet (305) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (403) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+TURN: Turn 4 (BlueFarm)
+TURN: Turn 4 (RogThras)
+PHASE: RogThras' Main phase, precombat
+LAND: RogThras played Scalding Tarn (174)
+LIFE: Life: RogThras 38 > 37
+ZONE_CHANGE: Scalding Tarn (174) was put into Graveyard from Battlefield.
+STACK_ADD: RogThras activated Scalding Tarn
+STACK_RESOLVE: Scalding Tarn (174) - RogThras searches their library for an Island or Mountain card, puts it onto the battlefield, then shuffles.
+MANA: Island (145) - {T}: Add {U}.
+MANA: Taiga (187) - {T}: Add {G}.
+STACK_ADD: RogThras cast Snap targeting [Linvala, Keeper of Silence (248)]
+STACK_RESOLVE: Snap (178) - Return Linvala, Keeper of Silence (248) to its owner's hand. Untap up to 2 Lands.
+MANA: Island (145) - {T}: Add {U}.
+LAND: RogThras picked {U}
+LAND: RogThras picked {U}
+LAND: RogThras picked {U}
+MANA: Command Tower (118) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Breeding Pool (109) - {T}: Add {G}.
+MANA: Taiga (187) - {T}: Add {G}.
+STACK_ADD: RogThras cast Step Through targeting [Kinnan, Bonder Prodigy (403), Nyxbloom Ancient (369)]
+EFFECT_REPLACED: If a commander would be put into its owner's hand or library from anywhere, its owner may put it into the command zone instead.
+STACK_RESOLVE: Step Through (184) - Return Kinnan, Bonder Prodigy (403) and Nyxbloom Ancient (369) to their owner's hand.
+TURN: Turn 4 (Winota)
+PHASE: Winota's Main phase, precombat
+MANA: Plains (268) - {T}: Add {W}.
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+MANA: Inspiring Vantage (244) - {T}: Add {R} or {W}.
+MANA: City of Traitors (221) - {T}: Add {C}{C}.
+STACK_ADD: Winota cast Linvala, Keeper of Silence
+STACK_RESOLVE: Linvala, Keeper of Silence - Creature 3 / 4
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Volatile Stormdrake (396) to attack RogThras.
+PHASE: Winota's Declare Blockers Step
+COMBAT: RogThras didn't block Volatile Stormdrake (396).
+PHASE: Winota's Combat Damage Step
+DAMAGE: Volatile Stormdrake (396) deals 3 combat damage to RogThras.
+LIFE: Life: RogThras 37 > 34
+TURN: Turn 4 (Kinnan)
+PHASE: Kinnan's End step
+MANA: Badlands (6) - {T}: Add {B}.
+MANA: Exotic Orchard (26) - {T}: Add one mana of any color that a land an opponent controls could produce.
+MANA: Volcanic Island (95) - {T}: Add {U}.
+MANA: Sol Ring (81) - {T}: Add {C}{C}.
+STACK_ADD: BlueFarm cast Ad Nauseam
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Rejuvenating Springs (377) - {T}: Add {G} or {U}.
+STACK_ADD: Kinnan cast Swan Song targeting [Reveal the top card of your library and put that card into your hand. You lose life equal to its mana value. You may repeat this process any number of times.]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Swan Song (391) - Counter Ad Nauseam (1). BlueFarm creates a 2/2 blue Bird Token creature token with flying.
+TURN: Turn 5 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+MANA: Exotic Orchard (26) - {T}: Add one mana of any color that a land an opponent controls could produce.
+MANA: Badlands (6) - {T}: Add {B}.
+MANA: Sol Ring (81) - {T}: Add {C}{C}.
+STACK_ADD: BlueFarm cast Tymna the Weaver
+STACK_RESOLVE: Tymna the Weaver - Creature 2 / 2
+MANA: Volcanic Island (95) - {T}: Add {R}.
+STACK_ADD: BlueFarm cast Ragavan, Nimble Pilferer
+STACK_RESOLVE: Ragavan, Nimble Pilferer - Creature 2 / 1
+PHASE: BlueFarm's Main phase, postcombat
+STACK_ADD: BlueFarm triggered Tymna the Weaver
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: BlueFarm]
+TURN: Turn 5 (RogThras)
+PHASE: RogThras' Main phase, precombat
+LAND: RogThras played City of Brass (116)
+MANA: Taiga (187) - {T}: Add {G}.
+LAND: RogThras picked {U}
+LAND: RogThras picked {U}
+LAND: RogThras picked {U}
+MANA: Command Tower (118) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: RogThras cast Earthcraft
+STACK_RESOLVE: Earthcraft
+TURN: Turn 5 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota picked {R}
+LAND: Winota picked {R}
+LAND: Winota picked {R}
+MANA: Inspiring Vantage (244) - {T}: Add {R} or {W}.
+MANA: Plains (268) - {T}: Add {W}.
+MANA: City of Traitors (221) - {T}: Add {C}{C}.
+STACK_ADD: Winota cast Winota, Joiner of Forces
+STACK_RESOLVE: Winota, Joiner of Forces - Creature 4 / 4
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Volatile Stormdrake (396) to attack RogThras.
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+EFFECT_REPLACED: As Sanctum Prelate enters, choose a number.
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Volatile Stormdrake (396)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: BlueFarm didn't block Sanctum Prelate (284).
+COMBAT: RogThras didn't block Volatile Stormdrake (396).
+PHASE: Winota's Combat Damage Step
+DAMAGE: Volatile Stormdrake (396) deals 3 combat damage to RogThras.
+DAMAGE: Sanctum Prelate (284) deals 2 combat damage to BlueFarm.
+LIFE: Life: BlueFarm 37 > 35
+LIFE: Life: RogThras 34 > 31
+TURN: Turn 5 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Tropical Island (393)
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Rejuvenating Springs (377) - {T}: Add {G} or {U}.
+MANA: Tropical Island (393) - {T}: Add {U}.
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Arcane Signet (305) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Tarnished Citadel (392) - {T}: Add {C}.
+STACK_ADD: Kinnan cast Kinnan, Bonder Prodigy
+STACK_ADD: BlueFarm cast Pact of Negation targeting [Kinnan, Bonder Prodigy - Creature 2 / 2]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Pact of Negation (63) - Counter Kinnan, Bonder Prodigy (403). At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game.
+TURN: Turn 6 (BlueFarm)
+PHASE: BlueFarm's Upkeep step
+STACK_ADD: BlueFarm triggered Pact of Negation
+MANA: Volcanic Island (95) - {T}: Add {U}.
+MANA: Exotic Orchard (26) - {T}: Add one mana of any color that a land an opponent controls could produce.
+MANA: Sol Ring (81) - {T}: Add {C}{C}.
+MANA: Badlands (6) - {T}: Add {B}.
+STACK_RESOLVE: At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game. [Phase: BlueFarm]
+PHASE: BlueFarm's Main phase, precombat
+STACK_ADD: BlueFarm cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+PHASE: BlueFarm's Main phase, postcombat
+STACK_ADD: BlueFarm triggered Tymna the Weaver
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: BlueFarm]
+TURN: Turn 6 (RogThras)
+PHASE: RogThras' Main phase, precombat
+MANA: Island (145) - {T}: Add {U}.
+STACK_ADD: RogThras activated Earthcraft targeting [Island (145)]
+STACK_RESOLVE: Earthcraft (124) - Untap Island (145).
+MANA: Taiga (187) - {T}: Add {G}.
+LAND: RogThras picked {G}
+LAND: RogThras picked {G}
+LAND: RogThras picked {G}
+MANA: Command Tower (118) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Island (145) - {T}: Add {U}.
+LAND: City of Brass (116) picked {R}
+LAND: City of Brass (116) picked {R}
+LAND: City of Brass (116) picked {R}
+MANA: City of Brass (116) - {T}: Add one mana of any color.
+STACK_ADD: RogThras cast Finale of Devastation
+STACK_ADD: RogThras triggered City of Brass
+DAMAGE: City of Brass (116) deals 1 non-combat damage to RogThras.
+LIFE: Life: RogThras 31 > 30
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (116)]
+STACK_RESOLVE: Finale of Devastation (132) - RogThras searches their library and/or graveyard for a creature card, puts it onto the battlefield, then shuffles if they searched their library. If X is 10 or more, creatures you control get +X/+X and gain haste until end of turn. (X=3)
+STACK_ADD: RogThras triggered Spellseeker
+STACK_RESOLVE: When Spellseeker enters, you may search your library for an instant or sorcery card with mana value 2 or less, reveal it, put it into your hand, then shuffle. [Zone Changer: Spellseeker (181)]
+STACK_ADD: RogThras activated Earthcraft targeting [Island (145)]
+STACK_RESOLVE: Earthcraft (124) - Untap Island (145).
+MANA: Island (145) - {T}: Add {U}.
+STACK_ADD: RogThras cast Chain of Vapor targeting [Linvala, Keeper of Silence (248)]
+STACK_RESOLVE: Chain of Vapor (113) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may copy this spell and may choose a new target for that copy. (Targeting: Linvala, Keeper of Silence (248))
+STACK_ADD: RogThras activated Earthcraft targeting [Island (145)]
+STACK_RESOLVE: Earthcraft (124) - Untap Island (145).
+MANA: Island (145) - {T}: Add {U}.
+STACK_ADD: RogThras activated Earthcraft targeting [Island (145)]
+STACK_RESOLVE: Earthcraft (124) - Untap Island (145).
+MANA: Island (145) - {T}: Add {U}.
+MANA: Breeding Pool (109) - {T}: Add {U}.
+STACK_ADD: RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (202) - RogThras scries 1. RogThras reveals the top card of their library. RogThras draws a card.
+TURN: Turn 6 (Winota)
+PHASE: Winota's Main phase, precombat
+MANA: Plains (268) - {T}: Add {W}.
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+MANA: Inspiring Vantage (244) - {T}: Add {R} or {W}.
+MANA: City of Traitors (221) - {T}: Add {C}{C}.
+STACK_ADD: Winota cast Linvala, Keeper of Silence
+STACK_RESOLVE: Linvala, Keeper of Silence - Creature 3 / 4
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Volatile Stormdrake (396) to attack RogThras.
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Volatile Stormdrake (396)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: RogThras didn't block Volatile Stormdrake (396).
+PHASE: Winota's Combat Damage Step
+DAMAGE: Volatile Stormdrake (396) deals 3 combat damage to RogThras.
+LIFE: Life: RogThras 30 > 27
+TURN: Turn 6 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+MANA: Tropical Island (393) - {T}: Add {G}.
+STACK_ADD: Kinnan cast Fyndhorn Elves
+STACK_RESOLVE: Fyndhorn Elves - Creature 1 / 1
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Rejuvenating Springs (377) - {T}: Add {G} or {U}.
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Arcane Signet (305) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Tarnished Citadel (392) - {T}: Add {C}.
+STACK_ADD: Kinnan cast Leech Bonder
+EFFECT_REPLACED: Leech Bonder enters with two -1/-1 counters on it.
+STACK_RESOLVE: Leech Bonder - Creature 3 / 3
+TURN: Turn 7 (BlueFarm)
+PHASE: BlueFarm's Main phase, precombat
+MANA: Exotic Orchard (26) - {T}: Add one mana of any color that a land an opponent controls could produce.
+MANA: Badlands (6) - {T}: Add {B}.
+STACK_ADD: BlueFarm cast Lotho, Corrupt Shirriff
+STACK_RESOLVE: Lotho, Corrupt Shirriff - Creature 2 / 1
+PHASE: BlueFarm's Main phase, postcombat
+STACK_ADD: BlueFarm triggered Tymna the Weaver
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: BlueFarm]
+TURN: Turn 7 (RogThras)
+PHASE: RogThras' Main phase, precombat
+MANA: Island (145) - {T}: Add {U}.
+LAND: City of Brass (116) picked {U}
+LAND: City of Brass (116) picked {U}
+LAND: City of Brass (116) picked {U}
+MANA: City of Brass (116) - {T}: Add one mana of any color.
+LAND: RogThras picked {U}
+LAND: RogThras picked {U}
+LAND: RogThras picked {U}
+MANA: Command Tower (118) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: RogThras cast Rhystic Study
+STACK_ADD: RogThras triggered City of Brass
+DAMAGE: City of Brass (116) deals 1 non-combat damage to RogThras.
+LIFE: Life: RogThras 27 > 26
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (116)]
+STACK_RESOLVE: Rhystic Study
+TURN: Turn 7 (Winota)
+PHASE: Winota's Main phase, precombat
+MANA: Plains (268) - {T}: Add {W}.
+MANA: City of Traitors (221) - {T}: Add {C}{C}.
+STACK_ADD: Winota cast Archon of Emeria
+STACK_ADD: RogThras triggered Rhystic Study
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+MANA: Inspiring Vantage (244) - {T}: Add {R} or {W}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Archon of Emeria (209), Activator: Winota, SpellAbility: Archon of Emeria - Creature 2 / 3]
+STACK_RESOLVE: Archon of Emeria - Creature 2 / 3
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Volatile Stormdrake (396) and Linvala, Keeper of Silence (248) to attack RogThras.
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Volatile Stormdrake (396)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Linvala, Keeper of Silence (248)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: BlueFarm didn't block Magus of the Moon (251).
+COMBAT: RogThras didn't block Volatile Stormdrake (396). / RogThras didn't block Linvala, Keeper of Silence (248). / RogThras didn't block Professional Face-Breaker (275).
+PHASE: Winota's Combat Damage Step
+DAMAGE: Volatile Stormdrake (396) deals 3 combat damage to RogThras.
+DAMAGE: Linvala, Keeper of Silence (248) deals 3 combat damage to RogThras.
+DAMAGE: Professional Face-Breaker (275) deals 2 combat damage to RogThras.
+DAMAGE: Magus of the Moon (251) deals 2 combat damage to BlueFarm.
+LIFE: Life: BlueFarm 35 > 33
+LIFE: Life: RogThras 26 > 18
+STACK_ADD: Winota triggered Professional Face-Breaker
+STACK_ADD: Winota triggered Professional Face-Breaker
+STACK_RESOLVE: Whenever one or more creatures you control deal combat damage to a player, create a Treasure token. [Damaged: RogThras, Amount: 8]
+STACK_RESOLVE: Whenever one or more creatures you control deal combat damage to a player, create a Treasure token. [Damaged: BlueFarm, Amount: 2]
+PHASE: Winota's Main phase, postcombat
+LAND: Winota played Arid Mesa (210)
+TURN: Turn 7 (Kinnan)
+TURN: Turn 8 (BlueFarm)
+PHASE: BlueFarm's Main phase, postcombat
+STACK_ADD: BlueFarm triggered Tymna the Weaver
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: BlueFarm]
+TURN: Turn 8 (RogThras)
+PHASE: RogThras' End step
+ZONE_CHANGE: Treasure Token (415) was put into Graveyard from Battlefield.
+LAND: Treasure Token (415) picked {W}
+LAND: Treasure Token (415) picked {W}
+LAND: Treasure Token (415) picked {W}
+MANA: Treasure Token (415) - {T}, Sacrifice this token: Add one mana of any color.
+MANA: Arid Mesa (210) - {T}: Add {R}.
+ZONE_CHANGE: Treasure Token (413) was put into Graveyard from Battlefield.
+LAND: Treasure Token (413) picked {W}
+LAND: Treasure Token (413) picked {W}
+LAND: Treasure Token (413) picked {W}
+MANA: Treasure Token (413) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: Winota cast Aven Mindcensor
+STACK_ADD: RogThras triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Aven Mindcensor (212), Activator: Winota, SpellAbility: Aven Mindcensor - Creature 2 / 1]
+STACK_RESOLVE: Aven Mindcensor - Creature 2 / 1
+TURN: Turn 8 (Winota)
+PHASE: Winota's Main phase, precombat
+MANA: Plains (268) - {T}: Add {W}.
+MANA: Inspiring Vantage (244) - {T}: Add {R}.
+STACK_ADD: Winota cast Spirit of the Labyrinth
+STACK_ADD: RogThras triggered Rhystic Study
+MANA: City of Traitors (221) - {T}: Add {R}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Spirit of the Labyrinth (291), Activator: Winota, SpellAbility: Spirit of the Labyrinth - Creature 3 / 1]
+STACK_RESOLVE: Spirit of the Labyrinth - Creature 3 / 1
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Volatile Stormdrake (396), Linvala, Keeper of Silence (248), Archon of Emeria (209), Aven Mindcensor (212) and Professional Face-Breaker (275) to attack RogThras.
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Volatile Stormdrake (396)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Linvala, Keeper of Silence (248)]
+STACK_ADD: Winota triggered Witch Enchanter targeting [Rhystic Study (171)]
+ZONE_CHANGE: Rhystic Study (171) was put into Graveyard from Battlefield.
+STACK_RESOLVE: When Witch Enchanter enters, destroy target artifact or enchantment an opponent controls. (Targeting: [[Rhystic Study (171)]]) [Zone Changer: Witch Enchanter (300)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Archon of Emeria (209)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Aven Mindcensor (212)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: RogThras didn't block Volatile Stormdrake (396). / RogThras didn't block Linvala, Keeper of Silence (248). / RogThras didn't block Archon of Emeria (209). / RogThras didn't block Aven Mindcensor (212). / RogThras assigned Samut, Hazoret's Champion (172) and Badgermole Cub (103) to block Professional Face-Breaker (275). / RogThras assigned Rograkh, Son of Rohgahh (200) to block Witch Enchanter (300). / RogThras assigned Spellseeker (181) to block Myrel, Shield of Argive (261).
+PHASE: Winota's Combat Damage Step
+DAMAGE: Volatile Stormdrake (396) deals 3 combat damage to RogThras.
+DAMAGE: Linvala, Keeper of Silence (248) deals 3 combat damage to RogThras.
+DAMAGE: Archon of Emeria (209) deals 2 combat damage to RogThras.
+DAMAGE: Aven Mindcensor (212) deals 2 combat damage to RogThras.
+DAMAGE: Professional Face-Breaker (275) deals 2 damage to Samut, Hazoret's Champion (172).
+DAMAGE: Witch Enchanter (300) deals 2 damage to Rograkh, Son of Rohgahh (200).
+DAMAGE: Myrel, Shield of Argive (261) deals 3 damage to Spellseeker (181).
+DAMAGE: Samut, Hazoret's Champion (172) deals 2 damage to Professional Face-Breaker (275).
+DAMAGE: Badgermole Cub (103) deals 2 damage to Professional Face-Breaker (275).
+DAMAGE: Spellseeker (181) deals 1 damage to Myrel, Shield of Argive (261).
+LIFE: Life: RogThras 18 > 8
+ZONE_CHANGE: Professional Face-Breaker (275) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Rograkh, Son of Rohgahh (200) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Samut, Hazoret's Champion (172) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Spellseeker (181) was put into Graveyard from Battlefield.
+STACK_ADD: Winota triggered Professional Face-Breaker
+STACK_RESOLVE: Whenever one or more creatures you control deal combat damage to a player, create a Treasure token. [Damaged: RogThras, Amount: 10]
+TURN: Turn 8 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Arcane Signet (305) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Rejuvenating Springs (377) - {T}: Add {R}.
+STACK_ADD: Kinnan cast Collector Ouphe
+STACK_RESOLVE: Collector Ouphe - Creature 2 / 2
+TURN: Turn 9 (BlueFarm)
+PHASE: BlueFarm's Main phase, postcombat
+STACK_ADD: BlueFarm triggered Tymna the Weaver
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: BlueFarm]
+TURN: Turn 9 (RogThras)
+PHASE: RogThras' Main phase, precombat
+EFFECT_REPLACED: Nonbasic lands your opponents control enter tapped.
+LAND: RogThras played Deserted Temple (122)
+MANA: Command Tower (118) - {T}: Add {R}.
+MANA: Taiga (187) - {T}: Add {R}.
+STACK_ADD: RogThras cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 9 (Winota)
+PHASE: Winota's Main phase, precombat
+MANA: Plains (268) - {T}: Add {W}.
+MANA: Inspiring Vantage (244) - {T}: Add {R}.
+MANA: City of Traitors (221) - {T}: Add {R}.
+STACK_ADD: Winota cast Thalia, Heretic Cathar
+STACK_RESOLVE: Thalia, Heretic Cathar - Creature 3 / 2
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Volatile Stormdrake (396), Linvala, Keeper of Silence (248), Archon of Emeria (209) and Aven Mindcensor (212) to attack RogThras.
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Volatile Stormdrake (396)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Linvala, Keeper of Silence (248)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Archon of Emeria (209)]
+STACK_ADD: Winota triggered Imperial Recruiter
+STACK_RESOLVE: When Imperial Recruiter enters, search your library for a creature card with power 2 or less, reveal it, put it into your hand, then shuffle. [Zone Changer: Imperial Recruiter (243)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Aven Mindcensor (212)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: BlueFarm assigned Tymna the Weaver (101) to block Imperial Recruiter (243).
+COMBAT: RogThras didn't block Volatile Stormdrake (396). / RogThras didn't block Linvala, Keeper of Silence (248). / RogThras didn't block Archon of Emeria (209). / RogThras didn't block Aven Mindcensor (212). / RogThras didn't block Drannith Magistrate (227). / RogThras didn't block Adeline, Resplendent Cathar (203).
+PHASE: Winota's Combat Damage Step
+DAMAGE: Volatile Stormdrake (396) deals 3 combat damage to RogThras.
+DAMAGE: Linvala, Keeper of Silence (248) deals 3 combat damage to RogThras.
+DAMAGE: Archon of Emeria (209) deals 2 combat damage to RogThras.
+DAMAGE: Aven Mindcensor (212) deals 2 combat damage to RogThras.
+DAMAGE: Drannith Magistrate (227) deals 1 combat damage to RogThras.
+DAMAGE: Adeline, Resplendent Cathar (203) deals 15 combat damage to RogThras.
+DAMAGE: Imperial Recruiter (243) deals 1 damage to Tymna the Weaver (101).
+DAMAGE: Tymna the Weaver (101) deals 2 damage to Imperial Recruiter (243).
+LIFE: Life: BlueFarm 33 > 35
+LIFE: Life: RogThras 8 > -18
+TURN: Turn 9 (Kinnan)
+TURN: Turn 10 (BlueFarm)
+PHASE: BlueFarm's Main phase, postcombat
+STACK_ADD: BlueFarm triggered Tymna the Weaver
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: BlueFarm]
+TURN: Turn 10 (Winota)
+PHASE: Winota's Main phase, precombat
+MANA: Inspiring Vantage (244) - {T}: Add {R}.
+MANA: City of Traitors (221) - {T}: Add {R}.
+MANA: Arid Mesa (210) - {T}: Add {R}.
+STACK_ADD: Winota cast Goblin Rabblemaster
+STACK_RESOLVE: Goblin Rabblemaster - Creature 2 / 2
+PHASE: Winota's Beginning of Combat Step
+STACK_ADD: Winota triggered Goblin Rabblemaster
+STACK_RESOLVE: At the beginning of combat on your turn, create a 1/1 red Goblin creature token with haste. [Phase: Winota]
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Volatile Stormdrake (396), Linvala, Keeper of Silence (248), Archon of Emeria (209), Aven Mindcensor (212), Spirit of the Labyrinth (291) and Goblin Token (422) to attack Kinnan. / Winota assigned Adeline, Resplendent Cathar (203), Myrel, Shield of Argive (261), Thalia, Heretic Cathar (295), Witch Enchanter (300), Voice of Victory (297) and Imperial Recruiter (243) to attack BlueFarm.
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Voice of Victory
+STACK_ADD: Winota triggered Myrel, Shield of Argive
+STACK_ADD: Winota triggered Adeline, Resplendent Cathar
+STACK_RESOLVE: Whenever you attack, for each opponent, create a 1/1 white Human creature token that's tapped and attacking that player or a planeswalker they control. [Number Attackers: [Volatile Stormdrake (396), Linvala, Keeper of Silence (248), Archon of Emeria (209), Aven Mindcensor (212), Spirit of the Labyrinth (291), Goblin Token (422), Adeline, Resplendent Cathar (203), Myrel, Shield of Argive (261), Thalia, Heretic Cathar (295), Witch Enchanter (300), Voice of Victory (297), Imperial Recruiter (243)]]
+STACK_RESOLVE: Whenever Myrel, Shield of Argive attacks, create X 1/1 colorless Soldier artifact creature tokens, where X is the number of Soldiers you control. [Attacker: Myrel, Shield of Argive (261)]
+STACK_RESOLVE: Mobilize 2 (When this creature attacks, create two tapped and attacking 1/1 red Warrior creature tokens. Sacrifice them at the beginning of the next end step.) [Attacker: Voice of Victory (297)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Volatile Stormdrake (396)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Linvala, Keeper of Silence (248)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Archon of Emeria (209)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Aven Mindcensor (212)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Spirit of the Labyrinth (291)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Goblin Token (422)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: Kinnan didn't block Volatile Stormdrake (396). / Kinnan didn't block Linvala, Keeper of Silence (248). / Kinnan didn't block Archon of Emeria (209). / Kinnan didn't block Aven Mindcensor (212). / Kinnan assigned Loam Dryad (357) to block Spirit of the Labyrinth (291). / Kinnan assigned Collector Ouphe (323) to block Goblin Token (422). / Kinnan didn't block Human Token (424). / Kinnan didn't block Warrior Token (431). / Kinnan assigned Leech Bonder (355) to block Thalia, Guardian of Thraben (294). / Kinnan assigned Fyndhorn Elves (342) to block Boromir, Warden of the Tower (217).
+COMBAT: BlueFarm assigned Bird Token (410) to block Adeline, Resplendent Cathar (203). / BlueFarm assigned Ragavan, Nimble Pilferer (66) to block Myrel, Shield of Argive (261). / BlueFarm assigned Lotho, Corrupt Shirriff (46) to block Thalia, Heretic Cathar (295). / BlueFarm didn't block Witch Enchanter (300). / BlueFarm didn't block Voice of Victory (297). / BlueFarm didn't block Imperial Recruiter (243). / BlueFarm didn't block Human Token (426). / BlueFarm didn't block Warrior Token (432). / BlueFarm didn't block Loyal Apprentice (250). / BlueFarm assigned Tymna the Weaver (101) to block Combat Celebrant (222). / BlueFarm assigned Rograkh, Son of Rohgahh (72) to block Blade Historian (214).
+PHASE: Winota's First Strike Damage Step
+DAMAGE: Volatile Stormdrake (396) deals 3 combat damage to Kinnan.
+DAMAGE: Linvala, Keeper of Silence (248) deals 3 combat damage to Kinnan.
+DAMAGE: Archon of Emeria (209) deals 2 combat damage to Kinnan.
+DAMAGE: Aven Mindcensor (212) deals 2 combat damage to Kinnan.
+DAMAGE: Spirit of the Labyrinth (291) deals 3 damage to Loam Dryad (357).
+DAMAGE: Goblin Token (422) deals 1 damage to Collector Ouphe (323).
+DAMAGE: Human Token (424) deals 1 combat damage to Kinnan.
+DAMAGE: Warrior Token (431) deals 1 combat damage to Kinnan.
+DAMAGE: Thalia, Guardian of Thraben (294) deals 2 damage to Leech Bonder (355).
+DAMAGE: Boromir, Warden of the Tower (217) deals 3 damage to Fyndhorn Elves (342).
+DAMAGE: Adeline, Resplendent Cathar (203) deals 28 damage to Bird Token (410).
+DAMAGE: Myrel, Shield of Argive (261) deals 3 damage to Ragavan, Nimble Pilferer (66).
+DAMAGE: Thalia, Heretic Cathar (295) deals 3 damage to Lotho, Corrupt Shirriff (46).
+DAMAGE: Witch Enchanter (300) deals 2 combat damage to BlueFarm.
+DAMAGE: Voice of Victory (297) deals 1 combat damage to BlueFarm.
+DAMAGE: Imperial Recruiter (243) deals 1 combat damage to BlueFarm.
+DAMAGE: Human Token (426) deals 1 combat damage to BlueFarm.
+DAMAGE: Warrior Token (432) deals 1 combat damage to BlueFarm.
+DAMAGE: Loyal Apprentice (250) deals 2 combat damage to BlueFarm.
+DAMAGE: Combat Celebrant (222) deals 4 damage to Tymna the Weaver (101).
+DAMAGE: Blade Historian (214) deals 2 damage to Rograkh, Son of Rohgahh (72).
+LIFE: Life: BlueFarm 35 > 27
+LIFE: Life: Kinnan 40 > 28
+ZONE_CHANGE: Loam Dryad (357) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Fyndhorn Elves (342) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Leech Bonder (355) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Bird Token (410) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Tymna the Weaver (101) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Ragavan, Nimble Pilferer (66) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Rograkh, Son of Rohgahh (72) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Lotho, Corrupt Shirriff (46) was put into Graveyard from Battlefield.
+PHASE: Winota's Combat Damage Step
+DAMAGE: Volatile Stormdrake (396) deals 3 combat damage to Kinnan.
+DAMAGE: Linvala, Keeper of Silence (248) deals 3 combat damage to Kinnan.
+DAMAGE: Archon of Emeria (209) deals 2 combat damage to Kinnan.
+DAMAGE: Aven Mindcensor (212) deals 2 combat damage to Kinnan.
+DAMAGE: Goblin Token (422) deals 1 damage to Collector Ouphe (323).
+DAMAGE: Human Token (424) deals 1 combat damage to Kinnan.
+DAMAGE: Warrior Token (431) deals 1 combat damage to Kinnan.
+DAMAGE: Witch Enchanter (300) deals 2 combat damage to BlueFarm.
+DAMAGE: Voice of Victory (297) deals 1 combat damage to BlueFarm.
+DAMAGE: Imperial Recruiter (243) deals 1 combat damage to BlueFarm.
+DAMAGE: Human Token (426) deals 1 combat damage to BlueFarm.
+DAMAGE: Warrior Token (432) deals 1 combat damage to BlueFarm.
+DAMAGE: Loyal Apprentice (250) deals 2 combat damage to BlueFarm.
+DAMAGE: Collector Ouphe (323) deals 2 damage to Goblin Token (422).
+LIFE: Life: BlueFarm 27 > 19
+LIFE: Life: Kinnan 28 > 16
+ZONE_CHANGE: Goblin Token (422) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Collector Ouphe (323) was put into Graveyard from Battlefield.
+PHASE: Winota's End step
+STACK_ADD: Winota triggered Voice of Victory
+ZONE_CHANGE: Warrior Token (431) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Warrior Token (432) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Sacrifice Warrior Token (431) and Warrior Token (432) at the beginning of the next end step. ([Warrior Token (431), Warrior Token (432)]) [Phase: Winota]
+TURN: Turn 10 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+MANA: Rejuvenating Springs (377) - {T}: Add {R}.
+MANA: Tarnished Citadel (392) - {T}: Add {R}.
+STACK_ADD: Kinnan cast Sol Ring
+STACK_RESOLVE: Sol Ring
+TURN: Turn 11 (BlueFarm)
+TURN: Turn 11 (Winota)
+PHASE: Winota's Beginning of Combat Step
+STACK_ADD: Winota triggered Loyal Apprentice
+STACK_ADD: Winota triggered Goblin Rabblemaster
+STACK_RESOLVE: At the beginning of combat on your turn, create a 1/1 red Goblin creature token with haste. [Phase: Winota]
+STACK_RESOLVE: Lieutenant — At the beginning of combat on your turn, if you control your commander, create a 1/1 colorless Thopter artifact creature token with flying. That token gains haste until end of turn. [Phase: Winota]
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Volatile Stormdrake (396), Linvala, Keeper of Silence (248), Archon of Emeria (209), Aven Mindcensor (212), Spirit of the Labyrinth (291), Thopter Token (436), Goblin Token (434), Human Token (424), Soldier Token (428) and Thalia, Guardian of Thraben (294) to attack Kinnan. / Winota assigned Adeline, Resplendent Cathar (203), Myrel, Shield of Argive (261), Thalia, Heretic Cathar (295), Witch Enchanter (300), Voice of Victory (297), Imperial Recruiter (243), Goblin Rabblemaster (238), Human Token (426), Soldier Token (429), Loyal Apprentice (250), Combat Celebrant (222), Blade Historian (214), Boromir, Warden of the Tower (217), Winota, Joiner of Forces (302), Magus of the Moon (251), Sanctum Prelate (284) and Drannith Magistrate (227) to attack BlueFarm.
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Goblin Rabblemaster
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Voice of Victory
+STACK_ADD: Winota triggered Myrel, Shield of Argive
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Adeline, Resplendent Cathar
+STACK_ADD: Winota triggered Combat Celebrant
+STACK_RESOLVE: When you do, untap all other creatures you control and after this phase, there is an additional combat phase.
+STACK_RESOLVE: Whenever you attack, for each opponent, create a 1/1 white Human creature token that's tapped and attacking that player or a planeswalker they control. [Number Attackers: [Volatile Stormdrake (396), Linvala, Keeper of Silence (248), Archon of Emeria (209), Aven Mindcensor (212), Spirit of the Labyrinth (291), Thopter Token (436), Goblin Token (434), Human Token (424), Soldier Token (428), Thalia, Guardian of Thraben (294), Adeline, Resplendent Cathar (203), Myrel, Shield of Argive (261), Thalia, Heretic Cathar (295), Witch Enchanter (300), Voice of Victory (297), Imperial Recruiter (243), Goblin Rabblemaster (238), Human Token (426), Soldier Token (429), Loyal Apprentice (250), Combat Celebrant (222), Blade Historian (214), Boromir, Warden of the Tower (217), Winota, Joiner of Forces (302), Magus of the Moon (251), Sanctum Prelate (284), Drannith Magistrate (227)]]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Volatile Stormdrake (396)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Linvala, Keeper of Silence (248)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Archon of Emeria (209)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Aven Mindcensor (212)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Spirit of the Labyrinth (291)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Thopter Token (436)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Goblin Token (434)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Soldier Token (428)]
+STACK_RESOLVE: Whenever Myrel, Shield of Argive attacks, create X 1/1 colorless Soldier artifact creature tokens, where X is the number of Soldiers you control. [Attacker: Myrel, Shield of Argive (261)]
+STACK_RESOLVE: Mobilize 2 (When this creature attacks, create two tapped and attacking 1/1 red Warrior creature tokens. Sacrifice them at the beginning of the next end step.) [Attacker: Voice of Victory (297)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Goblin Rabblemaster (238)]
+STACK_RESOLVE: Whenever Goblin Rabblemaster attacks, it gets +1/+0 until end of turn for each other attacking Goblin. [Attacker: Goblin Rabblemaster (238)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Soldier Token (429)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: Kinnan didn't block Volatile Stormdrake (396). / Kinnan didn't block Linvala, Keeper of Silence (248). / Kinnan didn't block Archon of Emeria (209). / Kinnan didn't block Aven Mindcensor (212). / Kinnan didn't block Spirit of the Labyrinth (291). / Kinnan didn't block Thopter Token (436). / Kinnan didn't block Goblin Token (434). / Kinnan didn't block Human Token (424). / Kinnan didn't block Soldier Token (428). / Kinnan didn't block Thalia, Guardian of Thraben (294). / Kinnan didn't block Human Token (438). / Kinnan didn't block Warrior Token (449).
+COMBAT: BlueFarm didn't block Adeline, Resplendent Cathar (203). / BlueFarm didn't block Myrel, Shield of Argive (261). / BlueFarm didn't block Thalia, Heretic Cathar (295). / BlueFarm didn't block Witch Enchanter (300). / BlueFarm didn't block Voice of Victory (297). / BlueFarm didn't block Imperial Recruiter (243). / BlueFarm didn't block Goblin Rabblemaster (238). / BlueFarm didn't block Human Token (426). / BlueFarm didn't block Soldier Token (429). / BlueFarm didn't block Loyal Apprentice (250). / BlueFarm didn't block Combat Celebrant (222). / BlueFarm didn't block Blade Historian (214). / BlueFarm didn't block Boromir, Warden of the Tower (217). / BlueFarm didn't block Winota, Joiner of Forces (302). / BlueFarm didn't block Magus of the Moon (251). / BlueFarm didn't block Sanctum Prelate (284). / BlueFarm didn't block Drannith Magistrate (227). / BlueFarm didn't block Human Token (440). / BlueFarm didn't block Glowrider (237). / BlueFarm didn't block Grand Abolisher (239). / BlueFarm didn't block Warrior Token (450).
+PHASE: Winota's First Strike Damage Step
+DAMAGE: Volatile Stormdrake (396) deals 3 combat damage to Kinnan.
+DAMAGE: Linvala, Keeper of Silence (248) deals 3 combat damage to Kinnan.
+DAMAGE: Archon of Emeria (209) deals 2 combat damage to Kinnan.
+DAMAGE: Aven Mindcensor (212) deals 2 combat damage to Kinnan.
+DAMAGE: Spirit of the Labyrinth (291) deals 3 combat damage to Kinnan.
+DAMAGE: Thopter Token (436) deals 1 combat damage to Kinnan.
+DAMAGE: Goblin Token (434) deals 1 combat damage to Kinnan.
+DAMAGE: Human Token (424) deals 1 combat damage to Kinnan.
+DAMAGE: Soldier Token (428) deals 1 combat damage to Kinnan.
+DAMAGE: Thalia, Guardian of Thraben (294) deals 2 combat damage to Kinnan.
+DAMAGE: Human Token (438) deals 1 combat damage to Kinnan.
+DAMAGE: Warrior Token (449) deals 1 combat damage to Kinnan.
+DAMAGE: Adeline, Resplendent Cathar (203) deals 39 combat damage to BlueFarm.
+DAMAGE: Myrel, Shield of Argive (261) deals 3 combat damage to BlueFarm.
+DAMAGE: Thalia, Heretic Cathar (295) deals 3 combat damage to BlueFarm.
+DAMAGE: Witch Enchanter (300) deals 2 combat damage to BlueFarm.
+DAMAGE: Voice of Victory (297) deals 1 combat damage to BlueFarm.
+DAMAGE: Imperial Recruiter (243) deals 1 combat damage to BlueFarm.
+DAMAGE: Goblin Rabblemaster (238) deals 3 combat damage to BlueFarm.
+DAMAGE: Human Token (426) deals 1 combat damage to BlueFarm.
+DAMAGE: Soldier Token (429) deals 1 combat damage to BlueFarm.
+DAMAGE: Loyal Apprentice (250) deals 2 combat damage to BlueFarm.
+DAMAGE: Combat Celebrant (222) deals 4 combat damage to BlueFarm.
+DAMAGE: Blade Historian (214) deals 2 combat damage to BlueFarm.
+DAMAGE: Boromir, Warden of the Tower (217) deals 3 combat damage to BlueFarm.
+DAMAGE: Winota, Joiner of Forces (302) deals 4 combat damage to BlueFarm.
+DAMAGE: Magus of the Moon (251) deals 2 combat damage to BlueFarm.
+DAMAGE: Sanctum Prelate (284) deals 2 combat damage to BlueFarm.
+DAMAGE: Drannith Magistrate (227) deals 1 combat damage to BlueFarm.
+DAMAGE: Human Token (440) deals 1 combat damage to BlueFarm.
+DAMAGE: Glowrider (237) deals 2 combat damage to BlueFarm.
+DAMAGE: Grand Abolisher (239) deals 2 combat damage to BlueFarm.
+DAMAGE: Warrior Token (450) deals 1 combat damage to BlueFarm.
+LIFE: Life: BlueFarm 19 > -61
+LIFE: Life: Kinnan 16 > -5
+PLAYER_CONTROL: BlueFarm has restored control over themself
+PLAYER_CONTROL: RogThras has restored control over themself
+PLAYER_CONTROL: Winota has restored control over themself
+PLAYER_CONTROL: Kinnan has restored control over themself
+GAME_OUTCOME: Match Duration 29m : 15s
+GAME_OUTCOME: BlueFarm has lost because life total reached 0
+GAME_OUTCOME: RogThras has lost because life total reached 0
+GAME_OUTCOME: Winota has won because all opponents have lost
+GAME_OUTCOME: Kinnan has lost because life total reached 0
+MATCH_RESULTS: BlueFarm: 0 RogThras: 0 Winota: 1 Kinnan: 0

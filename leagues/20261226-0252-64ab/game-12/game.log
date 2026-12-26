@@ -1,0 +1,723 @@
+MULLIGAN: Kinnan has mulliganed down to 7 cards.
+MULLIGAN: Sisay has mulliganed down to 7 cards.
+MULLIGAN: RogSi has mulliganed down to 7 cards.
+MULLIGAN: RogSi has mulliganed down to 6 cards.
+MULLIGAN: Kinnan has kept a hand of 7 cards
+MULLIGAN: Sisay has kept a hand of 7 cards
+MULLIGAN: RogSi has kept a hand of 6 cards
+MULLIGAN: Yuriko has kept a hand of 7 cards
+TURN: Turn 1 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Misty Rainforest (61)
+LIFE: Life: Kinnan 40 > 39
+ZONE_CHANGE: Misty Rainforest (61) was put into Graveyard from Battlefield.
+STACK_ADD: Kinnan activated Misty Rainforest
+STACK_RESOLVE: Misty Rainforest (61) - Kinnan searches their library for a Forest or Island card, puts it onto the battlefield, then shuffles.
+TURN: Turn 1 (Sisay)
+PHASE: Sisay's Main phase, precombat
+LIFE: Life: Sisay 40 > 37
+EFFECT_REPLACED: As Tanglespan Bridgeworks enters, you may pay 3 life. If you don't, it enters tapped.
+LAND: Sisay played Tanglespan Bridgeworks (114)
+MANA: Tanglespan Bridgeworks (114) - {T}: Add {G}.
+STACK_ADD: Sisay cast Llanowar Elves
+STACK_RESOLVE: Llanowar Elves - Creature 1 / 1
+TURN: Turn 1 (RogSi)
+PHASE: RogSi's Main phase, precombat
+STACK_ADD: RogSi cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+LAND: RogSi played Polluted Delta (271)
+LIFE: Life: RogSi 40 > 39
+ZONE_CHANGE: Polluted Delta (271) was put into Graveyard from Battlefield.
+STACK_ADD: RogSi activated Polluted Delta
+STACK_RESOLVE: Polluted Delta (271) - RogSi searches their library for an Island or Swamp card, puts it onto the battlefield, then shuffles.
+STACK_ADD: RogSi cast Chrome Mox
+STACK_RESOLVE: Chrome Mox
+STACK_ADD: RogSi triggered Chrome Mox
+STACK_RESOLVE: Imprint — When Chrome Mox enters, you may exile a nonartifact, nonland card from your hand. [Zone Changer: Chrome Mox (217)]
+TURN: Turn 1 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+EFFECT_REPLACED: Morphic Pool enters tapped unless you have two or more opponents.
+LAND: Yuriko played Morphic Pool (359)
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+MANA: Morphic Pool (359) - {T}: Add {U} or {B}.
+STACK_ADD: Yuriko cast Harrier Strix
+STACK_RESOLVE: Harrier Strix - Creature 1 / 1
+STACK_ADD: Yuriko triggered Harrier Strix targeting [Forest (37)]
+STACK_RESOLVE: When Harrier Strix enters, tap target permanent. (Targeting: [[Forest (37)]]) [Zone Changer: Harrier Strix (341)]
+TURN: Turn 2 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+EFFECT_REPLACED: This land enters tapped unless it's your first, second, or third turn of the game.
+LAND: Kinnan played Starting Town (85)
+MANA: Forest (37) - {T}: Add {G}.
+LIFE: Life: Kinnan 39 > 38
+LAND: Starting Town (85) picked {U}
+LAND: Starting Town (85) picked {U}
+LAND: Starting Town (85) picked {U}
+MANA: Starting Town (85) - {T}, Pay 1 life: Add one mana of any color.
+STACK_ADD: Kinnan cast Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+TURN: Turn 2 (Sisay)
+PHASE: Sisay's Main phase, precombat
+EFFECT_REPLACED: As Cavern of Souls enters, choose a creature type.
+LAND: Sisay played Cavern of Souls (117)
+STACK_ADD: Sisay cast Lotus Petal
+STACK_RESOLVE: Lotus Petal
+LAND: Cavern of Souls (117) picked {W}
+LAND: Cavern of Souls (117) picked {W}
+LAND: Cavern of Souls (117) picked {W}
+MANA: Cavern of Souls (117) - {T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.
+MANA: Tanglespan Bridgeworks (114) - {T}: Add {G}.
+MANA: Llanowar Elves (153) - {T}: Add {G}.
+ZONE_CHANGE: Lotus Petal (154) was put into Graveyard from Battlefield.
+LAND: Lotus Petal (154) picked {G}
+LAND: Lotus Petal (154) picked {G}
+LAND: Lotus Petal (154) picked {G}
+MANA: Lotus Petal (154) - {T}, Sacrifice Lotus Petal: Add one mana of any color.
+STACK_ADD: Sisay cast Captain Sisay
+STACK_RESOLVE: Captain Sisay - Creature 2 / 2
+TURN: Turn 2 (RogSi)
+PHASE: RogSi's Main phase, precombat
+LIFE: Life: RogSi 39 > 37
+EFFECT_REPLACED: As Watery Grave enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: RogSi played Watery Grave (297)
+MANA: Underground Sea (290) - {T}: Add {U}.
+MANA: Chrome Mox (217) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Watery Grave (297) - {T}: Add {B}.
+STACK_ADD: RogSi cast Silas Renn, Seeker Adept
+STACK_RESOLVE: Silas Renn, Seeker Adept - Creature 2 / 2
+TURN: Turn 2 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Marsh Flats (351)
+LIFE: Life: Yuriko 40 > 39
+ZONE_CHANGE: Marsh Flats (351) was put into Graveyard from Battlefield.
+STACK_ADD: Yuriko activated Marsh Flats
+STACK_RESOLVE: Marsh Flats (351) - Yuriko searches their library for a Plains or Swamp card, puts it onto the battlefield, then shuffles.
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Harrier Strix (341) to attack RogSi.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: RogSi didn't block Harrier Strix (341).
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+MANA: Morphic Pool (359) - {T}: Add {U} or {B}.
+MANA: Underground Sea (396) - {T}: Add {B}.
+STACK_ADD: Yuriko activated Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Yuriko, the Tiger's Shadow (403) - Put Yuriko, the Tiger's Shadow (403) onto the battlefield.
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Yuriko, the Tiger's Shadow (403) deals 1 combat damage to RogSi.
+LIFE: Life: RogSi 37 > 36
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: Kinnan 38 > 33
+LIFE: Life: Sisay 37 > 32
+LIFE: Life: RogSi 36 > 31
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, the Tiger's Shadow (403), Damaged: RogSi, Amount: 1]
+PHASE: Yuriko's Cleanup step
+DISCARD: Yuriko discards Misdirection (355).
+TURN: Turn 3 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Gemstone Caverns (41)
+MANA: Starting Town (85) - {T}: Add {C}.
+MANA: Gemstone Caverns (41) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_ADD: Kinnan cast Arcane Signet
+STACK_RESOLVE: Arcane Signet
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Arcane Signet (2) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Forest (37) - {T}: Add {G}.
+STACK_ADD: Kinnan cast Enduring Vitality
+STACK_RESOLVE: Enduring Vitality - Creature 3 / 3
+PHASE: Kinnan's End step
+STACK_ADD: Yuriko cast Submerge targeting [Kinnan, Bonder Prodigy (100)]
+EFFECT_REPLACED: If a commander would be put into its owner's hand or library from anywhere, its owner may put it into the command zone instead.
+STACK_RESOLVE: Submerge (389) - Put Kinnan, Bonder Prodigy (100) on top of its owner's library.
+TURN: Turn 3 (Sisay)
+PHASE: Sisay's Upkeep step
+STACK_ADD: Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (201) - Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+PHASE: Sisay's Main phase, precombat
+LIFE: Life: Sisay 32 > 30
+EFFECT_REPLACED: As Temple Garden enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: Sisay played Temple Garden (183)
+MANA: Temple Garden (183) - {T}: Add {W}.
+MANA: Tanglespan Bridgeworks (114) - {T}: Add {G}.
+MANA: Llanowar Elves (153) - {T}: Add {G}.
+MANA: Cavern of Souls (117) - {T}: Add {C}.
+STACK_ADD: Sisay cast Yasharn, Implacable Earth
+STACK_RESOLVE: Yasharn, Implacable Earth - Creature 4 / 4
+STACK_ADD: Sisay triggered Yasharn, Implacable Earth
+STACK_RESOLVE: When Yasharn enters, search your library for a basic Forest card and a basic Plains card, reveal those cards, put them into your hand, then shuffle. [Zone Changer: Yasharn, Implacable Earth (198)]
+TURN: Turn 3 (RogSi)
+PHASE: RogSi's Main phase, precombat
+LAND: RogSi played Command Tower (220)
+TURN: Turn 3 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LIFE: Life: Yuriko 39 > 37
+EFFECT_REPLACED: As Watery Grave enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: Yuriko played Watery Grave (399)
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+MANA: Morphic Pool (359) - {T}: Add {U} or {B}.
+STACK_ADD: Yuriko cast Harrier Strix
+STACK_RESOLVE: Harrier Strix - Creature 1 / 1
+STACK_ADD: Yuriko triggered Harrier Strix targeting [Yasharn, Implacable Earth (198)]
+STACK_RESOLVE: When Harrier Strix enters, tap target permanent. (Targeting: [[Yasharn, Implacable Earth (198)]]) [Zone Changer: Harrier Strix (341)]
+TURN: Turn 4 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LIFE: Life: Kinnan 33 > 31
+EFFECT_REPLACED: As Breeding Pool enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: Kinnan played Breeding Pool (11)
+MANA: Forest (37) - {T}: Add {G}.
+MANA: Breeding Pool (11) - {T}: Add {U}.
+MANA: Starting Town (85) - {T}: Add {C}.
+MANA: Gemstone Caverns (41) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_ADD: Kinnan cast Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+LAND: Kinnan picked {G}
+MANA: Arcane Signet (2) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: Kinnan cast Incubation Druid
+STACK_RESOLVE: Incubation Druid - Creature 0 / 2
+PHASE: Kinnan's End step
+MANA: Underground Sea (396) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Yuriko, Hope from the Shadows
+STACK_RESOLVE: Yuriko, Hope from the Shadows - Creature 1 / 1
+STACK_ADD: Yuriko triggered Yuriko, Hope from the Shadows
+STACK_RESOLVE: Yuriko surveiled 2 card(s) to the top of the library
+STACK_RESOLVE: When Yuriko enters, surveil 2. [Zone Changer: Yuriko, Hope from the Shadows (402)]
+TURN: Turn 4 (Sisay)
+PHASE: Sisay's Upkeep step
+STACK_ADD: Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (201) - Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Plains (166)
+MANA: Plains (166) - {T}: Add {W}.
+MANA: Temple Garden (183) - {T}: Add {W}.
+MANA: Tanglespan Bridgeworks (114) - {T}: Add {G}.
+MANA: Llanowar Elves (153) - {T}: Add {G}.
+STACK_ADD: Sisay cast Linvala, Keeper of Silence
+STACK_ADD: Kinnan cast Pact of Negation targeting [Linvala, Keeper of Silence - Creature 3 / 4]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Pact of Negation (68) - Counter Linvala, Keeper of Silence (152). At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game.
+TURN: Turn 4 (RogSi)
+TURN: Turn 4 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Command Tower (311)
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Harrier Strix (341) to attack RogSi.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: RogSi didn't block Harrier Strix (341).
+MANA: Underground Sea (396) - {T}: Add {U}.
+MANA: Watery Grave (399) - {T}: Add {B}.
+STACK_ADD: Yuriko activated Sakashima's Student
+EFFECT_REPLACED: You may have Enduring Vitality enter as a copy of any creature on the battlefield, except it's a Ninja in addition to its other creature types.
+STACK_RESOLVE: Enduring Vitality (372) - Yuriko puts Enduring Vitality (372) from their hand onto the battlefield tapped and attacking.
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Enduring Vitality (372) deals 3 combat damage to RogSi.
+LIFE: Life: RogSi 31 > 28
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: Kinnan 31 > 16
+LIFE: Life: Sisay 30 > 15
+LIFE: Life: RogSi 28 > 13
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Enduring Vitality (372), Damaged: RogSi, Amount: 3]
+PHASE: Yuriko's Main phase, postcombat
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+MANA: Morphic Pool (359) - {T}: Add {U} or {B}.
+LAND: Yuriko, the Tiger's Shadow (403) picked {B}
+LAND: Yuriko, the Tiger's Shadow (403) picked {B}
+LAND: Yuriko, the Tiger's Shadow (403) picked {B}
+MANA: Yuriko, the Tiger's Shadow (403) - {T}: Add one mana of any color.
+LAND: Yuriko, Hope from the Shadows (402) picked {B}
+LAND: Yuriko, Hope from the Shadows (402) picked {B}
+LAND: Yuriko, Hope from the Shadows (402) picked {B}
+MANA: Yuriko, Hope from the Shadows (402) - {T}: Add one mana of any color.
+STACK_ADD: Yuriko cast Rhystic Study
+STACK_RESOLVE: Rhystic Study
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+MANA: Command Tower (311) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: Yuriko cast Harrier Strix
+STACK_RESOLVE: Harrier Strix - Creature 1 / 1
+STACK_ADD: Yuriko triggered Harrier Strix targeting [Kinnan, Bonder Prodigy (100)]
+STACK_RESOLVE: When Harrier Strix enters, tap target permanent. (Targeting: [[Kinnan, Bonder Prodigy (100)]]) [Zone Changer: Harrier Strix (341)]
+TURN: Turn 5 (Kinnan)
+PHASE: Kinnan's Upkeep step
+STACK_ADD: Kinnan triggered Pact of Negation
+MANA: Breeding Pool (11) - {T}: Add {U}.
+LAND: Enduring Vitality (29) picked {U}
+LAND: Enduring Vitality (29) picked {U}
+LAND: Enduring Vitality (29) picked {U}
+MANA: Enduring Vitality (29) - {T}: Add one mana of any color.
+MANA: Forest (37) - {T}: Add {G}.
+MANA: Starting Town (85) - {T}: Add {C}.
+STACK_RESOLVE: At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game. [Phase: Kinnan]
+PHASE: Kinnan's Main phase, precombat
+EFFECT_REPLACED: Botanical Sanctum enters tapped unless you control two or fewer other lands.
+LAND: Kinnan played Botanical Sanctum (10)
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Arcane Signet (2) - {T}: Add one mana of any color in your commander's color identity.
+LAND: Incubation Druid (47) picked {G}
+LAND: Incubation Druid (47) picked {G}
+LAND: Incubation Druid (47) picked {G}
+MANA: Incubation Druid (47) - {T}: Add one mana of any color.
+MANA: Gemstone Caverns (41) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+LAND: Kinnan, Bonder Prodigy (100) picked {G}
+LAND: Kinnan, Bonder Prodigy (100) picked {G}
+LAND: Kinnan, Bonder Prodigy (100) picked {G}
+MANA: Kinnan, Bonder Prodigy (100) - {T}: Add one mana of any color.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (100) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_ADD: Kinnan triggered Woodland Bellower
+STACK_RESOLVE: When Woodland Bellower enters, you may search your library for a nonlegendary green creature card with mana value 3 or less, put it onto the battlefield, then shuffle. [Zone Changer: Woodland Bellower (97)]
+STACK_ADD: Kinnan triggered Formidable Speaker
+DISCARD: Kinnan discards Collector Ouphe (20).
+STACK_RESOLVE: When this creature enters, you may discard a card. If you do, search your library for a creature card, reveal it, put it into your hand, then shuffle. [Zone Changer: Formidable Speaker (38)]
+TURN: Turn 5 (Sisay)
+PHASE: Sisay's Upkeep step
+STACK_ADD: Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (201) - Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Forest (136)
+LAND: Cavern of Souls (117) picked {W}
+LAND: Cavern of Souls (117) picked {W}
+LAND: Cavern of Souls (117) picked {W}
+MANA: Cavern of Souls (117) - {T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.
+MANA: Tanglespan Bridgeworks (114) - {T}: Add {G}.
+STACK_ADD: Sisay cast Jennifer Walters
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Forest (136) - {T}: Add {G}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Jennifer Walters (147), Activator: Sisay, SpellAbility: Jennifer Walters - Creature 2 / 3]
+STACK_RESOLVE: Jennifer Walters - Creature 2 / 3
+MANA: Plains (166) - {T}: Add {W}.
+MANA: Llanowar Elves (153) - {T}: Add {G}.
+STACK_ADD: Sisay cast Flash Thompson, Spider-Fan
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Temple Garden (183) - {T}: Add {G}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Flash Thompson, Spider-Fan (134), Activator: Sisay, SpellAbility: Flash Thompson, Spider-Fan - Creature 2 / 2]
+STACK_RESOLVE: Flash Thompson, Spider-Fan - Creature 2 / 2
+STACK_ADD: Sisay triggered Flash Thompson, Spider-Fan
+STACK_RESOLVE: When Flash Thompson enters, hero Worship — Untap target creature. (Targeting: Captain Sisay (201)) [Zone Changer: Flash Thompson, Spider-Fan (134)]
+TURN: Turn 5 (RogSi)
+PHASE: RogSi's End step
+STACK_ADD: Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (201) - Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+TURN: Turn 5 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+EFFECT_REPLACED: As Sea Gate, Reborn enters, you may pay 3 life. If you don't, it enters tapped.
+LAND: Yuriko played Sea Gate, Reborn (375)
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+MANA: Morphic Pool (359) - {T}: Add {U} or {B}.
+MANA: Underground Sea (396) - {T}: Add {B}.
+MANA: Watery Grave (399) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Lim-Dûl's Vault
+LIFE: Life: Yuriko 37 > 36
+LIFE: Life: Yuriko 36 > 35
+LIFE: Life: Yuriko 35 > 34
+STACK_RESOLVE: Lim-Dûl's Vault (349) - Look at the top five cards of your library. As many times as you choose, you may pay 1 life, put those cards on the bottom of your library in any order, then look at the top five cards of your library. Then shuffle and put the last cards you looked at this way on top in any order.
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+MANA: Command Tower (311) - {T}: Add one mana of any color in your commander's color identity.
+LAND: Enduring Vitality (372) picked {B}
+LAND: Enduring Vitality (372) picked {B}
+LAND: Enduring Vitality (372) picked {B}
+MANA: Enduring Vitality (372) - {T}: Add one mana of any color.
+STACK_ADD: Yuriko activated Harrier Strix
+DISCARD: Yuriko discards Shadow of Mortality (376).
+STACK_RESOLVE: Harrier Strix (341) - Yuriko draws a card. Yuriko discards a card.
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Harrier Strix (341) to attack RogSi.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: RogSi didn't block Harrier Strix (341).
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Harrier Strix (341) deals 1 combat damage to RogSi.
+LIFE: Life: RogSi 13 > 12
+TURN: Turn 6 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Island (49)
+MANA: Island (49) - {T}: Add {U}.
+MANA: Breeding Pool (11) - {T}: Add {U}.
+MANA: Forest (37) - {T}: Add {G}.
+MANA: Starting Town (85) - {T}: Add {C}.
+MANA: Gemstone Caverns (41) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Botanical Sanctum (10) - {T}: Add {G} or {U}.
+LAND: Incubation Druid (47) picked {G}
+LAND: Incubation Druid (47) picked {G}
+LAND: Incubation Druid (47) picked {G}
+MANA: Incubation Druid (47) - {T}: Add one mana of any color.
+STACK_ADD: Kinnan cast Sphinx of the Second Sun
+STACK_ADD: Yuriko triggered Rhystic Study
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Arcane Signet (2) - {T}: Add one mana of any color in your commander's color identity.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Sphinx of the Second Sun (83), Activator: Kinnan, SpellAbility: Sphinx of the Second Sun - Creature 6 / 6]
+STACK_RESOLVE: Sphinx of the Second Sun - Creature 6 / 6
+PHASE: Kinnan's Main phase, postcombat
+STACK_ADD: Kinnan triggered Sphinx of the Second Sun
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, there is an additional beginning phase after this phase. (The beginning phase includes the untap, upkeep, and draw steps.) [Phase: Kinnan]
+LAND: Enduring Vitality (29) picked {G}
+LAND: Enduring Vitality (29) picked {G}
+LAND: Enduring Vitality (29) picked {G}
+MANA: Enduring Vitality (29) - {T}: Add one mana of any color.
+LAND: Kinnan, Bonder Prodigy (100) picked {U}
+LAND: Kinnan, Bonder Prodigy (100) picked {U}
+LAND: Kinnan, Bonder Prodigy (100) picked {U}
+MANA: Kinnan, Bonder Prodigy (100) - {T}: Add one mana of any color.
+LAND: Woodland Bellower (97) picked {G}
+LAND: Woodland Bellower (97) picked {G}
+LAND: Woodland Bellower (97) picked {G}
+MANA: Woodland Bellower (97) - {T}: Add one mana of any color.
+LAND: Formidable Speaker (38) picked {G}
+LAND: Formidable Speaker (38) picked {G}
+LAND: Formidable Speaker (38) picked {G}
+MANA: Formidable Speaker (38) - {T}: Add one mana of any color.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (100) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+PHASE: Kinnan's Upkeep step
+MANA: Forest (37) - {T}: Add {G}.
+MANA: Breeding Pool (11) - {T}: Add {G}.
+MANA: Starting Town (85) - {T}: Add {C}.
+MANA: Gemstone Caverns (41) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+MANA: Island (49) - {T}: Add {U}.
+STACK_ADD: Kinnan activated Incubation Druid
+STACK_RESOLVE: Incubation Druid (47) - Adapt 3
+MANA: Incubation Druid (47) - {T}: Add one mana of any type that a land you control could produce. If Incubation Druid has a +1/+1 counter on it, add three mana of that type instead.
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Botanical Sanctum (10) - {T}: Add {G} or {U}.
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+LAND: Kinnan picked {U}
+MANA: Arcane Signet (2) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+EFFECT_REPLACED: You may have Sphinx of the Second Sun enter as a copy of any nonland permanent on the battlefield.
+STACK_RESOLVE: Kinnan, Bonder Prodigy (100) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+LAND: Enduring Vitality (29) picked {G}
+LAND: Enduring Vitality (29) picked {G}
+LAND: Enduring Vitality (29) picked {G}
+MANA: Enduring Vitality (29) - {T}: Add one mana of any color.
+LAND: Kinnan, Bonder Prodigy (100) picked {U}
+LAND: Kinnan, Bonder Prodigy (100) picked {U}
+LAND: Kinnan, Bonder Prodigy (100) picked {U}
+MANA: Kinnan, Bonder Prodigy (100) - {T}: Add one mana of any color.
+LAND: Woodland Bellower (97) picked {G}
+LAND: Woodland Bellower (97) picked {G}
+LAND: Woodland Bellower (97) picked {G}
+MANA: Woodland Bellower (97) - {T}: Add one mana of any color.
+LAND: Formidable Speaker (38) picked {G}
+LAND: Formidable Speaker (38) picked {G}
+LAND: Formidable Speaker (38) picked {G}
+MANA: Formidable Speaker (38) - {T}: Add one mana of any color.
+STACK_ADD: Kinnan activated Kinnan, Bonder Prodigy
+EFFECT_REPLACED: You may have Sphinx of the Second Sun enter as a copy of any creature on the battlefield, except it has vanishing 3 if that creature doesn't have vanishing. (A permanent with vanishing 3 enters with three time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)
+EFFECT_REPLACED: Vanishing 3 (This permanent enters with three time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)
+STACK_RESOLVE: Kinnan, Bonder Prodigy (100) - Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+TURN: Turn 6 (Sisay)
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Talon Gates of Madara (181)
+STACK_ADD: Sisay triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (181)]
+MANA: Talon Gates of Madara (181) - {T}: Add {C}.
+MANA: Forest (136) - {T}: Add {G}.
+MANA: Tanglespan Bridgeworks (114) - {T}: Add {G}.
+MANA: Llanowar Elves (153) - {T}: Add {G}.
+STACK_ADD: Sisay cast The One Ring
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Cavern of Souls (117) - {T}: Add {C}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: The One Ring (185), Activator: Sisay, SpellAbility: The One Ring]
+STACK_RESOLVE: The One Ring
+STACK_ADD: Sisay triggered The One Ring
+STACK_RESOLVE: When The One Ring enters, if you cast it, you gain protection from everything until your next turn. [Zone Changer: The One Ring (185)]
+MANA: Temple Garden (183) - {T}: Add {G}.
+STACK_ADD: Sisay cast Nature's Chosen targeting [Captain Sisay (201)]
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Plains (166) - {T}: Add {W}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Nature's Chosen (162), Activator: Sisay, SpellAbility: Nature's Chosen]
+STACK_RESOLVE: Nature's Chosen (162) - Attach Nature's Chosen (162) to Captain Sisay (201).
+STACK_ADD: Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (201) - Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+STACK_ADD: Sisay activated Nature's Chosen
+STACK_RESOLVE: Nature's Chosen (162) - Untap Captain Sisay (201).
+STACK_ADD: Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (201) - Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+STACK_ADD: Sisay activated The One Ring
+STACK_RESOLVE: The One Ring (185) - Sisay puts a burden counter on The One Ring (185). Sisay draws a card for each burden counter on The One Ring.
+PHASE: Sisay's Cleanup step
+DISCARD: Sisay discards Deafening Silence (122).
+TURN: Turn 6 (RogSi)
+PHASE: RogSi's Main phase, precombat
+MANA: Chrome Mox (217) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: RogSi cast Mana Vault
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Watery Grave (297) - {T}: Add {B}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Mana Vault (253), Activator: RogSi, SpellAbility: Mana Vault]
+STACK_RESOLVE: Mana Vault
+TURN: Turn 6 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+MANA: Sea Gate, Reborn (375) - {T}: Add {U}.
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+MANA: Command Tower (311) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: Yuriko cast Cursed Totem
+STACK_RESOLVE: Cursed Totem
+TURN: Turn 7 (Kinnan)
+PHASE: Kinnan's Upkeep step
+STACK_ADD: Kinnan triggered Sphinx of the Second Sun
+STACK_RESOLVE: At the beginning of your upkeep, if Sphinx of the Second Sun has a time counter on it, remove a time counter from it. [Phase: Kinnan]
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Tropical Island (90)
+PHASE: Kinnan's Declare Attackers Step
+COMBAT: Kinnan assigned Sphinx of the Second Sun (83), Sphinx of the Second Sun (19), Sphinx of the Second Sun (33) and Pili-Pala (72) to attack RogSi.
+PHASE: Kinnan's Declare Blockers Step
+COMBAT: RogSi didn't block Sphinx of the Second Sun (83). / RogSi didn't block Sphinx of the Second Sun (19). / RogSi didn't block Sphinx of the Second Sun (33). / RogSi didn't block Pili-Pala (72).
+PHASE: Kinnan's Combat Damage Step
+DAMAGE: Sphinx of the Second Sun (83) deals 6 combat damage to RogSi.
+DAMAGE: Sphinx of the Second Sun (19) deals 6 combat damage to RogSi.
+DAMAGE: Sphinx of the Second Sun (33) deals 6 combat damage to RogSi.
+DAMAGE: Pili-Pala (72) deals 1 combat damage to RogSi.
+LIFE: Life: RogSi 12 > -7
+PHASE: Kinnan's Main phase, postcombat
+STACK_ADD: Kinnan triggered Sphinx of the Second Sun
+STACK_ADD: Kinnan triggered Sphinx of the Second Sun
+STACK_ADD: Kinnan triggered Sphinx of the Second Sun
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, there is an additional beginning phase after this phase. (The beginning phase includes the untap, upkeep, and draw steps.) [Phase: Kinnan]
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, there is an additional beginning phase after this phase. (The beginning phase includes the untap, upkeep, and draw steps.) [Phase: Kinnan]
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, there is an additional beginning phase after this phase. (The beginning phase includes the untap, upkeep, and draw steps.) [Phase: Kinnan]
+MANA: Island (49) - {T}: Add {U}.
+MANA: Tropical Island (90) - {T}: Add {U}.
+MANA: Forest (37) - {T}: Add {G}.
+MANA: Starting Town (85) - {T}: Add {C}.
+STACK_ADD: Kinnan cast Glen Elendra Archmage
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Gemstone Caverns (41) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Glen Elendra Archmage (44), Activator: Kinnan, SpellAbility: Glen Elendra Archmage - Creature 2 / 2]
+STACK_RESOLVE: Glen Elendra Archmage - Creature 2 / 2
+PHASE: Kinnan's Upkeep step
+STACK_ADD: Kinnan triggered Sphinx of the Second Sun
+STACK_RESOLVE: At the beginning of your upkeep, if Sphinx of the Second Sun has a time counter on it, remove a time counter from it. [Phase: Kinnan]
+PHASE: Kinnan's Upkeep step
+STACK_ADD: Kinnan triggered Sphinx of the Second Sun
+STACK_RESOLVE: At the beginning of your upkeep, if Sphinx of the Second Sun has a time counter on it, remove a time counter from it. [Phase: Kinnan]
+STACK_ADD: Kinnan triggered Sphinx of the Second Sun
+ZONE_CHANGE: Sphinx of the Second Sun (33) was put into Graveyard from Battlefield.
+STACK_RESOLVE: When the last time counter is removed from Sphinx of the Second Sun, sacrifice it. [Removed from: Sphinx of the Second Sun (33)]
+TURN: Turn 7 (Sisay)
+PHASE: Sisay's Upkeep step
+STACK_ADD: Sisay triggered The One Ring
+LIFE: Life: Sisay 15 > 14
+STACK_RESOLVE: At the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring. [Phase: Sisay]
+STACK_ADD: Sisay activated The One Ring
+STACK_RESOLVE: The One Ring (185) - Sisay puts a burden counter on The One Ring (185). Sisay draws a card for each burden counter on The One Ring.
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Nykthos, Shrine to Nyx (164)
+LAND: Cavern of Souls (117) picked {W}
+LAND: Cavern of Souls (117) picked {W}
+MANA: Cavern of Souls (117) - {T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.
+MANA: Plains (166) - {T}: Add {W}.
+MANA: Talon Gates of Madara (181) - {T}: Add {C}.
+STACK_ADD: Sisay cast Ranger-Captain of Eos
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Temple Garden (183) - {T}: Add {W}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Ranger-Captain of Eos (168), Activator: Sisay, SpellAbility: Ranger-Captain of Eos - Creature 3 / 3]
+STACK_RESOLVE: Ranger-Captain of Eos - Creature 3 / 3
+STACK_ADD: Sisay triggered Ranger-Captain of Eos
+STACK_RESOLVE: When Ranger-Captain of Eos enters, you may search your library for a creature card with mana value 1 or less, reveal that card, reveal it, put it into your hand, then shuffle. [Zone Changer: Ranger-Captain of Eos (168)]
+PHASE: Sisay's Cleanup step
+DISCARD: Sisay discards Wooded Foothills (196).
+DISCARD: Sisay discards Voyaging Satyr (192).
+TURN: Turn 7 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Shizo, Death's Storehouse (377)
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+MANA: Morphic Pool (359) - {T}: Add {U} or {B}.
+MANA: Underground Sea (396) - {T}: Add {B}.
+MANA: Shizo, Death's Storehouse (377) - {T}: Add {B}.
+MANA: Watery Grave (399) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Kaito, Bane of Nightmares
+MANA: Tanglespan Bridgeworks (114) - {T}: Add {G}.
+MANA: Forest (136) - {T}: Add {G}.
+LAND: Sisay picked White
+LAND: Sisay picked White
+MANA: Nykthos, Shrine to Nyx (164) - {2}, {T}: Choose a color. Add an amount of mana of that color equal to your devotion to that color. (Your devotion to a color is the number of mana symbols of that color in the mana costs of permanents you control.)
+STACK_ADD: Sisay cast Aven Interrupter
+STACK_ADD: Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Aven Interrupter (108), Activator: Sisay, SpellAbility: Aven Interrupter - Creature 2 / 2]
+STACK_RESOLVE: Aven Interrupter - Creature 2 / 2
+STACK_ADD: Sisay triggered Aven Interrupter targeting [Kaito, Bane of Nightmares]
+STACK_RESOLVE: Sisay has plotted Kaito, Bane of Nightmares (348)
+STACK_RESOLVE: When Aven Interrupter enters, exile target spell. It becomes plotted. (Its owner may cast it as a sorcery on a later turn without paying its mana cost.) (Targeting: [[Kaito, Bane of Nightmares]]) [Zone Changer: Aven Interrupter (108)]
+TURN: Turn 8 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+EFFECT_REPLACED: As Garden of Freyalise enters, you may pay 3 life. If you don't, it enters tapped.
+LAND: Kinnan played Garden of Freyalise (26)
+PHASE: Kinnan's Declare Attackers Step
+COMBAT: Kinnan assigned Sphinx of the Second Sun (83), Sphinx of the Second Sun (19), Pili-Pala (72) and Glen Elendra Archmage (44) to attack Sisay.
+PHASE: Kinnan's Declare Blockers Step
+COMBAT: Sisay didn't block Sphinx of the Second Sun (83). / Sisay didn't block Sphinx of the Second Sun (19). / Sisay assigned Aven Interrupter (108) to block Pili-Pala (72). / Sisay didn't block Glen Elendra Archmage (44).
+PHASE: Kinnan's Combat Damage Step
+DAMAGE: Sphinx of the Second Sun (83) deals 6 combat damage to Sisay.
+DAMAGE: Sphinx of the Second Sun (19) deals 6 combat damage to Sisay.
+DAMAGE: Pili-Pala (72) deals 1 damage to Aven Interrupter (108).
+DAMAGE: Glen Elendra Archmage (44) deals 2 combat damage to Sisay.
+DAMAGE: Aven Interrupter (108) deals 2 damage to Pili-Pala (72).
+LIFE: Life: Sisay 14 > 0
+ZONE_CHANGE: Pili-Pala (72) was put into Graveyard from Battlefield.
+PHASE: Kinnan's Main phase, postcombat
+STACK_ADD: Kinnan triggered Sphinx of the Second Sun
+STACK_ADD: Kinnan triggered Sphinx of the Second Sun
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, there is an additional beginning phase after this phase. (The beginning phase includes the untap, upkeep, and draw steps.) [Phase: Kinnan]
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, there is an additional beginning phase after this phase. (The beginning phase includes the untap, upkeep, and draw steps.) [Phase: Kinnan]
+MANA: Island (49) - {T}: Add {U}.
+MANA: Tropical Island (90) - {T}: Add {U}.
+MANA: Forest (37) - {T}: Add {G}.
+MANA: Starting Town (85) - {T}: Add {C}.
+MANA: Gemstone Caverns (41) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_ADD: Kinnan cast Riptide Shapeshifter
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Breeding Pool (11) - {T}: Add {U}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Riptide Shapeshifter (75), Activator: Kinnan, SpellAbility: Riptide Shapeshifter - Creature 3 / 3]
+STACK_RESOLVE: Riptide Shapeshifter - Creature 3 / 3
+LAND: Kinnan picked {G}
+MANA: Botanical Sanctum (10) - {T}: Add {G} or {U}.
+STACK_ADD: Kinnan cast Llanowar Elves
+STACK_ADD: Yuriko triggered Rhystic Study
+LAND: Kinnan picked {U}
+MANA: Arcane Signet (2) - {T}: Add one mana of any color in your commander's color identity.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Llanowar Elves (53), Activator: Kinnan, SpellAbility: Llanowar Elves - Creature 1 / 1]
+STACK_RESOLVE: Llanowar Elves - Creature 1 / 1
+TURN: Turn 8 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+STACK_ADD: Yuriko cast Kaito, Bane of Nightmares
+MANA: Island (49) - {T}: Add {U}.
+LAND: Kinnan picked {U}
+MANA: Arcane Signet (2) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Forest (37) - {T}: Add {G}.
+STACK_ADD: Kinnan cast Mindbreak Trap targeting []
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Garden of Freyalise (26) - {T}: Add {G}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Mindbreak Trap (60), Activator: Kinnan, SpellAbility: Exile any number of target spells.]
+STACK_RESOLVE: Mindbreak Trap (60) - Exile any number of target spells.
+EFFECT_REPLACED: Kaito, Bane of Nightmares enters with four loyalty counters on it.
+STACK_RESOLVE: Kaito, Bane of Nightmares (Plotted)
+TURN: Turn 9 (Kinnan)
+PHASE: Kinnan's Main phase, precombat
+LAND: Kinnan played Barkchannel Pathway (5)
+PHASE: Kinnan's Declare Attackers Step
+COMBAT: Kinnan assigned Sphinx of the Second Sun (83), Sphinx of the Second Sun (19), Glen Elendra Archmage (44), Riptide Shapeshifter (75), Woodland Bellower (97), Enduring Vitality (29), Kinnan, Bonder Prodigy (100) and Llanowar Elves (53) to attack Yuriko. / Kinnan assigned Formidable Speaker (38) and Incubation Druid (47) to attack Kaito, Bane of Nightmares (348).
+PHASE: Kinnan's Declare Blockers Step
+COMBAT: Yuriko didn't block Sphinx of the Second Sun (83). / Yuriko didn't block Sphinx of the Second Sun (19). / Yuriko didn't block Glen Elendra Archmage (44). / Yuriko didn't block Riptide Shapeshifter (75). / Yuriko didn't block Woodland Bellower (97). / Yuriko didn't block Enduring Vitality (29). / Yuriko didn't block Kinnan, Bonder Prodigy (100). / Yuriko didn't block Llanowar Elves (53). / Yuriko assigned Enduring Vitality (372) to block Formidable Speaker (38). / Yuriko assigned Yuriko, the Tiger's Shadow (403) to block Incubation Druid (47).
+PHASE: Kinnan's Combat Damage Step
+DAMAGE: Sphinx of the Second Sun (83) deals 6 combat damage to Yuriko.
+DAMAGE: Sphinx of the Second Sun (19) deals 6 combat damage to Yuriko.
+DAMAGE: Glen Elendra Archmage (44) deals 2 combat damage to Yuriko.
+DAMAGE: Riptide Shapeshifter (75) deals 3 combat damage to Yuriko.
+DAMAGE: Woodland Bellower (97) deals 6 combat damage to Yuriko.
+DAMAGE: Enduring Vitality (29) deals 3 combat damage to Yuriko.
+DAMAGE: Kinnan, Bonder Prodigy (100) deals 2 combat damage to Yuriko.
+DAMAGE: Llanowar Elves (53) deals 1 combat damage to Yuriko.
+DAMAGE: Formidable Speaker (38) deals 2 damage to Enduring Vitality (372).
+DAMAGE: Incubation Druid (47) deals 3 damage to Yuriko, the Tiger's Shadow (403).
+DAMAGE: Enduring Vitality (372) deals 3 damage to Formidable Speaker (38).
+DAMAGE: Yuriko, the Tiger's Shadow (403) deals 1 damage to Incubation Druid (47).
+LIFE: Life: Yuriko 34 > 5
+ZONE_CHANGE: Yuriko, the Tiger's Shadow (403) was put into Graveyard from Battlefield.
+PHASE: Kinnan's Main phase, postcombat
+STACK_ADD: Kinnan triggered Sphinx of the Second Sun
+STACK_ADD: Kinnan triggered Sphinx of the Second Sun
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, there is an additional beginning phase after this phase. (The beginning phase includes the untap, upkeep, and draw steps.) [Phase: Kinnan]
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, there is an additional beginning phase after this phase. (The beginning phase includes the untap, upkeep, and draw steps.) [Phase: Kinnan]
+MANA: Barkchannel Pathway (5) - {T}: Add {G}.
+STACK_ADD: Kinnan cast Fyndhorn Elves
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Starting Town (85) - {T}: Add {C}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Fyndhorn Elves (39), Activator: Kinnan, SpellAbility: Fyndhorn Elves - Creature 1 / 1]
+STACK_RESOLVE: Fyndhorn Elves - Creature 1 / 1
+MANA: Garden of Freyalise (26) - {T}: Add {G}.
+STACK_ADD: Kinnan cast Citanul Stalwart
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Gemstone Caverns (41) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Citanul Stalwart (17), Activator: Kinnan, SpellAbility: Citanul Stalwart - Creature 1 / 1]
+STACK_RESOLVE: Citanul Stalwart - Creature 1 / 1
+TURN: Turn 9 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Prismatic Vista (369)
+LIFE: Life: Yuriko 5 > 4
+ZONE_CHANGE: Prismatic Vista (369) was put into Graveyard from Battlefield.
+STACK_ADD: Yuriko activated Prismatic Vista
+STACK_RESOLVE: Prismatic Vista (369) - Yuriko searches their library for a basic land card, puts it onto the battlefield, then shuffles.
+MANA: Island (347) - {T}: Add {U}.
+MANA: Shizo, Death's Storehouse (377) - {T}: Add {B}.
+MANA: Sea Gate, Reborn (375) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Yuriko, the Tiger's Shadow - Creature 1 / 3
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Yuriko, Hope from the Shadows (402), Enduring Vitality (372), Harrier Strix (341) and Kaito, Bane of Nightmares (348) to attack Kinnan.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: Kinnan assigned Riptide Shapeshifter (75) to block Yuriko, Hope from the Shadows (402). / Kinnan assigned Incubation Druid (47) to block Enduring Vitality (372). / Kinnan assigned Sphinx of the Second Sun (83) to block Harrier Strix (341). / Kinnan assigned Woodland Bellower (97) to block Kaito, Bane of Nightmares (348).
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Yuriko, Hope from the Shadows (402) deals 1 damage to Riptide Shapeshifter (75).
+DAMAGE: Enduring Vitality (372) deals 3 damage to Incubation Druid (47).
+DAMAGE: Harrier Strix (341) deals 1 damage to Sphinx of the Second Sun (83).
+DAMAGE: Kaito, Bane of Nightmares (348) deals 3 damage to Woodland Bellower (97).
+DAMAGE: Riptide Shapeshifter (75) deals 3 damage to Yuriko, Hope from the Shadows (402).
+DAMAGE: Incubation Druid (47) deals 3 damage to Enduring Vitality (372).
+DAMAGE: Sphinx of the Second Sun (83) deals 6 damage to Harrier Strix (341).
+DAMAGE: Woodland Bellower (97) deals 6 damage to Kaito, Bane of Nightmares (348).
+ZONE_CHANGE: Yuriko, Hope from the Shadows (402) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Enduring Vitality (372) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Harrier Strix (341) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Kaito, Bane of Nightmares (348) was put into Graveyard from Battlefield.
+STACK_ADD: Yuriko triggered Enduring Vitality
+EFFECT_REPLACED: You may have Sphinx of the Second Sun enter as a copy of any creature on the battlefield, except it's a Ninja in addition to its other creature types.
+STACK_RESOLVE: When Enduring Vitality dies, if it was a creature, return it to the battlefield under its owner's control. It's an enchantment. (It's not a creature.) [Zone Changer: Enduring Vitality (372)]
+PHASE: Yuriko's Main phase, postcombat
+STACK_ADD: Yuriko triggered Sphinx of the Second Sun
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, there is an additional beginning phase after this phase. (The beginning phase includes the untap, upkeep, and draw steps.) [Phase: Yuriko]
+TURN: Turn 10 (Kinnan)
+PHASE: Kinnan's Declare Attackers Step
+COMBAT: Kinnan assigned Enduring Vitality (29), Kinnan, Bonder Prodigy (100), Incubation Druid (47), Woodland Bellower (97), Formidable Speaker (38), Sphinx of the Second Sun (83), Sphinx of the Second Sun (19), Glen Elendra Archmage (44), Riptide Shapeshifter (75), Llanowar Elves (53), Fyndhorn Elves (39) and Citanul Stalwart (17) to attack Yuriko.
+PHASE: Kinnan's Declare Blockers Step
+COMBAT: Yuriko didn't block Enduring Vitality (29). / Yuriko didn't block Kinnan, Bonder Prodigy (100). / Yuriko didn't block Incubation Druid (47). / Yuriko assigned Yuriko, the Tiger's Shadow (403) to block Woodland Bellower (97). / Yuriko didn't block Formidable Speaker (38). / Yuriko didn't block Sphinx of the Second Sun (83). / Yuriko didn't block Sphinx of the Second Sun (19). / Yuriko didn't block Glen Elendra Archmage (44). / Yuriko didn't block Riptide Shapeshifter (75). / Yuriko didn't block Llanowar Elves (53). / Yuriko didn't block Fyndhorn Elves (39). / Yuriko didn't block Citanul Stalwart (17).
+PHASE: Kinnan's Combat Damage Step
+DAMAGE: Enduring Vitality (29) deals 3 combat damage to Yuriko.
+DAMAGE: Kinnan, Bonder Prodigy (100) deals 2 combat damage to Yuriko.
+DAMAGE: Incubation Druid (47) deals 3 combat damage to Yuriko.
+DAMAGE: Woodland Bellower (97) deals 6 damage to Yuriko, the Tiger's Shadow (403).
+DAMAGE: Formidable Speaker (38) deals 2 combat damage to Yuriko.
+DAMAGE: Sphinx of the Second Sun (83) deals 6 combat damage to Yuriko.
+DAMAGE: Sphinx of the Second Sun (19) deals 6 combat damage to Yuriko.
+DAMAGE: Glen Elendra Archmage (44) deals 2 combat damage to Yuriko.
+DAMAGE: Riptide Shapeshifter (75) deals 3 combat damage to Yuriko.
+DAMAGE: Llanowar Elves (53) deals 1 combat damage to Yuriko.
+DAMAGE: Fyndhorn Elves (39) deals 1 combat damage to Yuriko.
+DAMAGE: Citanul Stalwart (17) deals 1 combat damage to Yuriko.
+DAMAGE: Yuriko, the Tiger's Shadow (403) deals 1 damage to Woodland Bellower (97).
+LIFE: Life: Yuriko 4 > -26
+PLAYER_CONTROL: Kinnan has restored control over themself
+PLAYER_CONTROL: Sisay has restored control over themself
+PLAYER_CONTROL: RogSi has restored control over themself
+PLAYER_CONTROL: Yuriko has restored control over themself
+GAME_OUTCOME: Match Duration 37m : 47s
+GAME_OUTCOME: Kinnan has won because all opponents have lost
+GAME_OUTCOME: Sisay has lost because life total reached 0
+GAME_OUTCOME: RogSi has lost because life total reached 0
+GAME_OUTCOME: Yuriko has lost because life total reached 0
+MATCH_RESULTS: Kinnan: 1 Sisay: 0 RogSi: 0 Yuriko: 0

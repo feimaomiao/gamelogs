@@ -1,0 +1,657 @@
+MULLIGAN: RogSi has mulliganed down to 7 cards.
+MULLIGAN: Winota has kept a hand of 7 cards
+MULLIGAN: Sisay has kept a hand of 7 cards
+MULLIGAN: RogSi has kept a hand of 7 cards
+MULLIGAN: Yuriko has kept a hand of 7 cards
+TURN: Turn 1 (Winota)
+PHASE: Winota's Main phase, precombat
+EFFECT_REPLACED: Inspiring Vantage enters tapped unless you control two or fewer other lands.
+LAND: Winota played Inspiring Vantage (42)
+TURN: Turn 1 (Sisay)
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Wooded Foothills (196)
+LIFE: Life: Sisay 40 > 39
+ZONE_CHANGE: Wooded Foothills (196) was put into Graveyard from Battlefield.
+STACK_ADD: Sisay activated Wooded Foothills
+STACK_RESOLVE: Wooded Foothills (196) - Sisay searches their library for a Mountain or Forest card, puts it onto the battlefield, then shuffles.
+MANA: Savannah (169) - {T}: Add {G}.
+STACK_ADD: Sisay cast Utopia Sprawl targeting [Savannah (169)]
+EFFECT_REPLACED: As Utopia Sprawl enters, choose a color.
+STACK_RESOLVE: Utopia Sprawl (188) - Attach Utopia Sprawl (188) to Savannah (169).
+TURN: Turn 1 (RogSi)
+PHASE: RogSi's Main phase, precombat
+EFFECT_REPLACED: This land enters tapped unless it's your first, second, or third turn of the game.
+LAND: RogSi played Starting Town (284)
+MANA: Starting Town (284) - {T}: Add {C}.
+STACK_ADD: RogSi cast Mana Vault
+STACK_RESOLVE: Mana Vault
+STACK_ADD: RogSi cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 1 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Command Tower (311)
+TURN: Turn 2 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Plains (69)
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+MANA: Inspiring Vantage (42) - {T}: Add {R} or {W}.
+MANA: Plains (69) - {T}: Add {W}.
+STACK_ADD: Winota cast Drannith Magistrate
+STACK_RESOLVE: Drannith Magistrate - Creature 1 / 3
+TURN: Turn 2 (Sisay)
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Flooded Strand (135)
+LIFE: Life: Sisay 39 > 38
+ZONE_CHANGE: Flooded Strand (135) was put into Graveyard from Battlefield.
+STACK_ADD: Sisay activated Flooded Strand
+STACK_RESOLVE: Flooded Strand (135) - Sisay searches their library for a Plains or Island card, puts it onto the battlefield, then shuffles.
+STACK_ADD: Sisay cast Lotus Petal
+STACK_RESOLVE: Lotus Petal
+MANA: Plains (166) - {T}: Add {W}.
+STACK_ADD: Sisay cast Enlightened Tutor
+STACK_RESOLVE: Enlightened Tutor (131) - Sisay searches their library for an artifact or enchantment card, reveals it, puts it, then shuffles.
+MANA: Savannah (169) - {T}: Add {G}.
+ZONE_CHANGE: Lotus Petal (154) was put into Graveyard from Battlefield.
+LAND: Lotus Petal (154) picked {G}
+LAND: Lotus Petal (154) picked {G}
+LAND: Lotus Petal (154) picked {G}
+MANA: Lotus Petal (154) - {T}, Sacrifice Lotus Petal: Add one mana of any color.
+STACK_ADD: Sisay cast Nature's Rhythm
+STACK_RESOLVE: Nature's Rhythm (163) - Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle. (X=1)
+TURN: Turn 2 (RogSi)
+PHASE: RogSi's Upkeep step
+STACK_ADD: RogSi triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: RogSi]
+PHASE: RogSi's Main phase, precombat
+LAND: RogSi played Volcanic Island (296)
+MANA: Starting Town (284) - {T}: Add {C}.
+STACK_ADD: RogSi cast Springleaf Drum
+STACK_RESOLVE: Springleaf Drum
+TURN: Turn 2 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Underground River (395)
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+MANA: Command Tower (311) - {T}: Add one mana of any color in your commander's color identity.
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+DAMAGE: Underground River (395) deals 1 non-combat damage to Yuriko.
+LIFE: Life: Yuriko 40 > 39
+MANA: Underground River (395) - {T}: Add {U} or {B}. Underground River deals 1 damage to you.
+STACK_ADD: Yuriko cast Silver-Fur Master
+STACK_RESOLVE: Silver-Fur Master - Creature 2 / 2
+TURN: Turn 3 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Plains (67)
+STACK_ADD: Winota cast Lotus Petal
+STACK_RESOLVE: Lotus Petal
+ZONE_CHANGE: Lotus Petal (47) was put into Graveyard from Battlefield.
+LAND: Lotus Petal (47) picked {R}
+LAND: Lotus Petal (47) picked {R}
+LAND: Lotus Petal (47) picked {R}
+MANA: Lotus Petal (47) - {T}, Sacrifice Lotus Petal: Add one mana of any color.
+MANA: Plains (69) - {T}: Add {W}.
+MANA: Plains (67) - {T}: Add {W}.
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+LAND: Winota picked {W}
+MANA: Inspiring Vantage (42) - {T}: Add {R} or {W}.
+STACK_ADD: Winota cast Winota, Joiner of Forces
+STACK_RESOLVE: Winota, Joiner of Forces - Creature 4 / 4
+TURN: Turn 3 (Sisay)
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Nykthos, Shrine to Nyx (164)
+MANA: Plains (166) - {T}: Add {W}.
+LAND: Birds of Paradise (111) picked {W}
+LAND: Birds of Paradise (111) picked {W}
+LAND: Birds of Paradise (111) picked {W}
+MANA: Birds of Paradise (111) - {T}: Add one mana of any color.
+MANA: Savannah (169) - {T}: Add {G}.
+STACK_ADD: Sisay cast Linvala, Keeper of Silence
+STACK_RESOLVE: Linvala, Keeper of Silence - Creature 3 / 4
+TURN: Turn 3 (RogSi)
+PHASE: RogSi's Upkeep step
+STACK_ADD: RogSi triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: RogSi]
+PHASE: RogSi's Main phase, precombat
+LAND: RogSi played Phyrexian Tower (270)
+TURN: Turn 3 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Verdant Catacombs (398)
+LIFE: Life: Yuriko 39 > 38
+ZONE_CHANGE: Verdant Catacombs (398) was put into Graveyard from Battlefield.
+STACK_ADD: Yuriko activated Verdant Catacombs
+STACK_RESOLVE: Verdant Catacombs (398) - Yuriko searches their library for a Swamp or Forest card, puts it onto the battlefield, then shuffles.
+MANA: Underground Sea (396) - {T}: Add {B}.
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+MANA: Command Tower (311) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: Yuriko cast Orcish Bowmasters
+STACK_RESOLVE: Orcish Bowmasters - Creature 1 / 1
+STACK_ADD: Yuriko triggered Orcish Bowmasters targeting [Birds of Paradise (111)]
+DAMAGE: Orcish Bowmasters (365) deals 1 damage to Birds of Paradise (111).
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[Birds of Paradise (111)]]) [Zone Changer: Orcish Bowmasters (365)]
+ZONE_CHANGE: Birds of Paradise (111) was put into Graveyard from Battlefield.
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+DAMAGE: Underground River (395) deals 1 non-combat damage to Yuriko.
+LIFE: Life: Yuriko 38 > 37
+MANA: Underground River (395) - {T}: Add {U} or {B}. Underground River deals 1 damage to you.
+STACK_ADD: Yuriko cast Faerie Seer
+STACK_RESOLVE: Faerie Seer - Creature 1 / 1
+STACK_ADD: Yuriko triggered Faerie Seer
+STACK_RESOLVE: Yuriko scried 2 card(s) to the top of the library
+STACK_RESOLVE: When Faerie Seer enters, scry 2. [Zone Changer: Faerie Seer (326)]
+TURN: Turn 4 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Flooded Strand (31)
+LIFE: Life: Winota 40 > 39
+ZONE_CHANGE: Flooded Strand (31) was put into Graveyard from Battlefield.
+STACK_ADD: Winota activated Flooded Strand
+STACK_RESOLVE: Flooded Strand (31) - Winota searches their library for a Plains or Island card, puts it onto the battlefield, then shuffles.
+MANA: Plateau (71) - {T}: Add {R}.
+MANA: Plains (69) - {T}: Add {W}.
+MANA: Plains (67) - {T}: Add {W}.
+STACK_ADD: Winota cast Simian Spirit Guide
+STACK_RESOLVE: Simian Spirit Guide - Creature 2 / 2
+TURN: Turn 4 (Sisay)
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Ancient Tomb (103)
+MANA: Plains (166) - {T}: Add {W}.
+MANA: Savannah (169) - {T}: Add {G}.
+ZONE_CHANGE: Plains (166) was put into Graveyard from Battlefield.
+STACK_ADD: Sisay cast Crop Rotation
+STACK_RESOLVE: Crop Rotation (121) - Sisay searches their library for a land card, puts it onto the battlefield, then shuffles.
+MANA: Gaea's Cradle (139) - {T}: Add {G} for each creature you control.
+DAMAGE: Ancient Tomb (103) deals 2 non-combat damage to Sisay.
+LIFE: Life: Sisay 38 > 36
+MANA: Ancient Tomb (103) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+LAND: Sisay picked Green
+LAND: Sisay picked Green
+LAND: Sisay picked Green
+MANA: Nykthos, Shrine to Nyx (164) - {2}, {T}: Choose a color. Add an amount of mana of that color equal to your devotion to that color. (Your devotion to a color is the number of mana symbols of that color in the mana costs of permanents you control.)
+STACK_ADD: Sisay cast Finale of Devastation
+STACK_RESOLVE: Finale of Devastation (133) - Sisay searches their library and/or graveyard for a creature card, puts it onto the battlefield, then shuffles if they searched their library. If X is 10 or more, creatures you control get +X/+X and gain haste until end of turn. (X=2)
+TURN: Turn 4 (RogSi)
+PHASE: RogSi's Upkeep step
+STACK_ADD: RogSi triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: RogSi]
+PHASE: RogSi's Main phase, precombat
+LAND: RogSi played Polluted Delta (271)
+LIFE: Life: RogSi 40 > 39
+ZONE_CHANGE: Polluted Delta (271) was put into Graveyard from Battlefield.
+STACK_ADD: RogSi activated Polluted Delta
+STACK_RESOLVE: Polluted Delta (271) - RogSi searches their library for an Island or Swamp card, puts it onto the battlefield, then shuffles.
+MANA: Volcanic Island (296) - {T}: Add {R}.
+MANA: Starting Town (284) - {T}: Add {C}.
+MANA: Phyrexian Tower (270) - {T}: Add {C}.
+STACK_ADD: RogSi cast Simian Spirit Guide
+STACK_RESOLVE: Simian Spirit Guide - Creature 2 / 2
+TURN: Turn 4 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Marsh Flats (351)
+LIFE: Life: Yuriko 37 > 36
+ZONE_CHANGE: Marsh Flats (351) was put into Graveyard from Battlefield.
+STACK_ADD: Yuriko activated Marsh Flats
+STACK_RESOLVE: Marsh Flats (351) - Yuriko searches their library for a Plains or Swamp card, puts it onto the battlefield, then shuffles.
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Faerie Seer (326) and Orc Army Token (406) to attack RogSi.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: RogSi didn't block Faerie Seer (326). / RogSi assigned Simian Spirit Guide (280) to block Orc Army Token (406).
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+MANA: Command Tower (311) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Swamp (390) - {T}: Add {B}.
+STACK_ADD: Yuriko activated Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Yuriko, the Tiger's Shadow (403) - Put Yuriko, the Tiger's Shadow (403) onto the battlefield.
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Orc Army Token (406) deals 1 damage to Simian Spirit Guide (280).
+DAMAGE: Yuriko, the Tiger's Shadow (403) deals 2 combat damage to RogSi.
+DAMAGE: Simian Spirit Guide (280) deals 2 damage to Orc Army Token (406).
+LIFE: Life: RogSi 39 > 37
+ZONE_CHANGE: Orc Army Token (406) was put into Graveyard from Battlefield.
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, the Tiger's Shadow (403), Damaged: RogSi, Amount: 2]
+PHASE: Yuriko's Main phase, postcombat
+STACK_ADD: Yuriko cast Mox Amber
+STACK_RESOLVE: Mox Amber
+MANA: Underground Sea (396) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Faerie Seer
+STACK_RESOLVE: Faerie Seer - Creature 1 / 1
+STACK_ADD: Yuriko triggered Faerie Seer
+STACK_RESOLVE: Yuriko scried 2 card(s) to the top of the library
+STACK_RESOLVE: When Faerie Seer enters, scry 2. [Zone Changer: Faerie Seer (326)]
+TURN: Turn 5 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Arid Mesa (8)
+LIFE: Life: Winota 39 > 38
+ZONE_CHANGE: Arid Mesa (8) was put into Graveyard from Battlefield.
+STACK_ADD: Winota activated Arid Mesa
+STACK_RESOLVE: Arid Mesa (8) - Winota searches their library for a Mountain or Plains card, puts it onto the battlefield, then shuffles.
+MANA: Mountain (53) - {T}: Add {R}.
+MANA: Plateau (71) - {T}: Add {W}.
+STACK_ADD: Winota cast Talisman of Conviction
+STACK_RESOLVE: Talisman of Conviction
+MANA: Talisman of Conviction (91) - {T}: Add {C}.
+STACK_ADD: Winota cast Gingerbrute
+STACK_RESOLVE: Gingerbrute - Creature 1 / 1
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Gingerbrute (34) and Simian Spirit Guide (85) to attack Yuriko.
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Gingerbrute (34)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Simian Spirit Guide (85)]
+STACK_ADD: Winota triggered Ranger-Captain of Eos
+STACK_RESOLVE: When Ranger-Captain of Eos enters, you may search your library for a creature card with mana value 1 or less, reveal that card, reveal it, put it into your hand, then shuffle. [Zone Changer: Ranger-Captain of Eos (76)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: RogSi didn't block Ranger-Captain of Eos (76).
+COMBAT: Yuriko assigned Silver-Fur Master (379) to block Gingerbrute (34). / Yuriko didn't block Simian Spirit Guide (85). / Yuriko didn't block Combat Celebrant (20).
+PHASE: Winota's Combat Damage Step
+DAMAGE: Gingerbrute (34) deals 1 damage to Silver-Fur Master (379).
+DAMAGE: Simian Spirit Guide (85) deals 2 combat damage to Yuriko.
+DAMAGE: Combat Celebrant (20) deals 4 combat damage to Yuriko.
+DAMAGE: Ranger-Captain of Eos (76) deals 3 combat damage to RogSi.
+DAMAGE: Silver-Fur Master (379) deals 2 damage to Gingerbrute (34).
+LIFE: Life: RogSi 37 > 34
+LIFE: Life: Yuriko 36 > 30
+ZONE_CHANGE: Gingerbrute (34) was put into Graveyard from Battlefield.
+PHASE: Winota's Main phase, postcombat
+LAND: Winota picked {R}
+LAND: Winota picked {R}
+LAND: Winota picked {R}
+MANA: Inspiring Vantage (42) - {T}: Add {R} or {W}.
+STACK_ADD: Winota cast Ragavan, Nimble Pilferer
+STACK_RESOLVE: Ragavan, Nimble Pilferer - Creature 2 / 1
+TURN: Turn 5 (Sisay)
+PHASE: Sisay's Main phase, precombat
+MANA: Nykthos, Shrine to Nyx (164) - {T}: Add {C}.
+STACK_ADD: Sisay cast Mana Vault
+STACK_RESOLVE: Mana Vault
+TURN: Turn 5 (RogSi)
+PHASE: RogSi's Upkeep step
+STACK_ADD: RogSi triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: RogSi]
+PHASE: RogSi's Main phase, precombat
+LAND: RogSi played Mana Confluence (252)
+TURN: Turn 5 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+EFFECT_REPLACED: Morphic Pool enters tapped unless you have two or more opponents.
+LAND: Yuriko played Morphic Pool (359)
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Faerie Seer (326) to attack RogSi.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: RogSi didn't block Faerie Seer (326).
+MANA: Underground Sea (396) - {T}: Add {U}.
+MANA: Swamp (390) - {T}: Add {B}.
+STACK_ADD: Yuriko activated Kaito, Bane of Nightmares
+EFFECT_REPLACED: Kaito, Bane of Nightmares enters with four loyalty counters on it.
+STACK_RESOLVE: Kaito, Bane of Nightmares (348) - Yuriko puts Kaito, Bane of Nightmares (348) from their hand onto the battlefield tapped and attacking.
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Kaito, Bane of Nightmares (348) deals 4 combat damage to RogSi.
+LIFE: Life: RogSi 34 > 30
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: Winota 38 > 33
+LIFE: Life: Sisay 36 > 31
+LIFE: Life: RogSi 30 > 25
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Kaito, Bane of Nightmares (348), Damaged: RogSi, Amount: 4]
+PHASE: Yuriko's Main phase, postcombat
+MANA: Mox Amber (361) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+STACK_ADD: Yuriko cast Faerie Seer
+STACK_RESOLVE: Faerie Seer - Creature 1 / 1
+STACK_ADD: Yuriko triggered Faerie Seer
+STACK_RESOLVE: Yuriko scried 2 card(s) to the top of the library
+STACK_RESOLVE: When Faerie Seer enters, scry 2. [Zone Changer: Faerie Seer (326)]
+TURN: Turn 6 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Gemstone Caverns (33)
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Ragavan, Nimble Pilferer (75) to attack RogSi. / Winota assigned Ranger-Captain of Eos (76) and Simian Spirit Guide (85) to attack Yuriko. / Winota assigned Combat Celebrant (20) to attack Kaito, Bane of Nightmares (348).
+STACK_ADD: Winota triggered Combat Celebrant
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Simian Spirit Guide (85)]
+ZONE_CHANGE: Utopia Sprawl (188) was put into Graveyard from Battlefield.
+LAND: Springleaf Drum (283) picked {U}
+LAND: Springleaf Drum (283) picked {U}
+LAND: Springleaf Drum (283) picked {U}
+MANA: Springleaf Drum (283) - {T}, Tap an untapped creature you control: Add one mana of any color.
+STACK_ADD: RogSi cast Chain of Vapor targeting [Magus of the Moon (49)]
+STACK_RESOLVE: Chain of Vapor (216) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may copy this spell and may choose a new target for that copy. (Targeting: Magus of the Moon (49))
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Ragavan, Nimble Pilferer (75)]
+STACK_RESOLVE: When you do, untap all other creatures you control and after this phase, there is an additional combat phase.
+PHASE: Winota's Declare Blockers Step
+COMBAT: RogSi assigned Simian Spirit Guide (280) to block Ragavan, Nimble Pilferer (75).
+COMBAT: Yuriko didn't block Ranger-Captain of Eos (76). / Yuriko didn't block Simian Spirit Guide (85). / Yuriko assigned Orcish Bowmasters (365) to block Combat Celebrant (20).
+PHASE: Winota's Combat Damage Step
+DAMAGE: Combat Celebrant (20) deals 4 damage to Orcish Bowmasters (365).
+DAMAGE: Ranger-Captain of Eos (76) deals 3 combat damage to Yuriko.
+DAMAGE: Simian Spirit Guide (85) deals 2 combat damage to Yuriko.
+DAMAGE: Ragavan, Nimble Pilferer (75) deals 2 damage to Simian Spirit Guide (280).
+DAMAGE: Simian Spirit Guide (280) deals 2 damage to Ragavan, Nimble Pilferer (75).
+DAMAGE: Orcish Bowmasters (365) deals 1 damage to Combat Celebrant (20).
+LIFE: Life: Yuriko 30 > 25
+ZONE_CHANGE: Combat Celebrant (20) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Ragavan, Nimble Pilferer (75) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Simian Spirit Guide (280) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Orcish Bowmasters (365) was put into Graveyard from Battlefield.
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Simian Spirit Guide (85) to attack RogSi.
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Simian Spirit Guide (85)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: RogSi didn't block Simian Spirit Guide (85).
+COMBAT: Yuriko assigned Yuriko, the Tiger's Shadow (403) to block Ethersworn Canonist (30).
+PHASE: Winota's Combat Damage Step
+DAMAGE: Simian Spirit Guide (85) deals 2 combat damage to RogSi.
+DAMAGE: Ethersworn Canonist (30) deals 2 damage to Yuriko, the Tiger's Shadow (403).
+DAMAGE: Yuriko, the Tiger's Shadow (403) deals 2 damage to Ethersworn Canonist (30).
+LIFE: Life: RogSi 25 > 23
+PHASE: Winota's Main phase, postcombat
+MANA: Mountain (53) - {T}: Add {R}.
+MANA: Gemstone Caverns (33) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+MANA: Talisman of Conviction (91) - {T}: Add {C}.
+STACK_ADD: Winota cast Magus of the Moon
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+MANA: Command Tower (311) - {T}: Add one mana of any color in your commander's color identity.
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+LAND: Yuriko picked {U}
+MANA: Morphic Pool (359) - {T}: Add {U} or {B}.
+MANA: Underground River (395) - {T}: Add {C}.
+STACK_ADD: Yuriko cast Flare of Denial targeting [Magus of the Moon - Creature 2 / 2]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Flare of Denial (330) - Counter Magus of the Moon (49).
+TURN: Turn 6 (Sisay)
+PHASE: Sisay's Upkeep step
+STACK_ADD: Sisay triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: Sisay]
+PHASE: Sisay's Main phase, precombat
+LAND: Sisay played Emergence Zone (128)
+TURN: Turn 6 (RogSi)
+PHASE: RogSi's Upkeep step
+STACK_ADD: RogSi triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: RogSi]
+PHASE: RogSi's Main phase, precombat
+MANA: Starting Town (284) - {T}: Add {C}.
+MANA: Phyrexian Tower (270) - {T}: Add {C}.
+STACK_ADD: RogSi cast Fellwar Stone
+STACK_RESOLVE: Fellwar Stone
+TURN: Turn 6 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+MANA: Swamp (390) - {T}: Add {B}.
+STACK_ADD: Yuriko cast Vampiric Tutor
+LIFE: Life: Yuriko 25 > 23
+STACK_RESOLVE: Vampiric Tutor (397) - Yuriko searches their library for a card, reveals it, puts it, then shuffles. Yuriko loses 2 life.
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Faerie Seer (326) and Silver-Fur Master (379) to attack RogSi.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: RogSi didn't block Faerie Seer (326). / RogSi assigned Rograkh, Son of Rohgahh (303) to block Silver-Fur Master (379).
+MANA: Underground Sea (396) - {T}: Add {B}.
+STACK_ADD: Yuriko activated Skullsnatcher
+STACK_RESOLVE: Skullsnatcher (381) - Yuriko puts Skullsnatcher (381) from their hand onto the battlefield tapped and attacking.
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Silver-Fur Master (379) deals 2 damage to Rograkh, Son of Rohgahh (303).
+DAMAGE: Skullsnatcher (381) deals 3 combat damage to RogSi.
+LIFE: Life: RogSi 23 > 20
+ZONE_CHANGE: Rograkh, Son of Rohgahh (303) was put into Graveyard from Battlefield.
+STACK_ADD: Yuriko triggered Skullsnatcher targeting [Chain of Vapor (216), Simian Spirit Guide (280)]
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: Winota 33 > 18
+LIFE: Life: Sisay 31 > 16
+LIFE: Life: RogSi 20 > 5
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Skullsnatcher (381), Damaged: RogSi, Amount: 3]
+STACK_RESOLVE: Whenever Skullsnatcher deals combat damage to a player, exile up to two target cards from that player's graveyard. (Targeting: [[Chain of Vapor (216), Simian Spirit Guide (280)]]) [Damage Source: Skullsnatcher (381), Damaged: RogSi, Amount: 3]
+TURN: Turn 7 (Winota)
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Ranger-Captain of Eos (76), Ethersworn Canonist (30) and Simian Spirit Guide (85) to attack Kaito, Bane of Nightmares (348).
+STACK_ADD: Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Simian Spirit Guide (85)]
+STACK_ADD: Winota triggered Witch Enchanter targeting [Mox Amber (361)]
+ZONE_CHANGE: Mox Amber (361) was put into Graveyard from Battlefield.
+STACK_RESOLVE: When Witch Enchanter enters, destroy target artifact or enchantment an opponent controls. (Targeting: [[Mox Amber (361)]]) [Zone Changer: Witch Enchanter (98)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: Yuriko didn't block Ranger-Captain of Eos (76). / Yuriko didn't block Ethersworn Canonist (30). / Yuriko assigned Yuriko, the Tiger's Shadow (403) to block Simian Spirit Guide (85). / Yuriko didn't block Witch Enchanter (98).
+PHASE: Winota's Combat Damage Step
+DAMAGE: Simian Spirit Guide (85) deals 2 damage to Yuriko, the Tiger's Shadow (403).
+DAMAGE: Yuriko, the Tiger's Shadow (403) deals 2 damage to Simian Spirit Guide (85).
+ZONE_CHANGE: Kaito, Bane of Nightmares (348) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Simian Spirit Guide (85) was put into Graveyard from Battlefield.
+TURN: Turn 7 (Sisay)
+PHASE: Sisay's Upkeep step
+STACK_ADD: Sisay triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: Sisay]
+PHASE: Sisay's Main phase, precombat
+MANA: Savannah (169) - {T}: Add {W}.
+MANA: Mana Vault (157) - {T}: Add {C}{C}{C}.
+STACK_ADD: Sisay cast Tataru Taru
+STACK_RESOLVE: Tataru Taru - Creature 0 / 3
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: When Tataru Taru enters, you draw a card and target opponent may draw a card. (Targeting: [[RogSi]]) [Zone Changer: Tataru Taru (182)]
+STACK_ADD: Sisay triggered Tataru Taru
+STACK_RESOLVE: Scions' Secretary — Whenever an opponent draws a card, if it isn't that player's turn, create a tapped Treasure token. This ability triggers only once each turn. [Player: RogSi]
+TURN: Turn 7 (RogSi)
+PHASE: RogSi's Upkeep step
+STACK_ADD: RogSi triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: RogSi]
+PHASE: RogSi's Main phase, precombat
+MANA: Phyrexian Tower (270) - {T}: Add {C}.
+STACK_ADD: RogSi cast Sol Ring
+STACK_RESOLVE: Sol Ring
+TURN: Turn 7 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Prismatic Vista (369)
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Silver-Fur Master (379), Yuriko, the Tiger's Shadow (403) and Skullsnatcher (381) to attack RogSi.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: RogSi didn't block Silver-Fur Master (379). / RogSi didn't block Yuriko, the Tiger's Shadow (403). / RogSi didn't block Skullsnatcher (381).
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Silver-Fur Master (379) deals 2 combat damage to RogSi.
+DAMAGE: Yuriko, the Tiger's Shadow (403) deals 2 combat damage to RogSi.
+DAMAGE: Skullsnatcher (381) deals 3 combat damage to RogSi.
+LIFE: Life: RogSi 5 > -2
+STACK_ADD: Yuriko triggered Skullsnatcher targeting []
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: Winota 18 > 17
+LIFE: Life: Sisay 16 > 15
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Silver-Fur Master (379), Damaged: RogSi, Amount: 2]
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, the Tiger's Shadow (403), Damaged: RogSi, Amount: 2]
+LIFE: Life: Winota 17 > 16
+LIFE: Life: Sisay 15 > 14
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Skullsnatcher (381), Damaged: RogSi, Amount: 3]
+STACK_RESOLVE: Whenever Skullsnatcher deals combat damage to a player, exile up to two target cards from that player's graveyard. (Targeting: [[]]) [Damage Source: Skullsnatcher (381), Damaged: RogSi, Amount: 3]
+PHASE: Yuriko's Main phase, postcombat
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+MANA: Command Tower (311) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: Yuriko cast Sol Ring
+STACK_RESOLVE: Sol Ring
+MANA: Sol Ring (385) - {T}: Add {C}{C}.
+STACK_ADD: Yuriko cast Grafdigger's Cage
+STACK_RESOLVE: Grafdigger's Cage
+MANA: Swamp (390) - {T}: Add {B}.
+LAND: Yuriko picked {B}
+LAND: Yuriko picked {B}
+MANA: Morphic Pool (359) - {T}: Add {U} or {B}.
+STACK_ADD: Yuriko cast Shadow of Mortality
+STACK_RESOLVE: Shadow of Mortality - Creature 7 / 7
+TURN: Turn 8 (Winota)
+TURN: Turn 8 (Sisay)
+PHASE: Sisay's Upkeep step
+STACK_ADD: Sisay triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: Sisay]
+PHASE: Sisay's Draw step
+STACK_ADD: Sisay triggered Mana Vault
+DAMAGE: Mana Vault (157) deals 1 non-combat damage to Sisay.
+LIFE: Life: Sisay 14 > 13
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: Sisay]
+PHASE: Sisay's Main phase, precombat
+MANA: Gaea's Cradle (139) - {T}: Add {G} for each creature you control.
+STACK_ADD: Sisay cast Hope Tender
+MANA: Emergence Zone (128) - {T}: Add {C}.
+STACK_RESOLVE: Hope Tender - Creature 2 / 2
+TURN: Turn 8 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+LAND: Yuriko played Otawara, Soaring City (367)
+MANA: Sol Ring (385) - {T}: Add {C}{C}.
+MANA: Otawara, Soaring City (367) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Rhystic Study
+MANA: Savannah (169) - {T}: Add {G}.
+STACK_ADD: Sisay cast Veil of Summer
+STACK_RESOLVE: Veil of Summer (189) - Draw a card if an opponent has cast a blue or black spell this turn. Spells you control can't be countered this turn. You and permanents you control gain hexproof from blue and from black until end of turn. Savannah (169), Nykthos, Shrine to Nyx (164), Linvala, Keeper of Silence (152), Ancient Tomb (103), Gaea's Cradle (139), Arbor Elf (104), Mana Vault (157), Emergence Zone (128), Tataru Taru (182), Treasure Token (408), Hope Tender (146) and Sisay gain hexproof black and hexproof blue until end of turn.
+STACK_RESOLVE: Rhystic Study
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Shadow of Mortality (376) to attack Sisay.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: Sisay assigned Tataru Taru (182) to block Shadow of Mortality (376).
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Shadow of Mortality (376) deals 7 damage to Tataru Taru (182).
+ZONE_CHANGE: Tataru Taru (182) was put into Graveyard from Battlefield.
+TURN: Turn 9 (Winota)
+PHASE: Winota's Main phase, precombat
+LAND: Winota played Marsh Flats (52)
+LIFE: Life: Winota 16 > 15
+ZONE_CHANGE: Marsh Flats (52) was put into Graveyard from Battlefield.
+STACK_ADD: Winota activated Marsh Flats
+STACK_RESOLVE: Marsh Flats (52) - Winota searches their library for a Plains or Swamp card, puts it onto the battlefield, then shuffles.
+MANA: Mountain (53) - {T}: Add {R}.
+MANA: Talisman of Conviction (91) - {T}: Add {C}.
+MANA: Plains (65) - {T}: Add {W}.
+STACK_ADD: Winota cast Jeska's Will
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Gemstone Caverns (33) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Jeska's Will (43), Activator: Winota, SpellAbility: Choose one If you control a commander as you cast this spell, you may choose both. / • Add {R} for each card in target opponent's hand. / • Exile the top three cards of your library. You may play them this turn. /  Exile the top three cards of your library. You may play them this turn.  ]
+STACK_RESOLVE: Jeska's Will (43) - Exile the top three cards of your library. You may play them this turn.
+STACK_ADD: Winota cast Mox Amber
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Plateau (71) - {T}: Add {W}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Mox Amber (56), Activator: Winota, SpellAbility: Mox Amber by Jeska's Will (43)]
+STACK_RESOLVE: Mox Amber
+PHASE: Winota's Declare Attackers Step
+COMBAT: Winota assigned Drannith Magistrate (25), Winota, Joiner of Forces (100), Ranger-Captain of Eos (76), Ethersworn Canonist (30) and Witch Enchanter (98) to attack Sisay.
+STACK_ADD: Sisay activated Arbor Elf targeting [Savannah (169)]
+STACK_RESOLVE: Arbor Elf (104) - Untap Savannah (169).
+MANA: Savannah (169) - {T}: Add {G}.
+ZONE_CHANGE: Treasure Token (408) was put into Graveyard from Battlefield.
+LAND: Treasure Token (408) picked {G}
+LAND: Treasure Token (408) picked {G}
+MANA: Treasure Token (408) - {T}, Sacrifice this token: Add one mana of any color.
+MANA: Nykthos, Shrine to Nyx (164) - {T}: Add {C}.
+STACK_ADD: Sisay cast Endurance
+STACK_ADD: Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Endurance (130), Activator: Sisay, SpellAbility: Endurance - Creature 3 / 4]
+STACK_RESOLVE: Endurance - Creature 3 / 4
+STACK_ADD: Sisay triggered Endurance targeting [Yuriko]
+STACK_RESOLVE: When Endurance enters, up to one target player puts all the cards from their graveyard on the bottom of their library in a random order. (Targeting: [[Yuriko]]) [Zone Changer: Endurance (130)]
+PHASE: Winota's Declare Blockers Step
+COMBAT: Sisay didn't block Drannith Magistrate (25). / Sisay didn't block Winota, Joiner of Forces (100). / Sisay didn't block Ranger-Captain of Eos (76). / Sisay didn't block Ethersworn Canonist (30). / Sisay didn't block Witch Enchanter (98).
+PHASE: Winota's Combat Damage Step
+DAMAGE: Drannith Magistrate (25) deals 1 combat damage to Sisay.
+DAMAGE: Winota, Joiner of Forces (100) deals 4 combat damage to Sisay.
+DAMAGE: Ranger-Captain of Eos (76) deals 3 combat damage to Sisay.
+DAMAGE: Ethersworn Canonist (30) deals 2 combat damage to Sisay.
+DAMAGE: Witch Enchanter (98) deals 2 combat damage to Sisay.
+LIFE: Life: Sisay 13 > 1
+TURN: Turn 9 (Sisay)
+PHASE: Sisay's Upkeep step
+STACK_ADD: Sisay triggered Mana Vault
+MANA: Gaea's Cradle (139) - {T}: Add {G} for each creature you control.
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: Sisay]
+PHASE: Sisay's Main phase, precombat
+MANA: Savannah (169) - {T}: Add {G}.
+MANA: Nykthos, Shrine to Nyx (164) - {T}: Add {C}.
+MANA: Emergence Zone (128) - {T}: Add {C}.
+STACK_ADD: Sisay cast Elvish Spirit Guide
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Mana Vault (157) - {T}: Add {C}{C}{C}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Elvish Spirit Guide (127), Activator: Sisay, SpellAbility: Elvish Spirit Guide - Creature 2 / 2]
+STACK_RESOLVE: Elvish Spirit Guide - Creature 2 / 2
+TURN: Turn 9 (Yuriko)
+PHASE: Yuriko's Main phase, precombat
+MANA: Otawara, Soaring City (367) - {T}: Add {U}.
+STACK_ADD: Yuriko cast Brainstorm
+STACK_RESOLVE: Brainstorm (307) - Yuriko draws three cards, then puts two cards from their hand on top of their library in any order.
+PHASE: Yuriko's Declare Attackers Step
+COMBAT: Yuriko assigned Silver-Fur Master (379), Yuriko, the Tiger's Shadow (403), Skullsnatcher (381) and Shadow of Mortality (376) to attack Winota.
+PHASE: Yuriko's Declare Blockers Step
+COMBAT: Winota didn't block Silver-Fur Master (379). / Winota didn't block Yuriko, the Tiger's Shadow (403). / Winota didn't block Skullsnatcher (381). / Winota didn't block Shadow of Mortality (376).
+PHASE: Yuriko's Combat Damage Step
+DAMAGE: Silver-Fur Master (379) deals 2 combat damage to Winota.
+DAMAGE: Yuriko, the Tiger's Shadow (403) deals 2 combat damage to Winota.
+DAMAGE: Skullsnatcher (381) deals 3 combat damage to Winota.
+DAMAGE: Shadow of Mortality (376) deals 7 combat damage to Winota.
+LIFE: Life: Winota 15 > 1
+STACK_ADD: Yuriko triggered Skullsnatcher targeting []
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_ADD: Yuriko triggered Yuriko, the Tiger's Shadow
+MANA: Plains (69) - {T}: Add {W}.
+STACK_ADD: Winota cast Angel's Grace
+STACK_ADD: Yuriko triggered Rhystic Study
+MANA: Mox Amber (56) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Angel's Grace (3), Activator: Winota, SpellAbility: You can't lose the game this turn and your opponents can't win the game this turn. Until end of turn, damage that would reduce your life total to less than 1 reduces it to 1 instead.]
+STACK_RESOLVE: Angel's Grace (3) - You can't lose the game this turn and your opponents can't win the game this turn. Until end of turn, damage that would reduce your life total to less than 1 reduces it to 1 instead.
+LIFE: Life: Winota 1 > -4
+LIFE: Life: Sisay 1 > -4
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Silver-Fur Master (379), Damaged: Winota, Amount: 2]
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+LIFE: Life: Winota -4 > -8
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, the Tiger's Shadow (403), Damaged: Winota, Amount: 2]
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+LIFE: Life: Winota -8 > -15
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Skullsnatcher (381), Damaged: Winota, Amount: 3]
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+STACK_RESOLVE: Whenever Skullsnatcher deals combat damage to a player, exile up to two target cards from that player's graveyard. (Targeting: [[]]) [Damage Source: Skullsnatcher (381), Damaged: Winota, Amount: 3]
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+PHASE: Yuriko's End of Combat Step
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+PHASE: Yuriko's Main phase, postcombat
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: As Sea Gate, Reborn enters, you may pay 3 life. If you don't, it enters tapped.
+LAND: Yuriko played Sea Gate, Reborn (375)
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+PHASE: Yuriko's End step
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+EFFECT_REPLACED: You can't lose the game and your opponents can't win the game.
+PHASE: Yuriko's Cleanup step
+PLAYER_CONTROL: Winota has restored control over themself
+PLAYER_CONTROL: Sisay has restored control over themself
+PLAYER_CONTROL: RogSi has restored control over themself
+PLAYER_CONTROL: Yuriko has restored control over themself
+GAME_OUTCOME: Match Duration 37m : 42s
+GAME_OUTCOME: Winota has lost because life total reached 0
+GAME_OUTCOME: Sisay has lost because life total reached 0
+GAME_OUTCOME: RogSi has lost because life total reached 0
+GAME_OUTCOME: Yuriko has won because all opponents have lost
+MATCH_RESULTS: Winota: 0 Sisay: 0 RogSi: 0 Yuriko: 1

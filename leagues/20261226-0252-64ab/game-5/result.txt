@@ -1,0 +1,14 @@
+Winner: Yuriko Turn 11.
+Kinnan has lost because life total reached 0
+Yuriko has won because all opponents have lost
+RogThras has lost because life total reached 0
+BlueFarm has lost because life total reached 0
+OUTCOME P0 Kinnan: loss
+OUTCOME P1 Yuriko: win
+OUTCOME P2 RogThras: loss
+OUTCOME P3 BlueFarm: loss
+
+P0 Kinnan: decisions 87, tokens executed 151, timeouts 0
+P1 Yuriko: decisions 146, tokens executed 197, timeouts 0
+P2 RogThras: decisions 84, tokens executed 134, timeouts 0
+P3 BlueFarm: decisions 102, tokens executed 115, timeouts 0

@@ -1,0 +1,426 @@
+MULLIGAN: P2 Winota has mulliganed down to 7 cards.
+MULLIGAN: P3 Yuriko has mulliganed down to 7 cards.
+MULLIGAN: P2 Winota has mulliganed down to 6 cards.
+MULLIGAN: P2 Winota has mulliganed down to 5 cards.
+MULLIGAN: P2 Winota has mulliganed down to 4 cards.
+MULLIGAN: P0 Winota has kept a hand of 7 cards
+MULLIGAN: P1 RogSi has kept a hand of 7 cards
+MULLIGAN: P2 Winota has kept a hand of 4 cards
+MULLIGAN: P3 Yuriko has kept a hand of 7 cards
+TURN: Turn 1 (P0 Winota)
+PHASE: P0 Winota's Main phase, precombat
+STACK_ADD: P0 Winota cast Ornithopter
+STACK_RESOLVE: Ornithopter - Creature 0 / 2
+LAND: P0 Winota played Flooded Strand (31)
+LIFE: Life: P0 Winota 40 > 39
+ZONE_CHANGE: Flooded Strand (31) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Winota activated Flooded Strand
+STACK_RESOLVE: Flooded Strand (31) - P0 Winota searches their library for a Plains or Island card, puts it onto the battlefield, then shuffles.
+TURN: Turn 1 (P1 RogSi)
+PHASE: P1 RogSi's Main phase, precombat
+LIFE: Life: P1 RogSi 40 > 38
+EFFECT_REPLACED: As Watery Grave enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: P1 RogSi played Watery Grave (196)
+STACK_ADD: P1 RogSi cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+MANA: Watery Grave (196) - {T}: Add {U}.
+STACK_ADD: P1 RogSi cast Mystic Remora
+STACK_RESOLVE: Mystic Remora
+TURN: Turn 1 (P2 Winota)
+PHASE: P2 Winota's Main phase, precombat
+LAND: P2 Winota played Mountain (255)
+MANA: Mountain (255) - {T}: Add {R}.
+STACK_ADD: P2 Winota cast Ragavan, Nimble Pilferer
+STACK_RESOLVE: Ragavan, Nimble Pilferer - Creature 2 / 1
+TURN: Turn 1 (P3 Yuriko)
+PHASE: P3 Yuriko's Main phase, precombat
+LAND: P3 Yuriko played Prismatic Vista (369)
+LIFE: Life: P3 Yuriko 40 > 39
+ZONE_CHANGE: Prismatic Vista (369) was put into Graveyard from Battlefield.
+STACK_ADD: P3 Yuriko activated Prismatic Vista
+STACK_RESOLVE: Prismatic Vista (369) - P3 Yuriko searches their library for a basic land card, puts it onto the battlefield, then shuffles.
+TURN: Turn 2 (P0 Winota)
+PHASE: P0 Winota's Main phase, precombat
+LAND: P0 Winota played Ancient Tomb (2)
+DAMAGE: Ancient Tomb (2) deals 2 non-combat damage to P0 Winota.
+LIFE: Life: P0 Winota 39 > 37
+MANA: Ancient Tomb (2) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+STACK_ADD: P0 Winota cast Talisman of Conviction
+STACK_ADD: P1 RogSi triggered Mystic Remora
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Talisman of Conviction (91), Activator: P0 Winota, SpellAbility: Talisman of Conviction]
+STACK_RESOLVE: Talisman of Conviction
+TURN: Turn 2 (P1 RogSi)
+PHASE: P1 RogSi's Upkeep step
+STACK_ADD: P1 RogSi triggered Mystic Remora
+MANA: Watery Grave (196) - {T}: Add {B}.
+STACK_RESOLVE: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.) [Phase: P1 RogSi]
+PHASE: P1 RogSi's Main phase, precombat
+LAND: P1 RogSi played Mana Confluence (151)
+STACK_ADD: P1 RogSi cast Mox Amber
+STACK_RESOLVE: Mox Amber
+MANA: Mox Amber (159) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+STACK_ADD: P1 RogSi cast Mana Vault
+MANA: Plateau (71) - {T}: Add {W}.
+STACK_ADD: P0 Winota cast Silence
+STACK_ADD: P1 RogSi triggered Mystic Remora
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Silence (84), Activator: P0 Winota, SpellAbility: Your opponents can't cast spells this turn.]
+STACK_RESOLVE: Silence (84) - Your opponents can't cast spells this turn.
+STACK_RESOLVE: Mana Vault
+TURN: Turn 2 (P2 Winota)
+PHASE: P2 Winota's Main phase, precombat
+LAND: P2 Winota played Ancient Tomb (204)
+PHASE: P2 Winota's Declare Attackers Step
+COMBAT: P2 Winota assigned Ragavan, Nimble Pilferer (277) to attack P3 Yuriko.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 Yuriko cast Yuriko, Hope from the Shadows
+STACK_RESOLVE: Yuriko, Hope from the Shadows - Creature 1 / 1
+STACK_ADD: P3 Yuriko triggered Yuriko, Hope from the Shadows
+STACK_RESOLVE: P3 Yuriko surveiled 2 card(s) to the top of the library
+STACK_RESOLVE: When Yuriko enters, surveil 2. [Zone Changer: Yuriko, Hope from the Shadows (402)]
+PHASE: P2 Winota's Declare Blockers Step
+COMBAT: P3 Yuriko assigned Yuriko, Hope from the Shadows (402) to block Ragavan, Nimble Pilferer (277).
+PHASE: P2 Winota's Combat Damage Step
+DAMAGE: Ragavan, Nimble Pilferer (277) deals 2 damage to Yuriko, Hope from the Shadows (402).
+DAMAGE: Yuriko, Hope from the Shadows (402) deals 1 damage to Ragavan, Nimble Pilferer (277).
+ZONE_CHANGE: Ragavan, Nimble Pilferer (277) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Yuriko, Hope from the Shadows (402) was put into Graveyard from Battlefield.
+TURN: Turn 2 (P3 Yuriko)
+PHASE: P3 Yuriko's Main phase, precombat
+EFFECT_REPLACED: As Boggart Bog enters, you may pay 3 life. If you don't, it enters tapped.
+LAND: P3 Yuriko played Boggart Bog (306)
+TURN: Turn 3 (P0 Winota)
+PHASE: P0 Winota's Main phase, precombat
+LAND: P0 Winota played City of Traitors (19)
+MANA: Plateau (71) - {T}: Add {R}.
+LAND: P0 Winota picked {W}
+LAND: P0 Winota picked {W}
+LAND: P0 Winota picked {W}
+DAMAGE: Talisman of Conviction (91) deals 1 non-combat damage to P0 Winota.
+LIFE: Life: P0 Winota 37 > 36
+MANA: Talisman of Conviction (91) - {T}: Add {R} or {W}. Talisman of Conviction deals 1 damage to you.
+MANA: City of Traitors (19) - {T}: Add {C}{C}.
+STACK_ADD: P0 Winota cast Winota, Joiner of Forces
+STACK_RESOLVE: Winota, Joiner of Forces - Creature 4 / 4
+PHASE: P0 Winota's Declare Attackers Step
+COMBAT: P0 Winota assigned Ornithopter (62) to attack P1 RogSi.
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Ornithopter (62)]
+PHASE: P0 Winota's Declare Blockers Step
+COMBAT: P1 RogSi didn't block Ornithopter (62). / P1 RogSi didn't block Combat Celebrant (20).
+PHASE: P0 Winota's Combat Damage Step
+DAMAGE: Combat Celebrant (20) deals 4 combat damage to P1 RogSi.
+LIFE: Life: P1 RogSi 38 > 34
+TURN: Turn 3 (P1 RogSi)
+PHASE: P1 RogSi's Upkeep step
+STACK_ADD: P1 RogSi triggered Mana Vault
+STACK_ADD: P1 RogSi triggered Mystic Remora
+MANA: Mana Vault (152) - {T}: Add {C}{C}{C}.
+STACK_RESOLVE: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.) [Phase: P1 RogSi]
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P1 RogSi]
+PHASE: P1 RogSi's Draw step
+STACK_ADD: P1 RogSi triggered Mana Vault
+DAMAGE: Mana Vault (152) deals 1 non-combat damage to P1 RogSi.
+LIFE: Life: P1 RogSi 34 > 33
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: P1 RogSi]
+PHASE: P1 RogSi's Main phase, precombat
+LAND: P1 RogSi played Exotic Orchard (130)
+MANA: Exotic Orchard (130) - {T}: Add one mana of any color that a land an opponent controls could produce.
+STACK_ADD: P1 RogSi cast Imperial Seal
+LIFE: Life: P1 RogSi 33 > 31
+STACK_RESOLVE: Imperial Seal (146) - P1 RogSi searches their library for a card, reveals it, puts it, then shuffles. P1 RogSi loses 2 life.
+TURN: Turn 3 (P2 Winota)
+PHASE: P2 Winota's Main phase, precombat
+LAND: P2 Winota played Battlefield Forge (213)
+TURN: Turn 3 (P3 Yuriko)
+PHASE: P3 Yuriko's Main phase, precombat
+LAND: P3 Yuriko played Command Tower (311)
+MANA: Island (347) - {T}: Add {U}.
+MANA: Boggart Bog (306) - {T}: Add {B}.
+LAND: P3 Yuriko picked {U}
+LAND: P3 Yuriko picked {U}
+LAND: P3 Yuriko picked {U}
+MANA: Command Tower (311) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P3 Yuriko cast Yuriko, the Tiger's Shadow
+MANA: Watery Grave (196) - {T}: Add {U}.
+MANA: Mox Amber (159) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+STACK_ADD: P1 RogSi cast Daze targeting [Yuriko, the Tiger's Shadow - Creature 1 / 3]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Daze (123) - Counter Yuriko, the Tiger's Shadow (403) unless its controller pays {1}.
+TURN: Turn 4 (P0 Winota)
+PHASE: P0 Winota's Main phase, precombat
+MANA: Plateau (71) - {T}: Add {W}.
+LAND: P0 Winota picked {W}
+LAND: P0 Winota picked {W}
+LAND: P0 Winota picked {W}
+DAMAGE: Talisman of Conviction (91) deals 1 non-combat damage to P0 Winota.
+LIFE: Life: P0 Winota 36 > 35
+MANA: Talisman of Conviction (91) - {T}: Add {R} or {W}. Talisman of Conviction deals 1 damage to you.
+MANA: City of Traitors (19) - {T}: Add {C}{C}.
+STACK_ADD: P0 Winota cast Adeline, Resplendent Cathar
+STACK_RESOLVE: Adeline, Resplendent Cathar - Creature * / 4
+PHASE: P0 Winota's Declare Attackers Step
+COMBAT: P0 Winota assigned Ornithopter (62), Winota, Joiner of Forces (100) and Combat Celebrant (20) to attack P1 RogSi.
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P0 Winota triggered Adeline, Resplendent Cathar
+STACK_ADD: P0 Winota triggered Combat Celebrant
+STACK_RESOLVE: When you do, untap all other creatures you control and after this phase, there is an additional combat phase.
+STACK_RESOLVE: Whenever you attack, for each opponent, create a 1/1 white Human creature token that's tapped and attacking that player or a planeswalker they control. [Number Attackers: [Ornithopter (62), Winota, Joiner of Forces (100), Combat Celebrant (20)]]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Ornithopter (62)]
+PHASE: P0 Winota's Declare Blockers Step
+COMBAT: P1 RogSi didn't block Ornithopter (62). / P1 RogSi assigned Rograkh, Son of Rohgahh (202) to block Winota, Joiner of Forces (100). / P1 RogSi didn't block Combat Celebrant (20). / P1 RogSi didn't block Human Token (407). / P1 RogSi didn't block Magus of the Moon (49).
+COMBAT: P2 Winota didn't block Human Token (409).
+COMBAT: P3 Yuriko didn't block Human Token (411).
+PHASE: P0 Winota's Combat Damage Step
+DAMAGE: Winota, Joiner of Forces (100) deals 4 damage to Rograkh, Son of Rohgahh (202).
+DAMAGE: Combat Celebrant (20) deals 4 combat damage to P1 RogSi.
+DAMAGE: Human Token (407) deals 1 combat damage to P1 RogSi.
+DAMAGE: Magus of the Moon (49) deals 2 combat damage to P1 RogSi.
+DAMAGE: Human Token (409) deals 1 combat damage to P2 Winota.
+DAMAGE: Human Token (411) deals 1 combat damage to P3 Yuriko.
+LIFE: Life: P1 RogSi 31 > 24
+LIFE: Life: P2 Winota 40 > 39
+LIFE: Life: P3 Yuriko 39 > 38
+ZONE_CHANGE: Rograkh, Son of Rohgahh (202) was put into Graveyard from Battlefield.
+PHASE: P0 Winota's Declare Attackers Step
+COMBAT: P0 Winota assigned Ornithopter (62) and Winota, Joiner of Forces (100) to attack P1 RogSi.
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P0 Winota triggered Adeline, Resplendent Cathar
+STACK_RESOLVE: Whenever you attack, for each opponent, create a 1/1 white Human creature token that's tapped and attacking that player or a planeswalker they control. [Number Attackers: [Ornithopter (62), Winota, Joiner of Forces (100)]]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Ornithopter (62)]
+PHASE: P0 Winota's Declare Blockers Step
+COMBAT: P1 RogSi didn't block Ornithopter (62). / P1 RogSi didn't block Winota, Joiner of Forces (100). / P1 RogSi didn't block Human Token (413). / P1 RogSi didn't block Voice of Victory (95).
+COMBAT: P2 Winota didn't block Human Token (415).
+COMBAT: P3 Yuriko didn't block Human Token (417).
+PHASE: P0 Winota's Combat Damage Step
+DAMAGE: Winota, Joiner of Forces (100) deals 4 combat damage to P1 RogSi.
+DAMAGE: Human Token (413) deals 1 combat damage to P1 RogSi.
+DAMAGE: Voice of Victory (95) deals 1 combat damage to P1 RogSi.
+DAMAGE: Human Token (415) deals 1 combat damage to P2 Winota.
+DAMAGE: Human Token (417) deals 1 combat damage to P3 Yuriko.
+LIFE: Life: P1 RogSi 24 > 18
+LIFE: Life: P2 Winota 39 > 38
+LIFE: Life: P3 Yuriko 38 > 37
+PHASE: P0 Winota's Main phase, postcombat
+LAND: P0 Winota played Battlefield Forge (11)
+MANA: Ancient Tomb (2) - {T}: Add {R}.
+MANA: Battlefield Forge (11) - {T}: Add {R}.
+STACK_ADD: P0 Winota cast Loyal Apprentice
+STACK_RESOLVE: Loyal Apprentice - Creature 2 / 1
+TURN: Turn 4 (P1 RogSi)
+PHASE: P1 RogSi's Upkeep step
+STACK_ADD: P1 RogSi triggered Mana Vault
+STACK_ADD: P1 RogSi triggered Mystic Remora
+ZONE_CHANGE: Mystic Remora (162) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.) [Phase: P1 RogSi]
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P1 RogSi]
+PHASE: P1 RogSi's Draw step
+STACK_ADD: P1 RogSi triggered Mana Vault
+DAMAGE: Mana Vault (152) deals 1 non-combat damage to P1 RogSi.
+LIFE: Life: P1 RogSi 18 > 17
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: P1 RogSi]
+TURN: Turn 4 (P2 Winota)
+TURN: Turn 4 (P3 Yuriko)
+PHASE: P3 Yuriko's Main phase, precombat
+LAND: P3 Yuriko played City of Brass (310)
+MANA: Island (347) - {T}: Add {U}.
+MANA: Boggart Bog (306) - {T}: Add {R}.
+MANA: Command Tower (311) - {T}: Add {R}.
+STACK_ADD: P3 Yuriko cast Rhystic Study
+STACK_RESOLVE: Rhystic Study
+TURN: Turn 5 (P0 Winota)
+PHASE: P0 Winota's Beginning of Combat Step
+STACK_ADD: P0 Winota triggered Loyal Apprentice
+STACK_RESOLVE: Lieutenant — At the beginning of combat on your turn, if you control your commander, create a 1/1 colorless Thopter artifact creature token with flying. That token gains haste until end of turn. [Phase: P0 Winota]
+PHASE: P0 Winota's Declare Attackers Step
+COMBAT: P0 Winota assigned Ornithopter (62), Winota, Joiner of Forces (100), Adeline, Resplendent Cathar (1), Human Token (407), Human Token (409), Human Token (411), Magus of the Moon (49), Human Token (413), Human Token (415), Human Token (417), Voice of Victory (95), Loyal Apprentice (48) and Thopter Token (419) to attack P1 RogSi.
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P0 Winota triggered Voice of Victory
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P0 Winota triggered Adeline, Resplendent Cathar
+STACK_RESOLVE: Whenever you attack, for each opponent, create a 1/1 white Human creature token that's tapped and attacking that player or a planeswalker they control. [Number Attackers: [Ornithopter (62), Winota, Joiner of Forces (100), Adeline, Resplendent Cathar (1), Human Token (407), Human Token (409), Human Token (411), Magus of the Moon (49), Human Token (413), Human Token (415), Human Token (417), Voice of Victory (95), Loyal Apprentice (48), Thopter Token (419)]]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Ornithopter (62)]
+STACK_ADD: P0 Winota triggered Imperial Recruiter
+STACK_RESOLVE: When Imperial Recruiter enters, search your library for a creature card with power 2 or less, reveal it, put it into your hand, then shuffle. [Zone Changer: Imperial Recruiter (41)]
+STACK_RESOLVE: Mobilize 2 (When this creature attacks, create two tapped and attacking 1/1 red Warrior creature tokens. Sacrifice them at the beginning of the next end step.) [Attacker: Voice of Victory (95)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Thopter Token (419)]
+PHASE: P0 Winota's Declare Blockers Step
+COMBAT: P1 RogSi didn't block Ornithopter (62). / P1 RogSi didn't block Winota, Joiner of Forces (100). / P1 RogSi didn't block Adeline, Resplendent Cathar (1). / P1 RogSi didn't block Human Token (407). / P1 RogSi didn't block Human Token (409). / P1 RogSi didn't block Human Token (411). / P1 RogSi didn't block Magus of the Moon (49). / P1 RogSi didn't block Human Token (413). / P1 RogSi didn't block Human Token (415). / P1 RogSi didn't block Human Token (417). / P1 RogSi didn't block Voice of Victory (95). / P1 RogSi didn't block Loyal Apprentice (48). / P1 RogSi didn't block Thopter Token (419). / P1 RogSi didn't block Human Token (421). / P1 RogSi didn't block Imperial Recruiter (41). / P1 RogSi didn't block Warrior Token (427). / P1 RogSi didn't block Warrior Token (428). / P1 RogSi didn't block Myrel, Shield of Argive (59).
+COMBAT: P2 Winota didn't block Human Token (423).
+COMBAT: P3 Yuriko didn't block Human Token (425).
+PHASE: P0 Winota's Combat Damage Step
+DAMAGE: Winota, Joiner of Forces (100) deals 4 combat damage to P1 RogSi.
+DAMAGE: Adeline, Resplendent Cathar (1) deals 21 combat damage to P1 RogSi.
+DAMAGE: Human Token (407) deals 1 combat damage to P1 RogSi.
+DAMAGE: Human Token (409) deals 1 combat damage to P1 RogSi.
+DAMAGE: Human Token (411) deals 1 combat damage to P1 RogSi.
+DAMAGE: Magus of the Moon (49) deals 2 combat damage to P1 RogSi.
+DAMAGE: Human Token (413) deals 1 combat damage to P1 RogSi.
+DAMAGE: Human Token (415) deals 1 combat damage to P1 RogSi.
+DAMAGE: Human Token (417) deals 1 combat damage to P1 RogSi.
+DAMAGE: Voice of Victory (95) deals 1 combat damage to P1 RogSi.
+DAMAGE: Loyal Apprentice (48) deals 2 combat damage to P1 RogSi.
+DAMAGE: Thopter Token (419) deals 1 combat damage to P1 RogSi.
+DAMAGE: Human Token (421) deals 1 combat damage to P1 RogSi.
+DAMAGE: Imperial Recruiter (41) deals 1 combat damage to P1 RogSi.
+DAMAGE: Warrior Token (427) deals 1 combat damage to P1 RogSi.
+DAMAGE: Warrior Token (428) deals 1 combat damage to P1 RogSi.
+DAMAGE: Myrel, Shield of Argive (59) deals 3 combat damage to P1 RogSi.
+DAMAGE: Human Token (423) deals 1 combat damage to P2 Winota.
+DAMAGE: Human Token (425) deals 1 combat damage to P3 Yuriko.
+LIFE: Life: P1 RogSi 17 > -27
+LIFE: Life: P2 Winota 38 > 37
+LIFE: Life: P3 Yuriko 37 > 36
+PHASE: P0 Winota's Main phase, postcombat
+LAND: P0 Winota picked {W}
+LAND: P0 Winota picked {W}
+DAMAGE: Talisman of Conviction (91) deals 1 non-combat damage to P0 Winota.
+LIFE: Life: P0 Winota 35 > 34
+MANA: Talisman of Conviction (91) - {T}: Add {R} or {W}. Talisman of Conviction deals 1 damage to you.
+MANA: Plateau (71) - {T}: Add {R}.
+STACK_ADD: P0 Winota cast Drannith Magistrate
+STACK_ADD: P3 Yuriko triggered Rhystic Study
+MANA: Ancient Tomb (2) - {T}: Add {R}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Drannith Magistrate (25), Activator: P0 Winota, SpellAbility: Drannith Magistrate - Creature 1 / 3]
+STACK_RESOLVE: Drannith Magistrate - Creature 1 / 3
+MANA: City of Traitors (19) - {T}: Add {R}.
+STACK_ADD: P0 Winota cast Sol Ring
+STACK_ADD: P3 Yuriko triggered Rhystic Study
+MANA: Battlefield Forge (11) - {T}: Add {R}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Sol Ring (86), Activator: P0 Winota, SpellAbility: Sol Ring]
+STACK_RESOLVE: Sol Ring
+PHASE: P0 Winota's End step
+STACK_ADD: P0 Winota triggered Voice of Victory
+ZONE_CHANGE: Warrior Token (427) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Warrior Token (428) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Sacrifice Warrior Token (427) and Warrior Token (428) at the beginning of the next end step. ([Warrior Token (427), Warrior Token (428)]) [Phase: P0 Winota]
+TURN: Turn 5 (P2 Winota)
+PHASE: P2 Winota's Main phase, precombat
+MANA: Mountain (255) - {T}: Add {R}.
+MANA: Ancient Tomb (204) - {T}: Add {R}.
+STACK_ADD: P2 Winota cast Cursed Totem
+STACK_ADD: P3 Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Cursed Totem (224), Activator: P2 Winota, SpellAbility: Cursed Totem]
+STACK_RESOLVE: Cursed Totem
+TURN: Turn 5 (P3 Yuriko)
+TURN: Turn 6 (P0 Winota)
+PHASE: P0 Winota's Beginning of Combat Step
+STACK_ADD: P0 Winota triggered Loyal Apprentice
+STACK_RESOLVE: Lieutenant — At the beginning of combat on your turn, if you control your commander, create a 1/1 colorless Thopter artifact creature token with flying. That token gains haste until end of turn. [Phase: P0 Winota]
+PHASE: P0 Winota's Declare Attackers Step
+COMBAT: P0 Winota assigned Adeline, Resplendent Cathar (1), Winota, Joiner of Forces (100), Combat Celebrant (20), Myrel, Shield of Argive (59), Magus of the Moon (49), Voice of Victory (95), Loyal Apprentice (48), Thopter Token (419), Thopter Token (430), Imperial Recruiter (41), Drannith Magistrate (25), Ornithopter (62), Human Token (407), Human Token (409), Human Token (411) and Human Token (413) to attack P2 Winota. / P0 Winota assigned Human Token (415), Human Token (417), Human Token (421), Human Token (423) and Human Token (425) to attack P3 Yuriko.
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P0 Winota triggered Voice of Victory
+STACK_ADD: P0 Winota triggered Myrel, Shield of Argive
+STACK_ADD: P0 Winota triggered Adeline, Resplendent Cathar
+STACK_ADD: P0 Winota triggered Combat Celebrant
+STACK_RESOLVE: When you do, untap all other creatures you control and after this phase, there is an additional combat phase.
+STACK_RESOLVE: Whenever you attack, for each opponent, create a 1/1 white Human creature token that's tapped and attacking that player or a planeswalker they control. [Number Attackers: [Adeline, Resplendent Cathar (1), Winota, Joiner of Forces (100), Combat Celebrant (20), Myrel, Shield of Argive (59), Magus of the Moon (49), Voice of Victory (95), Loyal Apprentice (48), Thopter Token (419), Thopter Token (430), Imperial Recruiter (41), Drannith Magistrate (25), Ornithopter (62), Human Token (407), Human Token (409), Human Token (411), Human Token (413), Human Token (415), Human Token (417), Human Token (421), Human Token (423), Human Token (425)]]
+STACK_RESOLVE: Whenever Myrel, Shield of Argive attacks, create X 1/1 colorless Soldier artifact creature tokens, where X is the number of Soldiers you control. [Attacker: Myrel, Shield of Argive (59)]
+STACK_RESOLVE: Mobilize 2 (When this creature attacks, create two tapped and attacking 1/1 red Warrior creature tokens. Sacrifice them at the beginning of the next end step.) [Attacker: Voice of Victory (95)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Thopter Token (419)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Thopter Token (430)]
+STACK_ADD: P0 Winota triggered Recruiter of the Guard
+STACK_RESOLVE: When Recruiter of the Guard enters, you may search your library for a creature card with toughness 2 or less, reveal it, put it into your hand, then shuffle. [Zone Changer: Recruiter of the Guard (77)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Ornithopter (62)]
+PHASE: P0 Winota's Declare Blockers Step
+COMBAT: P2 Winota didn't block Adeline, Resplendent Cathar (1). / P2 Winota didn't block Winota, Joiner of Forces (100). / P2 Winota didn't block Combat Celebrant (20). / P2 Winota didn't block Myrel, Shield of Argive (59). / P2 Winota didn't block Magus of the Moon (49). / P2 Winota didn't block Voice of Victory (95). / P2 Winota didn't block Loyal Apprentice (48). / P2 Winota didn't block Thopter Token (419). / P2 Winota didn't block Thopter Token (430). / P2 Winota didn't block Imperial Recruiter (41). / P2 Winota didn't block Drannith Magistrate (25). / P2 Winota didn't block Ornithopter (62). / P2 Winota didn't block Human Token (407). / P2 Winota didn't block Human Token (409). / P2 Winota didn't block Human Token (411). / P2 Winota didn't block Human Token (413). / P2 Winota didn't block Human Token (432). / P2 Winota didn't block Recruiter of the Guard (77).
+COMBAT: P3 Yuriko didn't block Human Token (415). / P3 Yuriko didn't block Human Token (417). / P3 Yuriko didn't block Human Token (421). / P3 Yuriko didn't block Human Token (423). / P3 Yuriko didn't block Human Token (425). / P3 Yuriko didn't block Human Token (434). / P3 Yuriko didn't block Warrior Token (438). / P3 Yuriko didn't block Warrior Token (439). / P3 Yuriko didn't block Blade Historian (12).
+PHASE: P0 Winota's First Strike Damage Step
+DAMAGE: Adeline, Resplendent Cathar (1) deals 28 combat damage to P2 Winota.
+DAMAGE: Winota, Joiner of Forces (100) deals 4 combat damage to P2 Winota.
+DAMAGE: Combat Celebrant (20) deals 4 combat damage to P2 Winota.
+DAMAGE: Myrel, Shield of Argive (59) deals 3 combat damage to P2 Winota.
+DAMAGE: Magus of the Moon (49) deals 2 combat damage to P2 Winota.
+DAMAGE: Voice of Victory (95) deals 1 combat damage to P2 Winota.
+DAMAGE: Loyal Apprentice (48) deals 2 combat damage to P2 Winota.
+DAMAGE: Thopter Token (419) deals 1 combat damage to P2 Winota.
+DAMAGE: Thopter Token (430) deals 1 combat damage to P2 Winota.
+DAMAGE: Imperial Recruiter (41) deals 1 combat damage to P2 Winota.
+DAMAGE: Drannith Magistrate (25) deals 1 combat damage to P2 Winota.
+DAMAGE: Human Token (407) deals 1 combat damage to P2 Winota.
+DAMAGE: Human Token (409) deals 1 combat damage to P2 Winota.
+DAMAGE: Human Token (411) deals 1 combat damage to P2 Winota.
+DAMAGE: Human Token (413) deals 1 combat damage to P2 Winota.
+DAMAGE: Human Token (432) deals 1 combat damage to P2 Winota.
+DAMAGE: Recruiter of the Guard (77) deals 1 combat damage to P2 Winota.
+DAMAGE: Human Token (415) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Human Token (417) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Human Token (421) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Human Token (423) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Human Token (425) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Human Token (434) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Warrior Token (438) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Warrior Token (439) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Blade Historian (12) deals 2 combat damage to P3 Yuriko.
+LIFE: Life: P2 Winota 37 > -17
+LIFE: Life: P3 Yuriko 36 > 26
+PHASE: P0 Winota's Combat Damage Step
+DAMAGE: Human Token (415) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Human Token (417) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Human Token (421) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Human Token (423) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Human Token (425) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Human Token (434) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Warrior Token (438) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Warrior Token (439) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Blade Historian (12) deals 2 combat damage to P3 Yuriko.
+LIFE: Life: P3 Yuriko 26 > 16
+PHASE: AdditionalP0 Winota's Beginning of Combat Step
+STACK_ADD: P0 Winota triggered Loyal Apprentice
+STACK_RESOLVE: Lieutenant — At the beginning of combat on your turn, if you control your commander, create a 1/1 colorless Thopter artifact creature token with flying. That token gains haste until end of turn. [Phase: P0 Winota]
+PHASE: P0 Winota's Declare Attackers Step
+COMBAT: P0 Winota assigned Ornithopter (62), Winota, Joiner of Forces (100), Adeline, Resplendent Cathar (1), Human Token (407), Human Token (409), Human Token (411), Human Token (413), Human Token (415), Human Token (417), Human Token (421), Human Token (423), Human Token (425), Magus of the Moon (49), Voice of Victory (95), Loyal Apprentice (48), Thopter Token (419), Imperial Recruiter (41), Myrel, Shield of Argive (59), Drannith Magistrate (25), Thopter Token (430) and Thopter Token (441) to attack P3 Yuriko.
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P0 Winota triggered Myrel, Shield of Argive
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P0 Winota triggered Voice of Victory
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P0 Winota triggered Adeline, Resplendent Cathar
+STACK_RESOLVE: Whenever you attack, for each opponent, create a 1/1 white Human creature token that's tapped and attacking that player or a planeswalker they control. [Number Attackers: [Ornithopter (62), Winota, Joiner of Forces (100), Adeline, Resplendent Cathar (1), Human Token (407), Human Token (409), Human Token (411), Human Token (413), Human Token (415), Human Token (417), Human Token (421), Human Token (423), Human Token (425), Magus of the Moon (49), Voice of Victory (95), Loyal Apprentice (48), Thopter Token (419), Imperial Recruiter (41), Myrel, Shield of Argive (59), Drannith Magistrate (25), Thopter Token (430), Thopter Token (441)]]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Ornithopter (62)]
+STACK_RESOLVE: Mobilize 2 (When this creature attacks, create two tapped and attacking 1/1 red Warrior creature tokens. Sacrifice them at the beginning of the next end step.) [Attacker: Voice of Victory (95)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Thopter Token (419)]
+STACK_RESOLVE: Whenever Myrel, Shield of Argive attacks, create X 1/1 colorless Soldier artifact creature tokens, where X is the number of Soldiers you control. [Attacker: Myrel, Shield of Argive (59)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Thopter Token (430)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Thopter Token (441)]
+PHASE: P0 Winota's Declare Blockers Step
+COMBAT: P3 Yuriko didn't block Ornithopter (62). / P3 Yuriko didn't block Winota, Joiner of Forces (100). / P3 Yuriko didn't block Adeline, Resplendent Cathar (1). / P3 Yuriko didn't block Human Token (407). / P3 Yuriko didn't block Human Token (409). / P3 Yuriko didn't block Human Token (411). / P3 Yuriko didn't block Human Token (413). / P3 Yuriko didn't block Human Token (415). / P3 Yuriko didn't block Human Token (417). / P3 Yuriko didn't block Human Token (421). / P3 Yuriko didn't block Human Token (423). / P3 Yuriko didn't block Human Token (425). / P3 Yuriko didn't block Magus of the Moon (49). / P3 Yuriko didn't block Voice of Victory (95). / P3 Yuriko didn't block Loyal Apprentice (48). / P3 Yuriko didn't block Thopter Token (419). / P3 Yuriko didn't block Imperial Recruiter (41). / P3 Yuriko didn't block Myrel, Shield of Argive (59). / P3 Yuriko didn't block Drannith Magistrate (25). / P3 Yuriko didn't block Thopter Token (430). / P3 Yuriko didn't block Thopter Token (441). / P3 Yuriko didn't block Human Token (443). / P3 Yuriko didn't block Warrior Token (445). / P3 Yuriko didn't block Warrior Token (446). / P3 Yuriko didn't block Boromir, Warden of the Tower (15).
+PHASE: P0 Winota's First Strike Damage Step
+DAMAGE: Winota, Joiner of Forces (100) deals 4 combat damage to P3 Yuriko.
+DAMAGE: Adeline, Resplendent Cathar (1) deals 37 combat damage to P3 Yuriko.
+DAMAGE: Human Token (407) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Human Token (409) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Human Token (411) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Human Token (413) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Human Token (415) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Human Token (417) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Human Token (421) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Human Token (423) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Human Token (425) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Magus of the Moon (49) deals 2 combat damage to P3 Yuriko.
+DAMAGE: Voice of Victory (95) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Loyal Apprentice (48) deals 2 combat damage to P3 Yuriko.
+DAMAGE: Thopter Token (419) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Imperial Recruiter (41) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Myrel, Shield of Argive (59) deals 3 combat damage to P3 Yuriko.
+DAMAGE: Drannith Magistrate (25) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Thopter Token (430) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Thopter Token (441) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Human Token (443) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Warrior Token (445) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Warrior Token (446) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Boromir, Warden of the Tower (15) deals 3 combat damage to P3 Yuriko.
+LIFE: Life: P3 Yuriko 16 > -53
+PLAYER_CONTROL: P0 Winota has restored control over themself
+PLAYER_CONTROL: P1 RogSi has restored control over themself
+PLAYER_CONTROL: P2 Winota has restored control over themself
+PLAYER_CONTROL: P3 Yuriko has restored control over themself
+GAME_OUTCOME: Match Duration 11m : 07s
+GAME_OUTCOME: P0 Winota has won because all opponents have lost
+GAME_OUTCOME: P1 RogSi has lost because life total reached 0
+GAME_OUTCOME: P2 Winota has lost because life total reached 0
+GAME_OUTCOME: P3 Yuriko has lost because life total reached 0
+MATCH_RESULTS: P0 Winota: 1 P1 RogSi: 0 P2 Winota: 0 P3 Yuriko: 0

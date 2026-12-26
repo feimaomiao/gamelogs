@@ -1,0 +1,14 @@
+Winner: P0 BlueFarm Turn 6.
+P0 BlueFarm has won due to effect of 'Thassa's Oracle'
+P1 Kinnan has lost because an opponent has won by spell 'Thassa's Oracle'
+P2 BlueFarm has lost because an opponent has won by spell 'Thassa's Oracle'
+P3 Tayam has lost because an opponent has won by spell 'Thassa's Oracle'
+OUTCOME P0 BlueFarm: win
+OUTCOME P1 Kinnan: loss
+OUTCOME P2 BlueFarm: loss
+OUTCOME P3 Tayam: loss
+
+P0 BlueFarm: decisions 104, tokens executed 180, timeouts 0
+P1 Kinnan: decisions 36, tokens executed 48, timeouts 0
+P2 BlueFarm: decisions 48, tokens executed 50, timeouts 0
+P3 Tayam: decisions 72, tokens executed 86, timeouts 0

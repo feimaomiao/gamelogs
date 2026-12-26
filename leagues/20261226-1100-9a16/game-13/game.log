@@ -1,0 +1,2514 @@
+MULLIGAN: P0 RogSi has mulliganed down to 7 cards.
+MULLIGAN: P1 BlueFarm has mulliganed down to 7 cards.
+MULLIGAN: P2 Tayam has mulliganed down to 7 cards.
+MULLIGAN: P3 Winota has mulliganed down to 7 cards.
+MULLIGAN: P0 RogSi has mulliganed down to 6 cards.
+MULLIGAN: P2 Tayam has mulliganed down to 6 cards.
+MULLIGAN: P0 RogSi has kept a hand of 6 cards
+MULLIGAN: P1 BlueFarm has kept a hand of 7 cards
+MULLIGAN: P2 Tayam has kept a hand of 6 cards
+MULLIGAN: P3 Winota has kept a hand of 7 cards
+TURN: Turn 1 (P0 RogSi)
+PHASE: P0 RogSi's Main phase, precombat
+EFFECT_REPLACED: This land enters tapped unless it's your first, second, or third turn of the game.
+LAND: P0 RogSi played Starting Town (82)
+STACK_ADD: P0 RogSi cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 1 (P1 BlueFarm)
+PHASE: P1 BlueFarm's Main phase, precombat
+LAND: P1 BlueFarm played Tundra (189)
+MANA: Tundra (189) - {T}: Add {W}.
+MANA: Tundra (189) - {T}: Add {U}.
+STACK_ADD: P1 BlueFarm cast Mystic Remora
+STACK_RESOLVE: Mystic Remora
+TURN: Turn 1 (P2 Tayam)
+PHASE: P2 Tayam's Main phase, precombat
+LAND: P2 Tayam played Savannah (278)
+MANA: Savannah (278) - {T}: Add {G}.
+STACK_ADD: P2 Tayam cast Elvish Mystic
+STACK_RESOLVE: Elvish Mystic - Creature 1 / 1
+TURN: Turn 1 (P3 Winota)
+PHASE: P3 Winota's Main phase, precombat
+EFFECT_REPLACED: Spectator Seating enters tapped unless you have two or more opponents.
+LAND: P3 Winota played Spectator Seating (391)
+LAND: P3 Winota picked {W}
+LAND: P3 Winota picked {W}
+LAND: P3 Winota picked {W}
+MANA: Spectator Seating (391) - {T}: Add {R} or {W}.
+STACK_ADD: P3 Winota cast Esper Sentinel
+STACK_RESOLVE: Esper Sentinel - Creature 1 / 1
+TURN: Turn 2 (P0 RogSi)
+PHASE: P0 RogSi's Main phase, precombat
+LAND: P0 RogSi played City of Traitors (17)
+LIFE: Life: P0 RogSi 40 > 39
+LAND: Starting Town (82) picked {R}
+LAND: Starting Town (82) picked {R}
+LAND: Starting Town (82) picked {R}
+MANA: Starting Town (82) - {T}, Pay 1 life: Add one mana of any color.
+STACK_ADD: P0 RogSi cast Gamble
+STACK_ADD: P1 BlueFarm triggered Mystic Remora
+STACK_ADD: P3 Winota triggered Esper Sentinel
+MANA: City of Traitors (17) - {T}: Add {C}{C}.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Gamble (39), Activator: P0 RogSi, SpellAbility: Search your library for a card, put that card into your hand, discard a card at random, then shuffle.  ]
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Gamble (39), Activator: P0 RogSi, SpellAbility: Search your library for a card, put that card into your hand, discard a card at random, then shuffle.  ]
+DISCARD: P0 RogSi discards Necropotence (63).
+STACK_RESOLVE: Gamble (39) - P0 RogSi searches their library for a card, reveals it, puts it into their hand, then shuffles. P0 RogSi discards a card at random. P0 RogSi shuffles their library.
+TURN: Turn 2 (P1 BlueFarm)
+PHASE: P1 BlueFarm's Upkeep step
+STACK_ADD: P1 BlueFarm triggered Mystic Remora
+MANA: Tundra (189) - {T}: Add {U}.
+STACK_RESOLVE: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.) [Phase: P1 BlueFarm]
+PHASE: P1 BlueFarm's Main phase, precombat
+LAND: P1 BlueFarm played City of Brass (117)
+LAND: City of Brass (117) picked {R}
+LAND: City of Brass (117) picked {R}
+LAND: City of Brass (117) picked {R}
+MANA: City of Brass (117) - {T}: Add one mana of any color.
+STACK_ADD: P1 BlueFarm cast Ragavan, Nimble Pilferer
+STACK_ADD: P1 BlueFarm triggered City of Brass
+DAMAGE: City of Brass (117) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 40 > 39
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (117)]
+STACK_RESOLVE: Ragavan, Nimble Pilferer - Creature 2 / 1
+TURN: Turn 2 (P2 Tayam)
+PHASE: P2 Tayam's Main phase, precombat
+EFFECT_REPLACED: Shifting Woodland enters tapped unless you control a Forest.
+LAND: P2 Tayam played Shifting Woodland (283)
+MANA: Savannah (278) - {T}: Add {W}.
+MANA: Shifting Woodland (283) - {T}: Add {G}.
+MANA: Elvish Mystic (237) - {T}: Add {G}.
+STACK_ADD: P2 Tayam cast Faeburrow Elder
+STACK_RESOLVE: Faeburrow Elder - Creature 0 / 0
+TURN: Turn 2 (P3 Winota)
+PHASE: P3 Winota's Main phase, precombat
+LAND: P3 Winota played Battlefield Forge (314)
+MANA: Battlefield Forge (314) - {T}: Add {C}.
+LAND: P3 Winota picked {W}
+LAND: P3 Winota picked {W}
+LAND: P3 Winota picked {W}
+MANA: Spectator Seating (391) - {T}: Add {R} or {W}.
+STACK_ADD: P3 Winota cast Spirit of the Labyrinth
+STACK_RESOLVE: Spirit of the Labyrinth - Creature 3 / 1
+TURN: Turn 3 (P0 RogSi)
+TURN: Turn 3 (P1 BlueFarm)
+PHASE: P1 BlueFarm's Upkeep step
+STACK_ADD: P1 BlueFarm triggered Mystic Remora
+ZONE_CHANGE: Mystic Remora (159) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.) [Phase: P1 BlueFarm]
+PHASE: P1 BlueFarm's Main phase, precombat
+LAND: P1 BlueFarm played Marsh Flats (151)
+LIFE: Life: P1 BlueFarm 39 > 38
+ZONE_CHANGE: Marsh Flats (151) was put into Graveyard from Battlefield.
+STACK_ADD: P1 BlueFarm activated Marsh Flats
+STACK_RESOLVE: Marsh Flats (151) - P1 BlueFarm searches their library for a Plains or Swamp card, puts it onto the battlefield, then shuffles.
+MANA: Tundra (189) - {T}: Add {W}.
+MANA: Underground Sea (190) - {T}: Add {B}.
+LAND: City of Brass (117) picked {R}
+LAND: City of Brass (117) picked {R}
+LAND: City of Brass (117) picked {R}
+MANA: City of Brass (117) - {T}: Add one mana of any color.
+STACK_ADD: P1 BlueFarm cast Tymna the Weaver
+STACK_ADD: P1 BlueFarm triggered City of Brass
+DAMAGE: City of Brass (117) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 38 > 37
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (117)]
+STACK_RESOLVE: Tymna the Weaver - Creature 2 / 2
+PHASE: P1 BlueFarm's Main phase, postcombat
+STACK_ADD: P1 BlueFarm triggered Tymna the Weaver
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: P1 BlueFarm]
+PHASE: P1 BlueFarm's End step
+LIFE: Life: P0 RogSi 39 > 38
+LAND: Starting Town (82) picked {B}
+LAND: Starting Town (82) picked {B}
+LAND: Starting Town (82) picked {B}
+MANA: Starting Town (82) - {T}, Pay 1 life: Add one mana of any color.
+MANA: City of Traitors (17) - {T}: Add {C}{C}.
+STACK_ADD: P0 RogSi cast Opposition Agent
+STACK_RESOLVE: Opposition Agent - Creature 3 / 2
+TURN: Turn 3 (P2 Tayam)
+PHASE: P2 Tayam's Main phase, precombat
+LAND: P2 Tayam played Talon Gates of Madara (288)
+STACK_ADD: P2 Tayam triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (288)]
+MANA: Elvish Mystic (237) - {T}: Add {G}.
+LAND: Talon Gates of Madara (288) picked {B}
+LAND: Talon Gates of Madara (288) picked {B}
+LAND: Talon Gates of Madara (288) picked {B}
+MANA: Talon Gates of Madara (288) - {1}, {T}: Add one mana of any color.
+MANA: Faeburrow Elder (242) - {T}: For each color among permanents you control, add one mana of that color.
+MANA: Savannah (278) - {T}: Add {G}.
+STACK_ADD: P2 Tayam cast Tayam, Luminous Enigma
+STACK_RESOLVE: Tayam, Luminous Enigma - Creature 3 / 3
+TURN: Turn 3 (P3 Winota)
+PHASE: P3 Winota's Main phase, precombat
+LAND: P3 Winota played Plateau (374)
+MANA: Battlefield Forge (314) - {T}: Add {C}.
+LAND: P3 Winota picked {W}
+LAND: P3 Winota picked {W}
+LAND: P3 Winota picked {W}
+MANA: Spectator Seating (391) - {T}: Add {R} or {W}.
+MANA: Plateau (374) - {T}: Add {W}.
+STACK_ADD: P3 Winota cast Sanctum Prelate
+EFFECT_REPLACED: As Sanctum Prelate enters, choose a number.
+STACK_RESOLVE: Sanctum Prelate - Creature 2 / 2
+TURN: Turn 4 (P0 RogSi)
+PHASE: P0 RogSi's Main phase, precombat
+MANA: City of Traitors (17) - {T}: Add {C}{C}.
+LAND: P0 RogSi played Flooded Strand (35)
+STACK_ADD: P0 RogSi triggered City of Traitors
+LIFE: Life: P0 RogSi 38 > 37
+ZONE_CHANGE: Flooded Strand (35) was put into Graveyard from Battlefield.
+STACK_ADD: P0 RogSi activated Flooded Strand
+STACK_RESOLVE: Flooded Strand (35) - P0 RogSi searches their library for a Plains or Island card, puts it onto the battlefield, then shuffles.
+ZONE_CHANGE: City of Traitors (17) was put into Graveyard from Battlefield.
+STACK_RESOLVE: When you play another land, sacrifice City of Traitors. [Land played: Flooded Strand (35)]
+MANA: Underground Sea (88) - {T}: Add {U}.
+LIFE: Life: P0 RogSi 37 > 36
+LAND: Starting Town (82) picked {B}
+LAND: Starting Town (82) picked {B}
+LAND: Starting Town (82) picked {B}
+MANA: Starting Town (82) - {T}, Pay 1 life: Add one mana of any color.
+STACK_ADD: P0 RogSi cast Silas Renn, Seeker Adept
+STACK_RESOLVE: Silas Renn, Seeker Adept - Creature 2 / 2
+TURN: Turn 4 (P1 BlueFarm)
+PHASE: P1 BlueFarm's Main phase, precombat
+LAND: P1 BlueFarm played Ancient Tomb (104)
+LAND: City of Brass (117) picked {R}
+LAND: City of Brass (117) picked {R}
+LAND: City of Brass (117) picked {R}
+MANA: City of Brass (117) - {T}: Add one mana of any color.
+MANA: Tundra (189) - {T}: Add {U}.
+DAMAGE: Ancient Tomb (104) deals 2 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 37 > 35
+MANA: Ancient Tomb (104) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+MANA: Underground Sea (190) - {T}: Add {B}.
+STACK_ADD: P1 BlueFarm cast Kraum, Ludevic's Opus
+STACK_ADD: P1 BlueFarm triggered City of Brass
+DAMAGE: City of Brass (117) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 35 > 34
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (117)]
+STACK_RESOLVE: Kraum, Ludevic's Opus - Creature 4 / 4
+PHASE: P1 BlueFarm's Declare Attackers Step
+COMBAT: P1 BlueFarm assigned Kraum, Ludevic's Opus (200) to attack P0 RogSi.
+PHASE: P1 BlueFarm's Declare Blockers Step
+COMBAT: P0 RogSi didn't block Kraum, Ludevic's Opus (200).
+PHASE: P1 BlueFarm's Combat Damage Step
+DAMAGE: Kraum, Ludevic's Opus (200) deals 4 combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 36 > 32
+PHASE: P1 BlueFarm's Main phase, postcombat
+STACK_ADD: P1 BlueFarm triggered Tymna the Weaver
+LIFE: Life: P1 BlueFarm 34 > 33
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: P1 BlueFarm]
+TURN: Turn 4 (P2 Tayam)
+PHASE: P2 Tayam's Main phase, precombat
+LAND: P2 Tayam played Centaur Garden (222)
+MANA: Elvish Mystic (237) - {T}: Add {G}.
+MANA: Savannah (278) - {T}: Add {W}.
+STACK_ADD: P2 Tayam cast Bloom Tender
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Bloom Tender - Creature 1 / 1
+MANA: Shifting Woodland (283) - {T}: Add {G}.
+MANA: Talon Gates of Madara (288) - {T}: Add {C}.
+STACK_ADD: P2 Tayam cast Devoted Druid
+STACK_ADD: P1 BlueFarm triggered Kraum, Ludevic's Opus
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Devoted Druid (231), Activator: P2 Tayam, SpellAbility: Devoted Druid - Creature 0 / 2]
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Devoted Druid - Creature 0 / 2
+TURN: Turn 4 (P3 Winota)
+PHASE: P3 Winota's Main phase, precombat
+LAND: P3 Winota played Mountain (357)
+MANA: Battlefield Forge (314) - {T}: Add {C}.
+MANA: Plateau (374) - {T}: Add {R}.
+LAND: P3 Winota picked {W}
+LAND: P3 Winota picked {W}
+LAND: P3 Winota picked {W}
+MANA: Spectator Seating (391) - {T}: Add {R} or {W}.
+MANA: Mountain (357) - {T}: Add {R}.
+STACK_ADD: P3 Winota cast Winota, Joiner of Forces
+STACK_RESOLVE: Winota, Joiner of Forces - Creature 4 / 4
+PHASE: P3 Winota's Declare Attackers Step
+COMBAT: P3 Winota assigned Spirit of the Labyrinth (392) to attack P0 RogSi.
+STACK_ADD: P3 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Spirit of the Labyrinth (392)]
+PHASE: P3 Winota's Declare Blockers Step
+COMBAT: P0 RogSi didn't block Spirit of the Labyrinth (392).
+PHASE: P3 Winota's Combat Damage Step
+DAMAGE: Spirit of the Labyrinth (392) deals 3 combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 32 > 29
+TURN: Turn 5 (P0 RogSi)
+TURN: Turn 5 (P1 BlueFarm)
+PHASE: P1 BlueFarm's Main phase, precombat
+LAND: P1 BlueFarm played Gemstone Caverns (137)
+MANA: Simian Spirit Guide (179) - Exile Simian Spirit Guide from your hand: Add {R}.
+LAND: City of Brass (117) picked {R}
+LAND: City of Brass (117) picked {R}
+LAND: City of Brass (117) picked {R}
+MANA: City of Brass (117) - {T}: Add one mana of any color.
+STACK_ADD: P1 BlueFarm cast Hexing Squelcher
+STACK_ADD: P1 BlueFarm triggered City of Brass
+DAMAGE: City of Brass (117) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 33 > 32
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (117)]
+STACK_RESOLVE: Hexing Squelcher - Creature 2 / 2
+MANA: Underground Sea (190) - {T}: Add {U}.
+DAMAGE: Ancient Tomb (104) deals 2 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 32 > 30
+MANA: Ancient Tomb (104) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+MANA: Gemstone Caverns (137) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+MANA: Tundra (189) - {T}: Add {U}.
+STACK_ADD: P1 BlueFarm cast Mockingbird
+EFFECT_REPLACED: You may have Winota, Joiner of Forces enter the battlefield as a copy of any creature on the battlefield with mana value less than or equal to the amount of mana spent to cast Winota, Joiner of Forces, except it's a Bird in addition to its other types and it has flying.
+STACK_RESOLVE: Mockingbird - Creature 1 / 1 (X=4)
+PHASE: P1 BlueFarm's Declare Attackers Step
+COMBAT: P1 BlueFarm assigned Kraum, Ludevic's Opus (200) to attack P0 RogSi.
+STACK_ADD: P1 BlueFarm triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Kraum, Ludevic's Opus (200)]
+PHASE: P1 BlueFarm's Declare Blockers Step
+COMBAT: P0 RogSi didn't block Kraum, Ludevic's Opus (200).
+PHASE: P1 BlueFarm's Combat Damage Step
+DAMAGE: Kraum, Ludevic's Opus (200) deals 4 combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 29 > 25
+PHASE: P1 BlueFarm's Main phase, postcombat
+STACK_ADD: P1 BlueFarm triggered Tymna the Weaver
+LIFE: Life: P1 BlueFarm 30 > 29
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: P1 BlueFarm]
+PHASE: P1 BlueFarm's End step
+STACK_ADD: P2 Tayam activated Devoted Druid
+MANA: Underground Sea (88) - {T}: Add {U}.
+MANA: Starting Town (82) - {T}: Add {C}.
+STACK_ADD: P0 RogSi cast Borne Upon a Wind
+STACK_ADD: P3 Winota triggered Esper Sentinel
+MANA: Faeburrow Elder (242) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Shang-Chi, Master of Kung Fu (282), Quirion Ranger (274) and Patrol Signaler (269).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Borne Upon a Wind (11), Activator: P0 RogSi, SpellAbility: You may cast spells this turn as though they had flash. Draw a card.]
+STACK_RESOLVE: Borne Upon a Wind (11) - You may cast spells this turn as though they had flash. P0 RogSi draws a card.
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+TURN: Turn 5 (P2 Tayam)
+PHASE: P2 Tayam's Main phase, precombat
+EFFECT_REPLACED: As Overgrown Tomb enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: P2 Tayam played Overgrown Tomb (268)
+TURN: Turn 5 (P3 Winota)
+PHASE: P3 Winota's Main phase, precombat
+LAND: P3 Winota played Eiganjo, Seat of the Empire (330)
+MANA: Battlefield Forge (314) - {T}: Add {C}.
+LAND: P3 Winota picked {W}
+LAND: P3 Winota picked {W}
+LAND: P3 Winota picked {W}
+MANA: Spectator Seating (391) - {T}: Add {R} or {W}.
+MANA: Plateau (374) - {T}: Add {R}.
+MANA: Mountain (357) - {T}: Add {R}.
+STACK_ADD: P3 Winota cast Myrel, Shield of Argive
+STACK_RESOLVE: Myrel, Shield of Argive - Creature 3 / 4
+MANA: Eiganjo, Seat of the Empire (330) - {T}: Add {W}.
+STACK_ADD: P3 Winota cast Gingerbrute
+STACK_ADD: P1 BlueFarm triggered Kraum, Ludevic's Opus
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Gingerbrute (337), Activator: P3 Winota, SpellAbility: Gingerbrute - Creature 1 / 1]
+STACK_RESOLVE: Gingerbrute - Creature 1 / 1
+PHASE: P3 Winota's Declare Attackers Step
+COMBAT: P3 Winota assigned Spirit of the Labyrinth (392) and Gingerbrute (337) to attack P0 RogSi.
+STACK_ADD: P3 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P3 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Spirit of the Labyrinth (392)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Gingerbrute (337)]
+PHASE: P3 Winota's Declare Blockers Step
+COMBAT: P0 RogSi assigned Opposition Agent (64) to block Spirit of the Labyrinth (392). / P0 RogSi assigned Silas Renn, Seeker Adept (99) to block Gingerbrute (337). / P0 RogSi didn't block Thalia, Heretic Cathar (396).
+PHASE: P3 Winota's First Strike Damage Step
+DAMAGE: Thalia, Heretic Cathar (396) deals 3 combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 25 > 22
+PHASE: P3 Winota's Combat Damage Step
+DAMAGE: Spirit of the Labyrinth (392) deals 3 damage to Opposition Agent (64).
+DAMAGE: Gingerbrute (337) deals 1 damage to Silas Renn, Seeker Adept (99).
+DAMAGE: Silas Renn, Seeker Adept (99) deals 2 damage (Deathtouch) to Gingerbrute (337).
+DAMAGE: Opposition Agent (64) deals 3 damage to Spirit of the Labyrinth (392).
+ZONE_CHANGE: Spirit of the Labyrinth (392) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Gingerbrute (337) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Opposition Agent (64) was put into Graveyard from Battlefield.
+TURN: Turn 6 (P0 RogSi)
+PHASE: P0 RogSi's Main phase, precombat
+LIFE: Life: P0 RogSi 22 > 21
+LAND: Starting Town (82) picked {R}
+LAND: Starting Town (82) picked {R}
+LAND: Starting Town (82) picked {R}
+MANA: Starting Town (82) - {T}, Pay 1 life: Add one mana of any color.
+MANA: Underground Sea (88) - {T}: Add {U}.
+STACK_ADD: P0 RogSi cast Hexing Squelcher
+MANA: Elvish Mystic (237) - {T}: Add {G}.
+MANA: Shifting Woodland (283) - {T}: Add {G}.
+MANA: Talon Gates of Madara (288) - {T}: Add {C}.
+STACK_ADD: P2 Tayam cast Chord of Calling
+STACK_ADD: P3 Winota triggered Esper Sentinel
+MANA: Savannah (278) - {T}: Add {G}.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Chord of Calling (223), Activator: P2 Tayam, SpellAbility: Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle.]
+EFFECT_REPLACED: Icatian Moneychanger enters with three credit counters on it.
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Chord of Calling (223) - Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle. (X=1)
+STACK_ADD: P2 Tayam triggered Icatian Moneychanger
+LAND: Shang-Chi, Master of Kung Fu (282) picked {G}
+LAND: Shang-Chi, Master of Kung Fu (282) picked {G}
+LAND: Shang-Chi, Master of Kung Fu (282) picked {G}
+MANA: Shang-Chi, Master of Kung Fu (282) - {T}: Add two mana of any one color. Spend this mana only to activate abilities of creature sources.
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Gavony Township (247), Command Tower (226) and Bayou (212).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+MANA: Bloom Tender (216) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Verdant Catacombs (294), Young Wolf (301) and Survival of the Fittest (286).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+MANA: Faeburrow Elder (242) - {T}: For each color among permanents you control, add one mana of that color.
+ZONE_CHANGE: Centaur Garden (222) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Centaur Garden targeting [Devoted Druid (231)]
+STACK_RESOLVE: Centaur Garden (222) - Devoted Druid (231) gets +3/+3 until end of turn.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Bloodstained Mire (215), Avacyn's Pilgrim (207) and Lion's Eye Diamond (256).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Birthing Pod (214), Solitude (285) and Bartolomé del Presidio (211).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Mana Confluence (257), Elves of Deep Shadow (236) and Marsh Flats (259).
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Manglehorn (258), The Queen of Dale (291) and Flooded Strand (243).
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Emperor of Bones (238), Scryb Ranger (281) and Incubation Druid (253).
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Archon of Emeria (205), Nature's Chosen (262) and Earthcraft (234).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Yavimaya, Cradle of Growth (300), Formidable Speaker (245) and Sol Ring (284).
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Agatha's Soul Cauldron (203), Hermit Druid (251) and Windswept Heath (298).
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Pulsemage Advocate (273), Expedition Map (241) and Nature's Rhythm (263).
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Carpet of Flowers (219), Deafening Silence (229) and Urza's Saga (293).
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Necrotic Ooze (264), Plains (271) and Dryad Arbor (233).
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Weathered Wayfarer (296), Nullmage Advocate (265) and Recruiter of the Guard (276).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Orcish Bowmasters (267), Godless Shrine (249) and Polluted Delta (272).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled White Plume Adventurer (297), Marvin, Murderous Mimic (260) and Leyline of Abundance (255).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Badgermole Cub (210), Birds of Paradise (213) and Ethersworn Canonist (240).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Badgermole Cub targeting [Bloodstained Mire (215)]
+STACK_RESOLVE: When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Bloodstained Mire (215)]]) [Zone Changer: Badgermole Cub (210)]
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Boseiju, Who Endures (217), Green Sun's Zenith (250) and Gemstone Caverns (248).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Tyvar, Jubilant Brawler (292), Breena, the Demagogue (218) and Knight of the Reliquary (254).
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Cryptolith Rite (228), Opposition Agent (266) and Sylvan Safekeeper (287).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled City of Brass (224), Scroll of Fate (279) and Gaea's Cradle (246).
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Collector's Cage (225), Cavern of Souls (221) and Wooded Foothills (299).
+EFFECT_REPLACED: As Cavern of Souls enters, choose a creature type.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Enduring Vitality (239), Delighted Halfling (230) and Ranger-Captain of Eos (275).
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Collector's Cage
+STACK_RESOLVE: Hideaway 5 (When this permanent enters, look at the top five cards of your library, exile one face down, then put the rest on the bottom of your library.) [Zone Changer: Collector's Cage (225)]
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Aven Interrupter (208), Scrubland (280) and Crop Rotation (227).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Aven Interrupter targeting [Hexing Squelcher - Creature 2 / 2]
+STACK_RESOLVE: P2 Tayam has plotted Hexing Squelcher (44)
+STACK_RESOLVE: When Aven Interrupter enters, exile target spell. It becomes plotted. (Its owner may cast it as a sorcery on a later turn without paying its mana cost.) (Targeting: [[Hexing Squelcher - Creature 2 / 2]]) [Zone Changer: Aven Interrupter (208)]
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Aven Mindcensor (209), Carrion Feeder (220) and Rishkar, Peema Renegade (277).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P0 RogSi]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 21 > 20
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P0 RogSi]]) [Zone Changer: Orcish Bowmasters (267)]
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+ZONE_CHANGE: P2 Tayam milled Phyrexian Tower (270), The Cabbage Merchant (290) and Drannith Magistrate (232).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P0 RogSi]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 20 > 19
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P0 RogSi]]) [Zone Changer: Orcish Bowmasters (267)]
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+ZONE_CHANGE: P2 Tayam milled Eidolon of Rhetoric (235), Wall of Roots (295) and Forest (244).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P0 RogSi]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 19 > 18
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P0 RogSi]]) [Zone Changer: Orcish Bowmasters (267)]
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+ZONE_CHANGE: P2 Tayam milled Misty Rainforest (261) and Arid Mesa (206).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 40 > 39
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 39 > 38
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 38 > 37
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 37 > 36
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 36 > 35
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 35 > 34
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 34 > 33
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 33 > 32
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 32 > 31
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 31 > 30
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 30 > 29
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 29 > 28
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 28 > 27
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 27 > 26
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 26 > 25
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 25 > 24
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 24 > 23
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 23 > 22
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 22 > 21
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 21 > 20
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 20 > 19
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 19 > 18
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 18 > 17
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 17 > 16
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 16 > 15
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 15 > 14
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 14 > 13
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 13 > 12
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 12 > 11
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 11 > 10
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 10 > 9
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 9 > 8
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 8 > 7
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 7 > 6
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 6 > 5
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 5 > 4
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 4 > 3
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 3 > 2
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 2 > 1
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 1 > 0
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 29 > 28
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 28 > 27
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 27 > 26
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 26 > 25
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 25 > 24
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 24 > 23
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 23 > 22
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 22 > 21
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 21 > 20
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 20 > 19
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 19 > 18
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 18 > 17
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 17 > 16
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 16 > 15
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 15 > 14
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 14 > 13
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 13 > 12
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 12 > 11
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 11 > 10
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 10 > 9
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 9 > 8
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 8 > 7
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 7 > 6
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 6 > 5
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 5 > 4
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 4 > 3
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 3 > 2
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 2 > 1
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P1 BlueFarm]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 1 > 0
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 BlueFarm]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P0 RogSi]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 18 > 17
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P0 RogSi]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P0 RogSi]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 17 > 16
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P0 RogSi]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P0 RogSi]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 16 > 15
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P0 RogSi]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P0 RogSi]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 15 > 14
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P0 RogSi]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P0 RogSi]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 14 > 13
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P0 RogSi]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P0 RogSi]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 13 > 12
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P0 RogSi]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P0 RogSi]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 12 > 11
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P0 RogSi]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P0 RogSi]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 11 > 10
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P0 RogSi]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P0 RogSi]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 10 > 9
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P0 RogSi]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P0 RogSi]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 9 > 8
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P0 RogSi]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P0 RogSi]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 8 > 7
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P0 RogSi]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P0 RogSi]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 7 > 6
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P0 RogSi]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P0 RogSi]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 6 > 5
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P0 RogSi]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P0 RogSi]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 5 > 4
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P0 RogSi]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P0 RogSi]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 4 > 3
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P0 RogSi]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P0 RogSi]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 3 > 2
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P0 RogSi]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P0 RogSi]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 2 > 1
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P0 RogSi]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Orcish Bowmasters (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Bartolomé del Presidio
+STACK_RESOLVE: Bartolomé del Presidio (211) - P2 Tayam puts a +1/+1 counter on Bartolomé del Presidio (211).
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (231) - Untap Devoted Druid (231).
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [P0 RogSi]
+DAMAGE: Orcish Bowmasters (267) deals 1 non-combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 1 > 0
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P0 RogSi]]) [Zone Changer: Orcish Bowmasters (267)]
+PLAYER_CONTROL: P0 RogSi has restored control over themself
+PLAYER_CONTROL: P1 BlueFarm has restored control over themself
+PLAYER_CONTROL: P2 Tayam has restored control over themself
+PLAYER_CONTROL: P3 Winota has restored control over themself
+GAME_OUTCOME: Match Duration 21m : 05s
+GAME_OUTCOME: P0 RogSi has lost because life total reached 0
+GAME_OUTCOME: P1 BlueFarm has lost because life total reached 0
+GAME_OUTCOME: P2 Tayam has won because all opponents have lost
+GAME_OUTCOME: P3 Winota has lost because life total reached 0
+MATCH_RESULTS: P0 RogSi: 0 P1 BlueFarm: 0 P2 Tayam: 1 P3 Winota: 0

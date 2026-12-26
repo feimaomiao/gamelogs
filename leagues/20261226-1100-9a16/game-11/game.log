@@ -1,0 +1,2242 @@
+MULLIGAN: P0 Tayam has mulliganed down to 7 cards.
+MULLIGAN: P2 BlueFarm has mulliganed down to 7 cards.
+MULLIGAN: P0 Tayam has kept a hand of 7 cards
+MULLIGAN: P1 RogThras has kept a hand of 7 cards
+MULLIGAN: P2 BlueFarm has kept a hand of 7 cards
+MULLIGAN: P3 Winota has kept a hand of 7 cards
+TURN: Turn 1 (P0 Tayam)
+PHASE: P0 Tayam's Main phase, precombat
+EFFECT_REPLACED: As Temple Garden enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: P0 Tayam played Temple Garden (87)
+TURN: Turn 1 (P1 RogThras)
+PHASE: P1 RogThras' Main phase, precombat
+LIFE: Life: P1 RogThras 40 > 38
+EFFECT_REPLACED: As Breeding Pool enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: P1 RogThras played Breeding Pool (109)
+STACK_ADD: P1 RogThras cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+MANA: Breeding Pool (109) - {T}: Add {G}.
+STACK_ADD: P1 RogThras cast Springleaf Drum
+STACK_RESOLVE: Springleaf Drum
+LAND: Springleaf Drum (183) picked {G}
+LAND: Springleaf Drum (183) picked {G}
+LAND: Springleaf Drum (183) picked {G}
+MANA: Springleaf Drum (183) - {T}, Tap an untapped creature you control: Add one mana of any color.
+STACK_ADD: P1 RogThras cast Birds of Paradise
+STACK_RESOLVE: Birds of Paradise - Creature 0 / 1
+STACK_ADD: P1 RogThras cast Lotus Petal
+STACK_RESOLVE: Lotus Petal
+TURN: Turn 1 (P2 BlueFarm)
+PHASE: P2 BlueFarm's Main phase, precombat
+LAND: P2 BlueFarm played Underground Sea (291)
+MANA: Underground Sea (291) - {T}: Add {B}.
+STACK_ADD: P2 BlueFarm cast Mana Vault
+STACK_RESOLVE: Mana Vault
+TURN: Turn 1 (P3 Winota)
+PHASE: P3 Winota's Main phase, precombat
+LAND: P3 Winota played Command Tower (324)
+LAND: P3 Winota picked {R}
+LAND: P3 Winota picked {R}
+LAND: P3 Winota picked {R}
+MANA: Command Tower (324) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P3 Winota cast Ragavan, Nimble Pilferer
+STACK_RESOLVE: Ragavan, Nimble Pilferer - Creature 2 / 1
+TURN: Turn 2 (P0 Tayam)
+PHASE: P0 Tayam's Main phase, precombat
+LAND: P0 Tayam played Command Tower (24)
+MANA: Temple Garden (87) - {T}: Add {W}.
+LAND: P0 Tayam picked {G}
+LAND: P0 Tayam picked {G}
+LAND: P0 Tayam picked {G}
+MANA: Command Tower (24) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P0 Tayam cast Drannith Magistrate
+STACK_RESOLVE: Drannith Magistrate - Creature 1 / 3
+TURN: Turn 2 (P1 RogThras)
+PHASE: P1 RogThras' Main phase, precombat
+STACK_ADD: P1 RogThras cast Mox Amber
+STACK_RESOLVE: Mox Amber
+MANA: Breeding Pool (109) - {T}: Add {G}.
+MANA: Mox Amber (160) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+LAND: Birds of Paradise (105) picked {U}
+LAND: Birds of Paradise (105) picked {U}
+LAND: Birds of Paradise (105) picked {U}
+MANA: Birds of Paradise (105) - {T}: Add one mana of any color.
+LAND: Springleaf Drum (183) picked {U}
+LAND: Springleaf Drum (183) picked {U}
+LAND: Springleaf Drum (183) picked {U}
+MANA: Springleaf Drum (183) - {T}, Tap an untapped creature you control: Add one mana of any color.
+STACK_ADD: P1 RogThras cast Sowing Mycospawn
+STACK_ADD: P1 RogThras triggered Sowing Mycospawn
+STACK_RESOLVE: When you cast this spell, search your library for a land card, put it onto the battlefield, then shuffle. [Card: Sowing Mycospawn (180), Activator: P1 RogThras, SpellAbility: Sowing Mycospawn - Creature 3 / 3]
+STACK_RESOLVE: Sowing Mycospawn - Creature 3 / 3
+TURN: Turn 2 (P2 BlueFarm)
+PHASE: P2 BlueFarm's Upkeep step
+STACK_ADD: P2 BlueFarm triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P2 BlueFarm]
+PHASE: P2 BlueFarm's Main phase, precombat
+LAND: P2 BlueFarm played Verdant Catacombs (295)
+LIFE: Life: P2 BlueFarm 40 > 39
+ZONE_CHANGE: Verdant Catacombs (295) was put into Graveyard from Battlefield.
+STACK_ADD: P2 BlueFarm activated Verdant Catacombs
+STACK_RESOLVE: Verdant Catacombs (295) - P2 BlueFarm searches their library for a Swamp or Forest card, puts it onto the battlefield, then shuffles.
+MANA: Underground Sea (291) - {T}: Add {U}.
+STACK_ADD: P2 BlueFarm cast Sol Ring
+STACK_RESOLVE: Sol Ring
+TURN: Turn 2 (P3 Winota)
+PHASE: P3 Winota's Main phase, precombat
+LAND: P3 Winota played Mana Confluence (353)
+LAND: P3 Winota picked {W}
+LAND: P3 Winota picked {W}
+LAND: P3 Winota picked {W}
+MANA: Command Tower (324) - {T}: Add one mana of any color in your commander's color identity.
+LIFE: Life: P3 Winota 40 > 39
+LAND: Mana Confluence (353) picked {R}
+LAND: Mana Confluence (353) picked {R}
+LAND: Mana Confluence (353) picked {R}
+MANA: Mana Confluence (353) - {T}, Pay 1 life: Add one mana of any color.
+STACK_ADD: P3 Winota cast Voice of Victory
+STACK_RESOLVE: Voice of Victory - Creature 1 / 3
+TURN: Turn 3 (P0 Tayam)
+PHASE: P0 Tayam's Main phase, precombat
+LAND: P0 Tayam played Windswept Heath (96)
+LIFE: Life: P0 Tayam 40 > 39
+ZONE_CHANGE: Windswept Heath (96) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Windswept Heath
+STACK_RESOLVE: Windswept Heath (96) - P0 Tayam searches their library for a Forest or Plains card, puts it onto the battlefield, then shuffles.
+MANA: Temple Garden (87) - {T}: Add {G}.
+STACK_ADD: P0 Tayam cast Nature's Chosen targeting [Drannith Magistrate (30)]
+STACK_RESOLVE: Nature's Chosen (60) - Attach Nature's Chosen (60) to Drannith Magistrate (30).
+STACK_ADD: P0 Tayam activated Nature's Chosen targeting [Temple Garden (87)]
+STACK_RESOLVE: Nature's Chosen (60) - Untap Temple Garden (87).
+MANA: Temple Garden (87) - {T}: Add {G}.
+LAND: P0 Tayam picked {B}
+LAND: P0 Tayam picked {B}
+LAND: P0 Tayam picked {B}
+MANA: Command Tower (24) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P0 Tayam cast Devoted Druid
+STACK_RESOLVE: Devoted Druid - Creature 0 / 2
+STACK_ADD: P0 Tayam activated Nature's Chosen
+STACK_RESOLVE: Nature's Chosen (60) - Untap Drannith Magistrate (30).
+TURN: Turn 3 (P1 RogThras)
+PHASE: P1 RogThras' Main phase, precombat
+MANA: Breeding Pool (109) - {T}: Add {U}.
+STACK_ADD: P1 RogThras cast Training Grounds
+STACK_RESOLVE: Training Grounds
+MANA: Mox Amber (160) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+LAND: Birds of Paradise (105) picked {G}
+LAND: Birds of Paradise (105) picked {G}
+LAND: Birds of Paradise (105) picked {G}
+MANA: Birds of Paradise (105) - {T}: Add one mana of any color.
+STACK_ADD: P1 RogThras cast Samut, Hazoret's Champion
+STACK_RESOLVE: Samut, Hazoret's Champion - Creature 2 / 2
+PHASE: P1 RogThras' Declare Attackers Step
+COMBAT: P1 RogThras assigned Samut, Hazoret's Champion (172) to attack P2 BlueFarm.
+PHASE: P1 RogThras' Declare Blockers Step
+COMBAT: P2 BlueFarm didn't block Samut, Hazoret's Champion (172).
+PHASE: P1 RogThras' Combat Damage Step
+DAMAGE: Samut, Hazoret's Champion (172) deals 2 combat damage to P2 BlueFarm.
+LIFE: Life: P2 BlueFarm 39 > 37
+TURN: Turn 3 (P2 BlueFarm)
+PHASE: P2 BlueFarm's Upkeep step
+STACK_ADD: P2 BlueFarm triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P2 BlueFarm]
+PHASE: P2 BlueFarm's Main phase, precombat
+LAND: P2 BlueFarm played Exotic Orchard (228)
+MANA: Underground Sea (291) - {T}: Add {B}.
+STACK_ADD: P2 BlueFarm cast Demonic Consultation
+STACK_RESOLVE: P2 BlueFarm names Ad Nauseam (Demonic Consultation (223)).
+STACK_RESOLVE: Demonic Consultation (223) - P2 BlueFarm names a card. P2 BlueFarm exiles the top six cards of their library. P2 BlueFarm exiles cards from their library until they exile a named card. Put that card into their hand and exile all other cards revealed this way.
+MANA: Badlands (208) - {T}: Add {R}.
+MANA: Sol Ring (283) - {T}: Add {C}{C}.
+STACK_ADD: P2 BlueFarm cast Hexing Squelcher
+STACK_RESOLVE: Hexing Squelcher - Creature 2 / 2
+TURN: Turn 3 (P3 Winota)
+PHASE: P3 Winota's Main phase, precombat
+LAND: P3 Winota played Wooded Foothills (402)
+LIFE: Life: P3 Winota 39 > 38
+ZONE_CHANGE: Wooded Foothills (402) was put into Graveyard from Battlefield.
+STACK_ADD: P3 Winota activated Wooded Foothills
+STACK_RESOLVE: Wooded Foothills (402) - P3 Winota searches their library for a Mountain or Forest card, puts it onto the battlefield, then shuffles.
+MANA: Mountain (356) - {T}: Add {R}.
+LAND: P3 Winota picked {W}
+LAND: P3 Winota picked {W}
+LAND: P3 Winota picked {W}
+MANA: Command Tower (324) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P3 Winota cast Soulless Jailer
+STACK_RESOLVE: Soulless Jailer - Creature 0 / 4
+LIFE: Life: P3 Winota 38 > 37
+LAND: Mana Confluence (353) picked {R}
+LAND: Mana Confluence (353) picked {R}
+LAND: Mana Confluence (353) picked {R}
+MANA: Mana Confluence (353) - {T}, Pay 1 life: Add one mana of any color.
+STACK_ADD: P3 Winota cast Signal Pest
+STACK_RESOLVE: Signal Pest - Creature 0 / 1
+TURN: Turn 4 (P0 Tayam)
+PHASE: P0 Tayam's Main phase, precombat
+LAND: P0 Tayam played Arid Mesa (4)
+LIFE: Life: P0 Tayam 39 > 38
+ZONE_CHANGE: Arid Mesa (4) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Arid Mesa
+STACK_RESOLVE: Arid Mesa (4) - P0 Tayam searches their library for a Mountain or Plains card, puts it onto the battlefield, then shuffles.
+MANA: Scrubland (78) - {T}: Add {W}.
+MANA: Bayou (10) - {T}: Add {B}.
+MANA: Temple Garden (87) - {T}: Add {G}.
+LAND: P0 Tayam picked {B}
+LAND: P0 Tayam picked {B}
+LAND: P0 Tayam picked {B}
+MANA: Command Tower (24) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P0 Tayam cast Tayam, Luminous Enigma
+STACK_RESOLVE: Tayam, Luminous Enigma - Creature 3 / 3
+STACK_ADD: P0 Tayam activated Nature's Chosen targeting [Temple Garden (87)]
+STACK_RESOLVE: Nature's Chosen (60) - Untap Temple Garden (87).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+MANA: Temple Garden (87) - {T}: Add {G}.
+STACK_ADD: P0 Tayam cast Manglehorn
+LAND: Springleaf Drum (183) picked {U}
+LAND: Springleaf Drum (183) picked {U}
+LAND: Springleaf Drum (183) picked {U}
+MANA: Springleaf Drum (183) - {T}, Tap an untapped creature you control: Add one mana of any color.
+ZONE_CHANGE: Lotus Petal (149) was put into Graveyard from Battlefield.
+LAND: Lotus Petal (149) picked {U}
+LAND: Lotus Petal (149) picked {U}
+LAND: Lotus Petal (149) picked {U}
+MANA: Lotus Petal (149) - {T}, Sacrifice Lotus Petal: Add one mana of any color.
+MANA: Gaea's Cradle (139) - {T}: Add {G} for each creature you control.
+STACK_ADD: P1 RogThras cast Mindbreak Trap targeting [Manglehorn - Creature 2 / 2]
+STACK_RESOLVE: Mindbreak Trap (157) - Exile any number of target spells. (Targeting: Manglehorn (56))
+STACK_ADD: P0 Tayam activated Nature's Chosen
+DISCARD: P1 RogThras discards Cloud of Faeries (117).
+STACK_ADD: P1 RogThras activated Cloud of Faeries
+STACK_RESOLVE: Cloud of Faeries (117) - P1 RogThras draws a card.
+STACK_RESOLVE: Nature's Chosen (60) - Untap Drannith Magistrate (30).
+TURN: Turn 4 (P1 RogThras)
+PHASE: P1 RogThras' Main phase, precombat
+LAND: P1 RogThras played Minamo, School at Water's Edge (156)
+PHASE: P1 RogThras' Declare Attackers Step
+COMBAT: P1 RogThras assigned Sowing Mycospawn (180) to attack P0 Tayam.
+PHASE: P1 RogThras' Declare Blockers Step
+COMBAT: P0 Tayam didn't block Sowing Mycospawn (180).
+PHASE: P1 RogThras' Combat Damage Step
+DAMAGE: Sowing Mycospawn (180) deals 3 combat damage to P0 Tayam.
+LIFE: Life: P0 Tayam 38 > 35
+TURN: Turn 4 (P2 BlueFarm)
+PHASE: P2 BlueFarm's Upkeep step
+STACK_ADD: P2 BlueFarm triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P2 BlueFarm]
+TURN: Turn 4 (P3 Winota)
+PHASE: P3 Winota's Main phase, postcombat
+MANA: Mountain (356) - {T}: Add {R}.
+LAND: P3 Winota picked {W}
+LAND: P3 Winota picked {W}
+MANA: Command Tower (324) - {T}: Add one mana of any color in your commander's color identity.
+LIFE: Life: P3 Winota 37 > 36
+LAND: Mana Confluence (353) picked {R}
+LAND: Mana Confluence (353) picked {R}
+MANA: Mana Confluence (353) - {T}, Pay 1 life: Add one mana of any color.
+STACK_ADD: P3 Winota cast Legion Warboss
+STACK_RESOLVE: Legion Warboss - Creature 2 / 2
+TURN: Turn 5 (P0 Tayam)
+PHASE: P0 Tayam's Main phase, precombat
+MANA: Devoted Druid (29) - {T}: Add {G}.
+MANA: Temple Garden (87) - {T}: Add {G}.
+LAND: P0 Tayam picked {B}
+LAND: P0 Tayam picked {B}
+MANA: Command Tower (24) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P0 Tayam cast The Cabbage Merchant
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: The Cabbage Merchant - Creature 2 / 2
+STACK_ADD: P0 Tayam activated Nature's Chosen targeting [Temple Garden (87)]
+STACK_RESOLVE: Nature's Chosen (60) - Untap Temple Garden (87).
+STACK_ADD: P0 Tayam activated Nature's Chosen
+STACK_RESOLVE: Nature's Chosen (60) - Untap Drannith Magistrate (30).
+TURN: Turn 5 (P1 RogThras)
+PHASE: P1 RogThras' Upkeep step
+MANA: Bayou (10) - {T}: Add {B}.
+MANA: Scrubland (78) - {T}: Add {B}.
+MANA: Temple Garden (87) - {T}: Add {G}.
+STACK_ADD: P0 Tayam cast Opposition Agent
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Opposition Agent - Creature 3 / 2
+PHASE: P1 RogThras' Main phase, precombat
+LAND: P1 RogThras played Taiga (187)
+TURN: Turn 5 (P3 Winota)
+PHASE: P3 Winota's Main phase, precombat
+LAND: P3 Winota picked {W}
+LAND: P3 Winota picked {W}
+MANA: Command Tower (324) - {T}: Add one mana of any color in your commander's color identity.
+LIFE: Life: P3 Winota 36 > 35
+LAND: Mana Confluence (353) picked {W}
+LAND: Mana Confluence (353) picked {W}
+MANA: Mana Confluence (353) - {T}, Pay 1 life: Add one mana of any color.
+MANA: Mountain (356) - {T}: Add {R}.
+STACK_ADD: P3 Winota cast Sanctum Prelate
+EFFECT_REPLACED: As Sanctum Prelate enters, choose a number.
+STACK_RESOLVE: Sanctum Prelate - Creature 2 / 2
+PHASE: P3 Winota's Beginning of Combat Step
+STACK_ADD: P3 Winota triggered Legion Warboss
+STACK_RESOLVE: At the beginning of combat on your turn, create a 1/1 red Goblin creature token. That token gains haste until end of turn and attacks this combat if able. [Phase: P3 Winota]
+PHASE: P3 Winota's Declare Attackers Step
+COMBAT: P3 Winota assigned Goblin Token (407) to attack P1 RogThras.
+PHASE: P3 Winota's Declare Blockers Step
+COMBAT: P1 RogThras assigned Samut, Hazoret's Champion (172) to block Goblin Token (407).
+PHASE: P3 Winota's Combat Damage Step
+DAMAGE: Goblin Token (407) deals 1 damage to Samut, Hazoret's Champion (172).
+DAMAGE: Samut, Hazoret's Champion (172) deals 2 damage to Goblin Token (407).
+ZONE_CHANGE: Goblin Token (407) was put into Graveyard from Battlefield.
+TURN: Turn 6 (P0 Tayam)
+PHASE: P0 Tayam's Main phase, precombat
+LAND: P0 Tayam played Forest (42)
+MANA: Scrubland (78) - {T}: Add {W}.
+LAND: P0 Tayam picked {B}
+LAND: P0 Tayam picked {B}
+MANA: Command Tower (24) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam cast Pulsemage Advocate
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Pulsemage Advocate - Creature 1 / 3
+TURN: Turn 6 (P1 RogThras)
+PHASE: P1 RogThras' Upkeep step
+MANA: Forest (42) - {T}: Add {G}.
+MANA: Temple Garden (87) - {T}: Add {G}.
+STACK_ADD: P0 Tayam cast Scryb Ranger
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Scryb Ranger - Creature 1 / 1
+PHASE: P1 RogThras' Main phase, precombat
+LAND: P1 RogThras played Volcanic Island (197)
+TURN: Turn 6 (P3 Winota)
+PHASE: P3 Winota's Main phase, precombat
+LAND: P3 Winota picked {W}
+LAND: P3 Winota picked {W}
+MANA: Command Tower (324) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Mountain (356) - {T}: Add {R}.
+STACK_ADD: P3 Winota cast Spirit of the Labyrinth
+STACK_RESOLVE: Spirit of the Labyrinth - Creature 3 / 1
+LIFE: Life: P3 Winota 35 > 34
+LAND: Mana Confluence (353) picked {W}
+LAND: Mana Confluence (353) picked {W}
+MANA: Mana Confluence (353) - {T}, Pay 1 life: Add one mana of any color.
+MANA: Simian Spirit Guide (388) - Exile Simian Spirit Guide from your hand: Add {R}.
+STACK_ADD: P3 Winota cast Ethersworn Canonist
+STACK_RESOLVE: Ethersworn Canonist - Creature 2 / 2
+PHASE: P3 Winota's Beginning of Combat Step
+STACK_ADD: P3 Winota triggered Legion Warboss
+STACK_RESOLVE: At the beginning of combat on your turn, create a 1/1 red Goblin creature token. That token gains haste until end of turn and attacks this combat if able. [Phase: P3 Winota]
+PHASE: P3 Winota's Declare Attackers Step
+COMBAT: P3 Winota assigned Goblin Token (410) to attack P1 RogThras.
+PHASE: P3 Winota's Declare Blockers Step
+COMBAT: P1 RogThras assigned Samut, Hazoret's Champion (172) to block Goblin Token (410).
+PHASE: P3 Winota's Combat Damage Step
+DAMAGE: Goblin Token (410) deals 1 damage to Samut, Hazoret's Champion (172).
+DAMAGE: Samut, Hazoret's Champion (172) deals 2 damage to Goblin Token (410).
+ZONE_CHANGE: Goblin Token (410) was put into Graveyard from Battlefield.
+TURN: Turn 7 (P0 Tayam)
+PHASE: P0 Tayam's Main phase, precombat
+LAND: P0 Tayam played Ancient Tomb (2)
+TURN: Turn 7 (P1 RogThras)
+PHASE: P1 RogThras' Main phase, precombat
+LAND: P1 RogThras played Gemstone Caverns (141)
+MANA: Breeding Pool (109) - {T}: Add {U}.
+MANA: Mox Amber (160) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+STACK_ADD: P1 RogThras cast Mockingbird
+EFFECT_REPLACED: You may have Voice of Victory enter the battlefield as a copy of any creature on the battlefield with mana value less than or equal to the amount of mana spent to cast Voice of Victory, except it's a Bird in addition to its other types and it has flying.
+STACK_RESOLVE: Mockingbird - Creature 1 / 1 (X=1)
+PHASE: P1 RogThras' Declare Attackers Step
+COMBAT: P1 RogThras assigned Voice of Victory (159) to attack P3 Winota.
+STACK_ADD: P1 RogThras triggered Voice of Victory
+STACK_RESOLVE: Mobilize 2 (When this creature attacks, create two tapped and attacking 1/1 red Warrior creature tokens. Sacrifice them at the beginning of the next end step.) [Attacker: Voice of Victory (159)]
+PHASE: P1 RogThras' Declare Blockers Step
+COMBAT: P3 Winota didn't block Voice of Victory (159). / P3 Winota assigned Soulless Jailer (390) to block Warrior Token (413). / P3 Winota assigned Legion Warboss (348) to block Warrior Token (414).
+PHASE: P1 RogThras' Combat Damage Step
+DAMAGE: Voice of Victory (159) deals 1 combat damage to P3 Winota.
+DAMAGE: Warrior Token (413) deals 1 damage to Soulless Jailer (390).
+DAMAGE: Warrior Token (414) deals 1 damage to Legion Warboss (348).
+DAMAGE: Legion Warboss (348) deals 2 damage to Warrior Token (414).
+LIFE: Life: P3 Winota 34 > 33
+ZONE_CHANGE: Warrior Token (414) was put into Graveyard from Battlefield.
+PHASE: P1 RogThras' End step
+STACK_ADD: P1 RogThras triggered Voice of Victory
+ZONE_CHANGE: Warrior Token (413) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Sacrifice Warrior Token (413) and Warrior Token (414) at the beginning of the next end step. ([Warrior Token (413), Warrior Token (414)]) [Phase: P1 RogThras]
+TURN: Turn 7 (P3 Winota)
+PHASE: P3 Winota's Main phase, precombat
+MANA: Mountain (356) - {T}: Add {R}.
+STACK_ADD: P3 Winota cast Sol Ring
+STACK_ADD: P0 Tayam triggered The Cabbage Merchant
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, create a Food token. (It's an artifact with "{2}, {T}, Sacrifice this token: You gain 3 life.") [Card: Sol Ring (389), Activator: P3 Winota, SpellAbility: Sol Ring]
+STACK_RESOLVE: Sol Ring
+PHASE: P3 Winota's Beginning of Combat Step
+STACK_ADD: P3 Winota triggered Legion Warboss
+STACK_RESOLVE: At the beginning of combat on your turn, create a 1/1 red Goblin creature token. That token gains haste until end of turn and attacks this combat if able. [Phase: P3 Winota]
+PHASE: P3 Winota's Declare Attackers Step
+COMBAT: P3 Winota assigned Goblin Token (418) to attack P1 RogThras.
+PHASE: P3 Winota's Declare Blockers Step
+COMBAT: P1 RogThras assigned Samut, Hazoret's Champion (172) to block Goblin Token (418).
+PHASE: P3 Winota's Combat Damage Step
+DAMAGE: Goblin Token (418) deals 1 damage to Samut, Hazoret's Champion (172).
+DAMAGE: Samut, Hazoret's Champion (172) deals 2 damage to Goblin Token (418).
+ZONE_CHANGE: Goblin Token (418) was put into Graveyard from Battlefield.
+TURN: Turn 8 (P0 Tayam)
+PHASE: P0 Tayam's Main phase, precombat
+DAMAGE: Ancient Tomb (2) deals 2 non-combat damage to P0 Tayam.
+LIFE: Life: P0 Tayam 35 > 33
+MANA: Ancient Tomb (2) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+MANA: Scrubland (78) - {T}: Add {W}.
+STACK_ADD: P0 Tayam cast Recruiter of the Guard
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Recruiter of the Guard - Creature 1 / 1
+STACK_ADD: P0 Tayam triggered Recruiter of the Guard
+STACK_RESOLVE: When Recruiter of the Guard enters, you may search your library for a creature card with toughness 2 or less, reveal it, put it into your hand, then shuffle. [Zone Changer: Recruiter of the Guard (74)]
+STACK_ADD: P0 Tayam activated Nature's Chosen targeting [Ancient Tomb (2)]
+STACK_RESOLVE: Nature's Chosen (60) - Untap Ancient Tomb (2).
+STACK_ADD: P0 Tayam activated Nature's Chosen
+STACK_RESOLVE: Nature's Chosen (60) - Untap Drannith Magistrate (30).
+TURN: Turn 8 (P1 RogThras)
+PHASE: P1 RogThras' Main phase, precombat
+MANA: Breeding Pool (109) - {T}: Add {G}.
+MANA: Taiga (187) - {T}: Add {G}.
+MANA: Mox Amber (160) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+STACK_ADD: P1 RogThras cast Enduring Vitality
+STACK_RESOLVE: Enduring Vitality - Creature 3 / 3
+PHASE: P1 RogThras' Declare Attackers Step
+COMBAT: P1 RogThras assigned Voice of Victory (159) to attack P3 Winota.
+STACK_ADD: P1 RogThras triggered Voice of Victory
+STACK_RESOLVE: Mobilize 2 (When this creature attacks, create two tapped and attacking 1/1 red Warrior creature tokens. Sacrifice them at the beginning of the next end step.) [Attacker: Voice of Victory (159)]
+PHASE: P1 RogThras' Declare Blockers Step
+COMBAT: P3 Winota didn't block Voice of Victory (159). / P3 Winota assigned Soulless Jailer (390) to block Warrior Token (421). / P3 Winota assigned Legion Warboss (348) to block Warrior Token (422).
+PHASE: P1 RogThras' Combat Damage Step
+DAMAGE: Voice of Victory (159) deals 1 combat damage to P3 Winota.
+DAMAGE: Warrior Token (421) deals 1 damage to Soulless Jailer (390).
+DAMAGE: Warrior Token (422) deals 1 damage to Legion Warboss (348).
+DAMAGE: Legion Warboss (348) deals 2 damage to Warrior Token (422).
+LIFE: Life: P3 Winota 33 > 32
+ZONE_CHANGE: Warrior Token (422) was put into Graveyard from Battlefield.
+PHASE: P1 RogThras' End step
+STACK_ADD: P1 RogThras triggered Voice of Victory
+ZONE_CHANGE: Warrior Token (421) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Sacrifice Warrior Token (421) and Warrior Token (422) at the beginning of the next end step. ([Warrior Token (421), Warrior Token (422)]) [Phase: P1 RogThras]
+TURN: Turn 8 (P3 Winota)
+PHASE: P3 Winota's Main phase, precombat
+STACK_ADD: P3 Winota cast Ornithopter
+STACK_RESOLVE: Ornithopter - Creature 0 / 2
+PHASE: P3 Winota's Beginning of Combat Step
+STACK_ADD: P3 Winota triggered Legion Warboss
+STACK_RESOLVE: At the beginning of combat on your turn, create a 1/1 red Goblin creature token. That token gains haste until end of turn and attacks this combat if able. [Phase: P3 Winota]
+PHASE: P3 Winota's Declare Attackers Step
+COMBAT: P3 Winota assigned Goblin Token (424) to attack P1 RogThras.
+PHASE: P3 Winota's Declare Blockers Step
+COMBAT: P1 RogThras assigned Samut, Hazoret's Champion (172) to block Goblin Token (424).
+PHASE: P3 Winota's Combat Damage Step
+DAMAGE: Goblin Token (424) deals 1 damage to Samut, Hazoret's Champion (172).
+DAMAGE: Samut, Hazoret's Champion (172) deals 2 damage to Goblin Token (424).
+ZONE_CHANGE: Goblin Token (424) was put into Graveyard from Battlefield.
+TURN: Turn 9 (P0 Tayam)
+PHASE: P0 Tayam's Main phase, precombat
+MANA: Temple Garden (87) - {T}: Add {W}.
+MANA: Scrubland (78) - {T}: Add {W}.
+MANA: Forest (42) - {T}: Add {G}.
+DAMAGE: Ancient Tomb (2) deals 2 non-combat damage to P0 Tayam.
+LIFE: Life: P0 Tayam 33 > 31
+MANA: Ancient Tomb (2) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+STACK_ADD: P0 Tayam cast Solitude
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Solitude - Creature 3 / 2
+STACK_ADD: P0 Tayam triggered Solitude targeting [Soulless Jailer (390)]
+ZONE_CHANGE: Soulless Jailer (390) was put into Exile from Battlefield.
+STACK_RESOLVE: When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. (Targeting: [[Soulless Jailer (390)]]) [Zone Changer: Solitude (83)]
+STACK_ADD: P0 Tayam activated Nature's Chosen targeting [Ancient Tomb (2)]
+STACK_RESOLVE: Nature's Chosen (60) - Untap Ancient Tomb (2).
+DAMAGE: Ancient Tomb (2) deals 2 non-combat damage to P0 Tayam.
+LIFE: Life: P0 Tayam 31 > 29
+MANA: Ancient Tomb (2) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+MANA: Bayou (10) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Talon Gates of Madara (86), Nature's Rhythm (61) and Lion's Eye Diamond (54).
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+LIFE: Life: P0 Tayam 29 > 28
+ZONE_CHANGE: Windswept Heath (96) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Windswept Heath
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Windswept Heath (96) - P0 Tayam searches their library for a Forest or Plains card, puts it onto the battlefield, then shuffles.
+STACK_ADD: P0 Tayam activated Nature's Chosen
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+LAND: P0 Tayam picked {B}
+LAND: P0 Tayam picked {B}
+MANA: Command Tower (24) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Weathered Wayfarer (94), Carrion Feeder (18) and Mana Confluence (55).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_RESOLVE: Nature's Chosen (60) - Untap Drannith Magistrate (30).
+TURN: Turn 9 (P1 RogThras)
+PHASE: P1 RogThras' Main phase, precombat
+LAND: P1 RogThras played Island (145)
+TURN: Turn 9 (P3 Winota)
+PHASE: P3 Winota's Main phase, precombat
+MANA: Mountain (356) - {T}: Add {R}.
+LAND: P3 Winota picked {R}
+LAND: P3 Winota picked {R}
+MANA: Command Tower (324) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Sol Ring (389) - {T}: Add {C}{C}.
+LIFE: Life: P3 Winota 32 > 31
+LAND: Mana Confluence (353) picked {W}
+LAND: Mana Confluence (353) picked {W}
+MANA: Mana Confluence (353) - {T}, Pay 1 life: Add one mana of any color.
+STACK_ADD: P3 Winota cast Port Razer
+STACK_RESOLVE: Port Razer - Creature 4 / 4
+PHASE: P3 Winota's Beginning of Combat Step
+STACK_ADD: P3 Winota triggered Legion Warboss
+STACK_RESOLVE: At the beginning of combat on your turn, create a 1/1 red Goblin creature token. That token gains haste until end of turn and attacks this combat if able. [Phase: P3 Winota]
+PHASE: P3 Winota's Declare Attackers Step
+COMBAT: P3 Winota assigned Goblin Token (427) to attack P1 RogThras.
+PHASE: P3 Winota's Declare Blockers Step
+COMBAT: P1 RogThras assigned Samut, Hazoret's Champion (172) to block Goblin Token (427).
+PHASE: P3 Winota's Combat Damage Step
+DAMAGE: Goblin Token (427) deals 1 damage to Samut, Hazoret's Champion (172).
+DAMAGE: Samut, Hazoret's Champion (172) deals 2 damage to Goblin Token (427).
+ZONE_CHANGE: Goblin Token (427) was put into Graveyard from Battlefield.
+TURN: Turn 10 (P0 Tayam)
+PHASE: P0 Tayam's Main phase, precombat
+STACK_ADD: P0 Tayam cast Chord of Calling
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Chord of Calling (21) - Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle. (X=2)
+LAND: Shang-Chi, Master of Kung Fu (80) picked {G}
+LAND: Shang-Chi, Master of Kung Fu (80) picked {G}
+MANA: Shang-Chi, Master of Kung Fu (80) - {T}: Add two mana of any one color. Spend this mana only to activate abilities of creature sources.
+MANA: Bayou (10) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Eidolon of Rhetoric (33), Rishkar, Peema Renegade (75) and Cavern of Souls (19).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam activated Scryb Ranger targeting [Shang-Chi, Master of Kung Fu (80)]
+STACK_RESOLVE: Scryb Ranger (79) - Untap Shang-Chi, Master of Kung Fu (80).
+MANA: Scrubland (78) - {T}: Add {W}.
+STACK_ADD: P0 Tayam activated Weathered Wayfarer
+STACK_RESOLVE: Weathered Wayfarer (94) - P0 Tayam searches their library for a land card, reveals it, puts it into their hand, then shuffles.
+LAND: P0 Tayam played Centaur Garden (20)
+MANA: Forest (42) - {T}: Add {G}.
+ZONE_CHANGE: Centaur Garden (20) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Centaur Garden targeting [Devoted Druid (29)]
+STACK_RESOLVE: Centaur Garden (20) - Devoted Druid (29) gets +3/+3 until end of turn.
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Marvin, Murderous Mimic (58), Plains (69) and Polluted Delta (70).
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+ZONE_CHANGE: Centaur Garden (20) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Centaur Garden targeting [Devoted Druid (29)]
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+ZONE_CHANGE: Devoted Druid (29) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+STACK_RESOLVE: Centaur Garden ability fizzles.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Expedition Map (39), Agatha's Soul Cauldron (1) and Nullmage Advocate (63).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+ZONE_CHANGE: Recruiter of the Guard (74) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Young Wolf (99), Gaea's Cradle (44) and Savannah (76).
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+MANA: Temple Garden (87) - {T}: Add {G}.
+ZONE_CHANGE: Centaur Garden (20) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Centaur Garden targeting [Devoted Druid (29)]
+STACK_RESOLVE: Centaur Garden (20) - Devoted Druid (29) gets +3/+3 until end of turn.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Flooded Strand (41), Green Sun's Zenith (48) and Leyline of Abundance (53).
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+ZONE_CHANGE: Centaur Garden (20) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Centaur Garden targeting [Devoted Druid (29)]
+STACK_RESOLVE: Centaur Garden (20) - Devoted Druid (29) gets +3/+3 until end of turn.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Incubation Druid (51), Delighted Halfling (28) and Necrotic Ooze (62).
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+ZONE_CHANGE: Centaur Garden (20) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Centaur Garden targeting [Devoted Druid (29)]
+STACK_RESOLVE: Centaur Garden (20) - Devoted Druid (29) gets +3/+3 until end of turn.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled The Queen of Dale (89), Bloom Tender (14) and Gavony Township (45).
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Formidable Speaker (43), Faeburrow Elder (40) and Birthing Pod (12).
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Patrol Signaler (67), Cryptolith Rite (26) and Crop Rotation (25).
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Tyvar, Jubilant Brawler (90), Knight of the Reliquary (52) and Sylvan Safekeeper (85).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Scroll of Fate (77), White Plume Adventurer (95) and Survival of the Fittest (84).
+EFFECT_REPLACED: As Cavern of Souls enters, choose a creature type.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Deafening Silence (27), Gemstone Caverns (46) and Sol Ring (82).
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Marsh Flats (57), Avacyn's Pilgrim (5) and Elvish Mystic (35).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Quirion Ranger (72), Wall of Roots (93) and Wooded Foothills (97).
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Orcish Bowmasters (65), Aven Interrupter (6) and Bloodstained Mire (13).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Icatian Moneychanger (50), Yavimaya, Cradle of Growth (98) and Shifting Woodland (81).
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Hermit Druid (49), Earthcraft (32) and Urza's Saga (91).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Bartolomé del Presidio (9), Overgrown Tomb (66) and Emperor of Bones (36).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Ranger-Captain of Eos (73), Archon of Emeria (3) and Phyrexian Tower (68).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Godless Shrine (47), Boseiju, Who Endures (15) and Ethersworn Canonist (38).
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Birds of Paradise (11), Aven Mindcensor (7) and Enduring Vitality (37).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Misty Rainforest (59), Carpet of Flowers (17) and Breena, the Demagogue (16).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Elves of Deep Shadow (34), City of Brass (22) and Verdant Catacombs (92).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled Badgermole Cub (8).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Badgermole Cub targeting [Scrubland (78)]
+STACK_RESOLVE: When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Scrubland (78)]]) [Zone Changer: Badgermole Cub (8)]
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 31 > 30
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 30 > 29
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 29 > 28
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 28 > 27
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 27 > 26
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 26 > 25
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 25 > 24
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 24 > 23
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 23 > 22
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 22 > 21
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 21 > 20
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 20 > 19
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 19 > 18
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 18 > 17
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 17 > 16
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 16 > 15
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 15 > 14
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 14 > 13
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 13 > 12
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 12 > 11
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 11 > 10
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 10 > 9
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 9 > 8
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 8 > 7
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 7 > 6
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 6 > 5
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 5 > 4
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 4 > 3
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 3 > 2
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 2 > 1
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P3 Winota]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P3 Winota.
+LIFE: Life: P3 Winota 1 > 0
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Winota]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 38 > 37
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 37 > 36
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 36 > 35
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 35 > 34
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 34 > 33
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 33 > 32
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 32 > 31
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 31 > 30
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 30 > 29
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 29 > 28
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 28 > 27
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 27 > 26
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 26 > 25
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 25 > 24
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 24 > 23
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 23 > 22
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 22 > 21
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 21 > 20
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 20 > 19
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 19 > 18
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 18 > 17
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 17 > 16
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 16 > 15
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 15 > 14
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 14 > 13
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 13 > 12
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 12 > 11
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 11 > 10
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 10 > 9
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 9 > 8
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 8 > 7
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 7 > 6
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 6 > 5
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 5 > 4
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 4 > 3
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 3 > 2
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 2 > 1
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+ZONE_CHANGE: Orcish Bowmasters (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (18) - P0 Tayam puts a +1/+1 counter on Carrion Feeder (18).
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (29) - Untap Devoted Druid (29).
+MANA: Devoted Druid (29) - {T}: Add {G}.
+STACK_ADD: P0 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P0 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (100) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P0 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P0 Tayam triggered Orcish Bowmasters targeting [P1 RogThras]
+DAMAGE: Orcish Bowmasters (65) deals 1 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 1 > 0
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P1 RogThras]]) [Zone Changer: Orcish Bowmasters (65)]
+PLAYER_CONTROL: P0 Tayam has restored control over themself
+PLAYER_CONTROL: P1 RogThras has restored control over themself
+PLAYER_CONTROL: P2 BlueFarm has restored control over themself
+PLAYER_CONTROL: P3 Winota has restored control over themself
+GAME_OUTCOME: Match Duration 36m : 29s
+GAME_OUTCOME: P0 Tayam has won because all opponents have lost
+GAME_OUTCOME: P1 RogThras has lost because life total reached 0
+GAME_OUTCOME: P2 BlueFarm has lost trying to draw cards from empty library
+GAME_OUTCOME: P3 Winota has lost because life total reached 0
+MATCH_RESULTS: P0 Tayam: 1 P1 RogThras: 0 P2 BlueFarm: 0 P3 Winota: 0

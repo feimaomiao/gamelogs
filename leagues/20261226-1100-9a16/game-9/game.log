@@ -1,0 +1,1072 @@
+MULLIGAN: P0 Winota has mulliganed down to 7 cards.
+MULLIGAN: P2 Yuriko has mulliganed down to 7 cards.
+MULLIGAN: P0 Winota has mulliganed down to 6 cards.
+MULLIGAN: P2 Yuriko has mulliganed down to 6 cards.
+MULLIGAN: P0 Winota has kept a hand of 6 cards
+MULLIGAN: P1 RogThras has kept a hand of 7 cards
+MULLIGAN: P2 Yuriko has kept a hand of 6 cards
+MULLIGAN: P3 Tayam has kept a hand of 7 cards
+TURN: Turn 1 (P0 Winota)
+PHASE: P0 Winota's Main phase, precombat
+EFFECT_REPLACED: Spectator Seating enters tapped unless you have two or more opponents.
+LAND: P0 Winota played Spectator Seating (88)
+LAND: P0 Winota picked {R}
+LAND: P0 Winota picked {R}
+LAND: P0 Winota picked {R}
+MANA: Spectator Seating (88) - {T}: Add {R} or {W}.
+STACK_ADD: P0 Winota cast Hope of Ghirapur
+STACK_RESOLVE: Hope of Ghirapur - Creature 1 / 1
+TURN: Turn 1 (P1 RogThras)
+PHASE: P1 RogThras' Main phase, precombat
+STACK_ADD: P1 RogThras cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+LAND: P1 RogThras played Polluted Delta (168)
+LIFE: Life: P1 RogThras 40 > 39
+ZONE_CHANGE: Polluted Delta (168) was put into Graveyard from Battlefield.
+STACK_ADD: P1 RogThras activated Polluted Delta
+STACK_RESOLVE: Polluted Delta (168) - P1 RogThras searches their library for an Island or Swamp card, puts it onto the battlefield, then shuffles.
+TURN: Turn 1 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+LAND: P2 Yuriko played Verdant Catacombs (297)
+LIFE: Life: P2 Yuriko 40 > 39
+ZONE_CHANGE: Verdant Catacombs (297) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Yuriko activated Verdant Catacombs
+STACK_RESOLVE: Verdant Catacombs (297) - P2 Yuriko searches their library for a Swamp or Forest card, puts it onto the battlefield, then shuffles.
+MANA: Underground Sea (295) - {T}: Add {B}.
+STACK_ADD: P2 Yuriko cast Changeling Outcast
+STACK_RESOLVE: Changeling Outcast - Creature 1 / 1
+TURN: Turn 1 (P3 Tayam)
+PHASE: P3 Tayam's Main phase, precombat
+LAND: P3 Tayam played Polluted Delta (373)
+LIFE: Life: P3 Tayam 40 > 39
+ZONE_CHANGE: Polluted Delta (373) was put into Graveyard from Battlefield.
+STACK_ADD: P3 Tayam activated Polluted Delta
+STACK_RESOLVE: Polluted Delta (373) - P3 Tayam searches their library for an Island or Swamp card, puts it onto the battlefield, then shuffles.
+MANA: Bayou (313) - {T}: Add {B}.
+STACK_ADD: P3 Tayam cast Sol Ring
+STACK_RESOLVE: Sol Ring
+TURN: Turn 2 (P0 Winota)
+PHASE: P0 Winota's Main phase, precombat
+LAND: P0 Winota played Plains (65)
+MANA: Plains (65) - {T}: Add {W}.
+LAND: P0 Winota picked {R}
+LAND: P0 Winota picked {R}
+LAND: P0 Winota picked {R}
+MANA: Spectator Seating (88) - {T}: Add {R} or {W}.
+STACK_ADD: P0 Winota cast Hushbringer
+STACK_RESOLVE: Hushbringer - Creature 1 / 2
+PHASE: P0 Winota's Declare Attackers Step
+COMBAT: P0 Winota assigned Hope of Ghirapur (39) to attack P1 RogThras.
+PHASE: P0 Winota's Declare Blockers Step
+COMBAT: P1 RogThras didn't block Hope of Ghirapur (39).
+PHASE: P0 Winota's Combat Damage Step
+DAMAGE: Hope of Ghirapur (39) deals 1 combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 39 > 38
+TURN: Turn 2 (P1 RogThras)
+PHASE: P1 RogThras' Main phase, precombat
+LAND: P1 RogThras played Wooded Foothills (199)
+LIFE: Life: P1 RogThras 38 > 37
+ZONE_CHANGE: Wooded Foothills (199) was put into Graveyard from Battlefield.
+STACK_ADD: P1 RogThras activated Wooded Foothills
+STACK_RESOLVE: Wooded Foothills (199) - P1 RogThras searches their library for a Mountain or Forest card, puts it onto the battlefield, then shuffles.
+MANA: Tropical Island (191) - {T}: Add {U}.
+MANA: Forest (137) - {T}: Add {G}.
+STACK_ADD: P1 RogThras cast Thrasios, Triton Hero
+STACK_RESOLVE: Thrasios, Triton Hero - Creature 1 / 3
+TURN: Turn 2 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+LAND: P2 Yuriko played Scalding Tarn (273)
+LIFE: Life: P2 Yuriko 39 > 38
+ZONE_CHANGE: Scalding Tarn (273) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Yuriko activated Scalding Tarn
+STACK_RESOLVE: Scalding Tarn (273) - P2 Yuriko searches their library for an Island or Mountain card, puts it onto the battlefield, then shuffles.
+PHASE: P2 Yuriko's Declare Attackers Step
+COMBAT: P2 Yuriko assigned Changeling Outcast (207) to attack P1 RogThras.
+PHASE: P2 Yuriko's Declare Blockers Step
+COMBAT: P1 RogThras didn't block Changeling Outcast (207).
+MANA: Underground Sea (295) - {T}: Add {B}.
+MANA: Island (246) - {T}: Add {U}.
+STACK_ADD: P2 Yuriko activated Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Yuriko, the Tiger's Shadow (302) - Put Yuriko, the Tiger's Shadow (302) onto the battlefield.
+PHASE: P2 Yuriko's Combat Damage Step
+DAMAGE: Yuriko, the Tiger's Shadow (302) deals 1 combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 37 > 36
+STACK_ADD: P2 Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: P3 Tayam 39 > 36
+LIFE: Life: P0 Winota 40 > 37
+LIFE: Life: P1 RogThras 36 > 33
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, the Tiger's Shadow (302), Damaged: P1 RogThras, Amount: 1]
+TURN: Turn 2 (P3 Tayam)
+PHASE: P3 Tayam's Main phase, precombat
+LAND: P3 Tayam played Windswept Heath (399)
+LIFE: Life: P3 Tayam 36 > 35
+ZONE_CHANGE: Windswept Heath (399) was put into Graveyard from Battlefield.
+STACK_ADD: P3 Tayam activated Windswept Heath
+STACK_RESOLVE: Windswept Heath (399) - P3 Tayam searches their library for a Forest or Plains card, puts it onto the battlefield, then shuffles.
+MANA: Sol Ring (385) - {T}: Add {C}{C}.
+MANA: Bayou (313) - {T}: Add {G}.
+STACK_ADD: P3 Tayam cast Wall of Roots
+STACK_RESOLVE: Wall of Roots - Creature 0 / 5
+MANA: Plains (372) - {T}: Add {W}.
+MANA: Wall of Roots (396) - Put a -0/-1 counter on Wall of Roots: Add {G}. Activate only once each turn.
+STACK_ADD: P3 Tayam cast Scroll of Fate
+STACK_RESOLVE: Scroll of Fate
+STACK_ADD: P3 Tayam activated Scroll of Fate
+STACK_RESOLVE: Scroll of Fate (380) - {T}: Manifest a card from your hand. (Put that card onto the battlefield face down as a 2/2 creature. Turn it face up any time for its mana cost if it's a creature card.)
+PHASE: P3 Tayam's End step
+STACK_ADD: P2 Yuriko cast Force of Despair
+ZONE_CHANGE: Wall of Roots (396) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Face-down card (H1) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Force of Despair (233) - Destroy all creatures that entered this turn.
+TURN: Turn 3 (P0 Winota)
+PHASE: P0 Winota's Main phase, precombat
+LAND: P0 Winota played Bloodstained Mire (14)
+LIFE: Life: P0 Winota 37 > 36
+ZONE_CHANGE: Bloodstained Mire (14) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Winota activated Bloodstained Mire
+STACK_RESOLVE: Bloodstained Mire (14) - P0 Winota searches their library for a Swamp or Mountain card, puts it onto the battlefield, then shuffles.
+MANA: Mountain (53) - {T}: Add {R}.
+MANA: Plains (65) - {T}: Add {W}.
+LAND: P0 Winota picked {R}
+LAND: P0 Winota picked {R}
+LAND: P0 Winota picked {R}
+MANA: Spectator Seating (88) - {T}: Add {R} or {W}.
+STACK_ADD: P0 Winota cast Blood Moon
+STACK_RESOLVE: Blood Moon
+PHASE: P0 Winota's Declare Attackers Step
+COMBAT: P0 Winota assigned Hope of Ghirapur (39) and Hushbringer (40) to attack P1 RogThras.
+PHASE: P0 Winota's Declare Blockers Step
+COMBAT: P1 RogThras didn't block Hope of Ghirapur (39). / P1 RogThras didn't block Hushbringer (40).
+PHASE: P0 Winota's Combat Damage Step
+DAMAGE: Hope of Ghirapur (39) deals 1 combat damage to P1 RogThras.
+DAMAGE: Hushbringer (40) deals 1 combat damage to P1 RogThras.
+LIFE: Life: P0 Winota 36 > 37
+LIFE: Life: P1 RogThras 33 > 31
+TURN: Turn 3 (P1 RogThras)
+PHASE: P1 RogThras' Main phase, precombat
+MANA: Forest (137) - {T}: Add {G}.
+DISCARD: P1 RogThras discards Boseiju, Who Endures (107).
+STACK_ADD: P1 RogThras activated Boseiju, Who Endures targeting [Blood Moon (13)]
+ZONE_CHANGE: Blood Moon (13) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Boseiju, Who Endures (107) - Destroy Blood Moon (13). P0 Winota may search their library for a land card, put it onto the battlefield, then shuffle.
+LAND: P1 RogThras played Verdant Catacombs (195)
+LIFE: Life: P1 RogThras 31 > 30
+ZONE_CHANGE: Verdant Catacombs (195) was put into Graveyard from Battlefield.
+STACK_ADD: P1 RogThras activated Verdant Catacombs
+STACK_RESOLVE: Verdant Catacombs (195) - P1 RogThras searches their library for a Swamp or Forest card, puts it onto the battlefield, then shuffles.
+TURN: Turn 3 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+EFFECT_REPLACED: As Watery Grave enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: P2 Yuriko played Watery Grave (298)
+MANA: Island (246) - {T}: Add {U}.
+STACK_ADD: P2 Yuriko cast Grafdigger's Cage
+STACK_RESOLVE: Grafdigger's Cage
+PHASE: P2 Yuriko's Declare Attackers Step
+COMBAT: P2 Yuriko assigned Yuriko, the Tiger's Shadow (302) to attack P1 RogThras.
+PHASE: P2 Yuriko's Declare Blockers Step
+COMBAT: P1 RogThras assigned Thrasios, Triton Hero (202) to block Yuriko, the Tiger's Shadow (302).
+PHASE: P2 Yuriko's Combat Damage Step
+DAMAGE: Yuriko, the Tiger's Shadow (302) deals 1 damage to Thrasios, Triton Hero (202).
+DAMAGE: Thrasios, Triton Hero (202) deals 1 damage to Yuriko, the Tiger's Shadow (302).
+TURN: Turn 3 (P3 Tayam)
+PHASE: P3 Tayam's Main phase, precombat
+MANA: Bayou (313) - {T}: Add {G}.
+STACK_ADD: P3 Tayam cast Elves of Deep Shadow
+STACK_RESOLVE: Elves of Deep Shadow - Creature 1 / 1
+TURN: Turn 4 (P0 Winota)
+PHASE: P0 Winota's Main phase, precombat
+LAND: P0 Winota played Arid Mesa (8)
+LIFE: Life: P0 Winota 37 > 36
+ZONE_CHANGE: Arid Mesa (8) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Winota activated Arid Mesa
+STACK_RESOLVE: Arid Mesa (8) - P0 Winota searches their library for a Mountain or Plains card, puts it onto the battlefield, then shuffles.
+STACK_ADD: P0 Winota cast Phyrexian Walker
+STACK_RESOLVE: Phyrexian Walker - Creature 0 / 3
+MANA: Plains (65) - {T}: Add {W}.
+MANA: Mountain (53) - {T}: Add {R}.
+LAND: P0 Winota picked {W}
+LAND: P0 Winota picked {W}
+LAND: P0 Winota picked {W}
+MANA: Spectator Seating (88) - {T}: Add {R} or {W}.
+MANA: Plateau (71) - {T}: Add {W}.
+STACK_ADD: P0 Winota cast Winota, Joiner of Forces
+STACK_RESOLVE: Winota, Joiner of Forces - Creature 4 / 4
+PHASE: P0 Winota's Declare Attackers Step
+COMBAT: P0 Winota assigned Hope of Ghirapur (39) and Hushbringer (40) to attack P1 RogThras.
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Hope of Ghirapur (39)]
+EFFECT_REPLACED: Creature cards in graveyards and libraries can't enter the battlefield.
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Hushbringer (40)]
+PHASE: P0 Winota's Declare Blockers Step
+COMBAT: P1 RogThras didn't block Hope of Ghirapur (39). / P1 RogThras didn't block Hushbringer (40).
+PHASE: P0 Winota's Combat Damage Step
+DAMAGE: Hope of Ghirapur (39) deals 1 combat damage to P1 RogThras.
+DAMAGE: Hushbringer (40) deals 1 combat damage to P1 RogThras.
+LIFE: Life: P0 Winota 36 > 37
+LIFE: Life: P1 RogThras 30 > 28
+TURN: Turn 4 (P1 RogThras)
+PHASE: P1 RogThras' Main phase, precombat
+MANA: Forest (137) - {T}: Add {G}.
+MANA: Dryad Arbor (123) - {T}: Add {G}.
+MANA: Tropical Island (191) - {T}: Add {G}.
+STACK_ADD: P1 RogThras cast Six
+STACK_RESOLVE: Six - Creature 2 / 4
+TURN: Turn 4 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+STACK_ADD: P2 Yuriko cast Mox Amber
+STACK_RESOLVE: Mox Amber
+LAND: P2 Yuriko played City of Brass (209)
+TURN: Turn 4 (P3 Tayam)
+PHASE: P3 Tayam's Main phase, precombat
+MANA: Plains (372) - {T}: Add {W}.
+DAMAGE: Elves of Deep Shadow (337) deals 1 non-combat damage to P3 Tayam.
+LIFE: Life: P3 Tayam 35 > 34
+MANA: Elves of Deep Shadow (337) - {T}: Add {B}. Elves of Deep Shadow deals 1 damage to you.
+MANA: Bayou (313) - {T}: Add {G}.
+MANA: Sol Ring (385) - {T}: Add {C}{C}.
+STACK_ADD: P3 Tayam cast Tayam, Luminous Enigma
+STACK_RESOLVE: Tayam, Luminous Enigma - Creature 3 / 3
+STACK_ADD: P3 Tayam cast Young Wolf
+MANA: Island (246) - {T}: Add {U}.
+MANA: Underground Sea (295) - {T}: Add {B}.
+MANA: Watery Grave (298) - {T}: Add {B}.
+STACK_ADD: P2 Yuriko cast Dismember targeting [Tayam, Luminous Enigma (403)]
+STACK_ADD: P3 Tayam activated Scroll of Fate
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Scroll of Fate (380) - {T}: Manifest a card from your hand. (Put that card onto the battlefield face down as a 2/2 creature. Turn it face up any time for its mana cost if it's a creature card.)
+STACK_RESOLVE: Dismember (219) - Tayam, Luminous Enigma (403) gets -5/-5 until end of turn.
+ZONE_CHANGE: Tayam, Luminous Enigma (403) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Young Wolf - Creature 1 / 1
+PHASE: P3 Tayam's End step
+MANA: Mox Amber (260) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+LAND: City of Brass (209) picked {B}
+LAND: City of Brass (209) picked {B}
+LAND: City of Brass (209) picked {B}
+MANA: City of Brass (209) - {T}: Add one mana of any color.
+STACK_ADD: P2 Yuriko cast Tainted Pact
+STACK_ADD: P2 Yuriko triggered City of Brass
+DAMAGE: City of Brass (209) deals 1 non-combat damage to P2 Yuriko.
+LIFE: Life: P2 Yuriko 38 > 37
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (209)]
+STACK_RESOLVE: Tainted Pact (290) - Exile the top card of your library. You may put that card into your hand unless it has the same name as another card exiled this way. Repeat this process until you put a card into your hand or you exile two cards with the same name, whichever comes first.
+TURN: Turn 5 (P0 Winota)
+PHASE: P0 Winota's Main phase, precombat
+MANA: Plains (65) - {T}: Add {W}.
+LAND: P0 Winota picked {W}
+LAND: P0 Winota picked {W}
+LAND: P0 Winota picked {W}
+MANA: Spectator Seating (88) - {T}: Add {R} or {W}.
+MANA: Plateau (71) - {T}: Add {W}.
+STACK_ADD: P0 Winota cast Thalia, Heretic Cathar
+STACK_RESOLVE: Thalia, Heretic Cathar - Creature 3 / 2
+PHASE: P0 Winota's Declare Attackers Step
+COMBAT: P0 Winota assigned Hope of Ghirapur (39), Hushbringer (40) and Winota, Joiner of Forces (100) to attack P2 Yuriko.
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Hope of Ghirapur (39)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Hushbringer (40)]
+PHASE: P0 Winota's Declare Blockers Step
+COMBAT: P2 Yuriko didn't block Hope of Ghirapur (39). / P2 Yuriko didn't block Hushbringer (40). / P2 Yuriko didn't block Winota, Joiner of Forces (100).
+PHASE: P0 Winota's Combat Damage Step
+DAMAGE: Hope of Ghirapur (39) deals 1 combat damage to P2 Yuriko.
+DAMAGE: Hushbringer (40) deals 1 combat damage to P2 Yuriko.
+LIFE: Life: P0 Winota 37 > 38
+DAMAGE: Winota, Joiner of Forces (100) deals 4 combat damage to P2 Yuriko.
+LIFE: Life: P2 Yuriko 37 > 31
+TURN: Turn 5 (P1 RogThras)
+PHASE: P1 RogThras' Main phase, precombat
+MANA: Forest (137) - {T}: Add {G}.
+MANA: Dryad Arbor (123) - {T}: Add {G}.
+MANA: Tropical Island (191) - {T}: Add {G}.
+STACK_ADD: P1 RogThras cast Relic of Legends
+STACK_RESOLVE: Relic of Legends
+LAND: Relic of Legends (170) picked {G}
+LAND: Relic of Legends (170) picked {G}
+LAND: Relic of Legends (170) picked {G}
+MANA: Relic of Legends (170) - {T}: Add one mana of any color.
+LAND: Relic of Legends (170) picked {G}
+LAND: Relic of Legends (170) picked {G}
+LAND: Relic of Legends (170) picked {G}
+MANA: Relic of Legends (170) - Tap an untapped legendary creature you control: Add one mana of any color.
+LAND: Relic of Legends (170) picked {G}
+LAND: Relic of Legends (170) picked {G}
+LAND: Relic of Legends (170) picked {G}
+MANA: Relic of Legends (170) - Tap an untapped legendary creature you control: Add one mana of any color.
+LAND: Relic of Legends (170) picked {G}
+LAND: Relic of Legends (170) picked {G}
+LAND: Relic of Legends (170) picked {G}
+MANA: Relic of Legends (170) - Tap an untapped legendary creature you control: Add one mana of any color.
+STACK_ADD: P1 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P1 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (202) - P1 RogThras scries 1. P1 RogThras reveals the top card of their library. P1 RogThras draws a card.
+TURN: Turn 5 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+MANA: Island (246) - {T}: Add {U}.
+MANA: Underground Sea (295) - {T}: Add {U}.
+MANA: Watery Grave (298) - {T}: Add {U}.
+STACK_ADD: P2 Yuriko cast Irma, Part-Time Mutant
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Irma, Part-Time Mutant - Creature 1 / 1
+PHASE: P2 Yuriko's Beginning of Combat Step
+STACK_ADD: P2 Yuriko triggered Irma, Part-Time Mutant targeting [Yuriko, the Tiger's Shadow (302)]
+STACK_RESOLVE: At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you control, except her name is Irma, Part-Time Mutant and she has this ability. Then put a +1/+1 counter on her. (Targeting: [[Yuriko, the Tiger's Shadow (302)]]) [Phase: P2 Yuriko]
+TURN: Turn 5 (P3 Tayam)
+PHASE: P3 Tayam's Main phase, precombat
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+LAND: P3 Tayam played Wooded Foothills (400)
+MANA: Plains (372) - {T}: Add {W}.
+DAMAGE: Elves of Deep Shadow (337) deals 1 non-combat damage to P3 Tayam.
+LIFE: Life: P3 Tayam 34 > 33
+MANA: Elves of Deep Shadow (337) - {T}: Add {B}. Elves of Deep Shadow deals 1 damage to you.
+MANA: Bayou (313) - {T}: Add {G}.
+MANA: Sol Ring (385) - {T}: Add {C}{C}.
+STACK_ADD: P3 Tayam cast Tayam, Luminous Enigma
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Tayam, Luminous Enigma - Creature 3 / 3
+TURN: Turn 6 (P0 Winota)
+PHASE: P0 Winota's Main phase, precombat
+LAND: P0 Winota played Mana Confluence (50)
+MANA: Mountain (53) - {T}: Add {R}.
+MANA: Mountain (54) - {T}: Add {R}.
+MANA: Plains (65) - {T}: Add {W}.
+MANA: Plateau (71) - {T}: Add {W}.
+LAND: P0 Winota picked {W}
+LAND: P0 Winota picked {W}
+LAND: P0 Winota picked {W}
+MANA: Spectator Seating (88) - {T}: Add {R} or {W}.
+STACK_ADD: P0 Winota cast Port Razer
+STACK_RESOLVE: Port Razer - Creature 4 / 4
+PHASE: P0 Winota's Declare Attackers Step
+COMBAT: P0 Winota assigned Hope of Ghirapur (39), Hushbringer (40), Winota, Joiner of Forces (100) and Thalia, Heretic Cathar (93) to attack P1 RogThras.
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Hope of Ghirapur (39)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Hushbringer (40)]
+PHASE: P0 Winota's Declare Blockers Step
+COMBAT: P1 RogThras didn't block Hope of Ghirapur (39). / P1 RogThras didn't block Hushbringer (40). / P1 RogThras didn't block Winota, Joiner of Forces (100). / P1 RogThras didn't block Thalia, Heretic Cathar (93).
+PHASE: P0 Winota's First Strike Damage Step
+DAMAGE: Thalia, Heretic Cathar (93) deals 3 combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 28 > 25
+PHASE: P0 Winota's Combat Damage Step
+DAMAGE: Hope of Ghirapur (39) deals 1 combat damage to P1 RogThras.
+DAMAGE: Hushbringer (40) deals 1 combat damage to P1 RogThras.
+LIFE: Life: P0 Winota 38 > 39
+DAMAGE: Winota, Joiner of Forces (100) deals 4 combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 25 > 19
+PHASE: P0 Winota's Main phase, postcombat
+ZONE_CHANGE: Hope of Ghirapur (39) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Winota activated Hope of Ghirapur targeting [P1 RogThras]
+STACK_RESOLVE: Hope of Ghirapur (39) - Sacrifice Hope of Ghirapur: Until your next turn, target player who was dealt combat damage by Hope of Ghirapur can't cast noncreature spells.
+TURN: Turn 6 (P1 RogThras)
+PHASE: P1 RogThras' Main phase, precombat
+MANA: Forest (137) - {T}: Add {G}.
+MANA: Tropical Island (191) - {T}: Add {G}.
+MANA: Dryad Arbor (123) - {T}: Add {G}.
+LAND: Relic of Legends (170) picked {G}
+LAND: Relic of Legends (170) picked {G}
+LAND: Relic of Legends (170) picked {G}
+MANA: Relic of Legends (170) - {T}: Add one mana of any color.
+STACK_ADD: P1 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P1 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (202) - P1 RogThras scries 1. P1 RogThras reveals the top card of their library. P1 RogThras draws a card.
+PHASE: P1 RogThras' Cleanup step
+DISCARD: P1 RogThras discards Flare of Duplication (133).
+DISCARD: P1 RogThras discards Brain Freeze (108).
+TURN: Turn 6 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+MANA: Island (246) - {T}: Add {U}.
+STACK_ADD: P2 Yuriko cast Mausoleum Wanderer
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Mausoleum Wanderer - Creature 1 / 1
+PHASE: P2 Yuriko's Beginning of Combat Step
+STACK_ADD: P2 Yuriko triggered Irma, Part-Time Mutant targeting [Yuriko, the Tiger's Shadow (302)]
+STACK_RESOLVE: At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you control, except her name is Irma, Part-Time Mutant and she has this ability. Then put a +1/+1 counter on her. (Targeting: [[Yuriko, the Tiger's Shadow (302)]]) [Phase: P2 Yuriko]
+TURN: Turn 6 (P3 Tayam)
+PHASE: P3 Tayam's Main phase, precombat
+LIFE: Life: P3 Tayam 33 > 32
+ZONE_CHANGE: Wooded Foothills (400) was put into Graveyard from Battlefield.
+STACK_ADD: P3 Tayam activated Wooded Foothills
+STACK_RESOLVE: Wooded Foothills (400) - P3 Tayam searches their library for a Mountain or Forest card, puts it onto the battlefield, then shuffles.
+MANA: Plains (372) - {T}: Add {W}.
+STACK_ADD: P3 Tayam cast Icatian Moneychanger
+MANA: Watery Grave (298) - {T}: Add {U}.
+STACK_ADD: P2 Yuriko cast Mental Misstep targeting [Icatian Moneychanger - Creature 0 / 2]
+STACK_ADD: P3 Tayam activated Scroll of Fate
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Scroll of Fate (380) - {T}: Manifest a card from your hand. (Put that card onto the battlefield face down as a 2/2 creature. Turn it face up any time for its mana cost if it's a creature card.)
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Mental Misstep (252) - Counter Icatian Moneychanger (353).
+TURN: Turn 7 (P0 Winota)
+PHASE: P0 Winota's Main phase, precombat
+MANA: Plains (65) - {T}: Add {W}.
+LAND: P0 Winota picked {W}
+LAND: P0 Winota picked {W}
+LAND: P0 Winota picked {W}
+MANA: Spectator Seating (88) - {T}: Add {R} or {W}.
+STACK_ADD: P0 Winota cast High Noon
+STACK_RESOLVE: High Noon
+PHASE: P0 Winota's Declare Attackers Step
+COMBAT: P0 Winota assigned Winota, Joiner of Forces (100) and Port Razer (72) to attack P1 RogThras. / P0 Winota assigned Hushbringer (40) to attack P2 Yuriko.
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Port Razer (72)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Hushbringer (40)]
+PHASE: P0 Winota's Declare Blockers Step
+COMBAT: P1 RogThras didn't block Winota, Joiner of Forces (100). / P1 RogThras assigned Rograkh, Son of Rohgahh (200) to block Port Razer (72).
+COMBAT: P2 Yuriko didn't block Hushbringer (40).
+PHASE: P0 Winota's Combat Damage Step
+DAMAGE: Winota, Joiner of Forces (100) deals 4 combat damage to P1 RogThras.
+DAMAGE: Port Razer (72) deals 4 damage to Rograkh, Son of Rohgahh (200).
+DAMAGE: Hushbringer (40) deals 1 combat damage to P2 Yuriko.
+LIFE: Life: P0 Winota 39 > 40
+LIFE: Life: P1 RogThras 19 > 15
+LIFE: Life: P2 Yuriko 31 > 30
+ZONE_CHANGE: Rograkh, Son of Rohgahh (200) was put into Graveyard from Battlefield.
+TURN: Turn 7 (P1 RogThras)
+PHASE: P1 RogThras' Main phase, precombat
+MANA: Tropical Island (191) - {T}: Add {U}.
+MANA: Forest (137) - {T}: Add {G}.
+MANA: Dryad Arbor (123) - {T}: Add {G}.
+LAND: Relic of Legends (170) picked {U}
+LAND: Relic of Legends (170) picked {U}
+LAND: Relic of Legends (170) picked {U}
+MANA: Relic of Legends (170) - {T}: Add one mana of any color.
+LAND: Relic of Legends (170) picked {U}
+LAND: Relic of Legends (170) picked {U}
+LAND: Relic of Legends (170) picked {U}
+MANA: Relic of Legends (170) - Tap an untapped legendary creature you control: Add one mana of any color.
+STACK_ADD: P1 RogThras cast Step Through targeting [Winota, Joiner of Forces (100), Port Razer (72)]
+STACK_RESOLVE: Step Through (184) - Return Winota, Joiner of Forces (100) and Port Razer (72) to their owner's hand.
+TURN: Turn 7 (P2 Yuriko)
+PHASE: P2 Yuriko's Beginning of Combat Step
+STACK_ADD: P2 Yuriko triggered Irma, Part-Time Mutant targeting [Yuriko, the Tiger's Shadow (302)]
+STACK_RESOLVE: At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you control, except her name is Irma, Part-Time Mutant and she has this ability. Then put a +1/+1 counter on her. (Targeting: [[Yuriko, the Tiger's Shadow (302)]]) [Phase: P2 Yuriko]
+PHASE: P2 Yuriko's Declare Attackers Step
+COMBAT: P2 Yuriko assigned Irma, Part-Time Mutant (245) to attack P1 RogThras.
+PHASE: P2 Yuriko's Declare Blockers Step
+COMBAT: P1 RogThras didn't block Irma, Part-Time Mutant (245).
+PHASE: P2 Yuriko's Combat Damage Step
+DAMAGE: Irma, Part-Time Mutant (245) deals 4 combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 15 > 11
+STACK_ADD: P2 Yuriko triggered Irma, Part-Time Mutant
+STACK_ADD: P2 Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Irma, Part-Time Mutant (245), Damaged: P1 RogThras, Amount: 4]
+LIFE: Life: P3 Tayam 32 > 27
+LIFE: Life: P0 Winota 40 > 35
+LIFE: Life: P1 RogThras 11 > 6
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Irma, Part-Time Mutant (245), Damaged: P1 RogThras, Amount: 4]
+PHASE: P2 Yuriko's Main phase, postcombat
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+LAND: P2 Yuriko played Polluted Delta (267)
+TURN: Turn 7 (P3 Tayam)
+TURN: Turn 8 (P0 Winota)
+PHASE: P0 Winota's Main phase, precombat
+MANA: Plains (65) - {T}: Add {W}.
+MANA: Mountain (53) - {T}: Add {R}.
+LAND: P0 Winota picked {W}
+LAND: P0 Winota picked {W}
+LAND: P0 Winota picked {W}
+MANA: Spectator Seating (88) - {T}: Add {R} or {W}.
+MANA: Plateau (71) - {T}: Add {W}.
+STACK_ADD: P0 Winota cast Winota, Joiner of Forces
+STACK_RESOLVE: Winota, Joiner of Forces - Creature 4 / 4
+PHASE: P0 Winota's Declare Attackers Step
+COMBAT: P0 Winota assigned Hushbringer (40) to attack P2 Yuriko.
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Hushbringer (40)]
+PHASE: P0 Winota's Declare Blockers Step
+COMBAT: P2 Yuriko didn't block Hushbringer (40).
+PHASE: P0 Winota's Combat Damage Step
+DAMAGE: Hushbringer (40) deals 1 combat damage to P2 Yuriko.
+LIFE: Life: P0 Winota 35 > 36
+LIFE: Life: P2 Yuriko 30 > 29
+PHASE: P0 Winota's End step
+STACK_ADD: P3 Tayam activated Scroll of Fate
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Scroll of Fate (380) - {T}: Manifest a card from your hand. (Put that card onto the battlefield face down as a 2/2 creature. Turn it face up any time for its mana cost if it's a creature card.)
+MANA: Sol Ring (385) - {T}: Add {C}{C}.
+MANA: Forest (345) - {T}: Add {G}.
+STACK_ADD: P3 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P3 Tayam milled Collector's Cage (326), Archon of Emeria (306) and Flooded Strand (344).
+STACK_RESOLVE: Tayam, Luminous Enigma (403) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P3 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P3 Tayam triggered Collector's Cage
+STACK_RESOLVE: Hideaway 5 (When this permanent enters, look at the top five cards of your library, exile one face down, then put the rest on the bottom of your library.) [Zone Changer: Collector's Cage (326)]
+TURN: Turn 8 (P1 RogThras)
+PHASE: P1 RogThras' Main phase, precombat
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+LAND: P1 RogThras played Flooded Strand (134)
+MANA: Forest (137) - {T}: Add {G}.
+MANA: Tropical Island (191) - {T}: Add {G}.
+MANA: Dryad Arbor (123) - {T}: Add {G}.
+LAND: Relic of Legends (170) picked {G}
+LAND: Relic of Legends (170) picked {G}
+LAND: Relic of Legends (170) picked {G}
+MANA: Relic of Legends (170) - {T}: Add one mana of any color.
+STACK_ADD: P1 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P1 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (202) - P1 RogThras scries 1. P1 RogThras reveals the top card of their library. P1 RogThras draws a card.
+PHASE: P1 RogThras' Cleanup step
+DISCARD: P1 RogThras discards Summoner's Pact (185).
+TURN: Turn 8 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+MANA: Island (246) - {T}: Add {U}.
+STACK_ADD: P2 Yuriko cast Brainstorm
+MANA: Mountain (54) - {T}: Add {R}.
+STACK_ADD: P0 Winota cast Red Elemental Blast
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Red Elemental Blast (78) - Counter target blue spell. (Targeting: Brainstorm (206))
+PHASE: P2 Yuriko's Beginning of Combat Step
+STACK_ADD: P2 Yuriko triggered Irma, Part-Time Mutant targeting [Yuriko, the Tiger's Shadow (302)]
+STACK_RESOLVE: At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you control, except her name is Irma, Part-Time Mutant and she has this ability. Then put a +1/+1 counter on her. (Targeting: [[Yuriko, the Tiger's Shadow (302)]]) [Phase: P2 Yuriko]
+TURN: Turn 8 (P3 Tayam)
+PHASE: P3 Tayam's Main phase, precombat
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+LAND: P3 Tayam played Arid Mesa (307)
+MANA: Forest (345) - {T}: Add {G}.
+STACK_ADD: P3 Tayam activated Collector's Cage targeting [Tayam, Luminous Enigma (403)]
+STACK_ADD: P3 Tayam cast Eidolon of Rhetoric
+STACK_RESOLVE: Collector's Cage (326) - P3 Tayam puts a +1/+1 counter on Tayam, Luminous Enigma (403). P3 Tayam may play without paying their mana cost.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Eidolon of Rhetoric - Creature 1 / 4
+TURN: Turn 9 (P0 Winota)
+PHASE: P0 Winota's Main phase, precombat
+MANA: Plains (65) - {T}: Add {W}.
+MANA: Plateau (71) - {T}: Add {W}.
+STACK_ADD: P0 Winota cast Grand Abolisher
+STACK_RESOLVE: Grand Abolisher - Creature 2 / 2
+PHASE: P0 Winota's Declare Attackers Step
+COMBAT: P0 Winota assigned Hushbringer (40), Thalia, Heretic Cathar (93) and Winota, Joiner of Forces (100) to attack P1 RogThras.
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Hushbringer (40)]
+PHASE: P0 Winota's Declare Blockers Step
+COMBAT: P1 RogThras didn't block Hushbringer (40). / P1 RogThras assigned Six (177) to block Thalia, Heretic Cathar (93). / P1 RogThras assigned Thrasios, Triton Hero (202) to block Winota, Joiner of Forces (100).
+PHASE: P0 Winota's First Strike Damage Step
+DAMAGE: Thalia, Heretic Cathar (93) deals 3 damage to Six (177).
+PHASE: P0 Winota's Combat Damage Step
+DAMAGE: Hushbringer (40) deals 1 combat damage to P1 RogThras.
+LIFE: Life: P0 Winota 36 > 37
+DAMAGE: Winota, Joiner of Forces (100) deals 4 damage to Thrasios, Triton Hero (202).
+DAMAGE: Six (177) deals 2 damage to Thalia, Heretic Cathar (93).
+DAMAGE: Thrasios, Triton Hero (202) deals 1 damage to Winota, Joiner of Forces (100).
+LIFE: Life: P1 RogThras 6 > 5
+ZONE_CHANGE: Thalia, Heretic Cathar (93) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Thrasios, Triton Hero (202) was put into Graveyard from Battlefield.
+PHASE: P0 Winota's Main phase, postcombat
+LAND: P0 Winota played Eiganjo, Seat of the Empire (27)
+MANA: Mountain (53) - {T}: Add {R}.
+MANA: Eiganjo, Seat of the Empire (27) - {T}: Add {W}.
+MANA: Mountain (54) - {T}: Add {R}.
+LAND: P0 Winota picked {R}
+LAND: P0 Winota picked {R}
+LAND: P0 Winota picked {R}
+MANA: Spectator Seating (88) - {T}: Add {R} or {W}.
+LIFE: Life: P0 Winota 37 > 36
+LAND: Mana Confluence (50) picked {W}
+LAND: Mana Confluence (50) picked {W}
+LAND: Mana Confluence (50) picked {W}
+MANA: Mana Confluence (50) - {T}, Pay 1 life: Add one mana of any color.
+ZONE_CHANGE: High Noon (38) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Winota activated High Noon targeting [P1 RogThras]
+DAMAGE: High Noon (38) deals 5 non-combat damage to P1 RogThras.
+LIFE: Life: P1 RogThras 5 > 0
+STACK_RESOLVE: High Noon (38) - High Noon (38) deals 5 damage to P1 RogThras.
+TURN: Turn 9 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+LAND: P2 Yuriko played Command Tower (210)
+PHASE: P2 Yuriko's Beginning of Combat Step
+STACK_ADD: P2 Yuriko triggered Irma, Part-Time Mutant targeting [Yuriko, the Tiger's Shadow (302)]
+STACK_RESOLVE: At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you control, except her name is Irma, Part-Time Mutant and she has this ability. Then put a +1/+1 counter on her. (Targeting: [[Yuriko, the Tiger's Shadow (302)]]) [Phase: P2 Yuriko]
+PHASE: P2 Yuriko's Declare Attackers Step
+COMBAT: P2 Yuriko assigned Mausoleum Wanderer (251) to attack P3 Tayam.
+PHASE: P2 Yuriko's Declare Blockers Step
+COMBAT: P3 Tayam didn't block Mausoleum Wanderer (251).
+PHASE: P2 Yuriko's Combat Damage Step
+DAMAGE: Mausoleum Wanderer (251) deals 1 combat damage to P3 Tayam.
+LIFE: Life: P3 Tayam 27 > 26
+TURN: Turn 9 (P3 Tayam)
+PHASE: P3 Tayam's Main phase, precombat
+STACK_ADD: P3 Tayam activated Scroll of Fate
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Scroll of Fate (380) - {T}: Manifest a card from your hand. (Put that card onto the battlefield face down as a 2/2 creature. Turn it face up any time for its mana cost if it's a creature card.)
+MANA: Forest (345) - {T}: Add {G}.
+STACK_ADD: P3 Tayam activated Collector's Cage targeting [Face-down card (H3)]
+STACK_RESOLVE: Collector's Cage (326) - P3 Tayam puts a +1/+1 counter on Face-down card (H3). P3 Tayam may play without paying their mana cost.
+LIFE: Life: P3 Tayam 26 > 25
+ZONE_CHANGE: Arid Mesa (307) was put into Graveyard from Battlefield.
+STACK_ADD: P3 Tayam activated Arid Mesa
+STACK_RESOLVE: Arid Mesa (307) - P3 Tayam searches their library for a Mountain or Plains card, puts it onto the battlefield, then shuffles.
+MANA: Sol Ring (385) - {T}: Add {C}{C}.
+MANA: Savannah (379) - {T}: Add {W}.
+STACK_ADD: P3 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P3 Tayam milled Faeburrow Elder (343), Incubation Druid (354) and Gavony Township (348).
+STACK_RESOLVE: Tayam, Luminous Enigma (403) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P3 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+MANA: Plains (372) - {T}: Add {W}.
+MANA: Bayou (313) - {T}: Add {G}.
+DAMAGE: Elves of Deep Shadow (337) deals 1 non-combat damage to P3 Tayam.
+LIFE: Life: P3 Tayam 25 > 24
+MANA: Elves of Deep Shadow (337) - {T}: Add {B}. Elves of Deep Shadow deals 1 damage to you.
+STACK_ADD: P3 Tayam activated Gavony Township
+STACK_RESOLVE: Gavony Township (348) - Put a +1/+1 counter on each valid permanent.
+TURN: Turn 10 (P0 Winota)
+PHASE: P0 Winota's Main phase, precombat
+MANA: Mountain (53) - {T}: Add {R}.
+STACK_ADD: P0 Winota cast Gamble
+DISCARD: P0 Winota discards Port Razer (72).
+STACK_RESOLVE: Gamble (32) - P0 Winota searches their library for a card, reveals it, puts it into their hand, then shuffles. P0 Winota discards a card at random. P0 Winota shuffles their library.
+PHASE: P0 Winota's Declare Attackers Step
+COMBAT: P0 Winota assigned Hushbringer (40) to attack P2 Yuriko.
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Hushbringer (40)]
+PHASE: P0 Winota's Declare Blockers Step
+COMBAT: P2 Yuriko didn't block Hushbringer (40).
+PHASE: P0 Winota's Combat Damage Step
+DAMAGE: Hushbringer (40) deals 1 combat damage to P2 Yuriko.
+LIFE: Life: P0 Winota 36 > 37
+LIFE: Life: P2 Yuriko 29 > 28
+TURN: Turn 10 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+MANA: Underground Sea (295) - {T}: Add {B}.
+MANA: Watery Grave (298) - {T}: Add {B}.
+LAND: P2 Yuriko picked {B}
+LAND: P2 Yuriko picked {B}
+MANA: Command Tower (210) - {T}: Add one mana of any color in your commander's color identity.
+LAND: City of Brass (209) picked {B}
+LAND: City of Brass (209) picked {B}
+MANA: City of Brass (209) - {T}: Add one mana of any color.
+MANA: Island (246) - {T}: Add {U}.
+STACK_ADD: P2 Yuriko cast Contagion targeting [Grand Abolisher (37)]
+STACK_ADD: P2 Yuriko triggered City of Brass
+DAMAGE: City of Brass (209) deals 1 non-combat damage to P2 Yuriko.
+LIFE: Life: P2 Yuriko 28 > 27
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (209)]
+STACK_RESOLVE: Contagion (212) - P2 Yuriko distributes two -2/-1 counters among Grand Abolisher (37) (2 counters).
+ZONE_CHANGE: Grand Abolisher (37) was put into Graveyard from Battlefield.
+LIFE: Life: P2 Yuriko 27 > 26
+ZONE_CHANGE: Polluted Delta (267) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Yuriko activated Polluted Delta
+STACK_RESOLVE: Polluted Delta (267) - P2 Yuriko searches their library for an Island or Swamp card, puts it onto the battlefield, then shuffles.
+PHASE: P2 Yuriko's Beginning of Combat Step
+STACK_ADD: P2 Yuriko triggered Irma, Part-Time Mutant targeting [Yuriko, the Tiger's Shadow (302)]
+STACK_RESOLVE: At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you control, except her name is Irma, Part-Time Mutant and she has this ability. Then put a +1/+1 counter on her. (Targeting: [[Yuriko, the Tiger's Shadow (302)]]) [Phase: P2 Yuriko]
+PHASE: P2 Yuriko's Declare Attackers Step
+COMBAT: P2 Yuriko assigned Mausoleum Wanderer (251) to attack P3 Tayam.
+PHASE: P2 Yuriko's Declare Blockers Step
+COMBAT: P3 Tayam didn't block Mausoleum Wanderer (251).
+PHASE: P2 Yuriko's Combat Damage Step
+DAMAGE: Mausoleum Wanderer (251) deals 1 combat damage to P3 Tayam.
+LIFE: Life: P3 Tayam 24 > 23
+TURN: Turn 10 (P3 Tayam)
+PHASE: P3 Tayam's Main phase, precombat
+EFFECT_REPLACED: As Overgrown Tomb enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: P3 Tayam played Overgrown Tomb (369)
+MANA: Forest (345) - {T}: Add {G}.
+MANA: Plains (372) - {T}: Add {W}.
+MANA: Sol Ring (385) - {T}: Add {C}{C}.
+STACK_ADD: P3 Tayam activated Gavony Township
+STACK_RESOLVE: Gavony Township (348) - Put a +1/+1 counter on each valid permanent.
+MANA: Bayou (313) - {T}: Add {B}.
+MANA: Savannah (379) - {T}: Add {W}.
+DAMAGE: Elves of Deep Shadow (337) deals 1 non-combat damage to P3 Tayam.
+LIFE: Life: P3 Tayam 23 > 22
+MANA: Elves of Deep Shadow (337) - {T}: Add {B}. Elves of Deep Shadow deals 1 damage to you.
+STACK_ADD: P3 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P3 Tayam milled Patrol Signaler (370), Carrion Feeder (321) and Cryptolith Rite (329).
+STACK_RESOLVE: Tayam, Luminous Enigma (403) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P3 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P3 Tayam activated Collector's Cage targeting [Tayam, Luminous Enigma (403)]
+STACK_RESOLVE: Collector's Cage (326) - P3 Tayam puts a +1/+1 counter on Tayam, Luminous Enigma (403). P3 Tayam may play without paying their mana cost.
+TURN: Turn 11 (P0 Winota)
+PHASE: P0 Winota's Main phase, precombat
+MANA: Mountain (53) - {T}: Add {R}.
+MANA: Mountain (54) - {T}: Add {R}.
+LAND: P0 Winota picked {W}
+LAND: P0 Winota picked {W}
+MANA: Spectator Seating (88) - {T}: Add {R} or {W}.
+STACK_ADD: P0 Winota cast Wheel of Fortune
+LIFE: Life: P2 Yuriko 26 > 25
+STACK_ADD: P2 Yuriko cast Force of Will targeting [Each player discards their hand, then draws seven cards. ]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Force of Will (235) - Counter Wheel of Fortune (96).
+PHASE: P0 Winota's Declare Attackers Step
+COMBAT: P0 Winota assigned Hushbringer (40) to attack P2 Yuriko.
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Hushbringer (40)]
+PHASE: P0 Winota's Declare Blockers Step
+COMBAT: P2 Yuriko didn't block Hushbringer (40).
+PHASE: P0 Winota's Combat Damage Step
+DAMAGE: Hushbringer (40) deals 1 combat damage to P2 Yuriko.
+LIFE: Life: P0 Winota 37 > 38
+LIFE: Life: P2 Yuriko 25 > 24
+PHASE: P0 Winota's End step
+LAND: Face-down card (H6) picked {G}
+LAND: Face-down card (H6) picked {G}
+MANA: Face-down card (H6) - {T}: Add one mana of any color.
+LAND: Face-down card (H4) picked {G}
+LAND: Face-down card (H4) picked {G}
+MANA: Face-down card (H4) - {T}: Add one mana of any color.
+LAND: Face-down card (H3) picked {G}
+LAND: Face-down card (H3) picked {G}
+MANA: Face-down card (H3) - {T}: Add one mana of any color.
+LAND: Young Wolf (402) picked {G}
+LAND: Young Wolf (402) picked {G}
+MANA: Young Wolf (402) - {T}: Add one mana of any color.
+STACK_ADD: P3 Tayam activated Leyline of Abundance
+STACK_RESOLVE: Leyline of Abundance (356) - Put a +1/+1 counter on each valid permanent.
+LAND: Face-down card (H2) picked {G}
+LAND: Face-down card (H2) picked {G}
+MANA: Face-down card (H2) - {T}: Add one mana of any color.
+LAND: Eidolon of Rhetoric (336) picked {G}
+LAND: Eidolon of Rhetoric (336) picked {G}
+MANA: Eidolon of Rhetoric (336) - {T}: Add one mana of any color.
+STACK_ADD: P3 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P3 Tayam milled Yavimaya, Cradle of Growth (401), Survival of the Fittest (387) and Nature's Rhythm (364).
+STACK_RESOLVE: Tayam, Luminous Enigma (403) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P3 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+LAND: Tayam, Luminous Enigma (403) picked {G}
+LAND: Tayam, Luminous Enigma (403) picked {G}
+MANA: Tayam, Luminous Enigma (403) - {T}: Add one mana of any color.
+STACK_ADD: P3 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P3 Tayam milled Knight of the Reliquary (355), Ranger-Captain of Eos (376) and Marvin, Murderous Mimic (361).
+STACK_RESOLVE: Tayam, Luminous Enigma (403) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P3 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+TURN: Turn 11 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+MANA: Swamp (289) - {T}: Add {B}.
+LAND: City of Brass (209) picked {U}
+LAND: City of Brass (209) picked {U}
+MANA: City of Brass (209) - {T}: Add one mana of any color.
+LAND: P2 Yuriko picked {B}
+LAND: P2 Yuriko picked {B}
+MANA: Command Tower (210) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P2 Yuriko cast Boggart Trawler
+STACK_ADD: P2 Yuriko triggered City of Brass
+DAMAGE: City of Brass (209) deals 1 non-combat damage to P2 Yuriko.
+LIFE: Life: P2 Yuriko 24 > 23
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (209)]
+STACK_RESOLVE: Boggart Trawler - Creature 3 / 1
+PHASE: P2 Yuriko's Beginning of Combat Step
+STACK_ADD: P2 Yuriko triggered Irma, Part-Time Mutant targeting [Yuriko, the Tiger's Shadow (302)]
+STACK_RESOLVE: At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you control, except her name is Irma, Part-Time Mutant and she has this ability. Then put a +1/+1 counter on her. (Targeting: [[Yuriko, the Tiger's Shadow (302)]]) [Phase: P2 Yuriko]
+TURN: Turn 11 (P3 Tayam)
+PHASE: P3 Tayam's Main phase, precombat
+MANA: Forest (345) - {T}: Add {G}.
+DISCARD: P3 Tayam discards Boseiju, Who Endures (318).
+STACK_ADD: P3 Tayam activated Boseiju, Who Endures targeting [Grafdigger's Cage (238)]
+ZONE_CHANGE: Grafdigger's Cage (238) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Boseiju, Who Endures (318) - Destroy Grafdigger's Cage (238). P2 Yuriko may search their library for a land card, put it onto the battlefield, then shuffle.
+MANA: Yavimaya, Cradle of Growth (401) - {T}: Add {G}.
+MANA: Plains (372) - {T}: Add {W}.
+MANA: Bayou (313) - {T}: Add {B}.
+MANA: Overgrown Tomb (369) - {T}: Add {B}.
+STACK_ADD: P3 Tayam activated Gavony Township
+STACK_RESOLVE: Gavony Township (348) - Put a +1/+1 counter on each valid permanent.
+MANA: Savannah (379) - {T}: Add {W}.
+MANA: Sol Ring (385) - {T}: Add {C}{C}.
+STACK_ADD: P3 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P3 Tayam milled Necrotic Ooze (365), Weathered Wayfarer (397) and City of Brass (325).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (403) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P3 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+TURN: Turn 12 (P0 Winota)
+PHASE: P0 Winota's Main phase, precombat
+MANA: Mountain (53) - {T}: Add {R}.
+MANA: Mountain (54) - {T}: Add {R}.
+STACK_ADD: P0 Winota cast Soulless Jailer
+STACK_RESOLVE: Soulless Jailer - Creature 0 / 4
+PHASE: P0 Winota's Declare Attackers Step
+COMBAT: P0 Winota assigned Hushbringer (40) and Phyrexian Walker (64) to attack P2 Yuriko.
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Hushbringer (40)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Phyrexian Walker (64)]
+PHASE: P0 Winota's Declare Blockers Step
+COMBAT: P2 Yuriko didn't block Hushbringer (40). / P2 Yuriko assigned Boggart Trawler (205) to block Phyrexian Walker (64). / P2 Yuriko assigned Yuriko, the Tiger's Shadow (302) to block Magus of the Moon (49). / P2 Yuriko assigned Irma, Part-Time Mutant (245) to block Boromir, Warden of the Tower (15).
+PHASE: P0 Winota's Combat Damage Step
+DAMAGE: Hushbringer (40) deals 1 combat damage to P2 Yuriko.
+LIFE: Life: P0 Winota 38 > 39
+DAMAGE: Magus of the Moon (49) deals 2 damage to Yuriko, the Tiger's Shadow (302).
+DAMAGE: Boromir, Warden of the Tower (15) deals 3 damage to Irma, Part-Time Mutant (245).
+DAMAGE: Boggart Trawler (205) deals 3 damage to Phyrexian Walker (64).
+DAMAGE: Yuriko, the Tiger's Shadow (302) deals 1 damage to Magus of the Moon (49).
+DAMAGE: Irma, Part-Time Mutant (245) deals 8 damage to Boromir, Warden of the Tower (15).
+LIFE: Life: P2 Yuriko 23 > 22
+ZONE_CHANGE: Phyrexian Walker (64) was put into Graveyard from Battlefield.
+TURN: Turn 12 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+MANA: Island (246) - {T}: Add {U}.
+STACK_ADD: P2 Yuriko cast Faerie Seer
+STACK_RESOLVE: Faerie Seer - Creature 1 / 1
+PHASE: P2 Yuriko's Beginning of Combat Step
+STACK_ADD: P2 Yuriko triggered Irma, Part-Time Mutant targeting [Yuriko, the Tiger's Shadow (302)]
+STACK_RESOLVE: At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you control, except her name is Irma, Part-Time Mutant and she has this ability. Then put a +1/+1 counter on her. (Targeting: [[Yuriko, the Tiger's Shadow (302)]]) [Phase: P2 Yuriko]
+PHASE: P2 Yuriko's End step
+LAND: Young Wolf (402) picked {G}
+LAND: Young Wolf (402) picked {G}
+MANA: Young Wolf (402) - {T}: Add one mana of any color.
+LAND: Face-down card (H6) picked {G}
+LAND: Face-down card (H6) picked {G}
+MANA: Face-down card (H6) - {T}: Add one mana of any color.
+LAND: Face-down card (H4) picked {G}
+LAND: Face-down card (H4) picked {G}
+MANA: Face-down card (H4) - {T}: Add one mana of any color.
+STACK_ADD: P3 Tayam activated Incubation Druid
+STACK_RESOLVE: Incubation Druid (354) - Adapt 3
+LAND: Face-down card (H2) picked {G}
+LAND: Face-down card (H2) picked {G}
+MANA: Face-down card (H2) - {T}: Add one mana of any color.
+LAND: Face-down card (H3) picked {G}
+LAND: Face-down card (H3) picked {G}
+MANA: Face-down card (H3) - {T}: Add one mana of any color.
+LAND: Eidolon of Rhetoric (336) picked {G}
+LAND: Eidolon of Rhetoric (336) picked {G}
+MANA: Eidolon of Rhetoric (336) - {T}: Add one mana of any color.
+LAND: Tayam, Luminous Enigma (403) picked {G}
+LAND: Tayam, Luminous Enigma (403) picked {G}
+MANA: Tayam, Luminous Enigma (403) - {T}: Add one mana of any color.
+STACK_ADD: P3 Tayam activated Leyline of Abundance
+STACK_RESOLVE: Leyline of Abundance (356) - Put a +1/+1 counter on each valid permanent.
+STACK_ADD: P3 Tayam activated Collector's Cage targeting [Incubation Druid (354)]
+STACK_RESOLVE: Collector's Cage (326) - P3 Tayam puts a +1/+1 counter on Incubation Druid (354). P3 Tayam may play without paying their mana cost.
+TURN: Turn 12 (P3 Tayam)
+PHASE: P3 Tayam's Main phase, precombat
+MANA: Forest (345) - {T}: Add {G}.
+MANA: Plains (372) - {T}: Add {W}.
+MANA: Sol Ring (385) - {T}: Add {C}{C}.
+STACK_ADD: P3 Tayam cast Rishkar, Peema Renegade
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Rishkar, Peema Renegade - Creature 2 / 2
+TURN: Turn 13 (P0 Winota)
+PHASE: P0 Winota's Main phase, precombat
+LAND: P0 Winota played Marsh Flats (52)
+MANA: Plains (65) - {T}: Add {W}.
+MANA: Mountain (53) - {T}: Add {R}.
+MANA: Mountain (54) - {T}: Add {R}.
+STACK_ADD: P0 Winota cast Eidolon of Rhetoric
+STACK_RESOLVE: Eidolon of Rhetoric - Creature 1 / 4
+PHASE: P0 Winota's Declare Attackers Step
+COMBAT: P0 Winota assigned Hushbringer (40) to attack P2 Yuriko.
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Hushbringer (40)]
+PHASE: P0 Winota's Declare Blockers Step
+COMBAT: P2 Yuriko assigned Mausoleum Wanderer (251) and Faerie Seer (225) to block Hushbringer (40).
+PHASE: P0 Winota's Combat Damage Step
+DAMAGE: Hushbringer (40) deals 1 damage to Mausoleum Wanderer (251).
+LIFE: Life: P0 Winota 39 > 40
+DAMAGE: Mausoleum Wanderer (251) deals 1 damage to Hushbringer (40).
+DAMAGE: Faerie Seer (225) deals 1 damage to Hushbringer (40).
+ZONE_CHANGE: Hushbringer (40) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Mausoleum Wanderer (251) was put into Graveyard from Battlefield.
+TURN: Turn 13 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+MANA: Island (246) - {T}: Add {U}.
+MANA: Swamp (289) - {T}: Add {B}.
+STACK_ADD: P2 Yuriko cast Silver-Fur Master
+STACK_RESOLVE: Silver-Fur Master - Creature 2 / 2
+PHASE: P2 Yuriko's Beginning of Combat Step
+STACK_ADD: P2 Yuriko triggered Irma, Part-Time Mutant targeting [Yuriko, the Tiger's Shadow (302)]
+STACK_RESOLVE: At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you control, except her name is Irma, Part-Time Mutant and she has this ability. Then put a +1/+1 counter on her. (Targeting: [[Yuriko, the Tiger's Shadow (302)]]) [Phase: P2 Yuriko]
+PHASE: P2 Yuriko's Declare Attackers Step
+COMBAT: P2 Yuriko assigned Irma, Part-Time Mutant (245) to attack P3 Tayam.
+PHASE: P2 Yuriko's Declare Blockers Step
+COMBAT: P3 Tayam assigned Face-down card (H2), Face-down card (H3) and Face-down card (H4) to block Irma, Part-Time Mutant (245).
+PHASE: P2 Yuriko's Combat Damage Step
+DAMAGE: Irma, Part-Time Mutant (245) deals 1 damage to Face-down card (H4).
+DAMAGE: Irma, Part-Time Mutant (245) deals 5 damage to Face-down card (H3).
+DAMAGE: Irma, Part-Time Mutant (245) deals 5 damage to Face-down card (H2).
+DAMAGE: Face-down card (H2) deals 5 damage to Irma, Part-Time Mutant (245).
+DAMAGE: Face-down card (H3) deals 5 damage to Irma, Part-Time Mutant (245).
+DAMAGE: Face-down card (H4) deals 5 damage to Irma, Part-Time Mutant (245).
+ZONE_CHANGE: Irma, Part-Time Mutant (245) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Face-down card (H2) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Face-down card (H3) was put into Graveyard from Battlefield.
+PHASE: P2 Yuriko's End step
+MANA: Tayam, Luminous Enigma (403) - {T}: Add {G}.
+LAND: Face-down card (H4) picked {G}
+LAND: Face-down card (H4) picked {G}
+MANA: Face-down card (H4) - {T}: Add one mana of any color.
+LAND: Eidolon of Rhetoric (336) picked {G}
+LAND: Eidolon of Rhetoric (336) picked {G}
+MANA: Eidolon of Rhetoric (336) - {T}: Add one mana of any color.
+MANA: Bayou (313) - {T}: Add {R}.
+MANA: Savannah (379) - {T}: Add {R}.
+STACK_ADD: P3 Tayam activated Leyline of Abundance
+STACK_RESOLVE: Leyline of Abundance (356) - Put a +1/+1 counter on each valid permanent.
+LAND: Elves of Deep Shadow (337) picked {G}
+LAND: Elves of Deep Shadow (337) picked {G}
+MANA: Elves of Deep Shadow (337) - {T}: Add one mana of any color.
+STACK_ADD: P3 Tayam activated Collector's Cage targeting [Tayam, Luminous Enigma (403)]
+STACK_RESOLVE: Collector's Cage (326) - P3 Tayam puts a +1/+1 counter on Tayam, Luminous Enigma (403). P3 Tayam may play without paying their mana cost.
+TURN: Turn 13 (P3 Tayam)
+PHASE: P3 Tayam's Main phase, precombat
+MANA: Plains (372) - {T}: Add {W}.
+MANA: Sol Ring (385) - {T}: Add {C}{C}.
+STACK_ADD: P3 Tayam cast Ethersworn Canonist
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Ethersworn Canonist - Creature 2 / 2
+PHASE: P3 Tayam's Declare Attackers Step
+COMBAT: P3 Tayam assigned Tayam, Luminous Enigma (403), Incubation Druid (354) and Rishkar, Peema Renegade (378) to attack P2 Yuriko.
+PHASE: P3 Tayam's Declare Blockers Step
+COMBAT: P2 Yuriko assigned Faerie Seer (225) to block Tayam, Luminous Enigma (403). / P2 Yuriko didn't block Incubation Druid (354). / P2 Yuriko assigned Boggart Trawler (205) to block Rishkar, Peema Renegade (378).
+PHASE: P3 Tayam's Combat Damage Step
+DAMAGE: Tayam, Luminous Enigma (403) deals 12 damage to Faerie Seer (225).
+DAMAGE: Incubation Druid (354) deals 6 combat damage to P2 Yuriko.
+DAMAGE: Rishkar, Peema Renegade (378) deals 3 damage to Boggart Trawler (205).
+DAMAGE: Faerie Seer (225) deals 1 damage to Tayam, Luminous Enigma (403).
+DAMAGE: Boggart Trawler (205) deals 3 damage to Rishkar, Peema Renegade (378).
+LIFE: Life: P2 Yuriko 22 > 16
+ZONE_CHANGE: Rishkar, Peema Renegade (378) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Boggart Trawler (205) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Faerie Seer (225) was put into Graveyard from Battlefield.
+TURN: Turn 14 (P0 Winota)
+PHASE: P0 Winota's Declare Attackers Step
+COMBAT: P0 Winota assigned Soulless Jailer (87), Winota, Joiner of Forces (100) and Boromir, Warden of the Tower (15) to attack P2 Yuriko.
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Soulless Jailer (87)]
+STACK_ADD: P0 Winota triggered Recruiter of the Guard
+STACK_RESOLVE: When Recruiter of the Guard enters, you may search your library for a creature card with toughness 2 or less, reveal it, put it into your hand, then shuffle. [Zone Changer: Recruiter of the Guard (77)]
+PHASE: P0 Winota's Declare Blockers Step
+COMBAT: P2 Yuriko didn't block Soulless Jailer (87). / P2 Yuriko didn't block Winota, Joiner of Forces (100). / P2 Yuriko assigned Yuriko, the Tiger's Shadow (302) to block Boromir, Warden of the Tower (15). / P2 Yuriko assigned Silver-Fur Master (278) to block Recruiter of the Guard (77).
+PHASE: P0 Winota's Combat Damage Step
+DAMAGE: Winota, Joiner of Forces (100) deals 4 combat damage to P2 Yuriko.
+DAMAGE: Boromir, Warden of the Tower (15) deals 3 damage to Yuriko, the Tiger's Shadow (302).
+DAMAGE: Recruiter of the Guard (77) deals 1 damage to Silver-Fur Master (278).
+DAMAGE: Yuriko, the Tiger's Shadow (302) deals 2 damage to Boromir, Warden of the Tower (15).
+DAMAGE: Silver-Fur Master (278) deals 2 damage to Recruiter of the Guard (77).
+LIFE: Life: P2 Yuriko 16 > 12
+PHASE: P0 Winota's Main phase, postcombat
+MANA: Mountain (53) - {T}: Add {R}.
+MANA: Mountain (54) - {T}: Add {R}.
+STACK_ADD: P0 Winota cast Loyal Apprentice
+STACK_RESOLVE: Loyal Apprentice - Creature 2 / 1
+TURN: Turn 14 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+MANA: Mox Amber (260) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+MANA: Swamp (289) - {T}: Add {B}.
+MANA: Island (246) - {T}: Add {U}.
+MANA: Snow-Covered Island (281) - {T}: Add {U}.
+STACK_ADD: P2 Yuriko cast Crippling Fear
+ZONE_CHANGE: Boromir, Warden of the Tower (15) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Winota activated Boromir, Warden of the Tower
+STACK_RESOLVE: Boromir, Warden of the Tower (15) - Creatures you control gain indestructible until end of turn. The Ring tempts you. The Ring tempts P0 Winota.
+STACK_RESOLVE: Crippling Fear (213) - P2 Yuriko chooses a creature type.
+ZONE_CHANGE: Silver-Fur Master (278) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Ethersworn Canonist (341) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Magus of the Moon (49) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Recruiter of the Guard (77) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Loyal Apprentice (48) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Yuriko, the Tiger's Shadow (302) was put into Graveyard from Battlefield.
+PHASE: P2 Yuriko's End step
+LIFE: Life: P0 Winota 40 > 39
+ZONE_CHANGE: Marsh Flats (52) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Winota activated Marsh Flats
+STACK_RESOLVE: Marsh Flats (52) - P0 Winota searches their library for a Plains or Swamp card, puts it onto the battlefield, then shuffles.
+TURN: Turn 14 (P3 Tayam)
+PHASE: P3 Tayam's Main phase, precombat
+LAND: P3 Tayam played Mana Confluence (358)
+PHASE: P3 Tayam's Declare Attackers Step
+COMBAT: P3 Tayam assigned Tayam, Luminous Enigma (403), Elves of Deep Shadow (337), Young Wolf (402), Face-down card (H4), Face-down card (H6) and Incubation Druid (354) to attack P2 Yuriko.
+PHASE: P3 Tayam's Declare Blockers Step
+COMBAT: P2 Yuriko didn't block Tayam, Luminous Enigma (403). / P2 Yuriko didn't block Elves of Deep Shadow (337). / P2 Yuriko didn't block Young Wolf (402). / P2 Yuriko didn't block Face-down card (H4). / P2 Yuriko didn't block Face-down card (H6). / P2 Yuriko didn't block Incubation Druid (354).
+PHASE: P3 Tayam's Combat Damage Step
+DAMAGE: Tayam, Luminous Enigma (403) deals 12 combat damage to P2 Yuriko.
+DAMAGE: Elves of Deep Shadow (337) deals 5 combat damage to P2 Yuriko.
+DAMAGE: Young Wolf (402) deals 5 combat damage to P2 Yuriko.
+DAMAGE: Face-down card (H4) deals 6 combat damage to P2 Yuriko.
+DAMAGE: Face-down card (H6) deals 6 combat damage to P2 Yuriko.
+DAMAGE: Incubation Druid (354) deals 6 combat damage to P2 Yuriko.
+LIFE: Life: P2 Yuriko 12 > -28
+TURN: Turn 15 (P0 Winota)
+PHASE: P0 Winota's Main phase, precombat
+EFFECT_REPLACED: As Cavern of Souls enters, choose a creature type.
+LAND: P0 Winota played Cavern of Souls (16)
+PHASE: P0 Winota's Declare Attackers Step
+COMBAT: P0 Winota assigned Soulless Jailer (87) to attack P3 Tayam.
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Soulless Jailer (87)]
+PHASE: P0 Winota's Declare Blockers Step
+COMBAT: P3 Tayam didn't block Soulless Jailer (87). / P3 Tayam assigned Eidolon of Rhetoric (336) to block Glowrider (35).
+PHASE: P0 Winota's Combat Damage Step
+DAMAGE: Glowrider (35) deals 2 damage to Eidolon of Rhetoric (336).
+DAMAGE: Eidolon of Rhetoric (336) deals 7 damage to Glowrider (35).
+TURN: Turn 15 (P3 Tayam)
+PHASE: P3 Tayam's Main phase, precombat
+MANA: Sol Ring (385) - {T}: Add {C}{C}.
+STACK_ADD: P3 Tayam activated Collector's Cage targeting [Elves of Deep Shadow (337)]
+STACK_RESOLVE: Collector's Cage (326) - P3 Tayam puts a +1/+1 counter on Elves of Deep Shadow (337). P3 Tayam may play without paying their mana cost.
+MANA: Forest (345) - {T}: Add {G}.
+MANA: Yavimaya, Cradle of Growth (401) - {T}: Add {G}.
+STACK_ADD: P3 Tayam cast Enduring Vitality
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Enduring Vitality - Creature 3 / 3
+PHASE: P3 Tayam's Declare Attackers Step
+COMBAT: P3 Tayam assigned Tayam, Luminous Enigma (403), Elves of Deep Shadow (337), Young Wolf (402), Face-down card (H4), Eidolon of Rhetoric (336), Face-down card (H6) and Incubation Druid (354) to attack P0 Winota.
+PHASE: P3 Tayam's Declare Blockers Step
+COMBAT: P0 Winota assigned Eidolon of Rhetoric (26) to block Tayam, Luminous Enigma (403). / P0 Winota didn't block Elves of Deep Shadow (337). / P0 Winota didn't block Young Wolf (402). / P0 Winota didn't block Face-down card (H4). / P0 Winota assigned Winota, Joiner of Forces (100) to block Eidolon of Rhetoric (336). / P0 Winota didn't block Face-down card (H6). / P0 Winota didn't block Incubation Druid (354).
+MANA: Plains (372) - {T}: Add {W}.
+MANA: Savannah (379) - {T}: Add {G}.
+MANA: Bayou (313) - {T}: Add {G}.
+MANA: Overgrown Tomb (369) - {T}: Add {G}.
+STACK_ADD: P3 Tayam activated Gavony Township
+STACK_RESOLVE: Gavony Township (348) - Put a +1/+1 counter on each valid permanent.
+PHASE: P3 Tayam's Combat Damage Step
+DAMAGE: Tayam, Luminous Enigma (403) deals 13 damage to Eidolon of Rhetoric (26).
+DAMAGE: Elves of Deep Shadow (337) deals 7 combat damage to P0 Winota.
+DAMAGE: Young Wolf (402) deals 6 combat damage to P0 Winota.
+DAMAGE: Face-down card (H4) deals 7 combat damage to P0 Winota.
+DAMAGE: Eidolon of Rhetoric (336) deals 8 damage to Winota, Joiner of Forces (100).
+DAMAGE: Face-down card (H6) deals 7 combat damage to P0 Winota.
+DAMAGE: Incubation Druid (354) deals 7 combat damage to P0 Winota.
+DAMAGE: Eidolon of Rhetoric (26) deals 1 damage to Tayam, Luminous Enigma (403).
+DAMAGE: Winota, Joiner of Forces (100) deals 4 damage to Eidolon of Rhetoric (336).
+LIFE: Life: P0 Winota 39 > 5
+ZONE_CHANGE: Winota, Joiner of Forces (100) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Eidolon of Rhetoric (26) was put into Graveyard from Battlefield.
+TURN: Turn 16 (P0 Winota)
+PHASE: P0 Winota's Main phase, precombat
+MANA: Plains (65) - {T}: Add {W}.
+MANA: Plains (66) - {T}: Add {W}.
+MANA: Mountain (53) - {T}: Add {R}.
+MANA: Mountain (54) - {T}: Add {R}.
+MANA: Eiganjo, Seat of the Empire (27) - {T}: Add {W}.
+MANA: Plateau (71) - {T}: Add {W}.
+STACK_ADD: P0 Winota cast Winota, Joiner of Forces
+STACK_RESOLVE: Winota, Joiner of Forces - Creature 4 / 4
+PHASE: P0 Winota's Declare Attackers Step
+COMBAT: P0 Winota assigned Soulless Jailer (87) to attack P3 Tayam.
+STACK_ADD: P0 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Soulless Jailer (87)]
+PHASE: P0 Winota's Declare Blockers Step
+COMBAT: P3 Tayam didn't block Soulless Jailer (87). / P3 Tayam assigned Incubation Druid (354) to block Angrath's Marauders (4).
+PHASE: P0 Winota's Combat Damage Step
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+DAMAGE: Angrath's Marauders (4) deals 8 damage to Incubation Druid (354).
+DAMAGE: Incubation Druid (354) deals 7 damage to Angrath's Marauders (4).
+TURN: Turn 16 (P3 Tayam)
+PHASE: P3 Tayam's Declare Attackers Step
+COMBAT: P3 Tayam assigned Tayam, Luminous Enigma (403), Elves of Deep Shadow (337), Young Wolf (402), Face-down card (H4), Eidolon of Rhetoric (336), Face-down card (H6), Incubation Druid (354) and Enduring Vitality (340) to attack P0 Winota.
+PHASE: P3 Tayam's Declare Blockers Step
+COMBAT: P0 Winota assigned Winota, Joiner of Forces (100) to block Tayam, Luminous Enigma (403). / P0 Winota didn't block Elves of Deep Shadow (337). / P0 Winota didn't block Young Wolf (402). / P0 Winota didn't block Face-down card (H4). / P0 Winota assigned Glowrider (35) to block Eidolon of Rhetoric (336). / P0 Winota didn't block Face-down card (H6). / P0 Winota didn't block Incubation Druid (354). / P0 Winota didn't block Enduring Vitality (340).
+PHASE: P3 Tayam's Combat Damage Step
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+DAMAGE: Tayam, Luminous Enigma (403) deals 13 damage to Winota, Joiner of Forces (100).
+DAMAGE: Elves of Deep Shadow (337) deals 7 combat damage to P0 Winota.
+DAMAGE: Young Wolf (402) deals 6 combat damage to P0 Winota.
+DAMAGE: Face-down card (H4) deals 7 combat damage to P0 Winota.
+DAMAGE: Eidolon of Rhetoric (336) deals 8 damage to Glowrider (35).
+DAMAGE: Face-down card (H6) deals 7 combat damage to P0 Winota.
+DAMAGE: Incubation Druid (354) deals 7 combat damage to P0 Winota.
+DAMAGE: Enduring Vitality (340) deals 4 combat damage to P0 Winota.
+DAMAGE: Winota, Joiner of Forces (100) deals 8 damage to Tayam, Luminous Enigma (403).
+DAMAGE: Glowrider (35) deals 4 damage to Eidolon of Rhetoric (336).
+LIFE: Life: P0 Winota 5 > -33
+PLAYER_CONTROL: P0 Winota has restored control over themself
+PLAYER_CONTROL: P1 RogThras has restored control over themself
+PLAYER_CONTROL: P2 Yuriko has restored control over themself
+PLAYER_CONTROL: P3 Tayam has restored control over themself
+GAME_OUTCOME: Match Duration 41m : 14s
+GAME_OUTCOME: P0 Winota has lost because life total reached 0
+GAME_OUTCOME: P1 RogThras has lost because life total reached 0
+GAME_OUTCOME: P2 Yuriko has lost because life total reached 0
+GAME_OUTCOME: P3 Tayam has won because all opponents have lost
+MATCH_RESULTS: P0 Winota: 0 P1 RogThras: 0 P2 Yuriko: 0 P3 Tayam: 1

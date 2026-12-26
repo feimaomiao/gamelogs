@@ -1,0 +1,14 @@
+Winner: P2 Kinnan Turn 6.
+P0 Yuriko has lost because life total reached 0
+P1 Tayam has lost because life total reached 0
+P2 Kinnan has won because all opponents have lost
+P3 RogThras has lost because life total reached 0
+OUTCOME P0 Yuriko: loss
+OUTCOME P1 Tayam: loss
+OUTCOME P2 Kinnan: win
+OUTCOME P3 RogThras: loss
+
+P0 Yuriko: decisions 78, tokens executed 89, timeouts 0
+P1 Tayam: decisions 70, tokens executed 94, timeouts 0
+P2 Kinnan: decisions 158, tokens executed 213, timeouts 0
+P3 RogThras: decisions 90, tokens executed 97, timeouts 0

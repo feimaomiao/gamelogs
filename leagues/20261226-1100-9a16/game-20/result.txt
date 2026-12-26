@@ -1,0 +1,7 @@
+Aborted by an engine error. Turn 6.
+This game has no result. Tell the person who runs the league.
+
+P0 Yuriko: decisions 100, tokens executed 126, timeouts 0
+P1 Tayam: decisions 191, tokens executed 801, timeouts 0
+P2 RogThras: decisions 169, tokens executed 213, timeouts 0
+P3 Yuriko: decisions 50, tokens executed 63, timeouts 0

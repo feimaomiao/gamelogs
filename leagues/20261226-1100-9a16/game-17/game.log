@@ -1,0 +1,911 @@
+MULLIGAN: P0 RogThras has mulliganed down to 7 cards.
+MULLIGAN: P1 Sisay has mulliganed down to 7 cards.
+MULLIGAN: P3 RogThras has mulliganed down to 7 cards.
+MULLIGAN: P0 RogThras has mulliganed down to 6 cards.
+MULLIGAN: P3 RogThras has mulliganed down to 6 cards.
+MULLIGAN: P0 RogThras has kept a hand of 6 cards
+MULLIGAN: P1 Sisay has kept a hand of 7 cards
+MULLIGAN: P2 RogSi has kept a hand of 7 cards
+MULLIGAN: P3 RogThras has kept a hand of 6 cards
+TURN: Turn 1 (P0 RogThras)
+PHASE: P0 RogThras' Main phase, precombat
+LAND: P0 RogThras played Tropical Island (90)
+STACK_ADD: P0 RogThras cast Chrome Mox
+STACK_RESOLVE: Chrome Mox
+STACK_ADD: P0 RogThras triggered Chrome Mox
+STACK_RESOLVE: Imprint — When Chrome Mox enters, you may exile a nonartifact, nonland card from your hand. [Zone Changer: Chrome Mox (14)]
+STACK_ADD: P0 RogThras cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+MANA: Tropical Island (90) - {T}: Add {U}.
+MANA: Chrome Mox (14) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: P0 RogThras cast Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+TURN: Turn 1 (P1 Sisay)
+PHASE: P1 Sisay's Main phase, precombat
+EFFECT_REPLACED: Lush Portico enters tapped.
+LAND: P1 Sisay played Lush Portico (155)
+STACK_ADD: P1 Sisay triggered Lush Portico
+STACK_RESOLVE: P1 Sisay surveiled 1 card(s) to the top of the library
+STACK_RESOLVE: When Lush Portico enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.) [Zone Changer: Lush Portico (155)]
+STACK_ADD: P1 Sisay cast Mox Diamond
+DISCARD: P1 Sisay discards Emergence Zone (128).
+EFFECT_REPLACED: If Mox Diamond would enter, you may discard a land card instead. If you do, put Mox Diamond onto the battlefield. If you don't, put it into its owner's graveyard.
+STACK_RESOLVE: Mox Diamond
+TURN: Turn 1 (P2 RogSi)
+PHASE: P2 RogSi's Main phase, precombat
+LAND: P2 RogSi played Badlands (208)
+MANA: Badlands (208) - {T}: Add {B}.
+STACK_ADD: P2 RogSi cast Mana Vault
+STACK_RESOLVE: Mana Vault
+STACK_ADD: P2 RogSi cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 1 (P3 RogThras)
+PHASE: P3 RogThras' Main phase, precombat
+LAND: P3 RogThras played Dryad Arbor (325)
+STACK_ADD: P3 RogThras cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 2 (P0 RogThras)
+PHASE: P0 RogThras' Main phase, precombat
+EFFECT_REPLACED: As Cavern of Souls enters, choose a creature type.
+LAND: P0 RogThras played Cavern of Souls (11)
+MANA: Tropical Island (90) - {T}: Add {U}.
+LAND: Cavern of Souls (11) picked {G}
+LAND: Cavern of Souls (11) picked {G}
+LAND: Cavern of Souls (11) picked {G}
+MANA: Cavern of Souls (11) - {T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.
+STACK_ADD: P0 RogThras cast Thrasios, Triton Hero
+STACK_RESOLVE: Thrasios, Triton Hero - Creature 1 / 3
+MANA: Chrome Mox (14) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: P0 RogThras cast Magus of the Candelabra
+STACK_RESOLVE: Magus of the Candelabra - Creature 1 / 2
+STACK_ADD: P0 RogThras cast Gene Pollinator
+STACK_RESOLVE: Gene Pollinator - Creature 1 / 2
+TURN: Turn 2 (P1 Sisay)
+PHASE: P1 Sisay's Main phase, precombat
+LAND: P1 Sisay played Yavimaya, Cradle of Growth (199)
+MANA: Lush Portico (155) - {T}: Add {G}.
+MANA: Yavimaya, Cradle of Growth (199) - {T}: Add {G}.
+LAND: Mox Diamond (161) picked {G}
+LAND: Mox Diamond (161) picked {G}
+LAND: Mox Diamond (161) picked {G}
+MANA: Mox Diamond (161) - {T}: Add one mana of any color.
+STACK_ADD: P1 Sisay cast Formidable Speaker
+STACK_RESOLVE: Formidable Speaker - Creature 2 / 4
+STACK_ADD: P1 Sisay triggered Formidable Speaker
+DISCARD: P1 Sisay discards The Cabbage Merchant (184).
+STACK_RESOLVE: When this creature enters, you may discard a card. If you do, search your library for a creature card, reveal it, put it into your hand, then shuffle. [Zone Changer: Formidable Speaker (137)]
+TURN: Turn 2 (P2 RogSi)
+PHASE: P2 RogSi's Upkeep step
+STACK_ADD: P2 RogSi triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P2 RogSi]
+PHASE: P2 RogSi's Main phase, precombat
+EFFECT_REPLACED: This land enters tapped unless it's your first, second, or third turn of the game.
+LAND: P2 RogSi played Starting Town (284)
+MANA: Badlands (208) - {T}: Add {B}.
+MANA: Mana Vault (253) - {T}: Add {C}{C}{C}.
+ZONE_CHANGE: Rograkh, Son of Rohgahh (303) was put into Graveyard from Battlefield.
+STACK_ADD: P2 RogSi cast Diabolic Intent
+STACK_RESOLVE: Diabolic Intent (229) - P2 RogSi searches their library for a card, reveals it, puts it into their hand, then shuffles.
+STACK_ADD: P2 RogSi cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 2 (P3 RogThras)
+PHASE: P3 RogThras' Main phase, precombat
+MANA: Dryad Arbor (325) - {T}: Add {G}.
+STACK_ADD: P3 RogThras cast Sol Ring
+STACK_RESOLVE: Sol Ring
+TURN: Turn 3 (P0 RogThras)
+PHASE: P0 RogThras' Main phase, precombat
+MANA: Chrome Mox (14) - {T}: Add one mana of any of the exiled card's colors.
+LAND: Gene Pollinator (41) picked {G}
+LAND: Gene Pollinator (41) picked {G}
+LAND: Gene Pollinator (41) picked {G}
+MANA: Gene Pollinator (41) - {T}, Tap an untapped Permanent you control: Add one mana of any color.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+TURN: Turn 3 (P1 Sisay)
+PHASE: P1 Sisay's Main phase, precombat
+LIFE: Life: P1 Sisay 40 > 38
+EFFECT_REPLACED: As Temple Garden enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: P1 Sisay played Temple Garden (183)
+MANA: Lush Portico (155) - {T}: Add {W}.
+MANA: Temple Garden (183) - {T}: Add {W}.
+MANA: Yavimaya, Cradle of Growth (199) - {T}: Add {G}.
+LAND: Mox Diamond (161) picked {W}
+LAND: Mox Diamond (161) picked {W}
+LAND: Mox Diamond (161) picked {W}
+MANA: Mox Diamond (161) - {T}: Add one mana of any color.
+STACK_ADD: P1 Sisay cast Linvala, Keeper of Silence
+STACK_RESOLVE: Linvala, Keeper of Silence - Creature 3 / 4
+TURN: Turn 3 (P2 RogSi)
+PHASE: P2 RogSi's Upkeep step
+STACK_ADD: P2 RogSi triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P2 RogSi]
+PHASE: P2 RogSi's Draw step
+STACK_ADD: P2 RogSi triggered Mana Vault
+DAMAGE: Mana Vault (253) deals 1 non-combat damage to P2 RogSi.
+LIFE: Life: P2 RogSi 40 > 39
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: P2 RogSi]
+PHASE: P2 RogSi's Main phase, precombat
+LAND: P2 RogSi played Polluted Delta (271)
+LIFE: Life: P2 RogSi 39 > 38
+ZONE_CHANGE: Polluted Delta (271) was put into Graveyard from Battlefield.
+STACK_ADD: P2 RogSi activated Polluted Delta
+STACK_RESOLVE: Polluted Delta (271) - P2 RogSi searches their library for an Island or Swamp card, puts it onto the battlefield, then shuffles.
+STACK_ADD: P2 RogSi cast Lotus Petal
+STACK_RESOLVE: Lotus Petal
+MANA: Badlands (208) - {T}: Add {B}.
+LIFE: Life: P2 RogSi 38 > 37
+LAND: Starting Town (284) picked {B}
+LAND: Starting Town (284) picked {B}
+LAND: Starting Town (284) picked {B}
+MANA: Starting Town (284) - {T}, Pay 1 life: Add one mana of any color.
+ZONE_CHANGE: Lotus Petal (251) was put into Graveyard from Battlefield.
+LAND: Lotus Petal (251) picked {B}
+LAND: Lotus Petal (251) picked {B}
+LAND: Lotus Petal (251) picked {B}
+MANA: Lotus Petal (251) - {T}, Sacrifice Lotus Petal: Add one mana of any color.
+STACK_ADD: P2 RogSi cast Necropotence
+LIFE: Life: P3 RogThras 40 > 39
+STACK_ADD: P3 RogThras cast Force of Will targeting [Necropotence]
+MANA: Underground Sea (290) - {T}: Add {U}.
+STACK_ADD: P2 RogSi cast An Offer You Can't Refuse targeting [Counter target spell. (You may pay 1 life and exile a blue card from your hand rather than pay this spell's mana cost.) ]
+STACK_ADD: P3 RogThras cast Mindbreak Trap targeting [Counter target noncreature spell. Its controller creates two Treasure tokens. (They're artifacts with "{T}, Sacrifice this token: Add one mana of any color."), Necropotence]
+STACK_RESOLVE: Mindbreak Trap (359) - Exile any number of target spells. (Targeting: An Offer You Can't Refuse (204) and Necropotence (265))
+STACK_RESOLVE: Force of Will ability fizzles.
+TURN: Turn 3 (P3 RogThras)
+PHASE: P3 RogThras' Main phase, precombat
+LAND: P3 RogThras played Command Tower (320)
+LAND: P3 RogThras picked {U}
+LAND: P3 RogThras picked {U}
+LAND: P3 RogThras picked {U}
+MANA: Command Tower (320) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P3 RogThras cast Mystic Remora
+STACK_RESOLVE: Mystic Remora
+TURN: Turn 4 (P0 RogThras)
+PHASE: P0 RogThras' Main phase, precombat
+MANA: Cavern of Souls (11) - {T}: Add {C}.
+STACK_ADD: P0 RogThras cast Chord of Calling
+STACK_ADD: P3 RogThras triggered Mystic Remora
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Chord of Calling (13), Activator: P0 RogThras, SpellAbility: Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle.]
+STACK_RESOLVE: Chord of Calling (13) - Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle. (X=3)
+STACK_ADD: P0 RogThras triggered Spellseeker
+STACK_RESOLVE: When Spellseeker enters, you may search your library for an instant or sorcery card with mana value 2 or less, reveal it, put it into your hand, then shuffle. [Zone Changer: Spellseeker (80)]
+MANA: Chrome Mox (14) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: P0 RogThras cast Sylvan Scrying
+STACK_ADD: P3 RogThras triggered Mystic Remora
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Sylvan Scrying (85), Activator: P0 RogThras, SpellAbility: Search your library for a land card, reveal it, put it into your hand, then shuffle.]
+STACK_RESOLVE: Sylvan Scrying (85) - P0 RogThras searches their library for a land card, reveals it, puts it into their hand, then shuffles.
+LAND: P0 RogThras played Gaea's Cradle (38)
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras cast Finale of Devastation
+STACK_ADD: P3 RogThras triggered Mystic Remora
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Finale of Devastation (31), Activator: P0 RogThras, SpellAbility: Search your library and/or graveyard for a creature card with mana value X or less and put it onto the battlefield. If you search your library this way, shuffle. If X is 10 or more, creatures you control get +X/+X and gain haste until end of turn.]
+STACK_RESOLVE: Finale of Devastation (31) - P0 RogThras searches their library and/or graveyard for a creature card, puts it onto the battlefield, then shuffles if they searched their library. If X is 10 or more, creatures you control get +X/+X and gain haste until end of turn. (X=3)
+STACK_ADD: P0 RogThras triggered Eternal Witness targeting [Sylvan Scrying (85)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Sylvan Scrying (85)]]) [Zone Changer: Eternal Witness (27)]
+TURN: Turn 4 (P1 Sisay)
+PHASE: P1 Sisay's Upkeep step
+MANA: Lush Portico (155) - {T}: Add {G}.
+DISCARD: P1 Sisay discards Boseiju, Who Endures (112).
+STACK_ADD: P1 Sisay activated Boseiju, Who Endures targeting [Gaea's Cradle (38)]
+MANA: Tropical Island (90) - {T}: Add {U}.
+ZONE_CHANGE: Rograkh, Son of Rohgahh (99) was put into Graveyard from Battlefield.
+STACK_ADD: P0 RogThras cast Louisoix's Sacrifice targeting [Channel — {1}{G}, Discard Boseiju, Who Endures: Destroy target artifact, enchantment, or nonbasic land an opponent controls. That player may search their library for a land card with a basic land type, put it onto the battlefield, then shuffle. This ability costs {1} less to activate for each legendary creature you control. ]
+STACK_ADD: P3 RogThras triggered Mystic Remora
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Louisoix's Sacrifice (49), Activator: P0 RogThras, SpellAbility: Counter target activated ability, triggered ability, or noncreature spell. (Additional cost: Sacrifice a legendary creature)]
+STACK_RESOLVE: Louisoix's Sacrifice (49) - Counter Boseiju, Who Endures (112)'s ability.
+PHASE: P1 Sisay's Main phase, precombat
+MANA: Yavimaya, Cradle of Growth (199) - {T}: Add {G}.
+LAND: Mox Diamond (161) picked {G}
+LAND: Mox Diamond (161) picked {G}
+LAND: Mox Diamond (161) picked {G}
+MANA: Mox Diamond (161) - {T}: Add one mana of any color.
+STACK_ADD: P1 Sisay cast Voyaging Satyr
+STACK_RESOLVE: Voyaging Satyr - Creature 1 / 2
+TURN: Turn 4 (P2 RogSi)
+PHASE: P2 RogSi's Upkeep step
+STACK_ADD: P2 RogSi triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P2 RogSi]
+PHASE: P2 RogSi's Draw step
+STACK_ADD: P2 RogSi triggered Mana Vault
+DAMAGE: Mana Vault (253) deals 1 non-combat damage to P2 RogSi.
+LIFE: Life: P2 RogSi 37 > 36
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: P2 RogSi]
+PHASE: P2 RogSi's Main phase, precombat
+MANA: Badlands (208) - {T}: Add {R}.
+ZONE_CHANGE: Rograkh, Son of Rohgahh (303) was put into Graveyard from Battlefield.
+STACK_ADD: P2 RogSi cast Infernal Plunge
+STACK_ADD: P3 RogThras triggered Mystic Remora
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Infernal Plunge (248), Activator: P2 RogSi, SpellAbility: As an additional cost to cast this spell, sacrifice a creature. / Add {R}{R}{R}.]
+STACK_RESOLVE: Infernal Plunge (248) - P2 RogSi adds {R}{R}{R}.
+MANA: Underground Sea (290) - {T}: Add {B}.
+LIFE: Life: P2 RogSi 36 > 35
+LAND: Starting Town (284) picked {B}
+LAND: Starting Town (284) picked {B}
+LAND: Starting Town (284) picked {B}
+MANA: Starting Town (284) - {T}, Pay 1 life: Add one mana of any color.
+STACK_ADD: P2 RogSi cast Ad Nauseam
+STACK_ADD: P3 RogThras triggered Mystic Remora
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Ad Nauseam (203), Activator: P2 RogSi, SpellAbility: Reveal the top card of your library and put that card into your hand. You lose life equal to its mana value. You may repeat this process any number of times.]
+LIFE: Life: P2 RogSi 35 > 34
+LIFE: Life: P2 RogSi 34 > 33
+LIFE: Life: P2 RogSi 33 > 28
+STACK_RESOLVE: Ad Nauseam (203) - Reveal the top card of your library and put that card into your hand. You lose life equal to its mana value. You may repeat this process any number of times.
+LAND: P2 RogSi played Mana Confluence (252)
+LIFE: Life: P2 RogSi 28 > 27
+LAND: Mana Confluence (252) picked {R}
+LAND: Mana Confluence (252) picked {R}
+LAND: Mana Confluence (252) picked {R}
+MANA: Mana Confluence (252) - {T}, Pay 1 life: Add one mana of any color.
+STACK_ADD: P2 RogSi cast Gamble
+STACK_ADD: P3 RogThras triggered Mystic Remora
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Gamble (241), Activator: P2 RogSi, SpellAbility: Search your library for a card, put that card into your hand, discard a card at random, then shuffle.  ]
+DISCARD: P2 RogSi discards Grinding Station (245).
+STACK_RESOLVE: Gamble (241) - P2 RogSi searches their library for a card, reveals it, puts it into their hand, then shuffles. P2 RogSi discards a card at random. P2 RogSi shuffles their library.
+TURN: Turn 4 (P3 RogThras)
+PHASE: P3 RogThras' Upkeep step
+STACK_ADD: P3 RogThras triggered Mystic Remora
+MANA: Sol Ring (381) - {T}: Add {C}{C}.
+STACK_RESOLVE: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.) [Phase: P3 RogThras]
+PHASE: P3 RogThras' Main phase, precombat
+LAND: P3 RogThras played Island (347)
+STACK_ADD: P3 RogThras cast Chrome Mox
+STACK_RESOLVE: Chrome Mox
+STACK_ADD: P3 RogThras triggered Chrome Mox
+STACK_RESOLVE: Imprint — When Chrome Mox enters, you may exile a nonartifact, nonland card from your hand. [Zone Changer: Chrome Mox (317)]
+MANA: Command Tower (320) - {T}: Add {G}.
+ZONE_CHANGE: Command Tower (320) was put into Graveyard from Battlefield.
+STACK_ADD: P3 RogThras cast Crop Rotation
+STACK_RESOLVE: Crop Rotation (321) - P3 RogThras searches their library for a land card, puts it onto the battlefield, then shuffles.
+MANA: Chrome Mox (317) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Island (347) - {T}: Add {G}.
+STACK_ADD: P3 RogThras cast Earthcraft
+STACK_RESOLVE: Earthcraft
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+STACK_ADD: P3 RogThras cast Badgermole Cub
+STACK_RESOLVE: Badgermole Cub - Creature 2 / 2
+STACK_ADD: P3 RogThras triggered Badgermole Cub targeting [Dryad Arbor (325)]
+STACK_RESOLVE: When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Dryad Arbor (325)]]) [Zone Changer: Badgermole Cub (305)]
+TURN: Turn 5 (P0 RogThras)
+PHASE: P0 RogThras' Main phase, precombat
+MANA: Chrome Mox (14) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: P0 RogThras cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras cast Sylvan Scrying
+STACK_ADD: P3 RogThras triggered Mystic Remora
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Sylvan Scrying (85), Activator: P0 RogThras, SpellAbility: Search your library for a land card, reveal it, put it into your hand, then shuffle.]
+STACK_RESOLVE: Sylvan Scrying (85) - P0 RogThras searches their library for a land card, reveals it, puts it into their hand, then shuffles.
+MANA: Tropical Island (90) - {T}: Add {U}.
+DISCARD: P0 RogThras discards Otawara, Soaring City (64).
+STACK_ADD: P0 RogThras activated Otawara, Soaring City targeting [Linvala, Keeper of Silence (152)]
+STACK_RESOLVE: Otawara, Soaring City (64) - Return Linvala, Keeper of Silence (152) to its owner's hand.
+LAND: Gene Pollinator (41) picked {U}
+LAND: Gene Pollinator (41) picked {U}
+LAND: Gene Pollinator (41) picked {U}
+MANA: Gene Pollinator (41) - {T}, Tap an untapped Permanent you control: Add one mana of any color.
+STACK_ADD: P0 RogThras cast Training Grounds
+STACK_ADD: P3 RogThras triggered Mystic Remora
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Training Grounds (89), Activator: P0 RogThras, SpellAbility: Training Grounds]
+STACK_ADD: P3 RogThras cast Fierce Guardianship targeting [Training Grounds]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Fierce Guardianship (333) - Counter Training Grounds (89).
+STACK_ADD: P0 RogThras activated Magus of the Candelabra targeting [Gaea's Cradle (38), Tropical Island (90)]
+STACK_RESOLVE: Magus of the Candelabra (50) - Untap Gaea's Cradle (38) and Tropical Island (90). (X=2)
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+MANA: Cavern of Souls (11) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+TURN: Turn 5 (P1 Sisay)
+PHASE: P1 Sisay's Main phase, precombat
+MANA: Lush Portico (155) - {T}: Add {W}.
+MANA: Temple Garden (183) - {T}: Add {W}.
+LAND: Mox Diamond (161) picked {W}
+LAND: Mox Diamond (161) picked {W}
+LAND: Mox Diamond (161) picked {W}
+MANA: Mox Diamond (161) - {T}: Add one mana of any color.
+MANA: Yavimaya, Cradle of Growth (199) - {T}: Add {G}.
+STACK_ADD: P1 Sisay cast Linvala, Keeper of Silence
+STACK_RESOLVE: Linvala, Keeper of Silence - Creature 3 / 4
+TURN: Turn 5 (P2 RogSi)
+PHASE: P2 RogSi's Upkeep step
+STACK_ADD: P2 RogSi triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P2 RogSi]
+PHASE: P2 RogSi's Draw step
+STACK_ADD: P2 RogSi triggered Mana Vault
+DAMAGE: Mana Vault (253) deals 1 non-combat damage to P2 RogSi.
+LIFE: Life: P2 RogSi 27 > 26
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: P2 RogSi]
+PHASE: P2 RogSi's Main phase, precombat
+LAND: P2 RogSi played Misty Rainforest (258)
+LIFE: Life: P2 RogSi 26 > 25
+ZONE_CHANGE: Misty Rainforest (258) was put into Graveyard from Battlefield.
+STACK_ADD: P2 RogSi activated Misty Rainforest
+STACK_RESOLVE: Misty Rainforest (258) - P2 RogSi searches their library for a Forest or Island card, puts it onto the battlefield, then shuffles.
+MANA: Badlands (208) - {T}: Add {B}.
+LIFE: Life: P2 RogSi 25 > 24
+LAND: Mana Confluence (252) picked {B}
+LAND: Mana Confluence (252) picked {B}
+LAND: Mana Confluence (252) picked {B}
+MANA: Mana Confluence (252) - {T}, Pay 1 life: Add one mana of any color.
+STACK_ADD: P2 RogSi cast Demonic Tutor
+STACK_ADD: P3 RogThras triggered Mystic Remora
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Demonic Tutor (228), Activator: P2 RogSi, SpellAbility: Search your library for a card, put that card into your hand, then shuffle.]
+STACK_RESOLVE: Demonic Tutor (228) - Search your library for a card, put that card into your hand, then shuffle.
+MANA: Underground Sea (290) - {T}: Add {B}.
+STACK_ADD: P2 RogSi cast Demonic Consultation
+STACK_ADD: P3 RogThras triggered Mystic Remora
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Demonic Consultation (227), Activator: P2 RogSi, SpellAbility: Choose a card name. Exile the top six cards of your library, then reveal cards from the top of your library until you reveal a card with the chosen name. Put that card into your hand and exile all other cards revealed this way.  ]
+STACK_ADD: P3 RogThras activated Earthcraft targeting [Island (347)]
+STACK_RESOLVE: Earthcraft (326) - Untap Island (347).
+MANA: Island (347) - {T}: Add {G}.
+STACK_ADD: P3 RogThras cast Veil of Summer
+STACK_RESOLVE: Veil of Summer (396) - Draw a card if an opponent has cast a blue or black spell this turn. Spells you control can't be countered this turn. You and permanents you control gain hexproof from blue and from black until end of turn. Dryad Arbor (325), Rograkh, Son of Rohgahh (402), Sol Ring (381), Mystic Remora (364), Island (347), Chrome Mox (317), Gaea's Cradle (341), Earthcraft (326), Badgermole Cub (305) and P3 RogThras gain hexproof black and hexproof blue until end of turn.
+STACK_RESOLVE: P2 RogSi names Thassa's Oracle (Demonic Consultation (227)).
+STACK_RESOLVE: Demonic Consultation (227) - P2 RogSi names a card. P2 RogSi exiles the top six cards of their library. P2 RogSi exiles cards from their library until they exile a named card. Put that card into their hand and exile all other cards revealed this way.
+PHASE: P2 RogSi's End step
+STACK_ADD: P3 RogThras activated Earthcraft targeting [Island (347)]
+STACK_RESOLVE: Earthcraft (326) - Untap Island (347).
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras activated Earthcraft targeting [Island (347)]
+STACK_RESOLVE: Earthcraft (326) - Untap Island (347).
+MANA: Island (347) - {T}: Add {G}.
+DISCARD: P3 RogThras discards Step Through (386).
+STACK_ADD: P3 RogThras activated Step Through
+STACK_RESOLVE: Step Through (386) - P3 RogThras searches their library for a Wizard card, reveals it, puts it into their hand, then shuffles.
+TURN: Turn 5 (P3 RogThras)
+PHASE: P3 RogThras' Upkeep step
+STACK_ADD: P3 RogThras triggered Mystic Remora
+MANA: Sol Ring (381) - {T}: Add {C}{C}.
+STACK_RESOLVE: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.) [Phase: P3 RogThras]
+PHASE: P3 RogThras' Main phase, precombat
+LAND: P3 RogThras played Taiga (389)
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras activated Earthcraft targeting [Island (347)]
+STACK_RESOLVE: Earthcraft (326) - Untap Island (347).
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras activated Earthcraft targeting [Island (347)]
+STACK_RESOLVE: Earthcraft (326) - Untap Island (347).
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Spellseeker
+STACK_RESOLVE: Spellseeker - Creature 1 / 1
+STACK_ADD: P3 RogThras triggered Spellseeker
+STACK_RESOLVE: When Spellseeker enters, you may search your library for an instant or sorcery card with mana value 2 or less, reveal it, put it into your hand, then shuffle. [Zone Changer: Spellseeker (383)]
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+STACK_ADD: P3 RogThras activated Earthcraft targeting [Island (347)]
+STACK_RESOLVE: Earthcraft (326) - Untap Island (347).
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Snap targeting [Linvala, Keeper of Silence (152)]
+STACK_ADD: P2 RogSi cast Misdirection targeting [Return target creature to its owner's hand. Untap up to two lands. ]
+STACK_ADD: P3 RogThras triggered Mystic Remora
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Misdirection (257), Activator: P2 RogSi, SpellAbility: Change the target of target spell with a single target. (You may exile a blue card from your hand rather than pay this spell's mana cost.) ]
+STACK_RESOLVE: Misdirection (257) - Change the target of target spell with a single target. (You may exile a blue card from your hand rather than pay this spell's mana cost.)
+STACK_ADD: P0 RogThras cast Deflecting Swat targeting [Return target creature to its owner's hand. Untap up to two lands. ]
+STACK_ADD: P3 RogThras triggered Mystic Remora
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Deflecting Swat (19), Activator: P0 RogThras, SpellAbility: You may choose new targets for target spell or ability. (If you control a commander, you may cast this spell without paying its mana cost.) ]
+STACK_RESOLVE: Deflecting Swat (19) - You may choose new targets for target spell or ability. (If you control a commander, you may cast this spell without paying its mana cost.)
+STACK_RESOLVE: Snap (380) - Return Linvala, Keeper of Silence (152) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+STACK_ADD: P3 RogThras cast Nature's Rhythm
+STACK_RESOLVE: Nature's Rhythm (365) - Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle. (X=3)
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Thrasios, Triton Hero
+STACK_RESOLVE: Thrasios, Triton Hero - Creature 1 / 3
+STACK_ADD: P3 RogThras activated Earthcraft targeting [Island (347)]
+STACK_RESOLVE: Earthcraft (326) - Untap Island (347).
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras cast Snap targeting [Eternal Witness (330)]
+STACK_RESOLVE: Snap (380) - Return Eternal Witness (330) to its owner's hand. Untap up to 2 Lands.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P3 RogThras triggered Eternal Witness targeting [Snap (380)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Snap (380)]]) [Zone Changer: Eternal Witness (330)]
+STACK_ADD: P3 RogThras activated Earthcraft targeting [Island (347)]
+STACK_RESOLVE: Earthcraft (326) - Untap Island (347).
+MANA: Island (347) - {T}: Add {U}.
+STACK_ADD: P3 RogThras cast Chord of Calling
+STACK_RESOLVE: Chord of Calling (316) - Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle. (X=2)
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras triggered Brain Freeze
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P1 Sisay]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P2 RogSi]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P2 RogSi]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P2 RogSi]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P2 RogSi]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P2 RogSi]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P2 RogSi]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P2 RogSi]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_ADD: P3 RogThras cast Brain Freeze targeting [P0 RogThras]
+STACK_RESOLVE: Storm (When you cast this spell, copy it for each other spell that was cast before it this turn. You may choose new targets for the copies.) [Card: Brain Freeze (310), Activator: P3 RogThras, SpellAbility: Target player mills three cards.]
+ZONE_CHANGE: P0 RogThras milled Enduring Vitality (26), Cloud of Faeries (16) and Valley Floodcaller (92).
+STACK_RESOLVE: Brain Freeze (409) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Delighted Halfling (20), Ancient Tomb (1) and Borne Upon a Wind (5).
+STACK_RESOLVE: Brain Freeze (410) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Badgermole Cub (2), Step Through (83) and Birds of Paradise (4).
+STACK_RESOLVE: Brain Freeze (411) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Gamble (39), Mockingbird (58) and Mental Misstep (54).
+STACK_RESOLVE: Brain Freeze (412) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Chain of Vapor (12), Mox Diamond (60) and Emergence Zone (25).
+STACK_RESOLVE: Brain Freeze (413) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Shifting Woodland (75), Elvish Spirit Guide (24) and Expedition Map (28).
+STACK_RESOLVE: Brain Freeze (414) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Sol Ring (78), Pact of Negation (65) and Flusterstorm (34).
+STACK_RESOLVE: Brain Freeze (415) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Underworld Breach (91), Talon Gates of Madara (87) and Command Tower (17).
+STACK_RESOLVE: Brain Freeze (416) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled The Unbeatable Squirrel Girl (88), Breeding Pool (8) and Springheart Nantuko (81).
+STACK_RESOLVE: Brain Freeze (417) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Formidable Speaker (37), Wooded Foothills (98) and Earthcraft (23).
+STACK_RESOLVE: Brain Freeze (418) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Fierce Guardianship (30), Forest (36) and Faerie Mastermind (29).
+STACK_RESOLVE: Brain Freeze (419) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Scalding Tarn (73), Invasion of Ikoria (43) and Mystic Remora (61).
+STACK_RESOLVE: Brain Freeze (420) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Rhystic Study (70), Boseiju, Who Endures (6) and Misty Rainforest (57).
+STACK_RESOLVE: Brain Freeze (421) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Mindbreak Trap (56), Verdant Catacombs (94) and Llanowar Elves (47).
+STACK_RESOLVE: Brain Freeze (422) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled City of Brass (15), Marwyn, the Preserver (53) and Biomancer's Familiar (3).
+STACK_RESOLVE: Brain Freeze (423) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Mana Confluence (51), Flare of Duplication (32) and Brain Freeze (7).
+STACK_RESOLVE: Brain Freeze (424) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Sowing Mycospawn (79), Polluted Delta (67) and Mox Amber (59).
+STACK_RESOLVE: Brain Freeze (425) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Force of Will (35), Wild Growth (97) and Deserted Temple (21).
+STACK_RESOLVE: Brain Freeze (426) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Crop Rotation (18), Springleaf Drum (82) and Minamo, School at Water's Edge (55).
+STACK_RESOLVE: Brain Freeze (427) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Mana Vault (52), Volcanic Island (96) and Relic of Legends (69).
+STACK_RESOLVE: Brain Freeze (428) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Six (76), Samut, Tyrant of Naktamun (72) and Flooded Strand (33).
+STACK_RESOLVE: Brain Freeze (429) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Gemstone Caverns (40), Shang-Chi, Master of Kung Fu (74) and Island (44).
+STACK_RESOLVE: Brain Freeze (430) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Lotus Petal (48), Green Sun's Zenith (42) and Ragavan, Nimble Pilferer (68).
+STACK_RESOLVE: Brain Freeze (431) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Vibrance (95), Taiga (86) and Veil of Summer (93).
+STACK_RESOLVE: Brain Freeze (432) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Snap (77), Nature's Rhythm (62) and Summoner's Pact (84).
+STACK_RESOLVE: Brain Freeze (433) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled Lion's Eye Diamond (46), Candelabra of Tawnos (9) and Samut, Hazoret's Champion (71).
+STACK_RESOLVE: Brain Freeze (434) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled .
+STACK_RESOLVE: Brain Freeze (435) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled .
+STACK_RESOLVE: Brain Freeze (436) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled .
+STACK_RESOLVE: Brain Freeze (437) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled .
+STACK_RESOLVE: Brain Freeze (438) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled .
+STACK_RESOLVE: Brain Freeze (439) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled .
+STACK_RESOLVE: Brain Freeze (440) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled .
+STACK_RESOLVE: Brain Freeze (441) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled .
+STACK_RESOLVE: Brain Freeze (442) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled .
+STACK_RESOLVE: Brain Freeze (443) - P0 RogThras mills three cards.
+ZONE_CHANGE: P0 RogThras milled .
+STACK_RESOLVE: Brain Freeze (444) - P0 RogThras mills three cards.
+ZONE_CHANGE: P2 RogSi milled Red Elemental Blast (275), Phyrexian Tower (270) and Lion's Eye Diamond (250).
+STACK_RESOLVE: Brain Freeze (445) - P2 RogSi mills three cards.
+ZONE_CHANGE: P2 RogSi milled Jeska's Will (249), Brain Freeze (214) and Chain of Vapor (216).
+STACK_RESOLVE: Brain Freeze (446) - P2 RogSi mills three cards.
+ZONE_CHANGE: P2 RogSi milled Defense Grid (225), City of Brass (218) and Scalding Tarn (278).
+STACK_RESOLVE: Brain Freeze (447) - P2 RogSi mills three cards.
+ZONE_CHANGE: P2 RogSi milled Wishclaw Talisman (298), Gemstone Caverns (243) and Command Tower (220).
+STACK_RESOLVE: Brain Freeze (448) - P2 RogSi mills three cards.
+ZONE_CHANGE: P2 RogSi milled Force of Will (240), Opposition Agent (266) and Mox Amber (260).
+STACK_RESOLVE: Brain Freeze (449) - P2 RogSi mills three cards.
+ZONE_CHANGE: P2 RogSi milled Force of Negation (239).
+STACK_RESOLVE: Brain Freeze (450) - P2 RogSi mills three cards.
+ZONE_CHANGE: P2 RogSi milled .
+STACK_RESOLVE: Brain Freeze (451) - P2 RogSi mills three cards.
+ZONE_CHANGE: P1 Sisay milled Avacyn's Pilgrim (107), Ancient Tomb (103) and Shang-Chi, Master of Kung Fu (172).
+STACK_RESOLVE: Brain Freeze (452) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Nykthos, Shrine to Nyx (164), Snow-Covered Plains (176) and Crop Rotation (121).
+STACK_RESOLVE: Brain Freeze (453) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Elvish Mystic (126), Arid Mesa (105) and Gaea's Cradle (139).
+STACK_RESOLVE: Brain Freeze (454) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Nature's Rhythm (163), Nature's Chosen (162) and Legolas's Quick Reflexes (150).
+STACK_RESOLVE: Brain Freeze (455) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Enlightened Tutor (131), Yasharn, Implacable Earth (198) and Growing Rites of Itlimoc (145).
+STACK_RESOLVE: Brain Freeze (456) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Marsh Flats (158), Talon Gates of Madara (181) and Path to Exile (165).
+STACK_RESOLVE: Brain Freeze (457) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Sylvan Library (180), White Plume Adventurer (193) and Seedborn Muse (170).
+STACK_RESOLVE: Brain Freeze (458) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Chrome Mox (119), Delighted Halfling (123) and Arbor Elf (104).
+STACK_RESOLVE: Brain Freeze (459) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Bridgeworks Battle (114), Snow-Covered Forest (175) and Lightning Greaves (151).
+STACK_RESOLVE: Brain Freeze (460) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Misty Rainforest (160), Gemstone Caverns (141) and Carpet of Flowers (116).
+STACK_RESOLVE: Brain Freeze (461) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Solitude (178), Brushland (115) and Ambrosia Whiteheart (102).
+STACK_RESOLVE: Brain Freeze (462) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Jennifer Walters (147), Esper Sentinel (132) and Karn, the Great Creator (148).
+STACK_RESOLVE: Brain Freeze (463) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Eladamri's Call (125), Utopia Sprawl (188) and Mana Vault (157).
+STACK_RESOLVE: Brain Freeze (464) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Grand Abolisher (143), Selvala, Heart of the Wilds (171) and Sigarda, Font of Blessings (173).
+STACK_RESOLVE: Brain Freeze (465) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Badgermole Cub (110), Voice of Victory (191) and Gandalf the White (140).
+STACK_RESOLVE: Brain Freeze (466) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Elvish Spirit Guide (127), Toph, the Blind Bandit (187) and Quirion Ranger (167).
+STACK_RESOLVE: Brain Freeze (467) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Tataru Taru (182), Ranger-Captain of Eos (168) and Silence (174).
+STACK_RESOLVE: Brain Freeze (468) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Windswept Heath (195), Cavern of Souls (117) and Birds of Paradise (111).
+STACK_RESOLVE: Brain Freeze (469) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Llanowar Elves (153), Eiganjo, Seat of the Empire (124) and Kutzil, Malamet Exemplar (149).
+STACK_RESOLVE: Brain Freeze (470) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Emiel the Blessed (129), Ashaya, Soul of the Wild (106) and Swords to Plowshares (179).
+STACK_RESOLVE: Brain Freeze (471) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Savannah (169), Flooded Strand (135) and Yisan, the Wanderer Bard (200).
+STACK_RESOLVE: Brain Freeze (472) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Bountiful Promenade (113), Command Tower (120) and Forest (136).
+STACK_RESOLVE: Brain Freeze (473) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Plains (166), The One Ring (185) and The Queen of Dale (186).
+STACK_RESOLVE: Brain Freeze (474) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Fyndhorn Elves (138), Chord of Calling (118) and Awakening (109).
+STACK_RESOLVE: Brain Freeze (475) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Gleaming Splendor (142), Hope Tender (146) and Marvin, Murderous Mimic (159).
+STACK_RESOLVE: Brain Freeze (476) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Verdant Catacombs (190), Lotus Petal (154) and Sol Ring (177).
+STACK_RESOLVE: Brain Freeze (477) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Veil of Summer (189), Endurance (130) and Aven Interrupter (108).
+STACK_RESOLVE: Brain Freeze (478) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Wild Growth (194), Worldly Tutor (197) and Wooded Foothills (196).
+STACK_RESOLVE: Brain Freeze (479) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled Magus of the Candelabra (156) and Deafening Silence (122).
+STACK_RESOLVE: Brain Freeze (480) - P1 Sisay mills three cards.
+ZONE_CHANGE: P1 Sisay milled .
+STACK_RESOLVE: Brain Freeze (481) - P1 Sisay mills three cards.
+ZONE_CHANGE: P0 RogThras milled .
+STACK_RESOLVE: Brain Freeze (310) - P0 RogThras mills three cards.
+STACK_ADD: P3 RogThras activated Faerie Mastermind
+STACK_RESOLVE: Faerie Mastermind (332) - P3 RogThras, P0 RogThras, P1 Sisay and P2 RogSi each draw a card.
+PLAYER_CONTROL: P0 RogThras has restored control over themself
+PLAYER_CONTROL: P1 Sisay has restored control over themself
+PLAYER_CONTROL: P2 RogSi has restored control over themself
+PLAYER_CONTROL: P3 RogThras has restored control over themself
+GAME_OUTCOME: Match Duration 32m : 30s
+GAME_OUTCOME: P0 RogThras has lost trying to draw cards from empty library
+GAME_OUTCOME: P1 Sisay has lost trying to draw cards from empty library
+GAME_OUTCOME: P2 RogSi has lost trying to draw cards from empty library
+GAME_OUTCOME: P3 RogThras has won because all opponents have lost
+MATCH_RESULTS: P0 RogThras: 0 P1 Sisay: 0 P2 RogSi: 0 P3 RogThras: 1

@@ -1,0 +1,274 @@
+[   3.6] P0 HAND: Devoted Druid; Manglehorn; Elvish Mystic; Godless Shrine; Nature's Chosen; The Cabbage Merchant; Knight of the Reliquary
+[  14.4] P0 REASON: Mulligan plan check. Hand has one land (Godless Shrine, no green source), Elvish Mystic, Devoted Druid, Nature's Chosen, Manglehorn, Cabbage Merchant, Knight of the Reliquary. On the play with one land I cannot cast Mystic (needs G) or anything on turn 1. Expected win: none from this hand without drawing two lands. Key piece would be a green source plus Tayam by turn 4, which needs several draws. Nothing in hand stops a fast opponent (Yuriko, RogThras, Sisay all can go fast). Mulligan for a land-heavy hand; this is the free mulligan.
+[  14.6] P0: P0 Tayam, you are going first! / Do you want to keep your hand? -> cancel [Mulligan]
+[  14.8] P1 HAND: Mental Misstep; Sakashima's Student; Polluted Delta; Swamp; Prismatic Vista; Island; Sea Gate Restoration
+[  17.4] P1 REASON: Hand has 4 lands but no creature to attack with, no path, no counter besides Misstep. Plan nonexistent; mulligan (free).
+[  17.7] P1: P0 Tayam is going first. / P1 Yuriko, you are going 2nd. / Do you want to keep your hand? -> cancel [Mulligan]
+[  17.9] P2 HAND: Green Sun's Zenith; Flooded Strand; Louisoix's Sacrifice; Shang-Chi, Master of Kung Fu; Boseiju, Who Endures; Marwyn, the Preserver; Verdant Catacombs
+[  33.8] P2 REASON: Opening 7 (GSZ, Flooded Strand, Louisoix's Sacrifice, Shang-Chi, Boseiju, Marwyn, Verdant Catacombs): plan is T1 Rograkh + GSZ X=0 for Dryad Arbor, T2 Shang-Chi holding up Louisoix's Sacrifice, T3 Thrasios (with Shang-Chi + Dryad Arbor + 3 lands, 1 Thrasios activation by T3/T4). Key piece is Thrasios + Shang-Chi on T3, no route to Cradle and no draw engine or fast mana. Answer to faster opponents: Louisoix's Sacrifice and Boseiju. Because the first mulligan is free and I am in seat 3 with no Cradle route, no fast mana, and no Remora/Rhystic/Kinnan, I will mulligan to look for a more explosive hand.
+[  37.3] P2: P0 Tayam is going first. / P2 RogThras, you are going 3rd. / Do you want to keep your hand? -> cancel [Mulligan]
+[  37.5] P3 HAND: Hope Tender; Avacyn's Pilgrim; Emergence Zone; Lush Portico; Elvish Spirit Guide; Elvish Mystic; Flash Thompson, Spider-Fan
+[  45.8] P3 REASON: Keep: Portico, Emergence Zone, ESG, Mystic, Pilgrim, Hope Tender, Flash. T1 Portico tapped + ESG->Mystic. T2 Zone, Pilgrim + Hope Tender. T3 Sisay (5 mana avail), she searches T4 for Ashaya/Cradle; Hope Tender makes it a combo hand, win attempt ~T4-5. Flash Thompson untaps Sisay for extra search. Stops faster opponent: nothing directly; Sisay can fetch Linvala/Kutzil later.
+[  46.2] P3: P0 Tayam is going first. / P3 Sisay, you are going 4th. / Do you want to keep your hand? -> ok [Keep]
+[  46.2] P0 HAND: Carrion Feeder; Scroll of Fate; Quirion Ranger; The Queen of Dale; Verdant Catacombs; Icatian Moneychanger; Elvish Mystic
+[  54.9] P0 REASON: Second hand: one land (Verdant Catacombs, which can fetch Forest or Swamp), Elvish Mystic, Quirion Ranger, Carrion Feeder, Queen of Dale, Icatian Moneychanger, Scroll of Fate. Plan if kept: Catacombs to Forest on turn 1, Mystic, then need a land by turn 2-3. Expected Tayam turn: none, since Tayam needs W, B, G and I have no second land. Nothing stops a fast opponent. One-land seven on the play is a mulligan under the guide: the chance of a second land by turn 3 is about two in three, and the hand has no real Tayam mana. Mulligan to six.
+[  55.0] P0: P0 Tayam, you are going first! / Do you want to keep your hand? -> cancel [Mulligan]
+[  55.2] P0 HAND: Phyrexian Tower; Wall of Roots; Cryptolith Rite; Birthing Pod; Opposition Agent; Windswept Heath; Ethersworn Canonist
+[  57.8] P0: Return 1 card(s) to the bottom of your library -> #12 [Birthing Pod]
+[  57.9] P1 HAND: Swamp; Mox Amber; Dark Ritual; Ingenious Infiltrator; Faerie Dreamthief; Polluted Delta; Flare of Denial
+[  61.0] P1 REASON: Keep: T1 Swamp Dreamthief, T2 Delta->Island, attack, ninjutsu Yuriko (UB). Infiltrator ninjutsu, Flare counter. Key piece Yuriko T2-3; Flare of Denial is the answer. Two lands is risky but ok.
+[  61.2] P1: P0 Tayam is going first. / P1 Yuriko, you are going 2nd. / Do you want to keep your hand? -> ok [Keep]
+[  61.3] P2 HAND: Sowing Mycospawn; Lion's Eye Diamond; Llanowar Elves; Forest; Brain Freeze; Minamo, School at Water's Edge; Taiga
+[  69.1] P2 REASON: Free mulligan 7 (Sowing Mycospawn, LED, Llanowar Elves, Forest, Brain Freeze, Minamo, Taiga): plan is T1 Forest + Llanowar Elves + Rograkh, T2 Minamo + Thrasios, T3 Taiga + Sowing Mycospawn fetching Gaea's Cradle (untapped; taps for 4 with Rograkh, Elves, Thrasios, Mycospawn), giving me a T3 Thrasios activation and Minamo to untap Cradle for 8+ mana on T4. Key piece: Cradle + Minamo + Thrasios online by T3. Answer to faster opponents: nothing in hand, but there is no turbo deck in the pod and P0 Tayam mulliganed to 6. Keeping.
+[  72.7] P2: P0 Tayam is going first. / P2 RogThras, you are going 3rd. / Do you want to keep your hand? -> ok [Keep]
+[  72.7] P0 HAND: Phyrexian Tower; Wall of Roots; Cryptolith Rite; Opposition Agent; Windswept Heath; Ethersworn Canonist
+[  76.7] P0 REASON: Keeping six: Phyrexian Tower, Windswept Heath, Wall of Roots, Cryptolith Rite, Opposition Agent, Ethersworn Canonist. Bottomed Birthing Pod. Plan: T1 Heath fetches Forest (1 life), T2 Wall of Roots (Forest G, Tower C). T3 Cryptolith Rite or hold Agent/Canonist as answers. Tayam needs W, B and G: Heath can fetch Plains, Tower gives C or BB by sacrificing a creature, and Wall of Roots adds G. Tayam is realistic around turn 4 or 5 if I draw one more source. Expected win turn: about turn 6 or later, the key piece being a black and white source. Stops a faster opponent: Opposition Agent and Canonist, if I can get the mana for them. This is a weak hand, but a six-card hand with two lands and Wall is better than another mulligan.
+[  76.8] P0: P0 Tayam, you are going first! / Do you want to keep your hand? -> ok [Keep]
+[  77.0] P0 HAND: Phyrexian Tower; Wall of Roots; Cryptolith Rite; Opposition Agent; Windswept Heath; Ethersworn Canonist; Delighted Halfling
+[  78.9] P0 -> #96.0 [Play land Windswept Heath]
+[  79.0] P0 HAND: Phyrexian Tower; Wall of Roots; Cryptolith Rite; Opposition Agent; Ethersworn Canonist; Delighted Halfling
+[  81.3] P0 -> #96.0 [Activate Windswept Heath] =Forest
+[  81.3] P0 !! '=Forest' is not a valid answer here.
+[  82.2] P0: Pay 1 life? -> ok [Yes]
+[  88.0] P0: Select a card from your library -> 6 [Savannah #76]
+[  89.0] P0 -> #28.0 [Cast Delighted Halfling] #76.m1 [Savannah]
+[  89.3] P0 HAND: Phyrexian Tower; Wall of Roots; Cryptolith Rite; Opposition Agent; Ethersworn Canonist
+[  91.5] P0 -> yield
+[  92.1] P1 HAND: Swamp; Mox Amber; Dark Ritual; Ingenious Infiltrator; Faerie Dreamthief; Polluted Delta; Flare of Denial; Bloodstained Mire
+[  94.3] P1 -> #188.0 [Play land Swamp] #123.0 [Faerie Dreamthief] ok
+[  94.5] P1 HAND: Mox Amber; Dark Ritual; Ingenious Infiltrator; Polluted Delta; Flare of Denial; Bloodstained Mire
+[  98.5] P1: Verdant Catacombs (196) / Put Verdant Catacombs on the top of library or graveyard? -> cancel [Graveyard]
+[ 100.4] P1 -> nextturn
+[ 101.1] P2 HAND: Sowing Mycospawn; Lion's Eye Diamond; Llanowar Elves; Forest; Brain Freeze; Minamo, School at Water's Edge; Taiga; Lotus Petal
+[ 119.7] P2 REASON: Turn 1 mana: 1 land drop (Forest/Taiga/Minamo), Lotus Petal (any color), LED (3 of any color, discards hand). Cannot win this turn. Line: play Forest, cast Llanowar Elves and Rograkh. Hold Lotus Petal and LED so I can cast Sowing Mycospawn on T2 (Forest + Elves + Minamo/Taiga + Lotus Petal) fetching Gaea's Cradle untapped for 3 mana (Rograkh, Elves, Mycospawn).
+[ 123.7] P2 -> #238.0 [Play land Forest]
+[ 123.7] P2 HAND: Sowing Mycospawn; Lion's Eye Diamond; Llanowar Elves; Brain Freeze; Minamo, School at Water's Edge; Taiga; Lotus Petal
+[ 127.2] P2 -> #249.0 [Cast Llanowar Elves] ok
+[ 127.3] P2 HAND: Sowing Mycospawn; Lion's Eye Diamond; Brain Freeze; Minamo, School at Water's Edge; Taiga; Lotus Petal
+[ 131.1] P2 -> #301.0 [Cast Rograkh, Son of Rohgahh [from Command]]
+[ 136.5] P2 -> yield
+[ 137.1] P3 HAND: Hope Tender; Avacyn's Pilgrim; Emergence Zone; Lush Portico; Elvish Spirit Guide; Elvish Mystic; Flash Thompson, Spider-Fan; Yisan, the Wanderer Bard
+[ 142.9] P3 REASON: T1: 0 mana usable besides ESG. Play Portico (tapped), ESG -> Elvish Mystic. Can't win. Plan T2 Yisan or Pilgrim+Tender, T3 Sisay.
+[ 143.3] P3 -> #357.0 [Play land Lush Portico]
+[ 143.4] P3 HAND: Hope Tender; Avacyn's Pilgrim; Emergence Zone; Elvish Spirit Guide; Elvish Mystic; Flash Thompson, Spider-Fan; Yisan, the Wanderer Bard
+[ 146.0] P3: Llanowar Elves (355) / Put Llanowar Elves on the top of library or graveyard? -> cancel [Graveyard]
+[ 148.3] P3 -> #328.0 [Cast Elvish Mystic] #329.m0 [Elvish Spirit Guide]
+[ 148.4] P3 HAND: Hope Tender; Avacyn's Pilgrim; Emergence Zone; Flash Thompson, Spider-Fan; Yisan, the Wanderer Bard
+[ 150.7] P3 -> nextturn
+[ 153.8] P0 -> pass
+[ 154.0] P0 HAND: Phyrexian Tower; Wall of Roots; Cryptolith Rite; Opposition Agent; Ethersworn Canonist; Overgrown Tomb
+[ 167.8] P0 REASON: Turn 2 (my second turn). Mana by colour: Savannah G/W, Delighted Halfling C (any colour only for legendary spells), Phyrexian Tower C, Overgrown Tomb B/G (tapped unless I pay 2 life). Cannot win this turn. Line: Overgrown Tomb enters tapped (no life), cast Wall of Roots with Savannah G and Halfling C. Turn 3: Phyrexian Tower lands, Savannah W, Tomb B, Halfling C, Wall G: that is Tayam ({1}{W}{B}{G}) with one spare. Opponents: Yuriko has Faerie Dreamthief (can ninjutsu later, not a threat yet), RogThras has Llanowar and Rograkh, Sisay has Elvish Mystic. Nothing to say to the table yet.
+[ 168.0] P0 -> #66.0 [Play land Overgrown Tomb] none
+[ 168.1] P0 !! 'none' is not a valid answer here.
+[ 169.0] P0: Do you want to pay 2 life? -> cancel [No]
+[ 169.0] P0 HAND: Phyrexian Tower; Wall of Roots; Cryptolith Rite; Opposition Agent; Ethersworn Canonist
+[ 170.3] P0 -> #93.0 [Cast Wall of Roots] #76.m1 [Savannah] #28.m0 [Delighted Halfling]
+[ 170.4] P0 HAND: Phyrexian Tower; Cryptolith Rite; Opposition Agent; Ethersworn Canonist
+[ 172.2] P0 -> yield
+[ 174.5] P1 -> pass
+[ 174.6] P1 HAND: Mox Amber; Dark Ritual; Ingenious Infiltrator; Polluted Delta; Flare of Denial; Bloodstained Mire; Disrupting Shoal
+[ 177.3] P1 -> #166.0 [Play land Polluted Delta]
+[ 177.4] P1 HAND: Mox Amber; Dark Ritual; Ingenious Infiltrator; Flare of Denial; Bloodstained Mire; Disrupting Shoal
+[ 178.9] P1 -> #166.0 [Activate Polluted Delta]
+[ 180.5] P1: Pay 1 life? -> ok [Yes]
+[ 182.4] P1: Select a card from your library -> 3 [Underground Sea #194]
+[ 184.6] P1 -> pass
+[ 187.0] P1: Select creatures to attack P2 RogThras or select player/card you wish to attack. -> p0 [Tayam] #123 [Faerie Dreamthief] ok
+[ 188.4] P0 -> yield
+[ 190.3] P1 -> #201.0 [Activate Yuriko, the Tiger's Shadow [from Command]]
+[ 191.8] P1: Yuriko, the Tiger's Shadow (201) - Commander Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from … -> ok [pay automatically using [Underground Sea#194, Swamp#188]]
+[ 193.5] P1: Yuriko, the Tiger's Shadow (201) /  - Commander Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield fr… -> #123 [Faerie Dreamthief]
+[ 193.8] P1 HAND: Mox Amber; Dark Ritual; Ingenious Infiltrator; Flare of Denial; Bloodstained Mire; Disrupting Shoal; Faerie Dreamthief; Demonic Tutor
+[ 196.4] P1 -> #159.0 [Cast Mox Amber]
+[ 196.6] P1 HAND: Dark Ritual; Ingenious Infiltrator; Flare of Denial; Bloodstained Mire; Disrupting Shoal; Faerie Dreamthief; Demonic Tutor
+[ 201.0] P1 -> #114.0 [Cast Dark Ritual]
+[ 202.6] P1: Dark Ritual (114) - P1 Yuriko adds {B}{B}{B}. / Pay Mana Cost: {B} -> ok [pay automatically using [Mox Amber#159]]
+[ 202.8] P1 HAND: Ingenious Infiltrator; Flare of Denial; Bloodstained Mire; Disrupting Shoal; Faerie Dreamthief; Demonic Tutor
+[ 204.4] P1 -> #117.0 [Cast Demonic Tutor] ok
+[ 204.6] P1 HAND: Ingenious Infiltrator; Flare of Denial; Bloodstained Mire; Disrupting Shoal; Faerie Dreamthief
+[ 206.3] P1: Select a card from your library -> 10 [Cursed Totem]
+[ 206.3] P1 HAND: Ingenious Infiltrator; Flare of Denial; Bloodstained Mire; Disrupting Shoal; Faerie Dreamthief; Cursed Totem
+[ 209.2] P1 -> #123.0 [Cast Faerie Dreamthief] ok
+[ 209.4] P1 HAND: Ingenious Infiltrator; Flare of Denial; Bloodstained Mire; Disrupting Shoal; Cursed Totem
+[ 211.8] P1: Flare of Malice (129) / Put Flare of Malice on the top of library or graveyard? -> cancel [Graveyard]
+[ 212.1] P2 HAND: Sowing Mycospawn; Lion's Eye Diamond; Brain Freeze; Minamo, School at Water's Edge; Taiga; Lotus Petal; Carnivorous Cultivator
+[ 222.5] P2 REASON: Turn 2 mana: Forest (G), Llanowar Elves (G), land drop (Minamo U or Taiga R/G), Lotus Petal (any), LED (3 of any, discards hand). Cannot win this turn. Line: play Minamo, cast Lotus Petal, cast Sowing Mycospawn (cast trigger fetches Gaea's Cradle untapped even if Mycospawn is countered by Force of Will). With Mycospawn resolved and Cradle in play for 3G, cast Carnivorous Cultivator (1G) to grow Cradle to 4 mana for T3 (plus Taiga, Minamo untapping Cradle, and Thrasios). P1 Yuriko is tapped out (though with Yuriko in play, could have FoW/Submerge/Deadly Rollick). P0 Tayam has Delighted Halfling + Wall of Roots, threatening T3 Tayam. P3 Sisay has 1 land + Elvish Mystic.
+[ 226.2] P2 -> #257.0 [Play land Minamo, School at Water's Edge] #250.0 [Lotus Petal]
+[ 228.3] P1 -> resolve
+[ 228.4] P2 HAND: Sowing Mycospawn; Lion's Eye Diamond; Brain Freeze; Taiga; Carnivorous Cultivator
+[ 232.3] P2 -> #281.0 [Cast Sowing Mycospawn]
+[ 236.2] P2: Choose optional costs [Optional Costs] (for Sowing Mycospawn #281 (Hand)) -> none ok
+[ 239.0] P1 -> resolve
+[ 239.1] P2 HAND: Lion's Eye Diamond; Brain Freeze; Taiga; Carnivorous Cultivator
+[ 241.1] P2: Select a card from your library -> 10 [Gaea's Cradle #240]
+[ 246.2] P2 -> #212.0 [Cast Carnivorous Cultivator] ok
+[ 248.9] P1 -> resolve
+[ 248.9] P2 HAND: Lion's Eye Diamond; Brain Freeze; Taiga
+[ 254.5] P2 -> #405.0 [Cast Enroot [from Exile]] ok
+[ 256.2] P1 -> resolve
+[ 260.4] P2: Select a card from your library -> 13 [Misty Rainforest #259]
+[ 264.7] P2 -> yield
+[ 271.2] P0 -> yield
+[ 280.6] P3 REASON: T2: mana Portico G/W, Mystic G, Zone C = 3. Can't win. Line: Zone, Pilgrim (Mystic), Hope Tender (Portico+Zone). T3 Sisay with 5 sources. RogThras has Cradle at 4 creatures - biggest threat; no answer in hand.
+[ 280.9] P3 -> pass
+[ 281.1] P3 HAND: Hope Tender; Avacyn's Pilgrim; Emergence Zone; Flash Thompson, Spider-Fan; Yisan, the Wanderer Bard; Eiganjo, Seat of the Empire
+[ 285.1] P3 -> #326.0 [Play land Eiganjo, Seat of the Empire] #309.0 [Avacyn's Pilgrim] #328.m0 [Elvish Mystic] #348.0 [Hope Tender] #357.m1 [Lush Portico] #326.m0 [Eiganjo, Seat of the Empire]
+[ 285.2] P3 !! '#348.0' is not an available action now. Dropped the rest of your sequence: #357.m1 #326.m0
+[ 285.2] P3 HAND: Hope Tender; Emergence Zone; Flash Thompson, Spider-Fan; Yisan, the Wanderer Bard
+[ 287.4] P3 -> pass
+[ 289.2] P1 -> resolve
+[ 292.2] P3 -> #348.0 [Cast Hope Tender] #357.m1 [Lush Portico] #326.m0 [Eiganjo, Seat of the Empire]
+[ 294.2] P1 -> resolve
+[ 294.3] P3 HAND: Emergence Zone; Flash Thompson, Spider-Fan; Yisan, the Wanderer Bard
+[ 296.9] P3 -> nextturn
+[ 298.6] P0 -> yield
+[ 300.1] P0 -> pass
+[ 300.3] P0 HAND: Phyrexian Tower; Cryptolith Rite; Opposition Agent; Ethersworn Canonist; Sol Ring
+[ 330.6] P0 REASON: Turn 3 (my third turn). Mana: Phyrexian Tower (C after land drop), Savannah G/W, Overgrown Tomb B/G, Delighted Halfling C (any colour for Tayam), Wall of Roots G (counter), Sol Ring CC once cast. Total 6 after Sol Ring. Can I win this turn? No. Board: Yuriko 1/3 and Dreamthief on their side, RogThras has Cradle with four creatures plus Thrasios in the command zone, and Sisay has Mystic, Pilgrim and Hope Tender. Their Demonic Tutor already resolved. Opposition Agent answers their tutors and Sisay's search, and it has flash. Plan: Tower, Sol Ring, Cryptolith Rite (Savannah G plus Sol C), and keep Tomb B, Halfling, Wall G and Sol C open for flash Agent on their turn. Tayam next turn, with 7 or more mana. Tayam now would leave nothing open for the Agent. Say nothing to the table yet.
+[ 330.7] P0 -> #68.0 [Play land Phyrexian Tower] #82.0 [Sol Ring]
+[ 332.6] P0: Sol Ring / Pay Mana Cost: {1} -> #68.m0 [Phyrexian Tower]
+[ 336.0] P1 -> resolve
+[ 336.0] P0 HAND: Cryptolith Rite; Opposition Agent; Ethersworn Canonist
+[ 342.4] P0 -> #26.0 [Cast Cryptolith Rite] #93.m0 [Wall of Roots] #28.m0 [Delighted Halfling]
+[ 344.4] P1 -> resolve
+[ 344.5] P0 HAND: Opposition Agent; Ethersworn Canonist
+[ 348.0] P0 -> yield
+[ 348.6] P1 HAND: Ingenious Infiltrator; Flare of Denial; Bloodstained Mire; Disrupting Shoal; Cursed Totem; Thassa's Oracle
+[ 357.8] P1 REASON: Mana: 4 (Swamp, Sea, Mox, fetched swamp). Plan: Mire, Cursed Totem (shuts Cradle-deck elves/Thrasios, Sisay, Tayam engines), attack with Dreamthief, ninjutsu Infiltrator for Yuriko trigger + draw. Hold nothing else. Silent.
+[ 358.1] P1 -> #103.0 [Play land Bloodstained Mire]
+[ 358.1] P1 HAND: Ingenious Infiltrator; Flare of Denial; Disrupting Shoal; Cursed Totem; Thassa's Oracle
+[ 359.7] P1 -> #103.0 [Activate Bloodstained Mire] ok
+[ 363.0] P0 -> #64.0 [Cast Opposition Agent] #66.m0 [Overgrown Tomb] #82.m0 [Sol Ring]
+[ 370.0] P1 -> #119.1 [Cast Disrupting Shoal]
+[ 370.1] P1 HAND: Ingenious Infiltrator; Flare of Denial; Cursed Totem; Thassa's Oracle
+[ 372.5] P1: Choose X for Disrupting Shoal -> 3
+[ 374.0] P1: Select target spell -> ok
+[ 375.6] P1: Disrupting Shoal (119) /  -  (You may exile a blue card with mana value X from your hand rather than pay this spell's mana cost.)  Counter target spell if its m… -> #128 [Flare of Denial]
+[ 375.7] P0 HAND: Ethersworn Canonist
+[ 383.4] P2 REASON: P1 Yuriko is countering P0 Tayam's Opposition Agent with Disrupting Shoal (exiling Flare of Denial). Both opponents are trading resources and shrinking hands (P0 to 1, P1 to 3, down two free counters), and Opposition Agent would also hurt me if it resolved. Staying silent and letting it resolve.
+[ 387.5] P1 HAND: Ingenious Infiltrator; Cursed Totem; Thassa's Oracle
+[ 390.6] P1: Select a card from your library -> 1 [Watery Grave #197]
+[ 392.2] P1: Do you want to pay 2 life? -> ok [Yes]
+[ 393.9] P1 -> #113.0 [Cast Cursed Totem] #188.m0 [Swamp] #197.m0 [Watery Grave]
+[ 394.2] P1 HAND: Ingenious Infiltrator; Thassa's Oracle
+[ 396.5] P1 -> pass
+[ 398.2] P1: Select creatures to attack P2 RogThras or select player/card you wish to attack. -> #123 [Faerie Dreamthief] ok
+[ 400.6] P1 -> #142.0 [Activate Ingenious Infiltrator] ok #123 [Faerie Dreamthief]
+[ 400.8] P1 HAND: Thassa's Oracle; Faerie Dreamthief
+[ 402.5] P1: Select order for simultaneous abilities [first in your list = Resolve first] -> 0,1 [Yuriko, the Tiger's Shadow: Whenever a Ninja you control deals combat damage to …; Ingenious Infiltrator: Whenever a Ninja you control deals combat damage to a pla…]
+[ 407.4] P2 -> pass
+[ 407.6] P2 HAND: Lion's Eye Diamond; Brain Freeze; Taiga; Sol Ring
+[ 419.7] P2 REASON: Turn 3 mana: Forest (G), Minamo (U), Gaea's Cradle (4G), land drop Taiga (R/G), Sol Ring (2C), LED (3 any, discards hand). Llanowar Elves turned off by P1's Cursed Totem. Cannot win this turn. Line: play Taiga, cast Sol Ring, cast Thrasios (grows Cradle to 5 and puts a 1/3 blocker up, ready if Cursed Totem dies). Keep Sowing Mycospawn back to block Yuriko/Ingenious Infiltrator. Attack P1 Yuriko with Carnivorous Cultivator (deathtouch) to return Misty Rainforest to hand. Hold LED and Brain Freeze in hand for a future Underworld Breach line.
+[ 425.1] P2 -> #288.0 [Play land Taiga]
+[ 425.1] P2 HAND: Lion's Eye Diamond; Brain Freeze; Sol Ring
+[ 429.9] P2 -> #280.0 [Cast Sol Ring] #238.m0 [Forest]
+[ 430.0] P2 HAND: Lion's Eye Diamond; Brain Freeze
+[ 434.7] P2 -> #303.0 [Cast Thrasios, Triton Hero [from Command]] #257.m0 [Minamo, School at Water's Edge] #288.m1 [Taiga]
+[ 439.0] P2 -> pass
+[ 445.6] P2: Select creatures to attack P3 Sisay or select player/card you wish to attack. -> p1 [Yuriko] #212 [Carnivorous Cultivator] ok
+[ 445.8] P1 HAND: Thassa's Oracle; Faerie Dreamthief; Wingcrafter; Fell the Profane
+[ 449.3] P1: Select creatures to block Carnivorous Cultivator (212) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[ 449.6] P2 HAND: Lion's Eye Diamond; Brain Freeze; Misty Rainforest
+[ 453.9] P2 -> yield
+[ 458.3] P3 -> pass
+[ 458.4] P3 HAND: Emergence Zone; Flash Thompson, Spider-Fan; Yisan, the Wanderer Bard; Snow-Covered Plains
+[ 466.9] P3 REASON: T3: Cursed Totem locks dorks, Sisay, Tender, Yisan. Mana: Portico G/W, Eiganjo W, Plains W = 3. No win. Play Plains, cast Yisan as blocker vs Yuriko ninjas and for when Totem goes. Need Boseiju (can't search). Sisay next turn with 4 lands maybe.
+[ 467.5] P3 -> #378.0 [Play land Snow-Covered Plains] #402.0 [Yisan, the Wanderer Bard] #357.m1 [Lush Portico] #326.m0 [Eiganjo, Seat of the Empire] #378.m0 [Snow-Covered Plains]
+[ 467.7] P3 HAND: Emergence Zone; Flash Thompson, Spider-Fan
+[ 470.4] P3 -> nextturn
+[ 471.0] P0 HAND: Ethersworn Canonist; Command Tower
+[ 490.6] P0 REASON: Turn 4 (my fourth turn). Cursed Totem (Yuriko) now stops every creature's activated ability: Tayam's own ability, Halfling and Wall mana, Thrasios, Sisay, Mystic, Pilgrim. Disrupting Shoal countered my Opposition Agent. Board for them: Yuriko 1/3, Ingenious Infiltrator (ninja 2/3, sick), Dreamthief, Mox Amber, Cursed Totem; RogThras: Thrasios, Cradle, Sol Ring, Mycospawn, Cultivator, Llanowar, Rograkh; Sisay: Yisan, Hope Tender, Pilgrim, Mystic. Their combo is still available through Thrasios draws (cannot activate now) and Yuriko's ninja triggers. My mana now: Savannah, Overgrown Tomb, Phyrexian Tower, Sol Ring CC, and Command Tower (any colour in W, B, G). Can I win this turn? No. Answers in library: Manglehorn (destroys Cursed Totem) and Boseiju. Plan: Command Tower, cast Ethersworn Canonist (stops their double-spell turns), keep Tayam in the command zone until Totem is gone so he is not exposed to removal. Tayam's counters can come from creatures that enter after him, so Canonist goes first. Nothing to say to table yet.
+[ 490.9] P0 -> #24.0 [Play land Command Tower] #38.0 [Ethersworn Canonist] #76.m0 [Savannah] #68.m0 [Phyrexian Tower]
+[ 491.1] P0 HAND: empty
+[ 493.4] P0 -> yield
+[ 496.6] P1 -> pass
+[ 496.7] P1 HAND: Thassa's Oracle; Faerie Dreamthief; Wingcrafter; Fell the Profane; Tainted Pact
+[ 529.2] P1 REASON: Mana 4 (3 lands + Mox Amber). Win line: Oracle + Tainted Pact (all names unique) but Ethersworn Canonist blocks 2nd nonartifact spell. Plan: hold 4 mana, Fell the Profane Canonist at P0's end step (or earlier answer), then next turn Oracle + Pact in response to trigger. No ninjutsu this turn to keep mana. Silent.
+[ 529.4] P1 -> pass
+[ 533.7] P1: Select creatures to attack P2 RogThras or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 535.9] P1 -> pass
+[ 537.6] P1 -> pass
+[ 542.9] P2 -> pass
+[ 543.0] P2 HAND: Lion's Eye Diamond; Brain Freeze; Misty Rainforest; Six
+[ 553.0] P2 REASON: Turn 4 mana: Forest (G), Minamo (U), Gaea's Cradle (5G), Taiga (R/G), Sol Ring (2C), land drop Misty Rainforest. Llanowar Elves and Thrasios shut off by Cursed Totem; Ethersworn Canonist limits everyone to 1 nonartifact spell per turn. Cannot win this turn. Line: play Misty Rainforest and crack it for Tropical Island (putting Misty in graveyard), cast Six (2/4 reach, grows Cradle to 6, blocks Yuriko's flyers), then attack P1 Yuriko with Carnivorous Cultivator (deathtouch) to return Misty Rainforest to hand. Leave Sowing Mycospawn, Six, and Thrasios back as blockers. Hold LED and Brain Freeze in hand.
+[ 556.8] P2 -> #259.0 [Play land Misty Rainforest]
+[ 556.9] P2 HAND: Lion's Eye Diamond; Brain Freeze; Six
+[ 560.4] P2 -> #259.0 [Activate Misty Rainforest]
+[ 564.2] P2: Pay 1 life? -> ok [Yes]
+[ 566.0] P1 -> resolve
+[ 570.6] P2: Select a card from your library -> 3 [Tropical Island #292]
+[ 574.3] P2 -> #278.0 [Cast Six] #280.m0 [Sol Ring] #238.m0 [Forest]
+[ 576.1] P1 -> resolve
+[ 576.1] P2 HAND: Lion's Eye Diamond; Brain Freeze
+[ 580.0] P2 -> pass
+[ 585.7] P2: Select creatures to attack P3 Sisay or select player/card you wish to attack. -> p1 [Yuriko] #212 [Carnivorous Cultivator] ok
+[ 587.9] P1 -> pass
+[ 589.8] P1: Select creatures to block Carnivorous Cultivator (212) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[ 594.3] P2 -> pass
+[ 598.0] P2 -> resolve
+[ 599.7] P1 -> resolve
+[ 599.9] P2 HAND: Lion's Eye Diamond; Brain Freeze; Misty Rainforest
+[ 603.5] P2 -> yield
+[ 605.2] P1 -> pass
+[ 607.8] P3 -> pass
+[ 608.0] P3 HAND: Emergence Zone; Flash Thompson, Spider-Fan; Gleaming Splendor
+[ 616.0] P3 REASON: T4: 4 lands (G/W, W, W, C). Totem + Canonist (1 nonartifact spell). Can't win. Cast Gleaming Splendor as draw engine to dig for Boseiju; activate on opponents' turns (treasure).
+[ 616.5] P3 -> #330.0 [Play land Emergence Zone] #344.0 [Gleaming Splendor] #326.m0 [Eiganjo, Seat of the Empire] #330.m0 [Emergence Zone]
+[ 619.7] P1 -> resolve
+[ 624.0] P2 -> yield
+[ 624.1] P3 HAND: Flash Thompson, Spider-Fan
+[ 628.2] P3 -> nextturn
+[ 630.3] P1 -> pass
+[ 630.5] P0 HAND: Arid Mesa
+[ 649.1] P0 REASON: Turn 5 (my fifth turn). My mana: Savannah, Overgrown Tomb, Phyrexian Tower, Command Tower, Sol Ring CC, and Arid Mesa (fetch). Creature abilities are still off under Cursed Totem, so Halfling and Wall make no mana and Tayam's ability is dead. I cannot win this turn. My hand is only Arid Mesa. Outs to Totem in library: Manglehorn and Boseiju. Opponent board: Yuriko with Infiltrator (2/3 ninja, can attack next turn), Totem, Mox Amber. RogThras: Six, Cradle, Sol Ring, Cultivator, Mycospawn; Thrasios cannot activate. Sisay: Gleaming Splendor (its draw ability still works, because it is not a creature). Plan: play Arid Mesa and keep it, hold Tayam in the command zone so he is not exposed to removal, and block Infiltrator with Wall of Roots. Nothing to say to the table.
+[ 649.3] P0 -> #4.0 [Play land Arid Mesa]
+[ 649.3] P0 HAND: empty
+[ 651.2] P0 -> yield
+[ 655.2] P1 -> #126.0 [Cast Fell the Profane]
+[ 655.3] P1 HAND: Thassa's Oracle; Faerie Dreamthief; Wingcrafter; Tainted Pact
+[ 657.0] P1: Fell the Profane (126) - Destroy target creature or planeswalker. / Select target creature or planeswalker -> #38 [Ethersworn Canonist]
+[ 658.8] P1: Fell the Profane (126) - Destroy Ethersworn Canonist (38). / Pay Mana Cost: {2}{B}{B} -> ok [pay automatically using [Swamp#188, Mox Amber#159, Underground Sea#194, Watery G…]
+[ 664.1] P2 -> yield
+[ 665.6] P0 -> yield
+[ 670.1] P1 -> pass
+[ 670.3] P1 HAND: Thassa's Oracle; Faerie Dreamthief; Wingcrafter; Tainted Pact; Demonic Consultation
+[ 678.3] P1 REASON: Canonist dead. Mana 4. Win attempt: Oracle (UU via Sea+Grave), with trigger on stack Demonic Consultation (B) naming a card not in the deck to exile library; devotion 5. Rog has 3 cards and mana (possible counter) but Totem/ hands; Tayam no hand; Sisay 1 card. Go now since it's a one-turn window. Silent.
+[ 678.6] P1 -> #191.0 [Cast Thassa's Oracle] #194.m0 [Underground Sea] #197.m0 [Watery Grave]
+[ 684.9] P2 REASON: P1 Yuriko cast Thassa's Oracle. I have no counterspell (only Brain Freeze, LED, Misty Rainforest). P3 Sisay has Gleaming Splendor and two untapped lands (Lush Portico, Snow-Covered Plains) — though she needs 3 mana ({2}{W}) to activate it, she has 1 card in hand (maybe Silence/Endurance/Solitude). Wait: she might be able to stop Oracle with Endurance or Silence, or maybe she just can't stop it. Staying silent for now so I don't tip off P1 Yuriko about Gleaming Splendor or P3's options.
+[ 689.1] P2 -> pass
+[ 691.7] P0 -> yield
+[ 691.7] P1 HAND: Faerie Dreamthief; Wingcrafter; Tainted Pact; Demonic Consultation
+[ 695.5] P1 -> #116.0 [Cast Demonic Consultation]
+[ 697.4] P1: Demonic Consultation (116) - P1 Yuriko names a card. P1 Yuriko exiles the top six cards of their library. P1 Yuriko exiles cards from their library until they e… -> ok [pay automatically using [Swamp#188]]
+[ 703.5] P2 REASON: P1 Yuriko cast Demonic Consultation with Thassa's Oracle trigger on the stack. I have no answer (Brain Freeze only mills). P0 Tayam has 0 cards in hand and Cursed Totem shuts off Tayam. P3 Sisay has 2 lands untapped and 1 card in hand — can only stop this if that 1 card is Lotus Petal/Chrome Mox/Mox Diamond/Mana Vault/Sol Ring to pay {2}{W} for Gleaming Splendor. Passing silently (no point asking for a takeback on a winning spell).
+[ 707.2] P2 -> pass
+[ 712.2] TALK P0 Tayam opens a conversation (P1's turn 5, Main phase, precombat, Demonic Consultation on the stack).
+[ 712.2] TALK P0 Tayam: "Yuriko has Demonic Consultation on the stack with Thassa's Oracle's trigger underneath. If the Consultation takes the library down to four or fewer, that is a win. I have no answer in hand. RogThras and Sisay, if you can stop it, do it now."
+[ 712.2] P1 HAND: Faerie Dreamthief; Wingcrafter; Tainted Pact
+[ 721.5] P3 REASON: Yuriko Oracle+Consultation win attempt. I only have 2 untapped mana; Splendor needs 3 (would make P1 draw from empty library after Consultation). No answer. RogThras (Minamo up, 3 cards, FoW/Pact/Mindbreak in list) is the only hope. Telling table.
+[ 722.8] TALK P2 RogThras: "I have no answer to Consultation. Sisay, if you have a fast mana source for one more mana, Gleaming Splendor makes Yuriko draw from an empty library after Consultation resolves."
+[ 722.8] TALK P3 Sisay: "I have nothing that works here (one mana short). RogThras, it's on you: counter the Consultation. Also note: if anyone can make Yuriko draw a card after Consultation empties the library, Yuriko loses before the Oracle trigger resolves."
+[ 727.9] TALK P0 Tayam: "Nothing from me. I have no cards in hand and no way to respond."
+[ 731.1] TALK The conversation ends (nobody has more to say). P0 now has to decide.
+[ 732.3] P0 -> pass
+[ 736.4] P2 -> pass
+[ 739.0] P3 -> pass
+[ 746.9] P1: Choose a card name -> =Black Lotus
+[ 754.1] P2 -> pass
+[ 756.7] P3 -> pass
+[ 759.1] P0 -> pass
+[ 759.3] GAME OVER Winner: P1 Yuriko Turn 5.
+P0 Tayam has lost because an opponent has won by spell 'Thassa's Oracle'
+P1 Yuriko has won due to effect of 'Thassa's Oracle'
+P2 RogThras has lost because an opponent has won by spell 'Thassa's Oracle'
+P3 Sisay has lost because an opponent has won by spell 'Thassa's Oracle'
+OUTCOME P0 Tayam: loss
+OUTCOME P1 Yuriko: win
+OUTCOME P2 RogThras: loss
+OUTCOME P3 Sisay: loss
+
+P0 Tayam: decisions 32, tokens executed 43, timeouts 0
+P1 Yuriko: decisions 65, tokens executed 79, timeouts 0
+P2 RogThras: decisions 38, tokens executed 52, timeouts 0
+P3 Sisay: decisions 18, tokens executed 30, timeouts 0
+

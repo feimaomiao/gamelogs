@@ -1,0 +1,14 @@
+Winner: P2 RogThras Turn 6.
+P0 Sisay has conceded
+P1 BlueFarm has conceded
+P2 RogThras has won because all opponents have lost
+P3 Winota has conceded
+OUTCOME P0 Sisay: loss
+OUTCOME P1 BlueFarm: loss
+OUTCOME P2 RogThras: win
+OUTCOME P3 Winota: loss
+
+P0 Sisay: decisions 142, tokens executed 173, timeouts 0, conceded
+P1 BlueFarm: decisions 114, tokens executed 145, timeouts 0, conceded
+P2 RogThras: decisions 156, tokens executed 784, timeouts 0
+P3 Winota: decisions 107, tokens executed 119, timeouts 0, conceded

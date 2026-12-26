@@ -1,0 +1,14 @@
+Winner: P3 RogThras Turn 5.
+P0 RogThras has lost trying to draw cards from empty library
+P1 Sisay has lost trying to draw cards from empty library
+P2 RogSi has lost trying to draw cards from empty library
+P3 RogThras has won because all opponents have lost
+OUTCOME P0 RogThras: loss
+OUTCOME P1 Sisay: loss
+OUTCOME P2 RogSi: loss
+OUTCOME P3 RogThras: win
+
+P0 RogThras: decisions 200, tokens executed 215, timeouts 0
+P1 Sisay: decisions 31, tokens executed 47, timeouts 0
+P2 RogSi: decisions 113, tokens executed 123, timeouts 0
+P3 RogThras: decisions 135, tokens executed 747, timeouts 0

@@ -1,0 +1,664 @@
+MULLIGAN: P1 BlueFarm has mulliganed down to 7 cards.
+MULLIGAN: P3 Winota has mulliganed down to 7 cards.
+MULLIGAN: P0 Sisay has kept a hand of 7 cards
+MULLIGAN: P1 BlueFarm has kept a hand of 7 cards
+MULLIGAN: P2 RogThras has kept a hand of 7 cards
+MULLIGAN: P3 Winota has kept a hand of 7 cards
+TURN: Turn 1 (P0 Sisay)
+PHASE: P0 Sisay's Main phase, precombat
+LAND: P0 Sisay played Forest (35)
+MANA: Forest (35) - {T}: Add {G}.
+STACK_ADD: P0 Sisay cast Arbor Elf
+STACK_RESOLVE: Arbor Elf - Creature 1 / 1
+TURN: Turn 1 (P1 BlueFarm)
+PHASE: P1 BlueFarm's Main phase, precombat
+LAND: P1 BlueFarm played Scalding Tarn (175)
+LIFE: Life: P1 BlueFarm 40 > 39
+ZONE_CHANGE: Scalding Tarn (175) was put into Graveyard from Battlefield.
+STACK_ADD: P1 BlueFarm activated Scalding Tarn
+STACK_RESOLVE: Scalding Tarn (175) - P1 BlueFarm searches their library for an Island or Mountain card, puts it onto the battlefield, then shuffles.
+TURN: Turn 1 (P2 RogThras)
+PHASE: P2 RogThras' Main phase, precombat
+LAND: P2 RogThras played Ancient Tomb (203)
+STACK_ADD: P2 RogThras cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+STACK_ADD: P2 RogThras cast Mox Diamond
+DISCARD: P2 RogThras discards Polluted Delta (269).
+EFFECT_REPLACED: If Mox Diamond would enter, you may discard a land card instead. If you do, put Mox Diamond onto the battlefield. If you don't, put it into its owner's graveyard.
+STACK_RESOLVE: Mox Diamond
+LAND: Mox Diamond (262) picked {G}
+LAND: Mox Diamond (262) picked {G}
+LAND: Mox Diamond (262) picked {G}
+MANA: Mox Diamond (262) - {T}: Add one mana of any color.
+DAMAGE: Ancient Tomb (203) deals 2 non-combat damage to P2 RogThras.
+LIFE: Life: P2 RogThras 40 > 38
+MANA: Ancient Tomb (203) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+STACK_ADD: P2 RogThras cast Six
+STACK_RESOLVE: Six - Creature 2 / 4
+TURN: Turn 1 (P3 Winota)
+PHASE: P3 Winota's Main phase, precombat
+LAND: P3 Winota played Plains (368)
+TURN: Turn 2 (P0 Sisay)
+PHASE: P0 Sisay's Main phase, precombat
+LAND: P0 Sisay played Flooded Strand (34)
+LIFE: Life: P0 Sisay 40 > 39
+ZONE_CHANGE: Flooded Strand (34) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Sisay activated Flooded Strand
+STACK_RESOLVE: Flooded Strand (34) - P0 Sisay searches their library for a Plains or Island card, puts it onto the battlefield, then shuffles.
+MANA: Forest (35) - {T}: Add {G}.
+STACK_ADD: P0 Sisay activated Arbor Elf targeting [Forest (35)]
+STACK_RESOLVE: Arbor Elf (3) - Untap Forest (35).
+MANA: Forest (35) - {T}: Add {G}.
+STACK_ADD: P0 Sisay cast Shang-Chi, Master of Kung Fu
+STACK_RESOLVE: Shang-Chi, Master of Kung Fu - Creature 2 / 2
+TURN: Turn 2 (P1 BlueFarm)
+PHASE: P1 BlueFarm's Main phase, precombat
+LAND: P1 BlueFarm played Ancient Tomb (104)
+STACK_ADD: P1 BlueFarm cast Chrome Mox
+STACK_RESOLVE: Chrome Mox
+STACK_ADD: P1 BlueFarm triggered Chrome Mox
+STACK_RESOLVE: Imprint — When Chrome Mox enters, you may exile a nonartifact, nonland card from your hand. [Zone Changer: Chrome Mox (116)]
+TURN: Turn 2 (P2 RogThras)
+PHASE: P2 RogThras' Declare Attackers Step
+COMBAT: P2 RogThras assigned Six (278) to attack P3 Winota.
+STACK_ADD: P2 RogThras triggered Six
+ZONE_CHANGE: P2 RogThras milled Flare of Duplication (234), Borne Upon a Wind (207) and The Unbeatable Squirrel Girl (290).
+STACK_RESOLVE: Whenever Six attacks, mill three cards. You may put a land card from among them into your hand. [Attacker: Six (278)]
+PHASE: P2 RogThras' Declare Blockers Step
+COMBAT: P3 Winota didn't block Six (278).
+PHASE: P2 RogThras' Combat Damage Step
+DAMAGE: Six (278) deals 2 combat damage to P3 Winota.
+LIFE: Life: P3 Winota 40 > 38
+PHASE: P2 RogThras' Main phase, postcombat
+LAND: P2 RogThras played City of Brass (217)
+LAND: Mox Diamond (262) picked {U}
+LAND: Mox Diamond (262) picked {U}
+LAND: Mox Diamond (262) picked {U}
+MANA: Mox Diamond (262) - {T}: Add one mana of any color.
+LAND: City of Brass (217) picked {G}
+LAND: City of Brass (217) picked {G}
+LAND: City of Brass (217) picked {G}
+MANA: City of Brass (217) - {T}: Add one mana of any color.
+STACK_ADD: P2 RogThras triggered City of Brass
+MANA: Plains (368) - {T}: Add {W}.
+STACK_ADD: P3 Winota cast Silence
+STACK_RESOLVE: Silence (387) - Your opponents can't cast spells this turn.
+DAMAGE: City of Brass (217) deals 1 non-combat damage to P2 RogThras.
+LIFE: Life: P2 RogThras 38 > 37
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (217)]
+TURN: Turn 2 (P3 Winota)
+PHASE: P3 Winota's Main phase, precombat
+LAND: P3 Winota played Arid Mesa (311)
+TURN: Turn 3 (P0 Sisay)
+PHASE: P0 Sisay's Main phase, precombat
+LAND: P0 Sisay played Snow-Covered Forest (74)
+MANA: Forest (35) - {T}: Add {G}.
+STACK_ADD: P0 Sisay activated Arbor Elf targeting [Forest (35)]
+STACK_RESOLVE: Arbor Elf (3) - Untap Forest (35).
+MANA: Savannah (68) - {T}: Add {W}.
+MANA: Forest (35) - {T}: Add {G}.
+MANA: Snow-Covered Forest (74) - {T}: Add {G}.
+STACK_ADD: P0 Sisay cast Captain Sisay
+STACK_RESOLVE: Captain Sisay - Creature 2 / 2
+PHASE: P0 Sisay's End step
+MANA: Volcanic Island (196) - {T}: Add {U}.
+STACK_ADD: P1 BlueFarm cast Chain of Vapor targeting [Captain Sisay (100)]
+STACK_ADD: P0 Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (100) - P0 Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+STACK_RESOLVE: Chain of Vapor (115) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may copy this spell and may choose a new target for that copy. (Targeting: Captain Sisay (100))
+TURN: Turn 3 (P1 BlueFarm)
+PHASE: P1 BlueFarm's Main phase, precombat
+LAND: P1 BlueFarm played Spire of Industry (183)
+MANA: Volcanic Island (196) - {T}: Add {R}.
+MANA: Chrome Mox (116) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Spire of Industry (183) - {T}: Add {C}.
+DAMAGE: Ancient Tomb (104) deals 2 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 39 > 37
+MANA: Ancient Tomb (104) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+STACK_ADD: P1 BlueFarm cast Kraum, Ludevic's Opus
+STACK_RESOLVE: Kraum, Ludevic's Opus - Creature 4 / 4
+PHASE: P1 BlueFarm's Declare Attackers Step
+COMBAT: P1 BlueFarm assigned Kraum, Ludevic's Opus (200) to attack P2 RogThras.
+PHASE: P1 BlueFarm's Declare Blockers Step
+COMBAT: P2 RogThras didn't block Kraum, Ludevic's Opus (200).
+PHASE: P1 BlueFarm's Combat Damage Step
+DAMAGE: Kraum, Ludevic's Opus (200) deals 4 combat damage to P2 RogThras.
+LIFE: Life: P2 RogThras 37 > 33
+TURN: Turn 3 (P2 RogThras)
+PHASE: P2 RogThras' Declare Attackers Step
+COMBAT: P2 RogThras assigned Six (278) to attack P3 Winota.
+STACK_ADD: P2 RogThras triggered Six
+ZONE_CHANGE: P2 RogThras milled Birds of Paradise (206), Flooded Strand (235) and Taiga (288).
+STACK_RESOLVE: Whenever Six attacks, mill three cards. You may put a land card from among them into your hand. [Attacker: Six (278)]
+PHASE: P2 RogThras' Declare Blockers Step
+COMBAT: P3 Winota didn't block Six (278).
+PHASE: P2 RogThras' Combat Damage Step
+DAMAGE: Six (278) deals 2 combat damage to P3 Winota.
+LIFE: Life: P3 Winota 38 > 36
+PHASE: P2 RogThras' Main phase, postcombat
+LAND: P2 RogThras played Taiga (288)
+STACK_ADD: P2 RogThras cast Chrome Mox
+STACK_RESOLVE: Chrome Mox
+STACK_ADD: P2 RogThras triggered Chrome Mox
+STACK_RESOLVE: Imprint — When Chrome Mox enters, you may exile a nonartifact, nonland card from your hand. [Zone Changer: Chrome Mox (216)]
+DAMAGE: Ancient Tomb (203) deals 2 non-combat damage to P2 RogThras.
+LIFE: Life: P2 RogThras 33 > 31
+MANA: Ancient Tomb (203) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+MANA: Chrome Mox (216) - {T}: Add one mana of any of the exiled card's colors.
+LAND: City of Brass (217) picked {G}
+LAND: City of Brass (217) picked {G}
+LAND: City of Brass (217) picked {G}
+MANA: City of Brass (217) - {T}: Add one mana of any color.
+STACK_ADD: P2 RogThras activated Talon Gates of Madara
+STACK_ADD: P2 RogThras triggered City of Brass
+DAMAGE: City of Brass (217) deals 1 non-combat damage to P2 RogThras.
+LIFE: Life: P2 RogThras 31 > 30
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (217)]
+STACK_RESOLVE: Talon Gates of Madara (289) - P2 RogThras puts Talon Gates of Madara (289) from their hand onto the battlefield.
+STACK_ADD: P2 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (289)]
+LAND: Mox Diamond (262) picked {U}
+LAND: Mox Diamond (262) picked {U}
+LAND: Mox Diamond (262) picked {U}
+MANA: Mox Diamond (262) - {T}: Add one mana of any color.
+MANA: Taiga (288) - {T}: Add {G}.
+STACK_ADD: P2 RogThras cast Thrasios, Triton Hero
+STACK_ADD: P1 BlueFarm triggered Kraum, Ludevic's Opus
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Thrasios, Triton Hero (303), Activator: P2 RogThras, SpellAbility: Thrasios, Triton Hero - Creature 1 / 3]
+STACK_RESOLVE: Thrasios, Triton Hero - Creature 1 / 3
+TURN: Turn 3 (P3 Winota)
+PHASE: P3 Winota's Main phase, precombat
+LAND: P3 Winota played Command Tower (324)
+LIFE: Life: P3 Winota 36 > 35
+ZONE_CHANGE: Arid Mesa (311) was put into Graveyard from Battlefield.
+STACK_ADD: P3 Winota activated Arid Mesa
+STACK_RESOLVE: Arid Mesa (311) - P3 Winota searches their library for a Mountain or Plains card, puts it onto the battlefield, then shuffles.
+MANA: Plains (368) - {T}: Add {W}.
+MANA: Plains (369) - {T}: Add {W}.
+LAND: P3 Winota picked {W}
+LAND: P3 Winota picked {W}
+LAND: P3 Winota picked {W}
+MANA: Command Tower (324) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P3 Winota cast Ranger-Captain of Eos
+STACK_RESOLVE: Ranger-Captain of Eos - Creature 3 / 3
+STACK_ADD: P3 Winota triggered Ranger-Captain of Eos
+STACK_RESOLVE: When Ranger-Captain of Eos enters, you may search your library for a creature card with mana value 1 or less, reveal that card, reveal it, put it into your hand, then shuffle. [Zone Changer: Ranger-Captain of Eos (379)]
+TURN: Turn 4 (P0 Sisay)
+PHASE: P0 Sisay's Main phase, precombat
+LAND: P0 Sisay played Gemstone Caverns (40)
+MANA: Gemstone Caverns (40) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_ADD: P0 Sisay cast Mana Vault
+STACK_ADD: P2 RogThras cast Fierce Guardianship targeting [Mana Vault]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Fierce Guardianship (232) - Counter Mana Vault (56).
+MANA: Savannah (68) - {T}: Add {W}.
+MANA: Forest (35) - {T}: Add {G}.
+STACK_ADD: P0 Sisay activated Arbor Elf targeting [Forest (35)]
+STACK_RESOLVE: Arbor Elf (3) - Untap Forest (35).
+MANA: Forest (35) - {T}: Add {G}.
+MANA: Snow-Covered Forest (74) - {T}: Add {G}.
+STACK_ADD: P0 Sisay cast Captain Sisay
+STACK_ADD: P1 BlueFarm triggered Kraum, Ludevic's Opus
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Captain Sisay (100), Activator: P0 Sisay, SpellAbility: Captain Sisay - Creature 2 / 2]
+STACK_RESOLVE: Captain Sisay - Creature 2 / 2
+TURN: Turn 4 (P1 BlueFarm)
+PHASE: P1 BlueFarm's Main phase, precombat
+STACK_ADD: P1 BlueFarm cast Mox Opal
+STACK_RESOLVE: Mox Opal
+LIFE: Life: P1 BlueFarm 37 > 36
+LAND: Spire of Industry (183) picked {W}
+LAND: Spire of Industry (183) picked {W}
+LAND: Spire of Industry (183) picked {W}
+MANA: Spire of Industry (183) - {T}, Pay 1 life: Add one mana of any color. Activate only if you control an artifact.
+STACK_ADD: P1 BlueFarm cast Esper Sentinel
+STACK_RESOLVE: Esper Sentinel - Creature 1 / 1
+LAND: Mox Opal (158) picked {W}
+LAND: Mox Opal (158) picked {W}
+LAND: Mox Opal (158) picked {W}
+MANA: Mox Opal (158) - Metalcraft — {T}: Add one mana of any color. Activate only if you control three or more artifacts.
+DAMAGE: Ancient Tomb (104) deals 2 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 36 > 34
+MANA: Ancient Tomb (104) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+MANA: Chrome Mox (116) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: P1 BlueFarm cast Smothering Tithe
+STACK_RESOLVE: Smothering Tithe
+PHASE: P1 BlueFarm's Declare Attackers Step
+COMBAT: P1 BlueFarm assigned Kraum, Ludevic's Opus (200) to attack P2 RogThras.
+PHASE: P1 BlueFarm's Declare Blockers Step
+COMBAT: P2 RogThras didn't block Kraum, Ludevic's Opus (200).
+PHASE: P1 BlueFarm's Combat Damage Step
+DAMAGE: Kraum, Ludevic's Opus (200) deals 4 combat damage to P2 RogThras.
+LIFE: Life: P2 RogThras 30 > 26
+TURN: Turn 4 (P2 RogThras)
+PHASE: P2 RogThras' Draw step
+STACK_ADD: P1 BlueFarm triggered Smothering Tithe
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: P2 RogThras]
+PHASE: P2 RogThras' Main phase, precombat
+LAND: P2 RogThras played Tropical Island (292)
+DAMAGE: Ancient Tomb (203) deals 2 non-combat damage to P2 RogThras.
+LIFE: Life: P2 RogThras 26 > 24
+MANA: Ancient Tomb (203) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+MANA: Talon Gates of Madara (289) - {T}: Add {C}.
+MANA: Chrome Mox (216) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+STACK_ADD: P1 BlueFarm triggered Smothering Tithe
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: P2 RogThras]
+LAND: Mox Diamond (262) picked {U}
+LAND: Mox Diamond (262) picked {U}
+LAND: Mox Diamond (262) picked {U}
+MANA: Mox Diamond (262) - {T}: Add one mana of any color.
+MANA: Taiga (288) - {T}: Add {G}.
+MANA: Tropical Island (292) - {T}: Add {G}.
+LAND: City of Brass (217) picked {G}
+LAND: City of Brass (217) picked {G}
+LAND: City of Brass (217) picked {G}
+MANA: City of Brass (217) - {T}: Add one mana of any color.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_ADD: P2 RogThras triggered City of Brass
+DAMAGE: City of Brass (217) deals 1 non-combat damage to P2 RogThras.
+LIFE: Life: P2 RogThras 24 > 23
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (217)]
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+STACK_ADD: P1 BlueFarm triggered Smothering Tithe
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: P2 RogThras]
+PHASE: P2 RogThras' Declare Attackers Step
+COMBAT: P2 RogThras assigned Six (278) to attack P1 BlueFarm.
+STACK_ADD: P2 RogThras triggered Six
+ZONE_CHANGE: P2 RogThras milled Veil of Summer (295), Chord of Calling (215) and Pact of Negation (267).
+STACK_RESOLVE: Whenever Six attacks, mill three cards. You may put a land card from among them into your hand. [Attacker: Six (278)]
+PHASE: P2 RogThras' Declare Blockers Step
+COMBAT: P1 BlueFarm didn't block Six (278).
+PHASE: P2 RogThras' Combat Damage Step
+DAMAGE: Six (278) deals 2 combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 34 > 32
+TURN: Turn 4 (P3 Winota)
+PHASE: P3 Winota's Draw step
+STACK_ADD: P1 BlueFarm triggered Smothering Tithe
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: P3 Winota]
+PHASE: P3 Winota's Main phase, precombat
+LAND: P3 Winota played Windswept Heath (400)
+LIFE: Life: P3 Winota 35 > 34
+ZONE_CHANGE: Windswept Heath (400) was put into Graveyard from Battlefield.
+STACK_ADD: P3 Winota activated Windswept Heath
+STACK_RESOLVE: Windswept Heath (400) - P3 Winota searches their library for a Forest or Plains card, puts it onto the battlefield, then shuffles.
+MANA: Plateau (374) - {T}: Add {W}.
+STACK_ADD: P3 Winota cast Deafening Silence
+STACK_ADD: P1 BlueFarm triggered Esper Sentinel
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Deafening Silence (326), Activator: P3 Winota, SpellAbility: Deafening Silence]
+STACK_RESOLVE: Deafening Silence
+LAND: P3 Winota picked {R}
+LAND: P3 Winota picked {R}
+LAND: P3 Winota picked {R}
+MANA: Command Tower (324) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Plains (368) - {T}: Add {W}.
+MANA: Plains (369) - {T}: Add {W}.
+STACK_ADD: P3 Winota cast Magus of the Moon
+STACK_ADD: P1 BlueFarm triggered Kraum, Ludevic's Opus
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Magus of the Moon (352), Activator: P3 Winota, SpellAbility: Magus of the Moon - Creature 2 / 2]
+STACK_RESOLVE: Magus of the Moon - Creature 2 / 2
+PHASE: P3 Winota's End step
+STACK_ADD: P0 Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (100) - P0 Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+TURN: Turn 5 (P0 Sisay)
+PHASE: P0 Sisay's Draw step
+STACK_ADD: P1 BlueFarm triggered Smothering Tithe
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: P0 Sisay]
+PHASE: P0 Sisay's Main phase, precombat
+LAND: P0 Sisay played Gaea's Cradle (38)
+MANA: Forest (35) - {T}: Add {G}.
+MANA: Snow-Covered Forest (74) - {T}: Add {G}.
+MANA: Savannah (68) - {T}: Add {R}.
+MANA: Gemstone Caverns (40) - {T}: Add {R}.
+MANA: Gaea's Cradle (38) - {T}: Add {R}.
+STACK_ADD: P0 Sisay cast Ashaya, Soul of the Wild
+STACK_RESOLVE: Ashaya, Soul of the Wild - Creature * / *
+ZONE_CHANGE: Ashaya, Soul of the Wild (5) was put into Graveyard from Battlefield.
+TURN: Turn 5 (P1 BlueFarm)
+PHASE: P1 BlueFarm's Main phase, precombat
+LAND: Mox Opal (158) picked {W}
+LAND: Mox Opal (158) picked {W}
+LAND: Mox Opal (158) picked {W}
+MANA: Mox Opal (158) - Metalcraft — {T}: Add one mana of any color. Activate only if you control three or more artifacts.
+ZONE_CHANGE: Treasure Token (408) was put into Graveyard from Battlefield.
+LAND: Treasure Token (408) picked {B}
+LAND: Treasure Token (408) picked {B}
+LAND: Treasure Token (408) picked {B}
+MANA: Treasure Token (408) - {T}, Sacrifice this token: Add one mana of any color.
+MANA: Volcanic Island (196) - {T}: Add {R}.
+STACK_ADD: P1 BlueFarm cast Tymna the Weaver
+MANA: Ancient Tomb (104) - {T}: Add {R}.
+STACK_RESOLVE: Tymna the Weaver - Creature 2 / 2
+MANA: Chrome Mox (116) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Spire of Industry (183) - {T}: Add {R}.
+STACK_ADD: P1 BlueFarm cast Rhystic Study
+STACK_RESOLVE: Rhystic Study
+ZONE_CHANGE: Treasure Token (411) was put into Graveyard from Battlefield.
+LAND: Treasure Token (411) picked {W}
+LAND: Treasure Token (411) picked {W}
+LAND: Treasure Token (411) picked {W}
+MANA: Treasure Token (411) - {T}, Sacrifice this token: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (414) was put into Graveyard from Battlefield.
+LAND: Treasure Token (414) picked {W}
+LAND: Treasure Token (414) picked {W}
+LAND: Treasure Token (414) picked {W}
+MANA: Treasure Token (414) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: P1 BlueFarm cast The Queen of Dale
+STACK_RESOLVE: The Queen of Dale - Creature 2 / 1
+PHASE: P1 BlueFarm's Declare Attackers Step
+COMBAT: P1 BlueFarm assigned Kraum, Ludevic's Opus (200) to attack P2 RogThras.
+PHASE: P1 BlueFarm's Declare Blockers Step
+COMBAT: P2 RogThras didn't block Kraum, Ludevic's Opus (200).
+PHASE: P1 BlueFarm's Combat Damage Step
+DAMAGE: Kraum, Ludevic's Opus (200) deals 4 combat damage to P2 RogThras.
+LIFE: Life: P2 RogThras 23 > 19
+PHASE: P1 BlueFarm's Main phase, postcombat
+STACK_ADD: P1 BlueFarm triggered Tymna the Weaver
+LIFE: Life: P1 BlueFarm 32 > 31
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: P1 BlueFarm]
+TURN: Turn 5 (P2 RogThras)
+PHASE: P2 RogThras' Draw step
+STACK_ADD: P1 BlueFarm triggered Smothering Tithe
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: P2 RogThras]
+PHASE: P2 RogThras' Main phase, precombat
+MANA: Ancient Tomb (203) - {T}: Add {R}.
+MANA: Taiga (288) - {T}: Add {R}.
+MANA: Tropical Island (292) - {T}: Add {R}.
+MANA: Talon Gates of Madara (289) - {T}: Add {R}.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+STACK_ADD: P1 BlueFarm triggered Smothering Tithe
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: P2 RogThras]
+PHASE: P2 RogThras' Declare Attackers Step
+COMBAT: P2 RogThras assigned Six (278) to attack P3 Winota.
+STACK_ADD: P2 RogThras triggered Six
+ZONE_CHANGE: P2 RogThras milled Gene Pollinator (243), Sowing Mycospawn (281) and Mana Confluence (253).
+STACK_RESOLVE: Whenever Six attacks, mill three cards. You may put a land card from among them into your hand. [Attacker: Six (278)]
+PHASE: P2 RogThras' Declare Blockers Step
+COMBAT: P3 Winota assigned Ranger-Captain of Eos (379) to block Six (278).
+PHASE: P2 RogThras' Combat Damage Step
+DAMAGE: Six (278) deals 2 damage to Ranger-Captain of Eos (379).
+DAMAGE: Ranger-Captain of Eos (379) deals 3 damage to Six (278).
+PHASE: P2 RogThras' Main phase, postcombat
+LAND: P2 RogThras played Mana Confluence (253)
+LAND: Mox Diamond (262) picked {U}
+LAND: Mox Diamond (262) picked {U}
+LAND: Mox Diamond (262) picked {U}
+MANA: Mox Diamond (262) - {T}: Add one mana of any color.
+MANA: City of Brass (217) - {T}: Add {R}.
+MANA: Chrome Mox (216) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Mana Confluence (253) - {T}: Add {R}.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+STACK_ADD: P1 BlueFarm triggered Smothering Tithe
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: P2 RogThras]
+TURN: Turn 5 (P3 Winota)
+PHASE: P3 Winota's Draw step
+STACK_ADD: P1 BlueFarm triggered Smothering Tithe
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: P3 Winota]
+PHASE: P3 Winota's Main phase, precombat
+LAND: P3 Winota played Witch-Blessed Meadow (401)
+MANA: Plains (368) - {T}: Add {W}.
+MANA: Command Tower (324) - {T}: Add {R}.
+MANA: Plains (369) - {T}: Add {W}.
+MANA: Plateau (374) - {T}: Add {R}.
+STACK_ADD: P3 Winota cast Winota, Joiner of Forces
+STACK_ADD: P1 BlueFarm triggered Rhystic Study
+MANA: Witch-Blessed Meadow (401) - {T}: Add {R}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Winota, Joiner of Forces (403), Activator: P3 Winota, SpellAbility: Winota, Joiner of Forces - Creature 4 / 4]
+STACK_RESOLVE: Winota, Joiner of Forces - Creature 4 / 4
+TURN: Turn 6 (P0 Sisay)
+PHASE: P0 Sisay's Draw step
+STACK_ADD: P1 BlueFarm triggered Smothering Tithe
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: P0 Sisay]
+PHASE: P0 Sisay's Main phase, precombat
+STACK_ADD: P0 Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (100) - P0 Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+LAND: P0 Sisay played Eiganjo, Seat of the Empire (23)
+MANA: Forest (35) - {T}: Add {G}.
+STACK_ADD: P0 Sisay activated Arbor Elf targeting [Forest (35)]
+STACK_RESOLVE: Arbor Elf (3) - Untap Forest (35).
+MANA: Forest (35) - {T}: Add {G}.
+MANA: Snow-Covered Forest (74) - {T}: Add {G}.
+MANA: Savannah (68) - {T}: Add {R}.
+MANA: Gemstone Caverns (40) - {T}: Add {R}.
+MANA: Gaea's Cradle (38) - {T}: Add {R}.
+MANA: Eiganjo, Seat of the Empire (23) - {T}: Add {R}.
+STACK_ADD: P0 Sisay cast Nature's Rhythm
+STACK_ADD: P1 BlueFarm triggered The Queen of Dale
+STACK_ADD: P1 BlueFarm triggered Rhystic Study
+STACK_ADD: P1 BlueFarm triggered Esper Sentinel
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Nature's Rhythm (62), Activator: P0 Sisay, SpellAbility: Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle.]
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Nature's Rhythm (62), Activator: P0 Sisay, SpellAbility: Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle.]
+DISCARD: P1 BlueFarm discards Lotus Petal (148).
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, you recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.) [Card: Nature's Rhythm (62), Activator: P0 Sisay, SpellAbility: Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle.]
+STACK_RESOLVE: Nature's Rhythm (62) - Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle. (X=5)
+STACK_ADD: P0 Sisay triggered Solitude targeting [Magus of the Moon (352)]
+ZONE_CHANGE: Magus of the Moon (352) was put into Exile from Battlefield.
+LIFE: Life: P3 Winota 34 > 36
+STACK_RESOLVE: When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. (Targeting: [[Magus of the Moon (352)]]) [Zone Changer: Solitude (77)]
+TURN: Turn 6 (P1 BlueFarm)
+PHASE: P1 BlueFarm's Main phase, precombat
+ZONE_CHANGE: Treasure Token (417) was put into Graveyard from Battlefield.
+LAND: Treasure Token (417) picked {B}
+LAND: Treasure Token (417) picked {B}
+LAND: Treasure Token (417) picked {B}
+MANA: Treasure Token (417) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: P1 BlueFarm cast Demonic Consultation
+STACK_RESOLVE: P1 BlueFarm names Otawara, Soaring City (Demonic Consultation (122)).
+STACK_RESOLVE: Demonic Consultation (122) - P1 BlueFarm names a card. P1 BlueFarm exiles the top six cards of their library. P1 BlueFarm exiles cards from their library until they exile a named card. Put that card into their hand and exile all other cards revealed this way.
+MANA: Volcanic Island (196) - {T}: Add {R}.
+DAMAGE: Ancient Tomb (104) deals 2 non-combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 31 > 29
+MANA: Ancient Tomb (104) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+STACK_ADD: P1 BlueFarm cast Birgi, God of Storytelling
+STACK_RESOLVE: Birgi, God of Storytelling - Creature 3 / 3
+STACK_ADD: P1 BlueFarm cast Rograkh, Son of Rohgahh
+STACK_ADD: P1 BlueFarm triggered Birgi, God of Storytelling
+STACK_RESOLVE: Whenever you cast a spell, add {R}. Until end of turn, you don't lose this mana as steps and phases end. [Card: Rograkh, Son of Rohgahh (173), Activator: P1 BlueFarm, SpellAbility: Rograkh, Son of Rohgahh - Creature 0 / 1]
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+PHASE: P1 BlueFarm's Declare Attackers Step
+COMBAT: P1 BlueFarm assigned Kraum, Ludevic's Opus (200) to attack P2 RogThras.
+PHASE: P1 BlueFarm's Declare Blockers Step
+COMBAT: P2 RogThras didn't block Kraum, Ludevic's Opus (200).
+PHASE: P1 BlueFarm's Combat Damage Step
+DAMAGE: Kraum, Ludevic's Opus (200) deals 4 combat damage to P2 RogThras.
+LIFE: Life: P2 RogThras 19 > 15
+PHASE: P1 BlueFarm's Main phase, postcombat
+STACK_ADD: P1 BlueFarm triggered Tymna the Weaver
+LIFE: Life: P1 BlueFarm 29 > 28
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: P1 BlueFarm]
+PHASE: P1 BlueFarm's Cleanup step
+DISCARD: P1 BlueFarm discards Arcane Signet (105).
+TURN: Turn 6 (P2 RogThras)
+PHASE: P2 RogThras' Draw step
+STACK_ADD: P1 BlueFarm triggered Smothering Tithe
+STACK_RESOLVE: Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.") [Player: P2 RogThras]
+PHASE: P2 RogThras' Main phase, precombat
+MANA: Chrome Mox (216) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: P2 RogThras cast Expedition Map
+STACK_ADD: P1 BlueFarm triggered The Queen of Dale
+STACK_ADD: P1 BlueFarm triggered Rhystic Study
+STACK_ADD: P1 BlueFarm triggered Esper Sentinel
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Expedition Map (230), Activator: P2 RogThras, SpellAbility: Expedition Map]
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Expedition Map (230), Activator: P2 RogThras, SpellAbility: Expedition Map]
+DISCARD: P1 BlueFarm discards Mnemonic Betrayal (154).
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, you recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.) [Card: Expedition Map (230), Activator: P2 RogThras, SpellAbility: Expedition Map]
+STACK_RESOLVE: Expedition Map
+DAMAGE: Ancient Tomb (203) deals 2 non-combat damage to P2 RogThras.
+LIFE: Life: P2 RogThras 15 > 13
+MANA: Ancient Tomb (203) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+ZONE_CHANGE: Expedition Map (230) was put into Graveyard from Battlefield.
+STACK_ADD: P2 RogThras activated Expedition Map
+STACK_RESOLVE: Expedition Map (230) - P2 RogThras searches their library for a land card, reveals it, puts it into their hand, then shuffles.
+MANA: Taiga (288) - {T}: Add {G}.
+STACK_ADD: P2 RogThras cast Magus of the Candelabra
+STACK_ADD: P1 BlueFarm triggered Rhystic Study
+STACK_ADD: P1 BlueFarm triggered Kraum, Ludevic's Opus
+MANA: Chrome Mox (116) - {T}: Add one mana of any of the exiled card's colors.
+LAND: Mox Opal (158) picked {U}
+LAND: Mox Opal (158) picked {U}
+LAND: Mox Opal (158) picked {U}
+MANA: Mox Opal (158) - Metalcraft — {T}: Add one mana of any color. Activate only if you control three or more artifacts.
+ZONE_CHANGE: Treasure Token (441) was put into Graveyard from Battlefield.
+LAND: Treasure Token (441) picked {W}
+LAND: Treasure Token (441) picked {W}
+LAND: Treasure Token (441) picked {W}
+MANA: Treasure Token (441) - {T}, Sacrifice this token: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (435) was put into Graveyard from Battlefield.
+LAND: Treasure Token (435) picked {W}
+LAND: Treasure Token (435) picked {W}
+LAND: Treasure Token (435) picked {W}
+MANA: Treasure Token (435) - {T}, Sacrifice this token: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (432) was put into Graveyard from Battlefield.
+LAND: Treasure Token (432) picked {W}
+LAND: Treasure Token (432) picked {W}
+LAND: Treasure Token (432) picked {W}
+MANA: Treasure Token (432) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: P1 BlueFarm cast Force of Will targeting [Magus of the Candelabra - Creature 1 / 2]
+STACK_ADD: P1 BlueFarm triggered Birgi, God of Storytelling
+STACK_RESOLVE: Whenever you cast a spell, add {R}. Until end of turn, you don't lose this mana as steps and phases end. [Card: Force of Will (135), Activator: P1 BlueFarm, SpellAbility: Counter target spell.]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Force of Will (135) - Counter Magus of the Candelabra (252).
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Magus of the Candelabra (252), Activator: P2 RogThras, SpellAbility: Magus of the Candelabra - Creature 1 / 2]
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Magus of the Candelabra (252), Activator: P2 RogThras, SpellAbility: Magus of the Candelabra - Creature 1 / 2]
+MANA: Tropical Island (292) - {T}: Add {U}.
+MANA: Talon Gates of Madara (289) - {T}: Add {C}.
+STACK_ADD: P2 RogThras cast Samut, Tyrant of Naktamun
+STACK_ADD: P1 BlueFarm triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Samut, Tyrant of Naktamun (274), Activator: P2 RogThras, SpellAbility: Samut, Tyrant of Naktamun - Creature 2 / 1]
+STACK_RESOLVE: Samut, Tyrant of Naktamun - Creature 2 / 1
+LAND: Mox Diamond (262) picked {U}
+LAND: Mox Diamond (262) picked {U}
+LAND: Mox Diamond (262) picked {U}
+MANA: Mox Diamond (262) - {T}: Add one mana of any color.
+LAND: City of Brass (217) picked {G}
+LAND: City of Brass (217) picked {G}
+LAND: City of Brass (217) picked {G}
+MANA: City of Brass (217) - {T}: Add one mana of any color.
+STACK_ADD: P2 RogThras cast Oboro Breezecaller
+STACK_ADD: P2 RogThras triggered City of Brass
+STACK_ADD: P1 BlueFarm triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Oboro Breezecaller (265), Activator: P2 RogThras, SpellAbility: Oboro Breezecaller - Creature 1 / 1]
+DAMAGE: City of Brass (217) deals 1 non-combat damage to P2 RogThras.
+LIFE: Life: P2 RogThras 13 > 12
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (217)]
+STACK_RESOLVE: Oboro Breezecaller - Creature 1 / 1
+LAND: P2 RogThras played Gaea's Cradle (240)
+LIFE: Life: P2 RogThras 12 > 11
+LAND: Mana Confluence (253) picked {R}
+LAND: Mana Confluence (253) picked {R}
+LAND: Mana Confluence (253) picked {R}
+MANA: Mana Confluence (253) - {T}, Pay 1 life: Add one mana of any color.
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras cast Samut, Hazoret's Champion
+STACK_ADD: P1 BlueFarm triggered Rhystic Study
+ZONE_CHANGE: Treasure Token (420) was put into Graveyard from Battlefield.
+LAND: Treasure Token (420) picked {U}
+LAND: Treasure Token (420) picked {U}
+LAND: Treasure Token (420) picked {U}
+MANA: Treasure Token (420) - {T}, Sacrifice this token: Add one mana of any color.
+DISCARD: P1 BlueFarm discards Otawara, Soaring City (163).
+STACK_ADD: P1 BlueFarm activated Otawara, Soaring City targeting [Oboro Breezecaller (265)]
+STACK_ADD: P2 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (240)]
+STACK_RESOLVE: Oboro Breezecaller (265) - Untap Gaea's Cradle (240).
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (240)]
+STACK_RESOLVE: Oboro Breezecaller (265) - Untap Gaea's Cradle (240).
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (240)]
+STACK_RESOLVE: Oboro Breezecaller (265) - Untap Gaea's Cradle (240).
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (240)]
+ZONE_CHANGE: Ranger-Captain of Eos (379) was put into Graveyard from Battlefield.
+STACK_ADD: P3 Winota activated Ranger-Captain of Eos
+STACK_RESOLVE: Ranger-Captain of Eos (379) - Sacrifice Ranger-Captain of Eos: Your opponents can't cast noncreature spells this turn.
+STACK_RESOLVE: Oboro Breezecaller (265) - Untap Gaea's Cradle (240).
+STACK_RESOLVE: Otawara, Soaring City (163) - Return Oboro Breezecaller (265) to its owner's hand.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Samut, Hazoret's Champion (273), Activator: P2 RogThras, SpellAbility: Samut, Hazoret's Champion - Creature 2 / 2]
+STACK_RESOLVE: Samut, Hazoret's Champion - Creature 2 / 2
+DISCARD: P2 RogThras discards Mana Confluence (253).
+STACK_ADD: P2 RogThras cast Magus of the Candelabra
+STACK_ADD: P1 BlueFarm triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Magus of the Candelabra (252), Activator: P2 RogThras, SpellAbility: Magus of the Candelabra - Creature 1 / 2]
+STACK_RESOLVE: Magus of the Candelabra - Creature 1 / 2
+STACK_ADD: P2 RogThras activated Magus of the Candelabra targeting [Talon Gates of Madara (289)]
+STACK_RESOLVE: Magus of the Candelabra (252) - Untap Talon Gates of Madara (289). (X=1)
+LAND: Talon Gates of Madara (289) picked {U}
+LAND: Talon Gates of Madara (289) picked {U}
+LAND: Talon Gates of Madara (289) picked {U}
+MANA: Talon Gates of Madara (289) - {1}, {T}: Add one mana of any color.
+STACK_ADD: P2 RogThras cast Oboro Breezecaller
+STACK_ADD: P1 BlueFarm triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Oboro Breezecaller (265), Activator: P2 RogThras, SpellAbility: Oboro Breezecaller - Creature 1 / 1]
+STACK_RESOLVE: Oboro Breezecaller - Creature 1 / 1
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (240)]
+STACK_RESOLVE: Oboro Breezecaller (265) - Untap Gaea's Cradle (240).
+STACK_ADD: P2 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (289) - P2 RogThras puts Talon Gates of Madara (289) from their hand onto the battlefield.
+STACK_ADD: P2 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (289)]
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+MANA: Talon Gates of Madara (289) - {T}: Add {C}.
+STACK_ADD: P2 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (240)]
+STACK_RESOLVE: Oboro Breezecaller (265) - Untap Gaea's Cradle (240).
+STACK_ADD: P2 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (289) - P2 RogThras puts Talon Gates of Madara (289) from their hand onto the battlefield.
+STACK_ADD: P2 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (289)]
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+MANA: Talon Gates of Madara (289) - {T}: Add {C}.
+STACK_ADD: P2 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (240)]
+STACK_RESOLVE: Oboro Breezecaller (265) - Untap Gaea's Cradle (240).
+STACK_ADD: P2 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (289) - P2 RogThras puts Talon Gates of Madara (289) from their hand onto the battlefield.
+STACK_ADD: P2 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (289)]
+DISCARD: P2 RogThras discards City of Brass (217).
+STACK_ADD: P2 RogThras cast The Unbeatable Squirrel Girl
+STACK_ADD: P1 BlueFarm triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: The Unbeatable Squirrel Girl (290), Activator: P2 RogThras, SpellAbility: The Unbeatable Squirrel Girl - Creature 4 / 4]
+STACK_RESOLVE: The Unbeatable Squirrel Girl - Creature 4 / 4
+STACK_ADD: P2 RogThras triggered The Unbeatable Squirrel Girl
+STACK_RESOLVE: Do You Like Squirrels? — Whenever The Unbeatable Squirrel Girl enters or attacks, create a 1/1 green Squirrel creature token. [Zone Changer: The Unbeatable Squirrel Girl (290)]
+STACK_ADD: P2 RogThras activated The Unbeatable Squirrel Girl
+STACK_RESOLVE: The Unbeatable Squirrel Girl (290) - P2 RogThras creates four 1/1 green Squirrel creature tokens.
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras activated The Unbeatable Squirrel Girl
+STACK_RESOLVE: The Unbeatable Squirrel Girl (290) - P2 RogThras creates eight 1/1 green Squirrel creature tokens.
+STACK_ADD: P2 RogThras activated The Unbeatable Squirrel Girl
+STACK_RESOLVE: The Unbeatable Squirrel Girl (290) - P2 RogThras creates sixteen 1/1 green Squirrel creature tokens.
+STACK_ADD: P2 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (240)]
+STACK_RESOLVE: Oboro Breezecaller (265) - Untap Gaea's Cradle (240).
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras activated The Unbeatable Squirrel Girl
+STACK_RESOLVE: The Unbeatable Squirrel Girl (290) - P2 RogThras creates thirty two 1/1 green Squirrel creature tokens.
+STACK_ADD: P2 RogThras activated The Unbeatable Squirrel Girl
+STACK_RESOLVE: The Unbeatable Squirrel Girl (290) - P2 RogThras creates sixty four 1/1 green Squirrel creature tokens.
+STACK_ADD: P2 RogThras activated The Unbeatable Squirrel Girl
+STACK_RESOLVE: The Unbeatable Squirrel Girl (290) - P2 RogThras creates 128 1/1 green Squirrel creature tokens.
+STACK_ADD: P2 RogThras activated The Unbeatable Squirrel Girl
+STACK_RESOLVE: The Unbeatable Squirrel Girl (290) - P2 RogThras creates 256 1/1 green Squirrel creature tokens.
+STACK_ADD: P2 RogThras activated The Unbeatable Squirrel Girl
+STACK_RESOLVE: The Unbeatable Squirrel Girl (290) - P2 RogThras creates 512 1/1 green Squirrel creature tokens.
+PHASE: P2 RogThras' Declare Attackers Step
+COMBAT: P2 RogThras assigned Squirrel Token (781), Squirrel Token (782), Squirrel Token (783), Squirrel Token (784), Squirrel Token (785), Squirrel Token (786), Squirrel Token (787), Squirrel Token (788), Squirrel Token (789), Squirrel Token (790), Squirrel Token (791), Squirrel Token (792), Squirrel Token (793), Squirrel Token (794), Squirrel Token (795), Squirrel Token (796), Squirrel Token (797), Squirrel Token (798), Squirrel Token (799), Squirrel Token (800), Squirrel Token (801), Squirrel Token (802), Squirrel Token (803), Squirrel Token (804), Squirrel Token (805), Squirrel Token (806), Squirrel Token (807), Squirrel Token (808), Squirrel Token (809), Squirrel Token (810), Squirrel Token (811), Squirrel Token (812), Squirrel Token (813), Squirrel Token (814), Squirrel Token (815), Squirrel Token (816), Squirrel Token (817), Squirrel Token (818), Squirrel Token (819), Squirrel Token (820), Squirrel Token (821), Squirrel Token (822), Squirrel Token (823), Squirrel Token (824), Squirrel Token (825), Squirrel Token (826), Squirrel Token (827), Squirrel Token (828), Squirrel Token (829), Squirrel Token (830), Squirrel Token (831), Squirrel Token (832), Squirrel Token (833), Squirrel Token (834), Squirrel Token (835), Squirrel Token (836), Squirrel Token (837), Squirrel Token (838), Squirrel Token (839), Squirrel Token (840), Squirrel Token (841), Squirrel Token (842), Squirrel Token (843), Squirrel Token (844), Squirrel Token (845), Squirrel Token (846), Squirrel Token (847), Squirrel Token (848), Squirrel Token (849), Squirrel Token (850), Squirrel Token (851), Squirrel Token (852), Squirrel Token (853), Squirrel Token (854), Squirrel Token (855), Squirrel Token (856), Squirrel Token (857), Squirrel Token (858), Squirrel Token (859), Squirrel Token (860), Squirrel Token (861), Squirrel Token (862), Squirrel Token (863), Squirrel Token (864), Squirrel Token (865), Squirrel Token (866), Squirrel Token (867), Squirrel Token (868), Squirrel Token (869), Squirrel Token (870), Squirrel Token (871), Squirrel Token (872), Squirrel Token (873), Squirrel Token (874), Squirrel Token (875), Squirrel Token (876), Squirrel Token (877), Squirrel Token (878), Squirrel Token (879), Squirrel Token (880), Squirrel Token (881), Squirrel Token (882), Squirrel Token (883), Squirrel Token (884), Squirrel Token (885), Squirrel Token (886), Squirrel Token (887), Squirrel Token (888), Squirrel Token (889), Squirrel Token (890), Squirrel Token (891), Squirrel Token (892), Squirrel Token (893), Squirrel Token (894), Squirrel Token (895), Squirrel Token (896), Squirrel Token (897), Squirrel Token (898), Squirrel Token (899), Squirrel Token (900), Squirrel Token (901), Squirrel Token (902), Squirrel Token (903), Squirrel Token (904), Squirrel Token (905), Squirrel Token (906), Squirrel Token (907), Squirrel Token (908), Squirrel Token (909), Squirrel Token (910), Squirrel Token (911), Squirrel Token (912), Squirrel Token (913), Squirrel Token (914), Squirrel Token (915), Squirrel Token (916), Squirrel Token (917), Squirrel Token (918), Squirrel Token (919), Squirrel Token (920), Squirrel Token (921), Squirrel Token (922), Squirrel Token (923), Squirrel Token (924), Squirrel Token (925), Squirrel Token (926), Squirrel Token (927), Squirrel Token (928), Squirrel Token (929), Squirrel Token (930), Squirrel Token (931), Squirrel Token (932), Squirrel Token (933), Squirrel Token (934), Squirrel Token (935), Squirrel Token (936), Squirrel Token (937), Squirrel Token (938), Squirrel Token (939), Squirrel Token (940), Squirrel Token (941), Squirrel Token (942), Squirrel Token (943), Squirrel Token (944), Squirrel Token (945), Squirrel Token (946), Squirrel Token (947), Squirrel Token (948), Squirrel Token (949), Squirrel Token (950), Squirrel Token (951), Squirrel Token (952), Squirrel Token (953), Squirrel Token (954), Squirrel Token (955), Squirrel Token (956), Squirrel Token (957), Squirrel Token (958), Squirrel Token (959), Squirrel Token (960), Squirrel Token (961), Squirrel Token (962), Squirrel Token (963) and Squirrel Token (964) to attack P3 Winota. / P2 RogThras assigned Squirrel Token (641), Squirrel Token (642), Squirrel Token (643), Squirrel Token (644), Squirrel Token (645), Squirrel Token (646), Squirrel Token (647), Squirrel Token (648), Squirrel Token (649), Squirrel Token (650), Squirrel Token (651), Squirrel Token (652), Squirrel Token (653), Squirrel Token (654), Squirrel Token (655), Squirrel Token (656), Squirrel Token (657), Squirrel Token (658), Squirrel Token (659), Squirrel Token (660), Squirrel Token (661), Squirrel Token (662), Squirrel Token (663), Squirrel Token (664), Squirrel Token (665), Squirrel Token (666), Squirrel Token (667), Squirrel Token (668), Squirrel Token (669), Squirrel Token (670), Squirrel Token (671), Squirrel Token (672), Squirrel Token (673), Squirrel Token (674), Squirrel Token (675), Squirrel Token (676), Squirrel Token (677), Squirrel Token (678), Squirrel Token (679), Squirrel Token (680), Squirrel Token (681), Squirrel Token (682), Squirrel Token (683), Squirrel Token (684), Squirrel Token (685), Squirrel Token (686), Squirrel Token (687), Squirrel Token (688), Squirrel Token (689), Squirrel Token (690), Squirrel Token (691), Squirrel Token (692), Squirrel Token (693), Squirrel Token (694), Squirrel Token (695), Squirrel Token (696), Squirrel Token (697), Squirrel Token (698), Squirrel Token (699), Squirrel Token (700), Squirrel Token (701), Squirrel Token (702), Squirrel Token (703), Squirrel Token (704), Squirrel Token (705), Squirrel Token (706), Squirrel Token (707), Squirrel Token (709), Squirrel Token (710), Squirrel Token (711), Squirrel Token (712), Squirrel Token (713), Squirrel Token (714), Squirrel Token (715), Squirrel Token (716), Squirrel Token (717), Squirrel Token (718), Squirrel Token (719), Squirrel Token (720), Squirrel Token (721), Squirrel Token (722), Squirrel Token (723), Squirrel Token (724), Squirrel Token (725), Squirrel Token (726), Squirrel Token (727), Squirrel Token (728), Squirrel Token (729), Squirrel Token (730), Squirrel Token (731), Squirrel Token (732), Squirrel Token (733), Squirrel Token (734), Squirrel Token (735), Squirrel Token (736), Squirrel Token (737), Squirrel Token (738), Squirrel Token (739), Squirrel Token (740), Squirrel Token (741), Squirrel Token (742), Squirrel Token (743), Squirrel Token (744), Squirrel Token (745), Squirrel Token (746), Squirrel Token (747), Squirrel Token (748), Squirrel Token (749), Squirrel Token (750), Squirrel Token (751), Squirrel Token (752), Squirrel Token (753), Squirrel Token (754), Squirrel Token (755), Squirrel Token (756), Squirrel Token (757), Squirrel Token (758), Squirrel Token (759), Squirrel Token (760), Squirrel Token (761), Squirrel Token (762), Squirrel Token (763), Squirrel Token (764), Squirrel Token (765), Squirrel Token (766), Squirrel Token (767), Squirrel Token (768), Squirrel Token (769), Squirrel Token (770), Squirrel Token (771), Squirrel Token (772), Squirrel Token (773), Squirrel Token (774), Squirrel Token (775), Squirrel Token (776), Squirrel Token (777), Squirrel Token (778), Squirrel Token (779) and Squirrel Token (780) to attack P0 Sisay. / P2 RogThras assigned Squirrel Token (446), Squirrel Token (448), Squirrel Token (449), Squirrel Token (451), Squirrel Token (452), Squirrel Token (453), Squirrel Token (454), Squirrel Token (456), Squirrel Token (457), Squirrel Token (458), Squirrel Token (459), Squirrel Token (460), Squirrel Token (461), Squirrel Token (462), Squirrel Token (463), Squirrel Token (465), Squirrel Token (466), Squirrel Token (467), Squirrel Token (468), Squirrel Token (469), Squirrel Token (470), Squirrel Token (471), Squirrel Token (472), Squirrel Token (473), Squirrel Token (474), Squirrel Token (475), Squirrel Token (476), Squirrel Token (477), Squirrel Token (478), Squirrel Token (479), Squirrel Token (480), Squirrel Token (482), Squirrel Token (483), Squirrel Token (484), Squirrel Token (485), Squirrel Token (486), Squirrel Token (487), Squirrel Token (488), Squirrel Token (489), Squirrel Token (490), Squirrel Token (491), Squirrel Token (492), Squirrel Token (493), Squirrel Token (494), Squirrel Token (495), Squirrel Token (496), Squirrel Token (497), Squirrel Token (498), Squirrel Token (499), Squirrel Token (500), Squirrel Token (501), Squirrel Token (502), Squirrel Token (503), Squirrel Token (504), Squirrel Token (505), Squirrel Token (506), Squirrel Token (507), Squirrel Token (508), Squirrel Token (509), Squirrel Token (510), Squirrel Token (511), Squirrel Token (512), Squirrel Token (513), Squirrel Token (515), Squirrel Token (516), Squirrel Token (517), Squirrel Token (518), Squirrel Token (519), Squirrel Token (520), Squirrel Token (521), Squirrel Token (522), Squirrel Token (523), Squirrel Token (524), Squirrel Token (525), Squirrel Token (526), Squirrel Token (527), Squirrel Token (528), Squirrel Token (529), Squirrel Token (530), Squirrel Token (531), Squirrel Token (532), Squirrel Token (533), Squirrel Token (534), Squirrel Token (535), Squirrel Token (536), Squirrel Token (537), Squirrel Token (538), Squirrel Token (539), Squirrel Token (540), Squirrel Token (541), Squirrel Token (542), Squirrel Token (543), Squirrel Token (544), Squirrel Token (545), Squirrel Token (546), Squirrel Token (547), Squirrel Token (548), Squirrel Token (549), Squirrel Token (550), Squirrel Token (551), Squirrel Token (552), Squirrel Token (553), Squirrel Token (554), Squirrel Token (555), Squirrel Token (556), Squirrel Token (557), Squirrel Token (558), Squirrel Token (559), Squirrel Token (560), Squirrel Token (561), Squirrel Token (562), Squirrel Token (563), Squirrel Token (564), Squirrel Token (565), Squirrel Token (566), Squirrel Token (567), Squirrel Token (568), Squirrel Token (569), Squirrel Token (570), Squirrel Token (571), Squirrel Token (572), Squirrel Token (573), Squirrel Token (574), Squirrel Token (575), Squirrel Token (576), Squirrel Token (577), Squirrel Token (578), Squirrel Token (580), Squirrel Token (581), Squirrel Token (582), Squirrel Token (583), Squirrel Token (584), Squirrel Token (585), Squirrel Token (586), Squirrel Token (587), Squirrel Token (588), Squirrel Token (589), Squirrel Token (590), Squirrel Token (591), Squirrel Token (592), Squirrel Token (593), Squirrel Token (594), Squirrel Token (595), Squirrel Token (596), Squirrel Token (597), Squirrel Token (598), Squirrel Token (599), Squirrel Token (600), Squirrel Token (601), Squirrel Token (602), Squirrel Token (603), Squirrel Token (604), Squirrel Token (605), Squirrel Token (606), Squirrel Token (607), Squirrel Token (608), Squirrel Token (609), Squirrel Token (610), Squirrel Token (611), Squirrel Token (612), Squirrel Token (613), Squirrel Token (614), Squirrel Token (615), Squirrel Token (616), Squirrel Token (617), Squirrel Token (618), Squirrel Token (619), Squirrel Token (620), Squirrel Token (621), Squirrel Token (622), Squirrel Token (623), Squirrel Token (624), Squirrel Token (625), Squirrel Token (626), Squirrel Token (627), Squirrel Token (628), Squirrel Token (629), Squirrel Token (630), Squirrel Token (631), Squirrel Token (632), Squirrel Token (633), Squirrel Token (634), Squirrel Token (635), Squirrel Token (636), Squirrel Token (637), Squirrel Token (638), Squirrel Token (639) and Squirrel Token (640) to attack P1 BlueFarm.
+PHASE: P2 RogThras' Declare Blockers Step
+COMBAT: P3 Winota didn't block Squirrel Token (781). / P3 Winota didn't block Squirrel Token (782). / P3 Winota didn't block Squirrel Token (783). / P3 Winota didn't block Squirrel Token (784). / P3 Winota didn't block Squirrel Token (785). / P3 Winota didn't block Squirrel Token (786). / P3 Winota didn't block Squirrel Token (787). / P3 Winota didn't block Squirrel Token (788). / P3 Winota didn't block Squirrel Token (789). / P3 Winota didn't block Squirrel Token (790). / P3 Winota didn't block Squirrel Token (791). / P3 Winota didn't block Squirrel Token (792). / P3 Winota didn't block Squirrel Token (793). / P3 Winota didn't block Squirrel Token (794). / P3 Winota didn't block Squirrel Token (795). / P3 Winota didn't block Squirrel Token (796). / P3 Winota didn't block Squirrel Token (797). / P3 Winota didn't block Squirrel Token (798). / P3 Winota didn't block Squirrel Token (799). / P3 Winota didn't block Squirrel Token (800). / P3 Winota didn't block Squirrel Token (801). / P3 Winota didn't block Squirrel Token (802). / P3 Winota didn't block Squirrel Token (803). / P3 Winota didn't block Squirrel Token (804). / P3 Winota didn't block Squirrel Token (805). / P3 Winota didn't block Squirrel Token (806). / P3 Winota didn't block Squirrel Token (807). / P3 Winota didn't block Squirrel Token (808). / P3 Winota didn't block Squirrel Token (809). / P3 Winota didn't block Squirrel Token (810). / P3 Winota didn't block Squirrel Token (811). / P3 Winota didn't block Squirrel Token (812). / P3 Winota didn't block Squirrel Token (813). / P3 Winota didn't block Squirrel Token (814). / P3 Winota didn't block Squirrel Token (815). / P3 Winota didn't block Squirrel Token (816). / P3 Winota didn't block Squirrel Token (817). / P3 Winota didn't block Squirrel Token (818). / P3 Winota didn't block Squirrel Token (819). / P3 Winota didn't block Squirrel Token (820). / P3 Winota didn't block Squirrel Token (821). / P3 Winota didn't block Squirrel Token (822). / P3 Winota didn't block Squirrel Token (823). / P3 Winota didn't block Squirrel Token (824). / P3 Winota didn't block Squirrel Token (825). / P3 Winota didn't block Squirrel Token (826). / P3 Winota didn't block Squirrel Token (827). / P3 Winota didn't block Squirrel Token (828). / P3 Winota didn't block Squirrel Token (829). / P3 Winota didn't block Squirrel Token (830). / P3 Winota didn't block Squirrel Token (831). / P3 Winota didn't block Squirrel Token (832). / P3 Winota didn't block Squirrel Token (833). / P3 Winota didn't block Squirrel Token (834). / P3 Winota didn't block Squirrel Token (835). / P3 Winota didn't block Squirrel Token (836). / P3 Winota didn't block Squirrel Token (837). / P3 Winota didn't block Squirrel Token (838). / P3 Winota didn't block Squirrel Token (839). / P3 Winota didn't block Squirrel Token (840). / P3 Winota didn't block Squirrel Token (841). / P3 Winota didn't block Squirrel Token (842). / P3 Winota didn't block Squirrel Token (843). / P3 Winota didn't block Squirrel Token (844). / P3 Winota didn't block Squirrel Token (845). / P3 Winota didn't block Squirrel Token (846). / P3 Winota didn't block Squirrel Token (847). / P3 Winota didn't block Squirrel Token (848). / P3 Winota didn't block Squirrel Token (849). / P3 Winota didn't block Squirrel Token (850). / P3 Winota didn't block Squirrel Token (851). / P3 Winota didn't block Squirrel Token (852). / P3 Winota didn't block Squirrel Token (853). / P3 Winota didn't block Squirrel Token (854). / P3 Winota didn't block Squirrel Token (855). / P3 Winota didn't block Squirrel Token (856). / P3 Winota didn't block Squirrel Token (857). / P3 Winota didn't block Squirrel Token (858). / P3 Winota didn't block Squirrel Token (859). / P3 Winota didn't block Squirrel Token (860). / P3 Winota didn't block Squirrel Token (861). / P3 Winota didn't block Squirrel Token (862). / P3 Winota didn't block Squirrel Token (863). / P3 Winota didn't block Squirrel Token (864). / P3 Winota didn't block Squirrel Token (865). / P3 Winota didn't block Squirrel Token (866). / P3 Winota didn't block Squirrel Token (867). / P3 Winota didn't block Squirrel Token (868). / P3 Winota didn't block Squirrel Token (869). / P3 Winota didn't block Squirrel Token (870). / P3 Winota didn't block Squirrel Token (871). / P3 Winota didn't block Squirrel Token (872). / P3 Winota didn't block Squirrel Token (873). / P3 Winota didn't block Squirrel Token (874). / P3 Winota didn't block Squirrel Token (875). / P3 Winota didn't block Squirrel Token (876). / P3 Winota didn't block Squirrel Token (877). / P3 Winota didn't block Squirrel Token (878). / P3 Winota didn't block Squirrel Token (879). / P3 Winota didn't block Squirrel Token (880). / P3 Winota didn't block Squirrel Token (881). / P3 Winota didn't block Squirrel Token (882). / P3 Winota didn't block Squirrel Token (883). / P3 Winota didn't block Squirrel Token (884). / P3 Winota didn't block Squirrel Token (885). / P3 Winota didn't block Squirrel Token (886). / P3 Winota didn't block Squirrel Token (887). / P3 Winota didn't block Squirrel Token (888). / P3 Winota didn't block Squirrel Token (889). / P3 Winota didn't block Squirrel Token (890). / P3 Winota didn't block Squirrel Token (891). / P3 Winota didn't block Squirrel Token (892). / P3 Winota didn't block Squirrel Token (893). / P3 Winota didn't block Squirrel Token (894). / P3 Winota didn't block Squirrel Token (895). / P3 Winota didn't block Squirrel Token (896). / P3 Winota didn't block Squirrel Token (897). / P3 Winota didn't block Squirrel Token (898). / P3 Winota didn't block Squirrel Token (899). / P3 Winota didn't block Squirrel Token (900). / P3 Winota didn't block Squirrel Token (901). / P3 Winota didn't block Squirrel Token (902). / P3 Winota didn't block Squirrel Token (903). / P3 Winota didn't block Squirrel Token (904). / P3 Winota didn't block Squirrel Token (905). / P3 Winota didn't block Squirrel Token (906). / P3 Winota didn't block Squirrel Token (907). / P3 Winota didn't block Squirrel Token (908). / P3 Winota didn't block Squirrel Token (909). / P3 Winota didn't block Squirrel Token (910). / P3 Winota didn't block Squirrel Token (911). / P3 Winota didn't block Squirrel Token (912). / P3 Winota didn't block Squirrel Token (913). / P3 Winota didn't block Squirrel Token (914). / P3 Winota didn't block Squirrel Token (915). / P3 Winota didn't block Squirrel Token (916). / P3 Winota didn't block Squirrel Token (917). / P3 Winota didn't block Squirrel Token (918). / P3 Winota didn't block Squirrel Token (919). / P3 Winota didn't block Squirrel Token (920). / P3 Winota didn't block Squirrel Token (921). / P3 Winota didn't block Squirrel Token (922). / P3 Winota didn't block Squirrel Token (923). / P3 Winota didn't block Squirrel Token (924). / P3 Winota didn't block Squirrel Token (925). / P3 Winota didn't block Squirrel Token (926). / P3 Winota didn't block Squirrel Token (927). / P3 Winota didn't block Squirrel Token (928). / P3 Winota didn't block Squirrel Token (929). / P3 Winota didn't block Squirrel Token (930). / P3 Winota didn't block Squirrel Token (931). / P3 Winota didn't block Squirrel Token (932). / P3 Winota didn't block Squirrel Token (933). / P3 Winota didn't block Squirrel Token (934). / P3 Winota didn't block Squirrel Token (935). / P3 Winota didn't block Squirrel Token (936). / P3 Winota didn't block Squirrel Token (937). / P3 Winota didn't block Squirrel Token (938). / P3 Winota didn't block Squirrel Token (939). / P3 Winota didn't block Squirrel Token (940). / P3 Winota didn't block Squirrel Token (941). / P3 Winota didn't block Squirrel Token (942). / P3 Winota didn't block Squirrel Token (943). / P3 Winota didn't block Squirrel Token (944). / P3 Winota didn't block Squirrel Token (945). / P3 Winota didn't block Squirrel Token (946). / P3 Winota didn't block Squirrel Token (947). / P3 Winota didn't block Squirrel Token (948). / P3 Winota didn't block Squirrel Token (949). / P3 Winota didn't block Squirrel Token (950). / P3 Winota didn't block Squirrel Token (951). / P3 Winota didn't block Squirrel Token (952). / P3 Winota didn't block Squirrel Token (953). / P3 Winota didn't block Squirrel Token (954). / P3 Winota didn't block Squirrel Token (955). / P3 Winota didn't block Squirrel Token (956). / P3 Winota didn't block Squirrel Token (957). / P3 Winota didn't block Squirrel Token (958). / P3 Winota didn't block Squirrel Token (959). / P3 Winota didn't block Squirrel Token (960). / P3 Winota didn't block Squirrel Token (961). / P3 Winota didn't block Squirrel Token (962). / P3 Winota didn't block Squirrel Token (963). / P3 Winota didn't block Squirrel Token (964).
+COMBAT: P0 Sisay didn't block Squirrel Token (641). / P0 Sisay didn't block Squirrel Token (642). / P0 Sisay didn't block Squirrel Token (643). / P0 Sisay didn't block Squirrel Token (644). / P0 Sisay didn't block Squirrel Token (645). / P0 Sisay didn't block Squirrel Token (646). / P0 Sisay didn't block Squirrel Token (647). / P0 Sisay didn't block Squirrel Token (648). / P0 Sisay didn't block Squirrel Token (649). / P0 Sisay didn't block Squirrel Token (650). / P0 Sisay didn't block Squirrel Token (651). / P0 Sisay didn't block Squirrel Token (652). / P0 Sisay didn't block Squirrel Token (653). / P0 Sisay didn't block Squirrel Token (654). / P0 Sisay didn't block Squirrel Token (655). / P0 Sisay didn't block Squirrel Token (656). / P0 Sisay didn't block Squirrel Token (657). / P0 Sisay didn't block Squirrel Token (658). / P0 Sisay didn't block Squirrel Token (659). / P0 Sisay didn't block Squirrel Token (660). / P0 Sisay didn't block Squirrel Token (661). / P0 Sisay didn't block Squirrel Token (662). / P0 Sisay didn't block Squirrel Token (663). / P0 Sisay didn't block Squirrel Token (664). / P0 Sisay didn't block Squirrel Token (665). / P0 Sisay didn't block Squirrel Token (666). / P0 Sisay didn't block Squirrel Token (667). / P0 Sisay didn't block Squirrel Token (668). / P0 Sisay didn't block Squirrel Token (669). / P0 Sisay didn't block Squirrel Token (670). / P0 Sisay didn't block Squirrel Token (671). / P0 Sisay didn't block Squirrel Token (672). / P0 Sisay didn't block Squirrel Token (673). / P0 Sisay didn't block Squirrel Token (674). / P0 Sisay didn't block Squirrel Token (675). / P0 Sisay didn't block Squirrel Token (676). / P0 Sisay didn't block Squirrel Token (677). / P0 Sisay didn't block Squirrel Token (678). / P0 Sisay didn't block Squirrel Token (679). / P0 Sisay didn't block Squirrel Token (680). / P0 Sisay didn't block Squirrel Token (681). / P0 Sisay didn't block Squirrel Token (682). / P0 Sisay didn't block Squirrel Token (683). / P0 Sisay didn't block Squirrel Token (684). / P0 Sisay didn't block Squirrel Token (685). / P0 Sisay didn't block Squirrel Token (686). / P0 Sisay didn't block Squirrel Token (687). / P0 Sisay didn't block Squirrel Token (688). / P0 Sisay didn't block Squirrel Token (689). / P0 Sisay didn't block Squirrel Token (690). / P0 Sisay didn't block Squirrel Token (691). / P0 Sisay didn't block Squirrel Token (692). / P0 Sisay didn't block Squirrel Token (693). / P0 Sisay didn't block Squirrel Token (694). / P0 Sisay didn't block Squirrel Token (695). / P0 Sisay didn't block Squirrel Token (696). / P0 Sisay didn't block Squirrel Token (697). / P0 Sisay didn't block Squirrel Token (698). / P0 Sisay didn't block Squirrel Token (699). / P0 Sisay didn't block Squirrel Token (700). / P0 Sisay didn't block Squirrel Token (701). / P0 Sisay didn't block Squirrel Token (702). / P0 Sisay didn't block Squirrel Token (703). / P0 Sisay didn't block Squirrel Token (704). / P0 Sisay didn't block Squirrel Token (705). / P0 Sisay didn't block Squirrel Token (706). / P0 Sisay didn't block Squirrel Token (707). / P0 Sisay didn't block Squirrel Token (709). / P0 Sisay didn't block Squirrel Token (710). / P0 Sisay didn't block Squirrel Token (711). / P0 Sisay didn't block Squirrel Token (712). / P0 Sisay didn't block Squirrel Token (713). / P0 Sisay didn't block Squirrel Token (714). / P0 Sisay didn't block Squirrel Token (715). / P0 Sisay didn't block Squirrel Token (716). / P0 Sisay didn't block Squirrel Token (717). / P0 Sisay didn't block Squirrel Token (718). / P0 Sisay didn't block Squirrel Token (719). / P0 Sisay didn't block Squirrel Token (720). / P0 Sisay didn't block Squirrel Token (721). / P0 Sisay didn't block Squirrel Token (722). / P0 Sisay didn't block Squirrel Token (723). / P0 Sisay didn't block Squirrel Token (724). / P0 Sisay didn't block Squirrel Token (725). / P0 Sisay didn't block Squirrel Token (726). / P0 Sisay didn't block Squirrel Token (727). / P0 Sisay didn't block Squirrel Token (728). / P0 Sisay didn't block Squirrel Token (729). / P0 Sisay didn't block Squirrel Token (730). / P0 Sisay didn't block Squirrel Token (731). / P0 Sisay didn't block Squirrel Token (732). / P0 Sisay didn't block Squirrel Token (733). / P0 Sisay didn't block Squirrel Token (734). / P0 Sisay didn't block Squirrel Token (735). / P0 Sisay didn't block Squirrel Token (736). / P0 Sisay didn't block Squirrel Token (737). / P0 Sisay didn't block Squirrel Token (738). / P0 Sisay didn't block Squirrel Token (739). / P0 Sisay didn't block Squirrel Token (740). / P0 Sisay didn't block Squirrel Token (741). / P0 Sisay didn't block Squirrel Token (742). / P0 Sisay didn't block Squirrel Token (743). / P0 Sisay didn't block Squirrel Token (744). / P0 Sisay didn't block Squirrel Token (745). / P0 Sisay didn't block Squirrel Token (746). / P0 Sisay didn't block Squirrel Token (747). / P0 Sisay didn't block Squirrel Token (748). / P0 Sisay didn't block Squirrel Token (749). / P0 Sisay didn't block Squirrel Token (750). / P0 Sisay didn't block Squirrel Token (751). / P0 Sisay didn't block Squirrel Token (752). / P0 Sisay didn't block Squirrel Token (753). / P0 Sisay didn't block Squirrel Token (754). / P0 Sisay didn't block Squirrel Token (755). / P0 Sisay didn't block Squirrel Token (756). / P0 Sisay didn't block Squirrel Token (757). / P0 Sisay didn't block Squirrel Token (758). / P0 Sisay didn't block Squirrel Token (759). / P0 Sisay didn't block Squirrel Token (760). / P0 Sisay didn't block Squirrel Token (761). / P0 Sisay didn't block Squirrel Token (762). / P0 Sisay didn't block Squirrel Token (763). / P0 Sisay didn't block Squirrel Token (764). / P0 Sisay didn't block Squirrel Token (765). / P0 Sisay didn't block Squirrel Token (766). / P0 Sisay didn't block Squirrel Token (767). / P0 Sisay didn't block Squirrel Token (768). / P0 Sisay didn't block Squirrel Token (769). / P0 Sisay didn't block Squirrel Token (770). / P0 Sisay didn't block Squirrel Token (771). / P0 Sisay didn't block Squirrel Token (772). / P0 Sisay didn't block Squirrel Token (773). / P0 Sisay didn't block Squirrel Token (774). / P0 Sisay didn't block Squirrel Token (775). / P0 Sisay didn't block Squirrel Token (776). / P0 Sisay didn't block Squirrel Token (777). / P0 Sisay didn't block Squirrel Token (778). / P0 Sisay didn't block Squirrel Token (779). / P0 Sisay didn't block Squirrel Token (780).
+COMBAT: P1 BlueFarm didn't block Squirrel Token (446). / P1 BlueFarm didn't block Squirrel Token (448). / P1 BlueFarm didn't block Squirrel Token (449). / P1 BlueFarm didn't block Squirrel Token (451). / P1 BlueFarm didn't block Squirrel Token (452). / P1 BlueFarm didn't block Squirrel Token (453). / P1 BlueFarm didn't block Squirrel Token (454). / P1 BlueFarm didn't block Squirrel Token (456). / P1 BlueFarm didn't block Squirrel Token (457). / P1 BlueFarm didn't block Squirrel Token (458). / P1 BlueFarm didn't block Squirrel Token (459). / P1 BlueFarm didn't block Squirrel Token (460). / P1 BlueFarm didn't block Squirrel Token (461). / P1 BlueFarm didn't block Squirrel Token (462). / P1 BlueFarm didn't block Squirrel Token (463). / P1 BlueFarm didn't block Squirrel Token (465). / P1 BlueFarm didn't block Squirrel Token (466). / P1 BlueFarm didn't block Squirrel Token (467). / P1 BlueFarm didn't block Squirrel Token (468). / P1 BlueFarm didn't block Squirrel Token (469). / P1 BlueFarm didn't block Squirrel Token (470). / P1 BlueFarm didn't block Squirrel Token (471). / P1 BlueFarm didn't block Squirrel Token (472). / P1 BlueFarm didn't block Squirrel Token (473). / P1 BlueFarm didn't block Squirrel Token (474). / P1 BlueFarm didn't block Squirrel Token (475). / P1 BlueFarm didn't block Squirrel Token (476). / P1 BlueFarm didn't block Squirrel Token (477). / P1 BlueFarm didn't block Squirrel Token (478). / P1 BlueFarm didn't block Squirrel Token (479). / P1 BlueFarm didn't block Squirrel Token (480). / P1 BlueFarm didn't block Squirrel Token (482). / P1 BlueFarm didn't block Squirrel Token (483). / P1 BlueFarm didn't block Squirrel Token (484). / P1 BlueFarm didn't block Squirrel Token (485). / P1 BlueFarm didn't block Squirrel Token (486). / P1 BlueFarm didn't block Squirrel Token (487). / P1 BlueFarm didn't block Squirrel Token (488). / P1 BlueFarm didn't block Squirrel Token (489). / P1 BlueFarm didn't block Squirrel Token (490). / P1 BlueFarm didn't block Squirrel Token (491). / P1 BlueFarm didn't block Squirrel Token (492). / P1 BlueFarm didn't block Squirrel Token (493). / P1 BlueFarm didn't block Squirrel Token (494). / P1 BlueFarm didn't block Squirrel Token (495). / P1 BlueFarm didn't block Squirrel Token (496). / P1 BlueFarm didn't block Squirrel Token (497). / P1 BlueFarm didn't block Squirrel Token (498). / P1 BlueFarm didn't block Squirrel Token (499). / P1 BlueFarm didn't block Squirrel Token (500). / P1 BlueFarm didn't block Squirrel Token (501). / P1 BlueFarm didn't block Squirrel Token (502). / P1 BlueFarm didn't block Squirrel Token (503). / P1 BlueFarm didn't block Squirrel Token (504). / P1 BlueFarm didn't block Squirrel Token (505). / P1 BlueFarm didn't block Squirrel Token (506). / P1 BlueFarm didn't block Squirrel Token (507). / P1 BlueFarm didn't block Squirrel Token (508). / P1 BlueFarm didn't block Squirrel Token (509). / P1 BlueFarm didn't block Squirrel Token (510). / P1 BlueFarm didn't block Squirrel Token (511). / P1 BlueFarm didn't block Squirrel Token (512). / P1 BlueFarm didn't block Squirrel Token (513). / P1 BlueFarm didn't block Squirrel Token (515). / P1 BlueFarm didn't block Squirrel Token (516). / P1 BlueFarm didn't block Squirrel Token (517). / P1 BlueFarm didn't block Squirrel Token (518). / P1 BlueFarm didn't block Squirrel Token (519). / P1 BlueFarm didn't block Squirrel Token (520). / P1 BlueFarm didn't block Squirrel Token (521). / P1 BlueFarm didn't block Squirrel Token (522). / P1 BlueFarm didn't block Squirrel Token (523). / P1 BlueFarm didn't block Squirrel Token (524). / P1 BlueFarm didn't block Squirrel Token (525). / P1 BlueFarm didn't block Squirrel Token (526). / P1 BlueFarm didn't block Squirrel Token (527). / P1 BlueFarm didn't block Squirrel Token (528). / P1 BlueFarm didn't block Squirrel Token (529). / P1 BlueFarm didn't block Squirrel Token (530). / P1 BlueFarm didn't block Squirrel Token (531). / P1 BlueFarm didn't block Squirrel Token (532). / P1 BlueFarm didn't block Squirrel Token (533). / P1 BlueFarm didn't block Squirrel Token (534). / P1 BlueFarm didn't block Squirrel Token (535). / P1 BlueFarm didn't block Squirrel Token (536). / P1 BlueFarm didn't block Squirrel Token (537). / P1 BlueFarm didn't block Squirrel Token (538). / P1 BlueFarm didn't block Squirrel Token (539). / P1 BlueFarm didn't block Squirrel Token (540). / P1 BlueFarm didn't block Squirrel Token (541). / P1 BlueFarm didn't block Squirrel Token (542). / P1 BlueFarm didn't block Squirrel Token (543). / P1 BlueFarm didn't block Squirrel Token (544). / P1 BlueFarm didn't block Squirrel Token (545). / P1 BlueFarm didn't block Squirrel Token (546). / P1 BlueFarm didn't block Squirrel Token (547). / P1 BlueFarm didn't block Squirrel Token (548). / P1 BlueFarm didn't block Squirrel Token (549). / P1 BlueFarm didn't block Squirrel Token (550). / P1 BlueFarm didn't block Squirrel Token (551). / P1 BlueFarm didn't block Squirrel Token (552). / P1 BlueFarm didn't block Squirrel Token (553). / P1 BlueFarm didn't block Squirrel Token (554). / P1 BlueFarm didn't block Squirrel Token (555). / P1 BlueFarm didn't block Squirrel Token (556). / P1 BlueFarm didn't block Squirrel Token (557). / P1 BlueFarm didn't block Squirrel Token (558). / P1 BlueFarm didn't block Squirrel Token (559). / P1 BlueFarm didn't block Squirrel Token (560). / P1 BlueFarm didn't block Squirrel Token (561). / P1 BlueFarm didn't block Squirrel Token (562). / P1 BlueFarm didn't block Squirrel Token (563). / P1 BlueFarm didn't block Squirrel Token (564). / P1 BlueFarm didn't block Squirrel Token (565). / P1 BlueFarm didn't block Squirrel Token (566). / P1 BlueFarm didn't block Squirrel Token (567). / P1 BlueFarm didn't block Squirrel Token (568). / P1 BlueFarm didn't block Squirrel Token (569). / P1 BlueFarm didn't block Squirrel Token (570). / P1 BlueFarm didn't block Squirrel Token (571). / P1 BlueFarm didn't block Squirrel Token (572). / P1 BlueFarm didn't block Squirrel Token (573). / P1 BlueFarm didn't block Squirrel Token (574). / P1 BlueFarm didn't block Squirrel Token (575). / P1 BlueFarm didn't block Squirrel Token (576). / P1 BlueFarm didn't block Squirrel Token (577). / P1 BlueFarm didn't block Squirrel Token (578). / P1 BlueFarm didn't block Squirrel Token (580). / P1 BlueFarm didn't block Squirrel Token (581). / P1 BlueFarm didn't block Squirrel Token (582). / P1 BlueFarm didn't block Squirrel Token (583). / P1 BlueFarm didn't block Squirrel Token (584). / P1 BlueFarm didn't block Squirrel Token (585). / P1 BlueFarm didn't block Squirrel Token (586). / P1 BlueFarm didn't block Squirrel Token (587). / P1 BlueFarm didn't block Squirrel Token (588). / P1 BlueFarm didn't block Squirrel Token (589). / P1 BlueFarm didn't block Squirrel Token (590). / P1 BlueFarm didn't block Squirrel Token (591). / P1 BlueFarm didn't block Squirrel Token (592). / P1 BlueFarm didn't block Squirrel Token (593). / P1 BlueFarm didn't block Squirrel Token (594). / P1 BlueFarm didn't block Squirrel Token (595). / P1 BlueFarm didn't block Squirrel Token (596). / P1 BlueFarm didn't block Squirrel Token (597). / P1 BlueFarm didn't block Squirrel Token (598). / P1 BlueFarm didn't block Squirrel Token (599). / P1 BlueFarm didn't block Squirrel Token (600). / P1 BlueFarm didn't block Squirrel Token (601). / P1 BlueFarm didn't block Squirrel Token (602). / P1 BlueFarm didn't block Squirrel Token (603). / P1 BlueFarm didn't block Squirrel Token (604). / P1 BlueFarm didn't block Squirrel Token (605). / P1 BlueFarm didn't block Squirrel Token (606). / P1 BlueFarm didn't block Squirrel Token (607). / P1 BlueFarm didn't block Squirrel Token (608). / P1 BlueFarm didn't block Squirrel Token (609). / P1 BlueFarm didn't block Squirrel Token (610). / P1 BlueFarm didn't block Squirrel Token (611). / P1 BlueFarm didn't block Squirrel Token (612). / P1 BlueFarm didn't block Squirrel Token (613). / P1 BlueFarm didn't block Squirrel Token (614). / P1 BlueFarm didn't block Squirrel Token (615). / P1 BlueFarm didn't block Squirrel Token (616). / P1 BlueFarm didn't block Squirrel Token (617). / P1 BlueFarm didn't block Squirrel Token (618). / P1 BlueFarm didn't block Squirrel Token (619). / P1 BlueFarm didn't block Squirrel Token (620). / P1 BlueFarm didn't block Squirrel Token (621). / P1 BlueFarm didn't block Squirrel Token (622). / P1 BlueFarm didn't block Squirrel Token (623). / P1 BlueFarm didn't block Squirrel Token (624). / P1 BlueFarm didn't block Squirrel Token (625). / P1 BlueFarm didn't block Squirrel Token (626). / P1 BlueFarm didn't block Squirrel Token (627). / P1 BlueFarm didn't block Squirrel Token (628). / P1 BlueFarm didn't block Squirrel Token (629). / P1 BlueFarm didn't block Squirrel Token (630). / P1 BlueFarm didn't block Squirrel Token (631). / P1 BlueFarm didn't block Squirrel Token (632). / P1 BlueFarm didn't block Squirrel Token (633). / P1 BlueFarm didn't block Squirrel Token (634). / P1 BlueFarm didn't block Squirrel Token (635). / P1 BlueFarm didn't block Squirrel Token (636). / P1 BlueFarm didn't block Squirrel Token (637). / P1 BlueFarm didn't block Squirrel Token (638). / P1 BlueFarm didn't block Squirrel Token (639). / P1 BlueFarm didn't block Squirrel Token (640).
+PLAYER_CONTROL: P0 Sisay has restored control over themself
+PLAYER_CONTROL: P1 BlueFarm has restored control over themself
+PLAYER_CONTROL: P2 RogThras has restored control over themself
+PLAYER_CONTROL: P3 Winota has restored control over themself
+GAME_OUTCOME: Match Duration 1h : 16m : 16s
+GAME_OUTCOME: P0 Sisay has conceded
+GAME_OUTCOME: P1 BlueFarm has conceded
+GAME_OUTCOME: P2 RogThras has won because all opponents have lost
+GAME_OUTCOME: P3 Winota has conceded
+MATCH_RESULTS: P0 Sisay: 0 P1 BlueFarm: 0 P2 RogThras: 1 P3 Winota: 0

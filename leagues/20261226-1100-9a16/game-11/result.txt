@@ -1,0 +1,14 @@
+Winner: P0 Tayam Turn 10.
+P0 Tayam has won because all opponents have lost
+P1 RogThras has lost because life total reached 0
+P2 BlueFarm has lost trying to draw cards from empty library
+P3 Winota has lost because life total reached 0
+OUTCOME P0 Tayam: win
+OUTCOME P1 RogThras: loss
+OUTCOME P2 BlueFarm: loss
+OUTCOME P3 Winota: loss
+
+P0 Tayam: decisions 172, tokens executed 1569, timeouts 0
+P1 RogThras: decisions 123, tokens executed 143, timeouts 0
+P2 BlueFarm: decisions 29, tokens executed 38, timeouts 0
+P3 Winota: decisions 65, tokens executed 102, timeouts 0

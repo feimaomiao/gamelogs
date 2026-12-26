@@ -1,0 +1,14 @@
+Winner: P2 Yuriko Turn 9.
+P0 BlueFarm has lost because life total reached 0
+P1 Kinnan has lost due to effect of spell 'Pact of Negation'
+P2 Yuriko has won because all opponents have lost
+P3 Sisay has lost because life total reached 0
+OUTCOME P0 BlueFarm: loss
+OUTCOME P1 Kinnan: loss
+OUTCOME P2 Yuriko: win
+OUTCOME P3 Sisay: loss
+
+P0 BlueFarm: decisions 93, tokens executed 134, timeouts 0
+P1 Kinnan: decisions 91, tokens executed 110, timeouts 0
+P2 Yuriko: decisions 110, tokens executed 158, timeouts 0
+P3 Sisay: decisions 162, tokens executed 197, timeouts 0

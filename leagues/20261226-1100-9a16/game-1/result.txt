@@ -1,0 +1,14 @@
+Winner: P2 Yuriko Turn 6.
+P0 RogSi has lost due to effect of spell 'Pact of Negation'
+P1 BlueFarm has lost because life total reached 0
+P2 Yuriko has won because all opponents have lost
+P3 Yuriko has lost because life total reached 0
+OUTCOME P0 RogSi: loss
+OUTCOME P1 BlueFarm: loss
+OUTCOME P2 Yuriko: win
+OUTCOME P3 Yuriko: loss
+
+P0 RogSi: decisions 91, tokens executed 106, timeouts 0
+P1 BlueFarm: decisions 54, tokens executed 152, timeouts 0
+P2 Yuriko: decisions 89, tokens executed 106, timeouts 0
+P3 Yuriko: decisions 65, tokens executed 75, timeouts 0

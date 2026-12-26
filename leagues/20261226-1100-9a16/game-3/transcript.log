@@ -1,0 +1,710 @@
+[   3.7] P0 HAND: Endurance; Finale of Devastation; Flooded Strand; Forest; Arbor Elf; Toph, the Blind Bandit; Grand Abolisher
+[  33.9] P0 REASON: Keep: T1 Strand->Temple Garden/Savannah, Arbor Elf. T2 Forest + Elf untap = 3 mana: Toph or Abolisher; T3 with a land draw Sisay (4 mana). Key piece Sisay active T4, win ~T5 via Ashaya+Emiel/Toph lines. Stops faster opponent: Endurance (free evoke vs Breach/Oracle), Abolisher protects my turn. Thin on lands, but first mulligan free is not worth it vs 7 decent cards.
+[  34.2] P0: P0 Sisay, you are going first! / Do you want to keep your hand? -> ok [Keep]
+[  34.3] P1 HAND: Sevinne's Reclamation; Scrubland; The Queen of Dale; Enlightened Tutor; Spire of Industry; Flare of Duplication; Chain of Vapor
+[  37.8] P1 REASON: Hand: Scrubland, Spire of Industry, Enlightened Tutor, Queen of Dale, Sevinne's Reclamation, Flare of Duplication, Chain of Vapor. Two lands, one of them colourless, and no blue source for Chain of Vapor or the deck's blue core. No mana acceleration, no win by turn 3, nothing to cast before turn 2 beyond Queen of Dale. Plan if kept: find blue and mana with Tutor, but that is slow. Win turn: none before turn 5 or later. Faster opponents (Sisay, RogThras, Winota) can win first, and I have no answer ready. Mulligan, the first is free.
+[  37.9] P1: P0 Sisay is going first. / P1 BlueFarm, you are going 2nd. / Do you want to keep your hand? -> cancel [Mulligan]
+[  38.1] P2 HAND: Brain Freeze; Fierce Guardianship; Ancient Tomb; Polluted Delta; Chrome Mox; City of Brass; Six
+[  41.6] P2 REASON: Keep: Tomb+Mox gives Six T1/T2, Rograkh free enables free Fierce Guardianship. Key piece: Six + Rograkh engine, fine mana. Fierce protects vs turbo.
+[  41.9] P2: P0 Sisay is going first. / P2 RogThras, you are going 3rd. / Do you want to keep your hand? -> ok [Keep]
+[  41.9] P3 HAND: Glowrider; Archon of Emeria; Archivist of Oghma; Professional Face-Breaker; Blood Moon; Mox Opal; Talisman of Conviction
+[  44.5] P3 REASON: Mulligan plan. Hand: Talisman of Conviction (only real mana), Mox Opal (dead without three artifacts), no land. Spells: Archivist (2), Glowrider, Archon, Face-Breaker, Blood Moon (3 each). Turn 2 would need a land I do not have. I cannot name a turn my hand wins or a key piece it gets online by turn 4, and with no land it is a mulligan. Free mulligan used here.
+[  44.6] P3: P0 Sisay is going first. / P3 Winota, you are going 4th. / Do you want to keep your hand? -> cancel [Mulligan]
+[  44.8] P1 HAND: Chrome Mox; Ancient Tomb; Scalding Tarn; Spire of Industry; Chain of Vapor; Snapback; Smothering Tithe
+[  53.4] P1 REASON: Hand: Chrome Mox, Ancient Tomb, Scalding Tarn, Spire of Industry, Chain of Vapor, Snapback, Smothering Tithe. Three mana sources (Tomb CC, Mox imprinted on a blue card, Tarn fetching Volcanic Island or Island for U/R), two bounce spells to answer a turn-2/3 threat, Tithe for later. Plan: T1 Tarn for Volcanic Island or Island, or Mox imprinting Chain. T2 play Spire or Island and cast Kraum with Tomb, Mox and the fetched land if it finds U and R, or hold Snapback up. Win turn: Kraum or Tymna in play by turn 3-4 with card draw, Breach later. Stopping a faster opponent: Snapback and Chain of Vapor on Sisay or the commander; I have no counterspell and this is a mana-light answer hand. Keep.
+[  53.6] P1: P0 Sisay is going first. / P1 BlueFarm, you are going 2nd. / Do you want to keep your hand? -> ok [Keep]
+[  53.6] P3 HAND: Arid Mesa; Angrath's Marauders; Combat Celebrant; Plains; Silence; Witch Enchanter; Magus of the Moon
+[  59.6] P3 REASON: Keep plan. Hand: Arid Mesa, Plains, plus Witch Enchanter, which is also a land (Witch-Blessed Meadow), so three land sources. Silence (W) is my early answer to turbo. Magus of the Moon and Combat Celebrant cost 3. Turn 2: fetch a Plains or Mountain with Mesa and hold Silence. Turn 3: Magus of the Moon, which is a lock piece, or Celebrant. Winning: Winota arrives later, around turn 5 to 6, once I have a lock piece and attackers. Turbo decks (Blue Farm, RogThras) are the danger before then, so Silence stays up. Nothing before turn 4 stops a turbo win.
+[  59.8] P3: P0 Sisay is going first. / P3 Winota, you are going 4th. / Do you want to keep your hand? -> ok [Keep]
+[  63.7] P0 REASON: T1: G from Forest. No win. Line: Forest, Arbor Elf. Next turn Strand->Temple Garden.
+[  64.1] P0 -> pass
+[  64.3] P0 HAND: Endurance; Finale of Devastation; Flooded Strand; Forest; Arbor Elf; Toph, the Blind Bandit; Grand Abolisher; Shang-Chi, Master of Kung Fu
+[  69.2] P0 -> #35.0 [Play land Forest] #3.0 [Arbor Elf] ok
+[  69.5] P0 HAND: Endurance; Finale of Devastation; Flooded Strand; Toph, the Blind Bandit; Grand Abolisher; Shang-Chi, Master of Kung Fu
+[  73.1] P0 -> yield
+[  75.4] P1 -> pass
+[  76.4] P1 -> pass
+[  76.6] P1 HAND: Chrome Mox; Ancient Tomb; Scalding Tarn; Spire of Industry; Chain of Vapor; Snapback; Smothering Tithe; Esper Sentinel
+[ 104.5] P1 REASON: Turn 1, on the draw. Hand: Chrome Mox, Tomb, Tarn, Spire, Chain, Snapback, Tithe, Esper Sentinel. Plan: Tarn now to fetch Volcanic Island (U and R), untapped on T1 so Chain of Vapor is up. Hold Mox to imprint on T2 once I know whether I need white (Sentinel or Tithe) or blue. Kraum on my third turn is the target: Volcanic, Mox, Tomb and Spire make 5. Nothing can win before turn 4 unless Sisay goes off, so no urgency. Sisay on the board with Arbor Elf: watch for her tutor turn.
+[ 104.6] P1 -> #175.0 [Play land Scalding Tarn]
+[ 104.6] P1 HAND: Chrome Mox; Ancient Tomb; Spire of Industry; Chain of Vapor; Snapback; Smothering Tithe; Esper Sentinel
+[ 105.6] P1 -> #175.0 [Activate Scalding Tarn]
+[ 106.5] P1: Pay 1 life? -> ok [Yes]
+[ 109.7] P0 -> yield
+[ 112.9] P1: Select a card from your library -> 4 [Volcanic Island #196]
+[ 114.8] P1 -> pass
+[ 116.0] P1 -> yield
+[ 116.2] P2 HAND: Brain Freeze; Fierce Guardianship; Ancient Tomb; Polluted Delta; Chrome Mox; City of Brass; Six; Mox Diamond
+[ 123.9] P2 -> #203.0 [Play land Ancient Tomb]
+[ 124.0] P2 HAND: Brain Freeze; Fierce Guardianship; Polluted Delta; Chrome Mox; City of Brass; Six; Mox Diamond
+[ 125.4] P2 -> #301.0 [Cast Rograkh, Son of Rohgahh [from Command]]
+[ 128.4] P0 -> yield
+[ 130.1] P1 -> yield
+[ 131.5] P2 -> #262.0 [Cast Mox Diamond]
+[ 134.2] P0 -> yield
+[ 135.0] P1 -> yield
+[ 135.1] P2 HAND: Brain Freeze; Fierce Guardianship; Polluted Delta; Chrome Mox; City of Brass; Six
+[ 137.1] P2: Mox Diamond (262) /  -     / Discard 1 card(s) -> #269 [Polluted Delta] ok
+[ 137.1] P2 HAND: Brain Freeze; Fierce Guardianship; Chrome Mox; City of Brass; Six
+[ 138.9] P2 -> #278.0 [Cast Six]
+[ 140.5] P2: Six - Creature 2 / 4 / Pay Mana Cost: {2}{G} -> ok [pay automatically using [Mox Diamond#262, Ancient Tomb#203]]
+[ 143.0] P0 -> yield
+[ 144.8] P1 -> yield
+[ 144.8] P2 HAND: Brain Freeze; Fierce Guardianship; Chrome Mox; City of Brass
+[ 147.2] P2 -> yield
+[ 147.7] P3 HAND: Arid Mesa; Angrath's Marauders; Combat Celebrant; Plains; Silence; Witch Enchanter; Magus of the Moon; Command Tower
+[ 152.0] P3 REASON: Turn 1 (my first turn). Mana: none yet. Playing Plains now so that Silence (W) is available from turn 2. Next turn: Arid Mesa, fetching a Mountain for Magus or Celebrant. RogThras has Rograkh, Six and Mox Diamond out, and Thrasios is in its command zone. Likely fast mana into Thrasios on turn 2 or 3, so I hold Silence for its key spell.
+[ 152.2] P3 -> #368.0 [Play land Plains]
+[ 152.3] P3 HAND: Arid Mesa; Angrath's Marauders; Combat Celebrant; Silence; Witch Enchanter; Magus of the Moon; Command Tower
+[ 154.2] P3 -> yield
+[ 156.8] P0 -> yield
+[ 158.4] P1 -> yield
+[ 160.9] P0 -> pass
+[ 161.0] P0 HAND: Endurance; Finale of Devastation; Flooded Strand; Toph, the Blind Bandit; Grand Abolisher; Shang-Chi, Master of Kung Fu; Snow-Covered Forest
+[ 167.6] P0 REASON: T2: Forest G, Elf untap G, Strand->Savannah W = 3 mana. No win. Cast Shang-Chi so Sisay can search the turn she lands (T3: 5 mana with Snow Forest).
+[ 167.9] P0 -> #34.0 [Play land Flooded Strand]
+[ 168.0] P0 HAND: Endurance; Finale of Devastation; Toph, the Blind Bandit; Grand Abolisher; Shang-Chi, Master of Kung Fu; Snow-Covered Forest
+[ 170.4] P0 -> #34.0 [Activate Flooded Strand]
+[ 173.6] P0: Pay 1 life? -> ok [Yes]
+[ 174.6] P1 -> yield
+[ 175.8] P3 -> yield
+[ 178.3] P0: Select a card from your library -> 2 [Savannah #68]
+[ 184.6] P0 -> #35.m0 [Forest] #3.0 [Arbor Elf] #35 [Forest]
+[ 185.9] P1 -> yield
+[ 187.5] P3 -> yield
+[ 190.8] P0 -> #71.0 [Cast Shang-Chi, Master of Kung Fu] #35.m0 [Forest]
+[ 197.3] P0: Shang-Chi, Master of Kung Fu - Creature 2 / 2 / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[ 199.2] P1 -> yield
+[ 202.1] P3 REASON: Sisay cast Shang-Chi on turn 2 with Arbor Elf and Savannah. Shang-Chi is an engine, not a win. Silence now would cost my only early answer for one turn of mostly 2-drops, and Sisay's real plays (tutors, Ashaya, Emiel) come later. I let it resolve and keep Silence for the first big spell. Nobody else is close to winning yet. Not talking.
+[ 202.3] P3 -> yield
+[ 202.3] P0 HAND: Endurance; Finale of Devastation; Toph, the Blind Bandit; Grand Abolisher; Snow-Covered Forest
+[ 207.8] P0 -> #74.0 [Snow-Covered Forest]
+[ 207.8] P0 !! '#74.0' is not an available action now.
+[ 210.8] P0 -> yield
+[ 212.5] P1 -> pass
+[ 212.7] P1 HAND: Chrome Mox; Ancient Tomb; Spire of Industry; Chain of Vapor; Snapback; Smothering Tithe; Esper Sentinel; Underworld Breach
+[ 233.5] P1 REASON: Turn 2 (mine), on the draw. Mana: Volcanic (U/R), Tomb (CC), Chrome Mox still in hand. Drew Underworld Breach. Opponents: Sisay T1 Forest, Arbor Elf, Shang-Chi on T2, Sisay still in command zone (4 mana to cast). RogThras T1 Rograkh, Mox Diamond, Six, Thrasios in command zone, castable on their turn 2. Winota only a Plains. Plan: play Tomb, Mox imprinting Esper Sentinel (white), then Smothering Tithe with Mox W, Tomb and Volcanic. Tithe taxes RogThras's Thrasios draws and Sisay's card draw. This taps me out on their turn, so Chain and Snapback are not up. Next turn Spire gives Kraum. Win: Kraum plus Tymna and Breach later. Stop: I cannot stop a Thrasios activation; Tithe is my plan against it. Nothing I say to the table now.
+[ 233.7] P1 -> #104.0 [Play land Ancient Tomb]
+[ 233.7] P1 HAND: Chrome Mox; Spire of Industry; Chain of Vapor; Snapback; Smothering Tithe; Esper Sentinel; Underworld Breach
+[ 234.6] P1 -> #116.0 [Cast Chrome Mox]
+[ 236.7] P2 -> pass
+[ 237.7] P3 -> yield
+[ 241.9] P0 -> yield
+[ 242.0] P1 HAND: Spire of Industry; Chain of Vapor; Snapback; Smothering Tithe; Esper Sentinel; Underworld Breach
+[ 243.1] P1 -> pass
+[ 244.0] P3 -> yield
+[ 248.4] P0 -> yield
+[ 249.3] P1: Use triggered ability of Chrome Mox (116)? / Triggered by: Chrome Mox (116) -> ok [Yes]
+[ 255.2] P1: Chrome Mox (116) / Select a card from your hand -> #181 [Snapback]
+[ 255.3] P1 HAND: Spire of Industry; Chain of Vapor; Smothering Tithe; Esper Sentinel; Underworld Breach
+[ 258.2] P1 -> pass
+[ 259.4] P1 -> yield
+[ 261.6] P2 -> pass
+[ 261.8] P2 HAND: Brain Freeze; Fierce Guardianship; Chrome Mox; City of Brass; Underworld Breach
+[ 267.4] P2 -> pass
+[ 269.8] P2: Select creatures to attack P3 Winota or select player/card you wish to attack. -> p3 [Winota] #278 [Six] ok
+[ 271.8] P2 -> pass
+[ 273.1] P3 -> yield
+[ 277.0] P0 -> yield
+[ 278.3] P1 -> yield
+[ 280.3] P2: Search your graveyard and exile? -> cancel [No]
+[ 282.7] P2 -> pass
+[ 284.8] P2 -> #217.0 [Play land City of Brass]
+[ 284.9] P2 HAND: Brain Freeze; Fierce Guardianship; Chrome Mox; Underworld Breach
+[ 287.2] P2 -> #262.m0 [Mox Diamond] u #217.m0 [City of Brass] g
+[ 289.9] P2 -> pass
+[ 299.2] P3 REASON: RogThras is in its postcombat main phase with 1U and 1G floating from City of Brass and Mox Diamond. That is exactly Thrasios's cost, and Thrasios (infinite mana with Cradle or Breezecaller, then a full-deck draw) is its engine. Once it resolves, Silence cannot stop its activations. Silence now is the only way to stop the cast this turn. I hold no counterspell and no creature answer in hand, so I am spending Silence now. Silence also covers Sisay's Shang-Chi turn only as a side effect. Trade-off: I lose my early turbo answer, and RogThras may wait a turn rather than lose its mana. Saying nothing to the table.
+[ 299.4] P3 -> #387.0 [Cast Silence]
+[ 300.9] P3: Silence (387) - Your opponents can't cast spells this turn. / Pay Mana Cost: {W} -> ok [pay automatically using [Plains#368]]
+[ 303.6] P0 -> yield
+[ 306.2] P1 -> pass
+[ 311.5] P2 -> pass
+[ 311.8] P3 HAND: Arid Mesa; Angrath's Marauders; Combat Celebrant; Witch Enchanter; Magus of the Moon; Command Tower; Windswept Heath
+[ 316.5] P3 -> #311.0 [Play land Arid Mesa]
+[ 316.5] P3 HAND: Angrath's Marauders; Combat Celebrant; Witch Enchanter; Magus of the Moon; Command Tower; Windswept Heath
+[ 320.6] P3 -> yield
+[ 323.6] P0 -> yield
+[ 326.0] P1 -> yield
+[ 331.1] P0 -> pass
+[ 331.3] P0 HAND: Endurance; Finale of Devastation; Toph, the Blind Bandit; Grand Abolisher; Snow-Covered Forest; Gemstone Caverns
+[ 380.1] P0 REASON: T3: Forest G, SnowForest G, Savannah W, Elf untap +G = 4. No win this turn. Cast Sisay, search at once (Shang-Chi) for Ashaya. Next turn: Gemstone + 3 lands + Elf = 5 -> Ashaya; then Ashaya/Shang-Chi/Sisay tap as Forests for 3 -> Finale X=1 Quirion Ranger -> infinite G with Ranger untapping Ashaya, Ranger untaps Sisay for searches -> Emiel+Toph finish. Holding Endurance for Breach/Oracle.
+[ 380.6] P0 -> #74.0 [Play land Snow-Covered Forest] #35.m0 [Forest] #3.0 [Arbor Elf] #35 [Forest]
+[ 382.9] P1 -> yield
+[ 384.2] P3 -> yield
+[ 384.2] P0 HAND: Endurance; Finale of Devastation; Toph, the Blind Bandit; Grand Abolisher; Gemstone Caverns
+[ 387.1] P0 -> #68.m0 [Savannah] #35.m0 [Forest] #74.m0 [Snow-Covered Forest] #100.0 [Captain Sisay]
+[ 391.4] P0: Captain Sisay - Creature 2 / 2 / Pay Mana Cost: {2}{W}{G} -> ok [pay automatically with your floating mana]
+[ 400.5] P1 -> pass
+[ 402.3] P3 -> yield
+[ 413.4] P0 REASON: Holding Sisay's search to the end of P3's turn (or in response to removal) to keep options: Ashaya by default, or an answer if someone sets up a win.
+[ 413.8] P0 -> pass
+[ 416.3] P0: Select creatures to attack P1 BlueFarm or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 419.4] P0 -> yield
+[ 425.9] P1 REASON: Opponent end step, turn 3. Sisay (commander) just entered and Shang-Chi gives her haste to tap, so she would tutor every turn from their next turn. My mana untaps on my turn, so Chain of Vapor now costs me nothing. Bouncing Sisay makes them pay the commander tax again (4 + 2) and delays her tutor by a full turn. Risk: they may sacrifice a land to copy Chain on my Mox, which is a fair trade for them. I keep Chain's answer count low this way. Chain on Thrasios later is weaker because it goes to command zone with tax. Plan to say nothing to the table.
+[ 426.1] P1 -> #115.0 [Cast Chain of Vapor] #100 [Captain Sisay]
+[ 427.6] P1: Chain of Vapor (115) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may … -> #196.m0 [Volcanic Island] ok
+[ 430.0] P2 -> pass
+[ 431.4] P3 -> yield
+[ 465.1] P0 -> #100.0 [Activate Captain Sisay]
+[ 466.8] P2 -> pass
+[ 467.7] P3 -> yield
+[ 471.9] P0: Select a card from your library -> 1 [Ashaya, Soul of the Wild #5]
+[ 471.9] P0 HAND: Endurance; Finale of Devastation; Toph, the Blind Bandit; Grand Abolisher; Gemstone Caverns; Ashaya, Soul of the Wild
+[ 474.9] P0 -> pass
+[ 476.8] P2 -> pass
+[ 479.9] P0: Apply replacement effect of Commander Effect? / If a commander would be put into its owner's hand or library from anywhere, its owner may put it into the comman… -> cancel [No]
+[ 479.9] P0 HAND: Endurance; Finale of Devastation; Toph, the Blind Bandit; Grand Abolisher; Gemstone Caverns; Ashaya, Soul of the Wild; Captain Sisay
+[ 483.6] P0: Chain of Vapor (115) / Select land to sacrifice (1 left) -> cancel
+[ 487.1] P0 -> yield
+[ 487.3] P1 !! An opponent acted, so the rest of your sequence was dropped: ok
+[ 487.3] P1 HAND: Spire of Industry; Smothering Tithe; Esper Sentinel; Underworld Breach; Demonic Consultation
+[ 492.8] P1 -> #183.0 [Play land Spire of Industry]
+[ 492.9] P1 HAND: Smothering Tithe; Esper Sentinel; Underworld Breach; Demonic Consultation
+[ 496.7] P1 -> #200.0 [Cast Kraum, Ludevic's Opus [from Command]] #196.m1 [Volcanic Island] #116.m0 [Chrome Mox] u #183.m0 [Spire of Industry] #104.m0 [Ancient Tomb]
+[ 499.8] P3 REASON: BlueFarm is casting Kraum (4/4 flying haste, card draw when I cast my second spell each turn). Kraum is a draw engine, not a win, and I have no answer in hand. Passing. Sisay now holds Ashaya, which makes the Sisay/Shang-Chi infinite-mana route. Sisay's team is the real threat, and I have no Silence, Linvala or Swords in hand. My plan is Magus of the Moon next turn to make their nonbasic lands Mountains (Blood Moon-style), since their mana is mostly nonbasic.
+[ 500.0] P3 -> yield
+[ 504.1] P0 -> yield
+[ 505.4] P1 -> pass
+[ 507.4] P1: Select creatures to attack P2 RogThras or select player/card you wish to attack. -> p2 [RogThras] #200 [Kraum, Ludevic's Opus] ok
+[ 510.3] P2 -> pass
+[ 510.4] P2 HAND: Brain Freeze; Fierce Guardianship; Chrome Mox; Underworld Breach; Talon Gates of Madara
+[ 525.2] P2 -> pass
+[ 527.0] P2: Select creatures to attack P3 Winota or select player/card you wish to attack. -> p3 [Winota] #278 [Six] ok
+[ 528.7] P2 -> pass
+[ 529.9] P3 -> yield
+[ 533.0] P0 -> yield
+[ 535.1] P2: Search your graveyard and exile? -> ok [Yes]
+[ 537.4] P2: You may select a land card milled this way -> 1 [Taiga #288 (Graveyard)]
+[ 537.5] P2 HAND: Brain Freeze; Fierce Guardianship; Chrome Mox; Underworld Breach; Talon Gates of Madara; Taiga
+[ 543.2] P2 -> pass
+[ 545.8] P2 -> #288.0 [Play land Taiga]
+[ 545.9] P2 HAND: Brain Freeze; Fierce Guardianship; Chrome Mox; Underworld Breach; Talon Gates of Madara
+[ 547.6] P2 -> #216.0 [Cast Chrome Mox]
+[ 548.6] P3 -> yield
+[ 552.0] P0 -> yield
+[ 552.0] P2 HAND: Brain Freeze; Fierce Guardianship; Underworld Breach; Talon Gates of Madara
+[ 553.6] P2 -> pass
+[ 554.5] P3 -> yield
+[ 559.0] P0 -> yield
+[ 560.8] P2: Use triggered ability of Chrome Mox (216)? / Triggered by: Chrome Mox (216) -> ok [Yes]
+[ 563.0] P2: Chrome Mox (216) / Select a card from your hand -> #293 [Underworld Breach]
+[ 563.0] P2 HAND: Brain Freeze; Fierce Guardianship; Talon Gates of Madara
+[ 567.0] P2 -> #289.1 [Talon Gates of Madara] #203.m0 [Ancient Tomb] #216.m0 [Chrome Mox] r #217.m0 [City of Brass] g
+[ 567.0] P2 !! '#289.1' is not an available action now. Dropped the rest of your sequence: #203.m0 #216.m0 r #217.m0 g
+[ 569.5] P2 -> #289.0 [Activate Talon Gates of Madara]
+[ 573.2] P2: Talon Gates of Madara (289) - {4}: Put Talon Gates of Madara from your hand onto the battlefield. / Pay Mana Cost: {4} -> #203 [Ancient Tomb] #216 [Chrome Mox] #217 [City of Brass] ok
+[ 573.2] P2 !! This decision needs numbers, not 'ok'.
+[ 574.7] P2: Select Mana to Produce -> g
+[ 576.3] P2 -> resolve
+[ 577.8] P3 -> yield
+[ 581.0] P0 -> yield
+[ 581.1] P2 HAND: Brain Freeze; Fierce Guardianship
+[ 583.0] P2: Talon Gates of Madara (289) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (289)] / Select up t… -> ok [OK - you have chosen NOTHING, so this picks no target]
+[ 583.9] P3 -> yield
+[ 588.1] P0 -> yield
+[ 590.6] P2 -> #303.0 [Cast Thrasios, Triton Hero [from Command]] #262.m0 [Mox Diamond] u #288.m1 [Taiga]
+[ 592.5] P2 -> resolve
+[ 595.6] P3 -> yield
+[ 599.7] P0 -> yield
+[ 601.6] P2 -> yield
+[ 603.0] P3 -> pass
+[ 603.1] P3 HAND: Angrath's Marauders; Combat Celebrant; Witch Enchanter; Magus of the Moon; Command Tower; Windswept Heath; Ranger-Captain of Eos
+[ 620.4] P3 REASON: Turn 3, my third turn. Mana: Plains (W), Arid Mesa (fetches a Plains, 1 life), Command Tower (R or W) = 3 mana total, with Windswept Heath and Witch Enchanter still to come. Hand: Ranger-Captain (1WW), Magus of the Moon, Combat Celebrant, Marauders, Enchanter. I cannot win this turn or soon: no lock is down and Winota is six mana away. Opponents: Thrasios (cast this turn, 4-mana activations, draws with Kraum/Six) and Kraum 4/4 flyer haste. The best play is Ranger-Captain, which tutors a 1-drop non-Human attacker (Ragavan, Ornithopter or Phyrexian Walker) for Winota's trigger, and its sac answers a noncreature spell (Breach, Oracle). Magus of the Moon hurts me too, since my Mesa and Tower become Mountains, so I hold it. Thrasios is the engine that I must answer in time, and I have nothing to do that now. Silent for now.
+[ 620.5] P3 -> #324.0 [Play land Command Tower]
+[ 620.6] P3 HAND: Angrath's Marauders; Combat Celebrant; Witch Enchanter; Magus of the Moon; Windswept Heath; Ranger-Captain of Eos
+[ 622.0] P3 -> #311.0 [Activate Arid Mesa]
+[ 623.4] P3: Pay 1 life? -> ok [Yes]
+[ 628.6] P0 -> yield
+[ 631.4] P2 -> yield
+[ 632.9] P3: Select a card from your library -> 3 [Plains #369]
+[ 634.9] P3 -> #379.0 [Cast Ranger-Captain of Eos] #368.m0 [Plains] #369.m0 [Plains] #324.m0 [Command Tower]
+[ 639.5] P0 -> yield
+[ 641.1] P2 -> yield
+[ 641.2] P3 HAND: Angrath's Marauders; Combat Celebrant; Witch Enchanter; Magus of the Moon; Windswept Heath
+[ 642.3] P3 -> pass
+[ 645.0] P0 -> yield
+[ 646.6] P2 -> yield
+[ 647.5] P3: Use triggered ability of Ranger-Captain of Eos (379)? / Triggered by: Ranger-Captain of Eos (379) -> ok [Yes]
+[ 649.6] P3: Select a card from your library -> 5 [Ragavan, Nimble Pilferer #378]
+[ 649.6] P3 HAND: Angrath's Marauders; Combat Celebrant; Witch Enchanter; Magus of the Moon; Windswept Heath; Ragavan, Nimble Pilferer
+[ 651.5] P3 -> yield
+[ 656.3] P0 -> pass
+[ 656.5] P0 HAND: Endurance; Finale of Devastation; Toph, the Blind Bandit; Grand Abolisher; Gemstone Caverns; Ashaya, Soul of the Wild; Captain Sisay; Mana Vault
+[ 746.7] P0 REASON: T4: mana F1 G, F2 G, Savannah G/W, Gemstone C, Elf +G, Mana Vault +2 net, then Ashaya & Shang-Chi tap as Forests +2 = 9. Line: Vault, Gemstone, Ashaya (5), tap Ashaya+Shang, Finale X=1 -> Quirion Ranger, Ranger loop (tap Ranger, return Ranger to untap Ashaya, recast) = infinite G; Ranger untapping Arbor Elf -> Elf untaps Savannah = infinite W. Then Grand Abolisher, Sisay, search Emiel, blink Toph 20x per land for hasty 40/40s, attack all. Why now: P1 and P2 fully tapped, P3 tapped out; risks are free counters (FoW/Pact/Fierce/FoN) and Ranger-Captain sac before Finale. Waiting only lets them develop. Silence to the table.
+[ 746.7] P0 -> #40.0 [Play land Gemstone Caverns] #56.0 [Mana Vault] #40.m0 [Gemstone Caverns]
+[ 753.0] P2 REASON: Countering Mana Vault with free Fierce: Sisay has Ashaya in hand (revealed) and without Vault has only 4 mana, can't cast Ashaya this turn with Sisay. Delays combo a turn; I can't stop Ashaya itself (creature). Staying silent.
+[ 753.3] P2 -> #232.1 [Cast Fierce Guardianship]
+[ 753.3] P2 HAND: Brain Freeze
+[ 754.8] P2: Select target noncreature spell -> ok
+[ 754.9] P0 HAND: Endurance; Finale of Devastation; Toph, the Blind Bandit; Grand Abolisher; Ashaya, Soul of the Wild; Captain Sisay
+[ 754.9] P1 HAND: Smothering Tithe; Esper Sentinel; Underworld Breach; Demonic Consultation; Mnemonic Betrayal
+[ 763.5] P1 REASON: Opponent's Mana Vault is being countered by RogThras's free Fierce Guardianship (commander). I have no untapped mana, so I cannot respond. Nothing to say. Board: Kraum 4/4 flier (hit RogThras to 30), Thrasios in play for RogThras (1/3), Ranger-Captain for Winota, Sisay back in command zone. My hand: Tithe, Esper Sentinel, Breach, Consultation, Mnemonic Betrayal. White for Tithe only via Spire with 1 life and Mox artifact. Next turn: Tithe with Spire (W, 1 life), Volcanic, Mox and Tomb. Thrasios draws will be taxed by Tithe.
+[ 767.8] P3 -> yield
+[ 771.6] P0 -> pass
+[ 783.3] P0 -> #68.m0 [Savannah] #35.m0 [Forest] #3.0 [Arbor Elf] #35 [Forest] #35.m0 [Forest] #74.m0 [Snow-Covered Forest] #100.0 [Captain Sisay]
+[ 783.4] P0 !! '#35.m0' is not an available action now. Dropped the rest of your sequence: #74.m0 #100.0
+[ 787.4] P0 -> pass
+[ 789.0] P2 -> yield
+[ 791.1] P3 -> yield
+[ 794.4] P0 -> #35.m0 [Forest] #74.m0 [Snow-Covered Forest] #100.0 [Captain Sisay]
+[ 799.3] P0: Captain Sisay - Creature 2 / 2 / Pay Mana Cost: {2}{W}{G} -> ok [pay automatically with your floating mana]
+[ 799.3] P0 HAND: Endurance; Finale of Devastation; Toph, the Blind Bandit; Grand Abolisher; Ashaya, Soul of the Wild
+[ 804.0] P0 -> resolve
+[ 805.7] P2 -> yield
+[ 807.0] P3 -> yield
+[ 812.8] P0 -> yield
+[ 813.1] P1 HAND: Smothering Tithe; Esper Sentinel; Underworld Breach; Demonic Consultation; Mnemonic Betrayal; Mox Opal
+[ 824.6] P1 -> pass
+[ 824.8] P1 HAND: Smothering Tithe; Esper Sentinel; Underworld Breach; Demonic Consultation; Mnemonic Betrayal; Mox Opal; Borne Upon a Wind
+[ 830.0] P1 -> #158.0 [Cast Mox Opal]
+[ 832.2] P2 -> yield
+[ 833.3] P3 -> yield
+[ 837.5] P0 -> yield
+[ 837.6] P1 HAND: Smothering Tithe; Esper Sentinel; Underworld Breach; Demonic Consultation; Mnemonic Betrayal; Borne Upon a Wind
+[ 839.2] P1 -> #126.0 [Cast Esper Sentinel] #183.m1 [Spire of Industry] w
+[ 840.9] P2 -> yield
+[ 842.1] P3 -> yield
+[ 846.8] P0 -> yield
+[ 846.8] P1 HAND: Smothering Tithe; Underworld Breach; Demonic Consultation; Mnemonic Betrayal; Borne Upon a Wind
+[ 849.1] P1 -> #180.0 [Cast Smothering Tithe] #158.m0 [Mox Opal] w #104.m0 [Ancient Tomb] #116.m0 [Chrome Mox] u
+[ 850.9] P2 -> yield
+[ 853.0] P3 -> yield
+[ 857.8] P0 -> yield
+[ 857.8] P1 HAND: Underworld Breach; Demonic Consultation; Mnemonic Betrayal; Borne Upon a Wind
+[ 859.0] P1 -> pass
+[ 860.7] P1: Select creatures to attack P2 RogThras or select player/card you wish to attack. -> p2 [RogThras] #200 [Kraum, Ludevic's Opus] ok
+[ 861.7] P1 -> pass
+[ 863.3] P1 -> yield
+[ 867.0] P2 -> pass
+[ 867.1] P2 HAND: Brain Freeze; Tropical Island
+[ 870.9] P2 -> pass
+[ 872.4] P3 -> yield
+[ 877.2] P0 -> yield
+[ 878.4] P1 -> yield
+[ 881.1] P2: Smothering Tithe (180) / Smothering Tithe (180) -  / Pay Mana Cost: {2} -> cancel [do not pay]
+[ 890.5] P2 -> #292.0 [Play land Tropical Island]
+[ 890.6] P2 HAND: Brain Freeze
+[ 892.9] P2 -> #303.0 [Activate Thrasios, Triton Hero] #203.m0 [Ancient Tomb] #289.m0 [Talon Gates of Madara] #216.m0 [Chrome Mox]
+[ 894.4] P3 -> yield
+[ 897.0] P0 -> yield
+[ 898.6] P1 -> yield
+[ 900.6] P2: Invasion of Ikoria (245) / Put Invasion of Ikoria on the top or bottom of your library? -> cancel [Bottom]
+[ 900.6] P2 HAND: Brain Freeze; Candelabra of Tawnos
+[ 906.0] P2 -> pass cancel
+[ 908.4] P2 -> #303.0 [Activate Thrasios, Triton Hero] #262.m0 [Mox Diamond] u #288.m1 [Taiga] #292.m1 [Tropical Island] #217.m0 [City of Brass] g
+[ 909.5] P3 -> yield
+[ 914.6] P0 -> yield
+[ 916.0] P1 -> yield
+[ 918.1] P2: Magus of the Candelabra (252) / Put Magus of the Candelabra on the top or bottom of your library? -> ok [Top]
+[ 920.4] P2: Smothering Tithe (180) / Smothering Tithe (180) -  / Pay Mana Cost: {2} -> cancel [do not pay]
+[ 920.4] P2 HAND: Brain Freeze; Candelabra of Tawnos; Magus of the Candelabra
+[ 922.8] P2 -> pass
+[ 925.1] P2: Select creatures to attack P3 Winota or select player/card you wish to attack. -> p1 [BlueFarm] #278 [Six] ok
+[ 926.4] P3 -> yield
+[ 930.1] P0 -> yield
+[ 931.8] P1 -> yield
+[ 933.8] P2: Search your graveyard and exile? -> cancel [No]
+[ 934.8] P1: Select creatures to block Six (278) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[ 968.3] P3 REASON: Turn 4 (my). Mana: Plains, Plains, Command Tower (R or W, my only red source), plus Windswept Heath, which fetches Plains only (not Mountain). Options: Winota (2RW) now with no non-Human to attack, or Magus of the Moon (2R). Plan: play Heath first, fetch Plains, then cast Magus, since Magus makes later Heath entries Mountains and would stop the fetch. Magus turns off colour for nearly every opposing land: Tomb, City, Taiga, Tropical, Volcanic, Gates, Gemstone Caverns, Savannah. Both BlueFarm and RogThras run almost no basics, and Sisay's Ashaya and Cradle plans need colour. Thrasios's {4} is generic, so Magus does not stop it, and Kraum's damage to RogThras keeps it at 23. I can win on the board: Winota next turn, then Ragavan. Opponents can answer Magus with Chain of Vapor / Snapback type bounce; I accept that risk. Saying nothing.
+[ 968.5] P3 -> pass
+[ 968.5] P3 HAND: Angrath's Marauders; Combat Celebrant; Witch Enchanter; Magus of the Moon; Windswept Heath; Ragavan, Nimble Pilferer; Deafening Silence
+[ 971.0] P3 -> pass
+[ 975.2] P0 -> yield
+[ 977.2] P1 -> yield
+[ 978.7] P3: Smothering Tithe (180) / Smothering Tithe (180) -  / Pay Mana Cost: {2} -> cancel [do not pay]
+[ 983.7] P3 -> #400.0 [Play land Windswept Heath]
+[ 983.7] P3 HAND: Angrath's Marauders; Combat Celebrant; Witch Enchanter; Magus of the Moon; Ragavan, Nimble Pilferer; Deafening Silence
+[ 984.7] P3 -> #400.0 [Activate Windswept Heath]
+[ 985.7] P3: Pay 1 life? -> ok [Yes]
+[ 991.8] P0 -> yield
+[ 993.3] P1 -> yield
+[ 997.4] P3: Select a card from your library -> 4 [Plateau #374]
+[1004.2] P3 -> #326.0 [Cast Deafening Silence] #374.m0 [Plateau] ok
+[1004.4] P3 !! An opponent acted, so the rest of your sequence was dropped: ok
+[1004.4] P3 HAND: Angrath's Marauders; Combat Celebrant; Witch Enchanter; Magus of the Moon; Ragavan, Nimble Pilferer
+[1008.5] P3 -> pass
+[1011.2] P0 -> yield
+[1012.9] P1 -> yield
+[1014.0] P3: Esper Sentinel (126) / Esper Sentinel (126) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[1016.0] P3 -> pass
+[1017.6] P3 -> #352.0 [Cast Magus of the Moon] #324.m0 [Command Tower] #368.m0 [Plains] #369.m0 [Plains]
+[1017.7] P3 HAND: Angrath's Marauders; Combat Celebrant; Witch Enchanter; Ragavan, Nimble Pilferer
+[1020.3] P3 -> pass
+[1031.4] TALK P0 Sisay opens a conversation (P3's turn 4, Main phase, precombat, Kraum, Ludevic's Opus on the stack).
+[1031.4] TALK P0 Sisay: "Magus of the Moon turns every land P1 and P2 control into a Mountain — no blue, no Cradle. If anyone has a counter, this is the spell."
+[1031.4] P1 HAND: Underworld Breach; Demonic Consultation; Mnemonic Betrayal; Borne Upon a Wind; Rhystic Study
+[1036.4] TALK The conversation ends (nobody has more to say). P0 now has to decide.
+[1038.7] P0 -> pass
+[1041.0] P1 -> yield
+[1043.3] P3 -> yield
+[1046.2] P0 -> pass
+[1114.1] P0 REASON: End of P3 T4: Sisay searches Gaea's Cradle. Under Magus it is a Mountain (+1 R); if Magus leaves it is +3. Next turn: Ashaya, then test whether creatures are Forests under Magus; if so Finale->Quirion Ranger loop. Magus hurts P1/P2 more than me, so I hope they remove it.
+[1114.4] P0 -> #100.0 [Activate Captain Sisay]
+[1114.5] P1 HAND: Underworld Breach; Demonic Consultation; Mnemonic Betrayal; Borne Upon a Wind; Rhystic Study; Lotus Petal
+[1116.3] P1 -> yield
+[1117.8] P3 -> yield
+[1121.4] P0: Select a card from your library -> 5 [Gaea's Cradle #38]
+[1121.4] P0 HAND: Endurance; Finale of Devastation; Toph, the Blind Bandit; Grand Abolisher; Ashaya, Soul of the Wild; Gaea's Cradle
+[1124.0] P0 -> yield
+[1127.4] P0 -> pass
+[1127.5] P0 HAND: Endurance; Finale of Devastation; Toph, the Blind Bandit; Grand Abolisher; Ashaya, Soul of the Wild; Gaea's Cradle; Nature's Rhythm
+[1153.7] P0 -> pass
+[1156.9] P1 -> yield
+[1160.0] P3 -> yield
+[1163.5] P0: Smothering Tithe (180) / Smothering Tithe (180) -  / Pay Mana Cost: {2} -> cancel [do not pay]
+[1173.2] P0 REASON: T5: mana F G, SF G, Elf +G, Savannah/Gemstone/Cradle R (Magus). Cast Ashaya with GG+RRR, keep Elf. If creatures count as Forests under Magus: Finale X=1 Quirion Ranger -> infinite G, Sisay loops -> Selvala for colors -> finish. If they are Mountains: hold, next turn Nature's Rhythm X=5 Solitude on Magus. Risk: Ranger-Captain sac stops Finale; free counters from P1.
+[1173.8] P0 -> #38.0 [Play land Gaea's Cradle] #35.m0 [Forest] #74.m0 [Snow-Covered Forest] #68.m0 [Savannah] #40.m0 [Gemstone Caverns]
+[1174.0] P0 HAND: Endurance; Finale of Devastation; Toph, the Blind Bandit; Grand Abolisher; Ashaya, Soul of the Wild; Nature's Rhythm
+[1177.4] P0 -> #38.m0 [Gaea's Cradle] #5.0 [Ashaya, Soul of the Wild]
+[1182.3] P0: Ashaya, Soul of the Wild - Creature * / * / Pay Mana Cost: {3}{G}{G} -> ok [pay automatically with your floating mana]
+[1205.0] P1 REASON: Opponent P0 Sisay cast Ashaya (plus Gaea's Cradle tutored). Ashaya makes their creatures Forests, and Arbor Elf can untap a creature Forest, so they now have an infinite-mana loop (Arbor Elf untapping Ashaya) even with Magus of the Moon, which only stops Cradle's ability. I have no counterspell or removal in hand and cannot stop Ashaya on the stack. The loop must be broken by killing or bouncing Arbor Elf or Ashaya. My mana this turn may be large: five Treasures (any colour), Mox Chrome, Mox Opal (metalcraft active), and red lands from Magus. Demonic Consultation needs B, which a Treasure can pay, and can find Into the Flood Maw. Deafening Silence allows only one of my noncreature spells per turn. Plan next turn: find an answer for Arbor Elf or Ashaya. Nothing to say to the table.
+[1205.1] P1 -> pass
+[1219.0] P3 REASON: Opponent turn 5. Sisay tutored Gaea's Cradle and cast Ashaya (creature, 5 mana). I cannot stop a creature: Ranger-Captain's sac only stops noncreature spells, and Deafening Silence only limits noncreature spells. With Magus out, Cradle is now a plain Mountain that taps for R, so its ability is gone. Ashaya's risk is mana from creatures counted as Forests. Arbor Elf can untap only one Forest a turn, because it has to tap itself, so loops are limited. My plan: keep Silence-restriction, get Winota and Ragavan next turn. Passing.
+[1219.2] P3 -> pass
+[1219.3] P0 HAND: Endurance; Finale of Devastation; Toph, the Blind Bandit; Grand Abolisher; Nature's Rhythm
+[1235.2] P0 REASON: Ashaya died: under Magus, creature-lands lose all abilities including her P/T. Mistake. New plan: at P3's end step Sisay fetches Eiganjo (land drop) -> next turn 7 mana -> Nature's Rhythm X=5 Solitude exiles Magus. Finale can later return Ashaya from graveyard.
+[1235.6] P0 -> pass
+[1238.7] P0: Select creatures to attack P1 BlueFarm or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1241.8] P0 -> yield
+[1246.5] P1 -> yield
+[1253.3] P3 -> yield
+[1268.7] P1 -> pass
+[1268.8] P1 HAND: Underworld Breach; Demonic Consultation; Mnemonic Betrayal; Borne Upon a Wind; Rhystic Study; Lotus Petal; The Queen of Dale
+[1273.3] P1 -> #202.0 [Cast Tymna the Weaver [from Command]] #158.m0 [Mox Opal] w #408.m0 [Treasure Token] b #196.m0 [Volcanic Island] #104.m0 [Ancient Tomb]
+[1276.2] P1 -> pass
+[1278.3] P3 -> yield
+[1280.8] P0 -> yield
+[1284.2] P1 -> #171.0 [Cast Rhystic Study] #116.m0 [Chrome Mox] u #183.m0 [Spire of Industry]
+[1285.7] P1: Rhystic Study / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[1289.3] P3 -> yield
+[1292.8] P0 -> yield
+[1292.9] P1 HAND: Underworld Breach; Demonic Consultation; Mnemonic Betrayal; Borne Upon a Wind; Lotus Petal; The Queen of Dale
+[1294.8] P1 -> #188.0 [Cast The Queen of Dale] #411.m0 [Treasure Token] w #414.m0 [Treasure Token] ok
+[1294.9] P1 HAND: Underworld Breach; Demonic Consultation; Mnemonic Betrayal; Borne Upon a Wind; Lotus Petal
+[1297.4] P1: Select Mana to Produce -> w
+[1298.6] P3 -> yield
+[1301.4] P0 -> yield
+[1304.0] P1: Select creatures to attack P2 RogThras or select player/card you wish to attack. -> #200 [Kraum, Ludevic's Opus] ok
+[1305.6] P3 -> yield
+[1308.8] P0 -> yield
+[1310.0] P1: Pay 1 life? -> ok [Yes]
+[1324.5] P2 -> pass
+[1324.6] P2 HAND: Brain Freeze; Candelabra of Tawnos; Magus of the Candelabra; Samut, Tyrant of Naktamun
+[1326.6] P2 -> pass cancel
+[1328.1] P3 -> yield
+[1330.8] P0 -> yield
+[1330.8] P1 HAND: Underworld Breach; Demonic Consultation; Mnemonic Betrayal; Borne Upon a Wind; Lotus Petal; Silence
+[1335.2] P1 -> pass
+[1337.8] P2 -> #303.0 [Activate Thrasios, Triton Hero] #203.m0 [Ancient Tomb] #288.m0 [Taiga] #292.m0 [Tropical Island] #289.m0 [Talon Gates of Madara]
+[1338.9] P3 -> yield
+[1344.1] P0 -> yield
+[1345.7] P1 -> yield
+[1348.5] P2: Mox Amber (261) / Put Mox Amber on the top or bottom of your library? -> cancel [Bottom]
+[1348.6] P2 HAND: Brain Freeze; Candelabra of Tawnos; Magus of the Candelabra; Samut, Tyrant of Naktamun; Expedition Map
+[1354.9] P2 -> pass cancel
+[1357.5] P2 -> pass
+[1359.8] P2: Select creatures to attack P3 Winota or select player/card you wish to attack. -> p3 [Winota] #278 [Six] ok
+[1361.4] P2 -> pass
+[1364.6] P3 -> pass
+[1367.4] P0 -> yield
+[1369.1] P1 -> yield
+[1371.6] P2: Search your graveyard and exile? -> ok [Yes] 0
+[1372.7] P3 -> pass
+[1373.8] P3: Select creatures to block Six (278) or select another attacker to declare blockers for. -> #278 [Six] #379 [Ranger-Captain of Eos] ok
+[1373.9] P2 HAND: Brain Freeze; Candelabra of Tawnos; Magus of the Candelabra; Samut, Tyrant of Naktamun; Expedition Map; Mana Confluence
+[1375.5] P2 -> pass
+[1379.3] P2 -> #253.0 [Play land Mana Confluence]
+[1379.4] P2 HAND: Brain Freeze; Candelabra of Tawnos; Magus of the Candelabra; Samut, Tyrant of Naktamun; Expedition Map
+[1381.6] P2 -> #303.0 [Activate Thrasios, Triton Hero] #262.m0 [Mox Diamond] u #217.m0 [City of Brass] #216.m0 [Chrome Mox] r #253.m0 [Mana Confluence]
+[1383.7] P3 -> yield
+[1386.8] P0 -> yield
+[1388.6] P1 -> yield
+[1390.7] P2: Deflecting Swat (221) / Put Deflecting Swat on the top or bottom of your library? -> cancel [Bottom]
+[1392.4] P2: Smothering Tithe (180) / Smothering Tithe (180) -  / Pay Mana Cost: {2} -> cancel [do not pay]
+[1401.7] P3 -> pass
+[1401.8] P3 HAND: Angrath's Marauders; Combat Celebrant; Witch Enchanter; Ragavan, Nimble Pilferer; Signal Pest
+[1417.3] P3 REASON: Turn 5 (my turn). Mana: Plains, Plains, Command Tower (R), Plateau (R) = 4, all of it, because no land in hand. Drew Signal Pest (1, non-Human, artifact). Hand: Ragavan (R), Celebrant, Enchanter, Marauders. Win plan: next turn cast Winota (4), attack with Pest and Ragavan, so Winota's trigger finds a Human. Not winning this turn. Opponents: RogThras is at 19, with Thrasios drawing every turn; BlueFarm has Rhystic Study, Tymna, Kraum (4 damage a turn to RogThras) and Smothering Tithe. I decline Tithe's payment (they get a Treasure) to keep mana. This turn: Pest and Ragavan, paying Rhystic's 1 each, so BlueFarm does not draw off my spells.
+[1417.5] P3 -> pass
+[1420.5] P0 -> yield
+[1426.2] P1 -> yield
+[1428.1] P3: Smothering Tithe (180) / Smothering Tithe (180) -  / Pay Mana Cost: {2} -> cancel [do not pay]
+[1438.4] P3 -> #401.1 [Play land Witch Enchanter]
+[1438.4] P3 HAND: Angrath's Marauders; Combat Celebrant; Ragavan, Nimble Pilferer; Signal Pest
+[1447.4] P3 -> #403.0 [Cast Winota, Joiner of Forces [from Command]] #368.m0 [Plains] #324.m0 [Command Tower] #369.m0 [Plains] #374.m0 [Plateau]
+[1449.3] P3 -> pass
+[1451.9] P0 -> yield
+[1455.4] P1 -> yield
+[1456.4] P3: Rhystic Study (171) / Rhystic Study (171) -  / Pay Mana Cost: {1} -> ok [pay automatically using [Witch-Blessed Meadow#401]]
+[1458.3] P3 -> pass
+[1459.3] P3 -> yield
+[1470.3] P0 -> pass
+[1470.4] P0 HAND: Endurance; Finale of Devastation; Toph, the Blind Bandit; Grand Abolisher; Nature's Rhythm; Silence
+[1473.0] P0 -> pass cancel
+[1480.5] P1 -> yield
+[1481.6] P3 -> yield
+[1498.5] P0 REASON: T6: 6 sources (GGG + RRR under Magus) + Eiganjo land drop = 7. No win this turn. Line: Sisay fetches Eiganjo, Nature's Rhythm X=5 -> Solitude exiles Magus of the Moon (my combo and white mana need it gone). Can't pay Rhystic/Sentinel. Risk: P1 free counters with 7 treasures; Ranger-Captain sac.
+[1498.8] P0 -> #100.0 [Activate Captain Sisay]
+[1500.1] P1 -> yield
+[1501.3] P3 -> yield
+[1504.3] P0: Select a card from your library -> 2 [Eiganjo, Seat of the Empire #23]
+[1504.3] P0 HAND: Endurance; Finale of Devastation; Toph, the Blind Bandit; Grand Abolisher; Nature's Rhythm; Silence; Eiganjo, Seat of the Empire
+[1507.8] P0 -> #23.0 [Play land Eiganjo, Seat of the Empire] #35.m0 [Forest] #3.0 [Arbor Elf] #35 [Forest]
+[1510.8] P1 -> yield
+[1511.9] P3 -> yield
+[1511.9] P0 HAND: Endurance; Finale of Devastation; Toph, the Blind Bandit; Grand Abolisher; Nature's Rhythm; Silence
+[1515.1] P0 -> #35.m0 [Forest] #74.m0 [Snow-Covered Forest] #68.m0 [Savannah] #40.m0 [Gemstone Caverns] #38.m0 [Gaea's Cradle] #23.m0 [Eiganjo, Seat of the Empire] #62.0 [Nature's Rhythm]
+[1515.3] P0 HAND: Endurance; Finale of Devastation; Toph, the Blind Bandit; Grand Abolisher; Silence
+[1518.1] P0: Choose X for Nature's Rhythm -> 5
+[1521.0] P0: Nature's Rhythm (62) - Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle. (X=5) / Pay Mana Cost: {5}{… -> ok [pay automatically with your floating mana]
+[1523.6] P1: Select order for simultaneous abilities [first in your list = Resolve first] -> ok
+[1526.5] P0 -> pass
+[1527.9] P1 -> yield
+[1530.1] P3 -> yield
+[1532.4] P0: Esper Sentinel (126) / Esper Sentinel (126) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[1535.4] P0 -> pass
+[1538.1] P0: Rhystic Study (171) / Rhystic Study (171) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[1538.1] P1 HAND: Underworld Breach; Demonic Consultation; Mnemonic Betrayal; Borne Upon a Wind; Lotus Petal; Silence; Birgi, God of Storytelling
+[1539.0] P1: Do you want to draw a  card? -> ok [Yes]
+[1541.5] P0 -> pass
+[1541.6] P1 HAND: Underworld Breach; Demonic Consultation; Mnemonic Betrayal; Borne Upon a Wind; Lotus Petal; Silence; Birgi, God of Storytelling; Rograkh, Son of Rohgahh; Vampiric Tutor
+[1544.0] P1: The Queen of Dale (188) / Discard 1 card(s) -> #148 [Lotus Petal]
+[1547.1] P0 -> pass
+[1550.0] P0: Select a card from your library -> 26 [Solitude]
+[1553.2] P0: Solitude (77) - When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. [Zone Changer: Solitude (… -> #352 [Magus of the Moon]
+[1555.9] P0 -> pass
+[1555.9] P1 HAND: Underworld Breach; Demonic Consultation; Mnemonic Betrayal; Borne Upon a Wind; Silence; Birgi, God of Storytelling; Rograkh, Son of Rohgahh; Vampiric Tutor
+[1560.7] P1 -> yield
+[1563.9] P3 REASON: Sisay used Nature's Rhythm (X=5) to put Solitude into play, and its ETB exiles my Magus of the Moon. I have no mana (I tapped out for Winota on my turn), so I cannot respond, and Ranger's sacrifice does not stop an ability. Losing Magus removes my colour lock, so their lands and Cradle return to full strength. Next turn: Winota is still in play. Solitude is a 3/2 lifelink flash creature and a real blocker. Ragavan and Signal Pest are in hand. I need to keep Winota alive. Saying nothing.
+[1564.0] P3 -> yield
+[1628.1] P0 -> pass
+[1631.1] P0: Select creatures to attack P1 BlueFarm or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1635.7] P0 -> yield
+[1667.9] P1 -> pass
+[1668.0] P1 HAND: Underworld Breach; Demonic Consultation; Mnemonic Betrayal; Borne Upon a Wind; Silence; Birgi, God of Storytelling; Rograkh, Son of Rohgahh; Vampiric Tutor; Arcane Signet
+[1670.5] P1 -> #122.0 [Cast Demonic Consultation] #417.m0 [Treasure Token] b
+[1673.9] P3 -> yield
+[1678.1] P0 -> pass
+[1684.3] P1 HAND: Underworld Breach; Mnemonic Betrayal; Borne Upon a Wind; Silence; Birgi, God of Storytelling; Rograkh, Son of Rohgahh; Vampiric Tutor; Arcane Signet
+[1685.3] P1: Choose a card name -> =Otawara, Soaring City
+[1685.7] P1 HAND: Underworld Breach; Mnemonic Betrayal; Borne Upon a Wind; Silence; Birgi, God of Storytelling; Rograkh, Son of Rohgahh; Vampiric Tutor; Arcane Signet; Otawara, Soaring City
+[1701.0] P1 -> #109.0 [Cast Birgi, God of Storytelling] #196.m1 [Volcanic Island] #104.m0 [Ancient Tomb]
+[1704.3] P3 -> yield
+[1709.2] P0 -> pass
+[1709.3] P1 HAND: Underworld Breach; Mnemonic Betrayal; Borne Upon a Wind; Silence; Rograkh, Son of Rohgahh; Vampiric Tutor; Arcane Signet; Otawara, Soaring City
+[1710.8] P1 -> #173.0 [Cast Rograkh, Son of Rohgahh]
+[1710.9] P1 HAND: Underworld Breach; Mnemonic Betrayal; Borne Upon a Wind; Silence; Vampiric Tutor; Arcane Signet; Otawara, Soaring City
+[1712.4] P1 -> pass pass
+[1713.5] P3 -> yield
+[1717.0] P0 -> pass
+[1719.8] P0 -> pass
+[1721.2] P1 -> pass
+[1723.3] P1: Select creatures to attack P2 RogThras or select player/card you wish to attack. -> p2 [RogThras] #200 [Kraum, Ludevic's Opus] ok
+[1724.4] P1 -> pass
+[1727.1] P1 -> pass
+[1728.6] P3 -> yield
+[1733.1] P0 -> yield
+[1734.0] P1: Pay 1 life? -> ok [Yes]
+[1734.1] P1 HAND: Underworld Breach; Mnemonic Betrayal; Borne Upon a Wind; Silence; Vampiric Tutor; Arcane Signet; Otawara, Soaring City; Force of Will
+[1740.2] P1 REASON: Turn 6 (mine). Demonic Consultation for Otawara exiled 50+ cards from my library, which is now 23 cards. Watch decking: Tymna, Rhystic, Kraum and Queen all draw me cards. Drew Force of Will. Otawara (in hand) is an instant-speed bounce: channel is an ability, so Deafening Silence does not stop it; with Kraum, Tymna and Birgi it costs U. Deafening Silence limits me to one noncreature spell per turn, so I hold Force of Will and Silence for their turn. Kraum hit RogThras to 15. Board: Kraum, Tymna, Birgi, Rograkh, Queen, Sentinel, Human token, Tithe, Rhystic, 6 Treasures. Opponents: Winota 4/4 on battlefield, Solitude, Ranger-Captain, Sisay, Shang-Chi, Arbor Elf, RogThras with Thrasios, Six. Plan: attack RogThras with Kraum each turn; answer Winota or Ashaya-style combo at instant speed. Nothing to say to the table.
+[1740.4] P1 -> yield
+[1742.7] P1: Cleanup Phase / Select 1 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #105 [Arcane Signet]
+[1742.8] P2 HAND: Brain Freeze; Candelabra of Tawnos; Magus of the Candelabra; Samut, Tyrant of Naktamun; Expedition Map; Samut, Hazoret's Champion
+[1761.5] P2 -> pass
+[1761.6] P2 HAND: Brain Freeze; Candelabra of Tawnos; Magus of the Candelabra; Samut, Tyrant of Naktamun; Expedition Map; Samut, Hazoret's Champion; Oboro Breezecaller
+[1804.5] P2 -> pass cancel
+[1806.5] P3 -> yield
+[1810.6] P0 -> yield
+[1810.7] P1 HAND: Underworld Breach; Mnemonic Betrayal; Borne Upon a Wind; Silence; Vampiric Tutor; Otawara, Soaring City; Force of Will
+[1812.4] P1 -> yield
+[1816.9] P2 REASON: Going for Cradle: Map fetches Cradle, cast Breezecaller+Magus+Samut so Cradle>=6, then Breezecaller/Talon Gates loop for infinite mana. Rationale: Kraum has 16 cmdr dmg on me, waiting loses; BlueFarm's combo pieces mostly exiled by own Consultation; P0 and P3 tapped out. Silent.
+[1817.2] P2 -> #230.0 [Cast Expedition Map] #216.m0 [Chrome Mox] r
+[1817.3] P2 HAND: Brain Freeze; Candelabra of Tawnos; Magus of the Candelabra; Samut, Tyrant of Naktamun; Samut, Hazoret's Champion; Oboro Breezecaller
+[1819.2] P2 -> resolve
+[1821.0] P3 -> yield
+[1824.0] P0 -> yield
+[1826.8] P1 -> yield
+[1828.5] P2: Esper Sentinel (126) / Esper Sentinel (126) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[1830.3] P2: Rhystic Study (171) / Rhystic Study (171) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[1830.3] P1 HAND: Underworld Breach; Mnemonic Betrayal; Borne Upon a Wind; Silence; Vampiric Tutor; Otawara, Soaring City; Force of Will; Command Tower
+[1832.2] P1: Do you want to draw a  card? -> ok [Yes]
+[1832.3] P1 HAND: Underworld Breach; Mnemonic Betrayal; Borne Upon a Wind; Silence; Vampiric Tutor; Otawara, Soaring City; Force of Will; Command Tower; Ranger-Captain of Eos; Bloodstained Mire
+[1836.4] P1: The Queen of Dale (188) / Discard 1 card(s) -> #154 [Mnemonic Betrayal]
+[1839.0] P2 -> #230.0 [Activate Expedition Map] #203.m0 [Ancient Tomb]
+[1840.6] P2: Sacrifice Expedition Map? -> ok [Yes]
+[1841.7] P3 -> yield
+[1845.5] P0 -> yield
+[1845.5] P1 HAND: Underworld Breach; Borne Upon a Wind; Silence; Vampiric Tutor; Otawara, Soaring City; Force of Will; Command Tower; Ranger-Captain of Eos; Bloodstained Mire
+[1846.9] P1 -> yield
+[1849.3] P2: Select a card from your library -> 8 [Gaea's Cradle #240]
+[1849.4] P2 HAND: Brain Freeze; Candelabra of Tawnos; Magus of the Candelabra; Samut, Tyrant of Naktamun; Samut, Hazoret's Champion; Oboro Breezecaller; Gaea's Cradle
+[1855.6] P2 -> #252.0 [Cast Magus of the Candelabra] #288.m1 [Taiga]
+[1869.7] P1: Select order for simultaneous abilities [first in your list = Resolve first] -> 0,1 [Kraum, Ludevic's Opus: Whenever an opponent casts their second spell each turn, …; Rhystic Study: Whenever an opponent casts a spell, you may draw a card unless th…]
+[1869.7] P2 HAND: Brain Freeze; Candelabra of Tawnos; Samut, Tyrant of Naktamun; Samut, Hazoret's Champion; Oboro Breezecaller; Gaea's Cradle
+[1872.8] P2 -> resolve cancel
+[1873.9] P3 -> yield
+[1879.1] P0 -> yield
+[1882.2] P1 -> #135.0 [Cast Force of Will] #116.m0 [Chrome Mox] u #420.m0 [Treasure Token] u #158.m0 [Mox Opal] w #183.m0 [Spire of Industry] #423.m0 [Treasure Token]
+[1882.3] P1 !! '#116.m0' is not a valid answer here. Dropped the rest of your sequence: u #420.m0 u #158.m0 w #183.m0 #423.m0
+[1882.3] P1 HAND: Underworld Breach; Borne Upon a Wind; Silence; Vampiric Tutor; Otawara, Soaring City; Command Tower; Ranger-Captain of Eos; Bloodstained Mire
+[1883.9] P1: Select target spell -> ok
+[1885.4] P1: Force of Will (135) - Counter Magus of the Candelabra (252). / Pay Mana Cost: {3}{U}{U} -> ok [pay automatically using [Chrome Mox#116, Mox Opal#158, Treasure Token#441, Treas…]
+[1887.1] P1 -> yield
+[1894.7] P2 !! An opponent acted, so the rest of your sequence was dropped: cancel
+[1896.3] P2 -> pass
+[1897.3] P3 -> yield
+[1901.2] P0 -> yield
+[1902.9] P2 -> pass
+[1905.5] P2 -> pass cancel
+[1905.6] P2 !! 'cancel' is not an available action now.
+[1907.4] P2 -> pass
+[1909.2] P2: Rhystic Study (171) / Rhystic Study (171) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[1909.2] P1 HAND: Underworld Breach; Borne Upon a Wind; Silence; Vampiric Tutor; Otawara, Soaring City; Command Tower; Ranger-Captain of Eos; Bloodstained Mire; Necropotence
+[1911.3] P1: Do you want to draw a  card? -> cancel [No]
+[1916.7] P2 -> #274.0 [Cast Samut, Tyrant of Naktamun] #292.m0 [Tropical Island] #289.m0 [Talon Gates of Madara]
+[1917.9] P3 -> yield
+[1920.7] P0 -> yield
+[1922.3] P1 -> pass
+[1924.0] P2: Rhystic Study (171) / Rhystic Study (171) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[1925.0] P1: Do you want to draw a  card? -> cancel [No]
+[1926.8] P1 -> yield
+[1926.9] P2 HAND: Brain Freeze; Candelabra of Tawnos; Samut, Hazoret's Champion; Oboro Breezecaller; Gaea's Cradle
+[1928.8] P2 -> #265.0 [Cast Oboro Breezecaller] #262.m0 [Mox Diamond] u #217.m0 [City of Brass] g
+[1930.4] P3 -> yield
+[1941.1] TALK P0 Sisay opens a conversation (P2's turn 6, Main phase, precombat, Rhystic Study on the stack).
+[1941.1] TALK P0 Sisay: "P1: Oboro Breezecaller is the win. P2 tutored Gaea's Cradle and has Talon Gates in play — Breezecaller + Cradle + Gates is infinite mana into Thrasios this turn. I'm tapped out; counter it if you can."
+[1941.1] P2 HAND: Brain Freeze; Candelabra of Tawnos; Samut, Hazoret's Champion; Gaea's Cradle
+[1960.4] TALK The conversation ends (nobody has more to say). P0 now has to decide.
+[1964.0] P0 REASON: Oboro Breezecaller on the stack is P2's win piece with Cradle in hand and Talon Gates. I have no answer (tapped out; Silence needs W). Warned P1 to counter. Passing.
+[1964.2] P0 -> pass
+[1966.9] P1 -> pass
+[1968.2] P3 -> yield
+[1970.5] P2: Rhystic Study (171) / Rhystic Study (171) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[1971.6] P1: Do you want to draw a  card? -> cancel [No]
+[1974.7] P0 -> pass
+[1975.8] P1 -> pass
+[1980.3] P0 -> pass
+[1981.6] P1 -> pass
+[1985.5] P2 -> #240.0 [Play land Gaea's Cradle]
+[1985.6] P2 HAND: Brain Freeze; Candelabra of Tawnos; Samut, Hazoret's Champion
+[1989.0] P2 -> #273.0 [Cast Samut, Hazoret's Champion] #253.m0 [Mana Confluence] r #240.m0 [Gaea's Cradle]
+[1989.2] P2 HAND: Brain Freeze; Candelabra of Tawnos
+[1992.3] P2 -> pass
+[1995.1] P3 -> yield
+[1999.1] P0 -> pass
+[2003.0] P1 -> #163.0 [Activate Otawara, Soaring City] #265 [Oboro Breezecaller] #420.m0 [Treasure Token] u
+[2033.5] P2 -> #265.0 [Activate Oboro Breezecaller]
+[2035.8] P2: Oboro Breezecaller (265) - {2}, Return a land you control to its owner's hand: Untap target land. / Select target land -> #240 [Gaea's Cradle]
+[2037.6] P2: Oboro Breezecaller (265) - {2}, Return a land you control to its owner's hand: Untap target land. / Pay Mana Cost: {2} -> ok [pay automatically with your floating mana]
+[2040.8] P2: Oboro Breezecaller (265) /  - {2}, Return a land you control to its owner's hand: Untap target land. / Return 1 land card(s) to Hand -> #253 [Mana Confluence]
+[2042.4] P3 -> yield
+[2046.8] P0 -> pass
+[2046.9] P2 HAND: Brain Freeze; Candelabra of Tawnos; Mana Confluence
+[2049.6] P2 -> #240.m0 [Gaea's Cradle]
+[2054.1] P2 -> #265.0 [Activate Oboro Breezecaller] #240 [Gaea's Cradle] ok #217 [City of Brass] #240.m0 [Gaea's Cradle]
+[2054.2] P2 !! '#240.m0' is not an available action now.
+[2054.2] P2 HAND: Brain Freeze; Candelabra of Tawnos; Mana Confluence; City of Brass
+[2056.8] P2 -> pass
+[2058.0] P3 -> yield
+[2061.8] P0 -> pass
+[2064.6] P2 -> #240.m0 [Gaea's Cradle] #265.0 [Oboro Breezecaller] #240 [Gaea's Cradle] ok #288 [Taiga] pass #240.m0 [Gaea's Cradle]
+[2067.9] P3 -> yield
+[2070.8] P0 -> pass
+[2071.0] P2 HAND: Brain Freeze; Candelabra of Tawnos; Mana Confluence; City of Brass; Taiga
+[2088.6] P2 -> #265.0 [Activate Oboro Breezecaller] #240 [Gaea's Cradle] ok #292 [Tropical Island] pass #240.m0 [Gaea's Cradle] #265.0 [Oboro Breezecaller] #240 [Gaea's Cradle] ok #203 [Ancient Tomb] pass #240.m0 [Gaea's Cradle]
+[2103.5] P3 REASON: RogThras is looping Oboro Breezecaller with Gaea's Cradle and floating mana (11 and rising), with Samut giving haste to its creatures. Finale of Devastation (X 10 or more, creatures get +X/+X and haste) in its hand would be lethal to me. Its pool has 5 to 6 cards in hand. I have no counter. Ranger-Captain's sacrifice stops all opposing noncreature spells this turn, and it resolves before they can cast a sorcery, since the stack is not empty. The cost is a 3/3 body. I accept that. Winota stays. Saying nothing to the table, since they know what they have.
+[2103.7] P3 -> #379.0 [Activate Ranger-Captain of Eos]
+[2104.7] P3: Sacrifice Ranger-Captain of Eos? -> ok [Yes]
+[2107.4] P0 -> pass
+[2107.5] P2 !! An opponent acted, so the rest of your sequence was dropped: #240.m0 #265.0 #240 ok #203 pass #240.m0
+[2107.5] P2 HAND: Brain Freeze; Candelabra of Tawnos; Mana Confluence; City of Brass; Taiga; Tropical Island
+[2110.8] P2 -> pass
+[2112.5] P2 -> pass
+[2115.2] P0 -> pass
+[2126.5] P2 -> pass
+[2130.3] P0 -> pass
+[2130.4] P2 HAND: Brain Freeze; Candelabra of Tawnos; Mana Confluence; City of Brass; Taiga; Tropical Island; Oboro Breezecaller
+[2132.6] P2 -> pass
+[2137.8] P0 -> pass
+[2139.6] P2: Rhystic Study (171) / Rhystic Study (171) -  / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[2141.3] P2 -> pass
+[2148.1] P0 -> pass
+[2157.1] P2 -> #252.0 [Cast Magus of the Candelabra [from Graveyard]]
+[2158.7] P2: Choose optional costs [Optional Costs] (for Magus of the Candelabra #252 (Graveyard)) -> 0 [Retrace – Discard a land card]
+[2160.7] P2: Magus of the Candelabra - Creature 1 / 2 / Pay Mana Cost: {G} -> ok [pay automatically with your floating mana]
+[2162.4] P2: Magus of the Candelabra (252) - As an additional cost to cast this spell, discard a land card. / Select 1 more land to discard. -> #253 [Mana Confluence]
+[2162.8] P2 HAND: Brain Freeze; Candelabra of Tawnos; City of Brass; Taiga; Tropical Island; Oboro Breezecaller
+[2165.0] P2 -> pass ok pass
+[2171.5] P0 -> pass
+[2175.1] P0 -> pass
+[2180.4] P2 -> #252.0 [Activate Magus of the Candelabra]
+[2182.1] P2: Choose X for Magus of the Candelabra -> 1
+[2184.6] P2: Magus of the Candelabra (252) - {X}, {T}: Untap X target lands. / Select X target lands -> #289 [Talon Gates of Madara]
+[2186.4] P2: Magus of the Candelabra (252) - {X}, {T}: Untap X target lands. / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana] pass
+[2190.5] P0 -> pass
+[2193.3] P2 -> #265.0 [Cast Oboro Breezecaller] #289.m1 [Talon Gates of Madara] u
+[2195.1] P2: Talon Gates of Madara (289) - {1}, {T}: Add one mana of any color. / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[2196.9] P2: Oboro Breezecaller - Creature 1 / 1 / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[2197.0] P2 HAND: Brain Freeze; Candelabra of Tawnos; City of Brass; Taiga; Tropical Island
+[2199.1] P2 -> pass ok pass
+[2202.0] P0 -> pass
+[2205.4] P0 -> pass
+[2209.5] P2 -> #240.m0 [Gaea's Cradle] #265.0 [Oboro Breezecaller] #240 [Gaea's Cradle] ok #289 [Talon Gates of Madara] pass
+[2214.2] P0 -> resolve
+[2214.4] P2 HAND: Brain Freeze; Candelabra of Tawnos; City of Brass; Taiga; Tropical Island; Talon Gates of Madara
+[2218.4] P2 -> #289.0 [Activate Talon Gates of Madara]
+[2220.1] P2: Talon Gates of Madara (289) - {4}: Put Talon Gates of Madara from your hand onto the battlefield. / Pay Mana Cost: {4} -> ok [pay automatically with your floating mana]
+[2229.0] P0 -> nextturn
+[2229.1] P2 HAND: Brain Freeze; Candelabra of Tawnos; City of Brass; Taiga; Tropical Island
+[2231.6] P2: Talon Gates of Madara (289) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (289)] / Select up t… -> ok [OK - you have chosen NOTHING, so this picks no target]
+[2235.2] P2 -> pass
+[2240.4] P2 -> loop 30 until mana:80 '#240.m0' '#289.m0' '#265.0' '#240' ok '#289' pass '#289.0' ok ok pass
+[2240.4] P2 !! 'loop 30 until mana:80 '#240.m0' '#289.m0' '#265.0' '#240' ok '#289' pass '#289.0' ok ok pass' is not an available action now.
+[2243.2] P2 -> loop 30 until mana:80 #240.m0 [Gaea's Cradle] #289.m0 [Talon Gates of Madara] #265.0 [Oboro Breezecaller] #240 [Gaea's Cradle] ok #289 [Talon Gates of Madara] pass #289.0 [Talon Gates of Madara] ok ok pass
+[2245.1] P2 !! LOOP paused in repetition 1: the next answer in your loop, pass, does not fit this question. Answer it and the loop goes on, or send endloop to stop the loop here.
+[2251.2] P2: Talon Gates of Madara (289) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (289)] / Select up t… -> ok [OK - you have chosen NOTHING, so this picks no target]
+[2253.4] P2 !! LOOP paused in repetition 2: the next answer in your loop, pass, does not fit this question. Answer it and the loop goes on, or send endloop to stop the loop here.
+[2260.9] P2: Talon Gates of Madara (289) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (289)] / Select up t… -> endloop
+[2260.9] LOOP by P2 ended after 1 complete repetitions: you ended it.
+[2284.6] P2: Talon Gates of Madara (289) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (289)] / Select up t… -> ok [OK - you have chosen NOTHING, so this picks no target]
+[2286.9] P2 -> pass
+[2289.3] P2 -> #290.0 [Cast The Unbeatable Squirrel Girl [from Graveyard]] 0
+[2291.6] P2: The Unbeatable Squirrel Girl - Creature 4 / 4 / Pay Mana Cost: {1}{G}{G}{G} -> ok [pay automatically with your floating mana]
+[2293.4] P2: The Unbeatable Squirrel Girl (290) - As an additional cost to cast this spell, discard a land card. / Select 1 more land to discard. -> #217 [City of Brass]
+[2293.6] P2 HAND: Brain Freeze; Candelabra of Tawnos; Taiga; Tropical Island
+[2295.3] P2 -> pass ok pass
+[2298.4] P2 -> pass
+[2304.2] P2 -> #290.0 [Activate The Unbeatable Squirrel Girl] ok pass
+[2308.2] P2 -> #240.m0 [Gaea's Cradle] #290.0 [The Unbeatable Squirrel Girl] ok pass #290.0 [The Unbeatable Squirrel Girl] ok pass
+[2314.6] P2 -> #265.0 [Activate Oboro Breezecaller] #240 [Gaea's Cradle] ok #203 [Ancient Tomb] pass #240.m0 [Gaea's Cradle]
+[2316.1] P2 HAND: Brain Freeze; Candelabra of Tawnos; Taiga; Tropical Island; Ancient Tomb
+[2319.0] P2 -> #290.0 [Activate The Unbeatable Squirrel Girl] ok pass #290.0 [The Unbeatable Squirrel Girl] ok pass #290.0 [The Unbeatable Squirrel Girl] ok pass #290.0 [The Unbeatable Squirrel Girl] ok pass #290.0 [The Unbeatable Squirrel Girl] ok pass
+[3767.8] P2 -> pass
+[3807.9] P2: Select creatures to attack P3 Winota or select player/card you wish to attack. -> p1 [BlueFarm] #446 [Squirrel Token] #448 [Squirrel Token] #449 [Squirrel Token] #451 [Squirrel Token] #452 [Squirrel Token] #453 [Squirrel Token] #454 [Squirrel Token] #456 [Squirrel Token] #457 [Squirrel Token] #458 [Squirrel Token] #459 [Squirrel Token] #460 [Squirrel Token] #461 [Squirrel Token] #462 [Squirrel Token] #463 [Squirrel Token] #465 [Squirrel Token] #466 [Squirrel Token] #467 [Squirrel Token] #468 [Squirrel Token] #469 [Squirrel Token] #470 [Squirrel Token] #471 [Squirrel Token] #472 [Squirrel Token] #473 [Squirrel Token] #474 [Squirrel Token] #475 [Squirrel Token] #476 [Squirrel Token] #477 [Squirrel Token] #478 [Squirrel Token] #479 [Squirrel Token] #480 [Squirrel Token] #482 [Squirrel Token] #483 [Squirrel Token] #484 [Squirrel Token] #485 [Squirrel Token] #486 [Squirrel Token] #487 [Squirrel Token] #488 [Squirrel Token] #489 [Squirrel Token] #490 [Squirrel Token] #491 [Squirrel Token] #492 [Squirrel Token] #493 [Squirrel Token] #494 [Squirrel Token] #495 [Squirrel Token] #496 [Squirrel Token] #497 [Squirrel Token] #498 [Squirrel Token] #499 [Squirrel Token] #500 [Squirrel Token] #501 [Squirrel Token] #502 [Squirrel Token] #503 [Squirrel Token] #504 [Squirrel Token] #505 [Squirrel Token] #506 [Squirrel Token] #507 [Squirrel Token] #508 [Squirrel Token] #509 [Squirrel Token] #510 [Squirrel Token] #511 [Squirrel Token] #512 [Squirrel Token] #513 [Squirrel Token] #515 [Squirrel Token] #516 [Squirrel Token] #517 [Squirrel Token] #518 [Squirrel Token] #519 [Squirrel Token] #520 [Squirrel Token] #521 [Squirrel Token] #522 [Squirrel Token] #523 [Squirrel Token] #524 [Squirrel Token] #525 [Squirrel Token] #526 [Squirrel Token] #527 [Squirrel Token] #528 [Squirrel Token] #529 [Squirrel Token] #530 [Squirrel Token] #531 [Squirrel Token] #532 [Squirrel Token] #533 [Squirrel Token] #534 [Squirrel Token] #535 [Squirrel Token] #536 [Squirrel Token] #537 [Squirrel Token] #538 [Squirrel Token] #539 [Squirrel Token] #540 [Squirrel Token] #541 [Squirrel Token] #542 [Squirrel Token] #543 [Squirrel Token] #544 [Squirrel Token] #545 [Squirrel Token] #546 [Squirrel Token] #547 [Squirrel Token] #548 [Squirrel Token] #549 [Squirrel Token] #550 [Squirrel Token] #551 [Squirrel Token] #552 [Squirrel Token] #553 [Squirrel Token] #554 [Squirrel Token] #555 [Squirrel Token] #556 [Squirrel Token] #557 [Squirrel Token] #558 [Squirrel Token] #559 [Squirrel Token] #560 [Squirrel Token] #561 [Squirrel Token] #562 [Squirrel Token] #563 [Squirrel Token] #564 [Squirrel Token] #565 [Squirrel Token] #566 [Squirrel Token] #567 [Squirrel Token] #568 [Squirrel Token] #569 [Squirrel Token] #570 [Squirrel Token] #571 [Squirrel Token] #572 [Squirrel Token] #573 [Squirrel Token] #574 [Squirrel Token] #575 [Squirrel Token] #576 [Squirrel Token] #577 [Squirrel Token] #578 [Squirrel Token] #580 [Squirrel Token] #581 [Squirrel Token] #582 [Squirrel Token] #583 [Squirrel Token] #584 [Squirrel Token] #585 [Squirrel Token] #586 [Squirrel Token] #587 [Squirrel Token] #588 [Squirrel Token] #589 [Squirrel Token] #590 [Squirrel Token] #591 [Squirrel Token] #592 [Squirrel Token] #593 [Squirrel Token] #594 [Squirrel Token] #595 [Squirrel Token] #596 [Squirrel Token] #597 [Squirrel Token] #598 [Squirrel Token] #599 [Squirrel Token] #600 [Squirrel Token] #601 [Squirrel Token] #602 [Squirrel Token] #603 [Squirrel Token] #604 [Squirrel Token] #605 [Squirrel Token] #606 [Squirrel Token] #607 [Squirrel Token] #608 [Squirrel Token] #609 [Squirrel Token] #610 [Squirrel Token] #611 [Squirrel Token] #612 [Squirrel Token] #613 [Squirrel Token] #614 [Squirrel Token] #615 [Squirrel Token] #616 [Squirrel Token] #617 [Squirrel Token] #618 [Squirrel Token] #619 [Squirrel Token] #620 [Squirrel Token] #621 [Squirrel Token] #622 [Squirrel Token] #623 [Squirrel Token] #624 [Squirrel Token] #625 [Squirrel Token] #626 [Squirrel Token] #627 [Squirrel Token] #628 [Squirrel Token] #629 [Squirrel Token] #630 [Squirrel Token] #631 [Squirrel Token] #632 [Squirrel Token] #633 [Squirrel Token] #634 [Squirrel Token] #635 [Squirrel Token] #636 [Squirrel Token] #637 [Squirrel Token] #638 [Squirrel Token] #639 [Squirrel Token] #640 [Squirrel Token]
+[3826.1] P2: Select creatures to attack P1 BlueFarm or select player/card you wish to attack. -> p0 [Sisay] #641 [Squirrel Token] #642 [Squirrel Token] #643 [Squirrel Token] #644 [Squirrel Token] #645 [Squirrel Token] #646 [Squirrel Token] #647 [Squirrel Token] #648 [Squirrel Token] #649 [Squirrel Token] #650 [Squirrel Token] #651 [Squirrel Token] #652 [Squirrel Token] #653 [Squirrel Token] #654 [Squirrel Token] #655 [Squirrel Token] #656 [Squirrel Token] #657 [Squirrel Token] #658 [Squirrel Token] #659 [Squirrel Token] #660 [Squirrel Token] #661 [Squirrel Token] #662 [Squirrel Token] #663 [Squirrel Token] #664 [Squirrel Token] #665 [Squirrel Token] #666 [Squirrel Token] #667 [Squirrel Token] #668 [Squirrel Token] #669 [Squirrel Token] #670 [Squirrel Token] #671 [Squirrel Token] #672 [Squirrel Token] #673 [Squirrel Token] #674 [Squirrel Token] #675 [Squirrel Token] #676 [Squirrel Token] #677 [Squirrel Token] #678 [Squirrel Token] #679 [Squirrel Token] #680 [Squirrel Token] #681 [Squirrel Token] #682 [Squirrel Token] #683 [Squirrel Token] #684 [Squirrel Token] #685 [Squirrel Token] #686 [Squirrel Token] #687 [Squirrel Token] #688 [Squirrel Token] #689 [Squirrel Token] #690 [Squirrel Token] #691 [Squirrel Token] #692 [Squirrel Token] #693 [Squirrel Token] #694 [Squirrel Token] #695 [Squirrel Token] #696 [Squirrel Token] #697 [Squirrel Token] #698 [Squirrel Token] #699 [Squirrel Token] #700 [Squirrel Token] #701 [Squirrel Token] #702 [Squirrel Token] #703 [Squirrel Token] #704 [Squirrel Token] #705 [Squirrel Token] #706 [Squirrel Token] #707 [Squirrel Token] #709 [Squirrel Token] #710 [Squirrel Token] #711 [Squirrel Token] #712 [Squirrel Token] #713 [Squirrel Token] #714 [Squirrel Token] #715 [Squirrel Token] #716 [Squirrel Token] #717 [Squirrel Token] #718 [Squirrel Token] #719 [Squirrel Token] #720 [Squirrel Token] #721 [Squirrel Token] #722 [Squirrel Token] #723 [Squirrel Token] #724 [Squirrel Token] #725 [Squirrel Token] #726 [Squirrel Token] #727 [Squirrel Token] #728 [Squirrel Token] #729 [Squirrel Token] #730 [Squirrel Token] #731 [Squirrel Token] #732 [Squirrel Token] #733 [Squirrel Token] #734 [Squirrel Token] #735 [Squirrel Token] #736 [Squirrel Token] #737 [Squirrel Token] #738 [Squirrel Token] #739 [Squirrel Token] #740 [Squirrel Token] #741 [Squirrel Token] #742 [Squirrel Token] #743 [Squirrel Token] #744 [Squirrel Token] #745 [Squirrel Token] #746 [Squirrel Token] #747 [Squirrel Token] #748 [Squirrel Token] #749 [Squirrel Token] #750 [Squirrel Token] #751 [Squirrel Token] #752 [Squirrel Token] #753 [Squirrel Token] #754 [Squirrel Token] #755 [Squirrel Token] #756 [Squirrel Token] #757 [Squirrel Token] #758 [Squirrel Token] #759 [Squirrel Token] #760 [Squirrel Token] #761 [Squirrel Token] #762 [Squirrel Token] #763 [Squirrel Token] #764 [Squirrel Token] #765 [Squirrel Token] #766 [Squirrel Token] #767 [Squirrel Token] #768 [Squirrel Token] #769 [Squirrel Token] #770 [Squirrel Token] #771 [Squirrel Token] #772 [Squirrel Token] #773 [Squirrel Token] #774 [Squirrel Token] #775 [Squirrel Token] #776 [Squirrel Token] #777 [Squirrel Token] #778 [Squirrel Token] #779 [Squirrel Token] #780 [Squirrel Token] p3 [Winota] #781 [Squirrel Token] #782 [Squirrel Token] #783 [Squirrel Token] #784 [Squirrel Token] #785 [Squirrel Token] #786 [Squirrel Token] #787 [Squirrel Token] #788 [Squirrel Token] #789 [Squirrel Token] #790 [Squirrel Token] #791 [Squirrel Token] #792 [Squirrel Token] #793 [Squirrel Token] #794 [Squirrel Token] #795 [Squirrel Token] #796 [Squirrel Token] #797 [Squirrel Token] #798 [Squirrel Token] #799 [Squirrel Token] #800 [Squirrel Token] #801 [Squirrel Token] #802 [Squirrel Token] #803 [Squirrel Token] #804 [Squirrel Token] #805 [Squirrel Token] #806 [Squirrel Token] #807 [Squirrel Token] #808 [Squirrel Token] #809 [Squirrel Token] #810 [Squirrel Token] #811 [Squirrel Token] #812 [Squirrel Token] #813 [Squirrel Token] #814 [Squirrel Token] #815 [Squirrel Token] #816 [Squirrel Token] #817 [Squirrel Token] #818 [Squirrel Token] #819 [Squirrel Token] #820 [Squirrel Token] #821 [Squirrel Token] #822 [Squirrel Token] #823 [Squirrel Token] #824 [Squirrel Token] #825 [Squirrel Token] #826 [Squirrel Token] #827 [Squirrel Token] #828 [Squirrel Token] #829 [Squirrel Token] #830 [Squirrel Token] #831 [Squirrel Token] #832 [Squirrel Token] #833 [Squirrel Token] #834 [Squirrel Token] #835 [Squirrel Token] #836 [Squirrel Token] #837 [Squirrel Token] #838 [Squirrel Token] #839 [Squirrel Token] #840 [Squirrel Token] #841 [Squirrel Token] #842 [Squirrel Token] #843 [Squirrel Token] #844 [Squirrel Token] #845 [Squirrel Token] #846 [Squirrel Token] #847 [Squirrel Token] #848 [Squirrel Token] #849 [Squirrel Token] #850 [Squirrel Token] #851 [Squirrel Token] #852 [Squirrel Token] #853 [Squirrel Token] #854 [Squirrel Token] #855 [Squirrel Token] #856 [Squirrel Token] #857 [Squirrel Token] #858 [Squirrel Token] #859 [Squirrel Token] #860 [Squirrel Token] #861 [Squirrel Token] #862 [Squirrel Token] #863 [Squirrel Token] #864 [Squirrel Token] #865 [Squirrel Token] #866 [Squirrel Token] #867 [Squirrel Token] #868 [Squirrel Token] #869 [Squirrel Token] #870 [Squirrel Token] #871 [Squirrel Token] #872 [Squirrel Token] #873 [Squirrel Token] #874 [Squirrel Token] #875 [Squirrel Token] #876 [Squirrel Token] #877 [Squirrel Token] #878 [Squirrel Token] #879 [Squirrel Token] #880 [Squirrel Token] #881 [Squirrel Token] #882 [Squirrel Token] #883 [Squirrel Token] #884 [Squirrel Token] #885 [Squirrel Token] #886 [Squirrel Token] #887 [Squirrel Token] #888 [Squirrel Token] #889 [Squirrel Token] #890 [Squirrel Token] #891 [Squirrel Token] #892 [Squirrel Token] #893 [Squirrel Token] #894 [Squirrel Token] #895 [Squirrel Token] #896 [Squirrel Token] #897 [Squirrel Token] #898 [Squirrel Token] #899 [Squirrel Token] #900 [Squirrel Token] #901 [Squirrel Token] #902 [Squirrel Token] #903 [Squirrel Token] #904 [Squirrel Token] #905 [Squirrel Token] #906 [Squirrel Token] #907 [Squirrel Token] #908 [Squirrel Token] #909 [Squirrel Token] #910 [Squirrel Token] #911 [Squirrel Token] #912 [Squirrel Token] #913 [Squirrel Token] #914 [Squirrel Token] #915 [Squirrel Token] #916 [Squirrel Token] #917 [Squirrel Token] #918 [Squirrel Token] #919 [Squirrel Token] #920 [Squirrel Token] #921 [Squirrel Token] #922 [Squirrel Token] #923 [Squirrel Token] #924 [Squirrel Token] #925 [Squirrel Token] #926 [Squirrel Token] #927 [Squirrel Token] #928 [Squirrel Token] #929 [Squirrel Token] #930 [Squirrel Token] #931 [Squirrel Token] #932 [Squirrel Token] #933 [Squirrel Token] #934 [Squirrel Token] #935 [Squirrel Token] #936 [Squirrel Token] #937 [Squirrel Token] #938 [Squirrel Token] #939 [Squirrel Token] #940 [Squirrel Token] #941 [Squirrel Token] #942 [Squirrel Token] #943 [Squirrel Token] #944 [Squirrel Token] #945 [Squirrel Token] #946 [Squirrel Token] #947 [Squirrel Token] #948 [Squirrel Token] #949 [Squirrel Token] #950 [Squirrel Token] #951 [Squirrel Token] #952 [Squirrel Token] #953 [Squirrel Token] #954 [Squirrel Token] #955 [Squirrel Token] #956 [Squirrel Token] #957 [Squirrel Token] #958 [Squirrel Token] #959 [Squirrel Token] #960 [Squirrel Token] #961 [Squirrel Token] #962 [Squirrel Token] #963 [Squirrel Token] #964 [Squirrel Token]
+[3846.4] P2: Select creatures to attack P3 Winota or select player/card you wish to attack. -> ok [finish declaring attackers]
+[3941.4] P3 GIVES UP: Interface failure: every wait and table call now returns an oversized result that is saved to a file I am not allowed to read. The end of that output holds the answer code for my current decision, so I cannot answer any prompt. Five waits and a table call all failed the same way, and a wrong code is rejected. Stopping here, not because I am behind.
+[3975.2] P0 GIVES UP: The declare-blockers prompt against hundreds of Squirrel tokens is too large to display; the answer code is cut off, so I cannot answer any decision. The attack is lethal regardless of blocks.
+[3977.4] P1 HAND: Underworld Breach; Borne Upon a Wind; Silence; Vampiric Tutor; Command Tower; Ranger-Captain of Eos; Bloodstained Mire; Necropotence
+[4066.6] P1 GIVES UP: Technical failure, not a game decision: since my channel of Otawara, every wait and table call returns a 101,316-character result that the harness saves to a file I am not allowed to open, so I cannot read the current prompt or its answer code. Six act, say and wait attempts with wrong or unknown codes failed. I cannot answer any decision, so I cannot keep playing.
+[4271.1] P2 REASON: Stuck: outputs too large to see answer code. Trying to find a way to continue.
+[4625.6] P2 REASON: ORGANIZER, NOT THE PILOT: every prompt of this combat is longer than a pilot's agent can show, so no pilot could read an answer code. P3, P0 and P1 conceded for that reason, and P2's pilot stopped while it had priority with its attack declared and not blocked. The organizer passes priority for P2, and decides nothing else.
+[4625.7] P2 -> pass
+[4629.3] TALK P3 Winota CONCEDES and leaves the game.
+[4633.0] TALK P0 Sisay CONCEDES and leaves the game.
+[4636.6] TALK P1 BlueFarm CONCEDES and leaves the game.
+[4636.9] GAME OVER Winner: P2 RogThras Turn 6.
+P0 Sisay has conceded
+P1 BlueFarm has conceded
+P2 RogThras has won because all opponents have lost
+P3 Winota has conceded
+OUTCOME P0 Sisay: loss
+OUTCOME P1 BlueFarm: loss
+OUTCOME P2 RogThras: win
+OUTCOME P3 Winota: loss
+
+P0 Sisay: decisions 142, tokens executed 173, timeouts 0, conceded
+P1 BlueFarm: decisions 114, tokens executed 145, timeouts 0, conceded
+P2 RogThras: decisions 156, tokens executed 784, timeouts 0
+P3 Winota: decisions 107, tokens executed 119, timeouts 0, conceded
+
+[4636.9] TALK P1 BlueFarm CONCEDES and leaves the game.

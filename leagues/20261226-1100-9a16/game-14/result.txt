@@ -1,0 +1,14 @@
+Winner: P0 Yuriko Turn 8.
+P0 Yuriko has won due to effect of 'Thassa's Oracle'
+P1 Sisay has lost because an opponent has won by spell 'Thassa's Oracle'
+P2 Winota has lost because an opponent has won by spell 'Thassa's Oracle'
+P3 Kinnan has lost because an opponent has won by spell 'Thassa's Oracle'
+OUTCOME P0 Yuriko: win
+OUTCOME P1 Sisay: loss
+OUTCOME P2 Winota: loss
+OUTCOME P3 Kinnan: loss
+
+P0 Yuriko: decisions 122, tokens executed 147, timeouts 0
+P1 Sisay: decisions 74, tokens executed 84, timeouts 0
+P2 Winota: decisions 38, tokens executed 46, timeouts 0
+P3 Kinnan: decisions 98, tokens executed 107, timeouts 0

@@ -1,0 +1,1243 @@
+MULLIGAN: P0 Kinnan has mulliganed down to 7 cards.
+MULLIGAN: P1 RogSi has mulliganed down to 7 cards.
+MULLIGAN: P2 RogSi has mulliganed down to 7 cards.
+MULLIGAN: P3 Sisay has mulliganed down to 7 cards.
+MULLIGAN: P0 Kinnan has kept a hand of 7 cards
+MULLIGAN: P1 RogSi has kept a hand of 7 cards
+MULLIGAN: P2 RogSi has kept a hand of 7 cards
+MULLIGAN: P3 Sisay has kept a hand of 7 cards
+TURN: Turn 1 (P0 Kinnan)
+PHASE: P0 Kinnan's Main phase, precombat
+LIFE: Life: P0 Kinnan 40 > 38
+EFFECT_REPLACED: As Breeding Pool enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: P0 Kinnan played Breeding Pool (11)
+MANA: Breeding Pool (11) - {T}: Add {G}.
+STACK_ADD: P0 Kinnan cast Elvish Mystic
+STACK_RESOLVE: Elvish Mystic - Creature 1 / 1
+TURN: Turn 1 (P1 RogSi)
+PHASE: P1 RogSi's Main phase, precombat
+LAND: P1 RogSi played Flooded Strand (136)
+LIFE: Life: P1 RogSi 40 > 39
+ZONE_CHANGE: Flooded Strand (136) was put into Graveyard from Battlefield.
+STACK_ADD: P1 RogSi activated Flooded Strand
+STACK_RESOLVE: Flooded Strand (136) - P1 RogSi searches their library for a Plains or Island card, puts it onto the battlefield, then shuffles.
+STACK_ADD: P1 RogSi cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+STACK_ADD: P1 RogSi cast Paradise Mantle
+STACK_RESOLVE: Paradise Mantle
+MANA: Underground Sea (189) - {T}: Add {U}.
+STACK_ADD: P1 RogSi activated Paradise Mantle targeting [Rograkh, Son of Rohgahh (202)]
+STACK_RESOLVE: Paradise Mantle (168) - Attach Paradise Mantle (168) to Rograkh, Son of Rohgahh (202).
+STACK_ADD: P1 RogSi cast Mox Opal
+STACK_RESOLVE: Mox Opal
+STACK_ADD: P1 RogSi cast Lotus Petal
+STACK_RESOLVE: Lotus Petal
+TURN: Turn 1 (P2 RogSi)
+PHASE: P2 RogSi's Main phase, precombat
+EFFECT_REPLACED: As Watery Grave enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: P2 RogSi played Watery Grave (297)
+STACK_ADD: P2 RogSi cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 1 (P3 Sisay)
+PHASE: P3 Sisay's Main phase, precombat
+LAND: P3 Sisay played Yavimaya, Cradle of Growth (401)
+MANA: Yavimaya, Cradle of Growth (401) - {T}: Add {G}.
+STACK_ADD: P3 Sisay cast Sol Ring
+STACK_RESOLVE: Sol Ring
+MANA: Sol Ring (379) - {T}: Add {C}{C}.
+STACK_ADD: P3 Sisay cast Marvin, Murderous Mimic
+STACK_RESOLVE: Marvin, Murderous Mimic - Creature 2 / 2
+TURN: Turn 2 (P0 Kinnan)
+PHASE: P0 Kinnan's Main phase, precombat
+LAND: P0 Kinnan played Tropical Island (90)
+MANA: Breeding Pool (11) - {T}: Add {G}.
+MANA: Tropical Island (90) - {T}: Add {U}.
+STACK_ADD: P0 Kinnan cast Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+MANA: Elvish Mystic (27) - {T}: Add {G}.
+STACK_ADD: P0 Kinnan cast Arcane Signet
+STACK_RESOLVE: Arcane Signet
+LAND: P0 Kinnan picked {G}
+LAND: P0 Kinnan picked {G}
+LAND: P0 Kinnan picked {G}
+MANA: Arcane Signet (2) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P0 Kinnan cast Shang-Chi, Master of Kung Fu
+STACK_ADD: P1 RogSi cast Snapback targeting [Kinnan, Bonder Prodigy (100)]
+EFFECT_REPLACED: If a commander would be put into its owner's hand or library from anywhere, its owner may put it into the command zone instead.
+STACK_RESOLVE: Snapback (180) - Return Kinnan, Bonder Prodigy (100) to its owner's hand.
+STACK_RESOLVE: Shang-Chi, Master of Kung Fu - Creature 2 / 2
+TURN: Turn 2 (P1 RogSi)
+PHASE: P1 RogSi's Main phase, precombat
+LAND: Rograkh, Son of Rohgahh (202) picked {R}
+LAND: Rograkh, Son of Rohgahh (202) picked {R}
+LAND: Rograkh, Son of Rohgahh (202) picked {R}
+MANA: Rograkh, Son of Rohgahh (202) - {T}: Add one mana of any color.
+LAND: Mox Opal (161) picked {R}
+LAND: Mox Opal (161) picked {R}
+LAND: Mox Opal (161) picked {R}
+MANA: Mox Opal (161) - Metalcraft — {T}: Add one mana of any color. Activate only if you control three or more artifacts.
+ZONE_CHANGE: Lotus Petal (150) was put into Graveyard from Battlefield.
+LAND: Lotus Petal (150) picked {R}
+LAND: Lotus Petal (150) picked {R}
+LAND: Lotus Petal (150) picked {R}
+MANA: Lotus Petal (150) - {T}, Sacrifice Lotus Petal: Add one mana of any color.
+STACK_ADD: P1 RogSi cast Jeska's Will
+STACK_ADD: P2 RogSi cast Misdirection targeting [Choose one If you control a commander as you cast this spell, you may choose both. / • Add {R} for each card in target opponent's hand. / • Exile the top three cards of your library. You may play them this turn. /  Add {R} for each card in target opponent's hand. Exile the top three cards of your library. You may play them this turn.  ]
+STACK_RESOLVE: Misdirection (257) - Change the target of target spell with a single target. (You may exile a blue card from your hand rather than pay this spell's mana cost.)
+STACK_RESOLVE: Jeska's Will (148) - Add {R} for each card in target opponent's hand. (Targeting: P0 Kinnan) Exile the top three cards of your library. You may play them this turn.
+LAND: P1 RogSi played Bloodstained Mire (111)
+MANA: Underground Sea (189) - {T}: Add {U}.
+STACK_ADD: P1 RogSi cast Rhystic Study
+STACK_RESOLVE: Rhystic Study
+STACK_ADD: P1 RogSi cast Arcane Signet
+STACK_RESOLVE: Arcane Signet
+TURN: Turn 2 (P2 RogSi)
+PHASE: P2 RogSi's Main phase, precombat
+LAND: P2 RogSi played Underground Sea (290)
+MANA: Watery Grave (297) - {T}: Add {G}.
+MANA: Underground Sea (290) - {T}: Add {G}.
+STACK_ADD: P2 RogSi cast Defense Grid
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Defense Grid (225), Activator: P2 RogSi, SpellAbility: Defense Grid]
+STACK_RESOLVE: Defense Grid
+TURN: Turn 2 (P3 Sisay)
+PHASE: P3 Sisay's Main phase, precombat
+LAND: P3 Sisay played Marsh Flats (360)
+LIFE: Life: P3 Sisay 40 > 39
+ZONE_CHANGE: Marsh Flats (360) was put into Graveyard from Battlefield.
+STACK_ADD: P3 Sisay activated Marsh Flats
+STACK_RESOLVE: Marsh Flats (360) - P3 Sisay searches their library for a Plains or Swamp card, puts it onto the battlefield, then shuffles.
+MANA: Savannah (371) - {T}: Add {W}.
+MANA: Yavimaya, Cradle of Growth (401) - {T}: Add {G}.
+MANA: Sol Ring (379) - {T}: Add {C}{C}.
+STACK_ADD: P3 Sisay cast Captain Sisay
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Captain Sisay (403), Activator: P3 Sisay, SpellAbility: Captain Sisay - Creature 2 / 2]
+STACK_RESOLVE: Captain Sisay - Creature 2 / 2
+STACK_ADD: P3 Sisay activated Marvin, Murderous Mimic
+STACK_RESOLVE: Marvin, Murderous Mimic (361) - P3 Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+TURN: Turn 3 (P0 Kinnan)
+PHASE: P0 Kinnan's Main phase, precombat
+LAND: P0 Kinnan played Island (49)
+MANA: Island (49) - {T}: Add {U}.
+MANA: Tropical Island (90) - {T}: Add {U}.
+STACK_ADD: P0 Kinnan cast Volatile Stormdrake
+STACK_ADD: P1 RogSi triggered Rhystic Study
+MANA: Elvish Mystic (27) - {T}: Add {G}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Volatile Stormdrake (93), Activator: P0 Kinnan, SpellAbility: Volatile Stormdrake - Creature 3 / 2]
+STACK_RESOLVE: Volatile Stormdrake - Creature 3 / 2
+STACK_ADD: P0 Kinnan triggered Volatile Stormdrake targeting [Captain Sisay (403)]
+STACK_RESOLVE: When Volatile Stormdrake enters, exchange control of Volatile Stormdrake and target creature an opponent controls. If you do, you get {E}{E}{E}{E}, then sacrifice that creature unless you pay an amount of {E} equal to its mana value. (Targeting: [[Captain Sisay (403)]]) [Zone Changer: Volatile Stormdrake (93)]
+STACK_ADD: P0 Kinnan activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (403) - P0 Kinnan searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+MANA: Breeding Pool (11) - {T}: Add {U}.
+LAND: P0 Kinnan picked {U}
+LAND: P0 Kinnan picked {U}
+LAND: P0 Kinnan picked {U}
+MANA: Arcane Signet (2) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P0 Kinnan cast Marvin, Murderous Mimic
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Marvin, Murderous Mimic (58), Activator: P0 Kinnan, SpellAbility: Marvin, Murderous Mimic - Creature 2 / 2]
+STACK_RESOLVE: Marvin, Murderous Mimic - Creature 2 / 2
+STACK_ADD: P0 Kinnan activated Marvin, Murderous Mimic
+STACK_RESOLVE: Marvin, Murderous Mimic (58) - P0 Kinnan searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+TURN: Turn 3 (P1 RogSi)
+PHASE: P1 RogSi's Main phase, precombat
+LIFE: Life: P1 RogSi 39 > 38
+ZONE_CHANGE: Bloodstained Mire (111) was put into Graveyard from Battlefield.
+STACK_ADD: P1 RogSi activated Bloodstained Mire
+STACK_RESOLVE: Bloodstained Mire (111) - P1 RogSi searches their library for a Swamp or Mountain card, puts it onto the battlefield, then shuffles.
+MANA: Badlands (107) - {T}: Add {R}.
+LAND: P1 RogSi picked {B}
+LAND: P1 RogSi picked {B}
+LAND: P1 RogSi picked {B}
+MANA: Arcane Signet (105) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P1 RogSi cast Hexing Squelcher
+STACK_RESOLVE: Hexing Squelcher - Creature 2 / 2
+TURN: Turn 3 (P2 RogSi)
+PHASE: P2 RogSi's Main phase, precombat
+LAND: P2 RogSi played Ancient Tomb (205)
+DAMAGE: Ancient Tomb (205) deals 2 non-combat damage to P2 RogSi.
+LIFE: Life: P2 RogSi 40 > 38
+MANA: Ancient Tomb (205) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+MANA: Watery Grave (297) - {T}: Add {U}.
+MANA: Underground Sea (290) - {T}: Add {B}.
+STACK_ADD: P2 RogSi cast Silas Renn, Seeker Adept
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Silas Renn, Seeker Adept (301), Activator: P2 RogSi, SpellAbility: Silas Renn, Seeker Adept - Creature 2 / 2]
+STACK_RESOLVE: Silas Renn, Seeker Adept - Creature 2 / 2
+TURN: Turn 3 (P3 Sisay)
+PHASE: P3 Sisay's Main phase, precombat
+LAND: P3 Sisay played Misty Rainforest (362)
+LIFE: Life: P3 Sisay 39 > 38
+ZONE_CHANGE: Misty Rainforest (362) was put into Graveyard from Battlefield.
+STACK_ADD: P3 Sisay activated Misty Rainforest
+LIFE: Life: P3 Sisay 38 > 36
+EFFECT_REPLACED: As Temple Garden enters, you may pay 2 life. If you don't, it enters tapped.
+STACK_RESOLVE: Misty Rainforest (362) - P3 Sisay searches their library for a Forest or Island card, puts it onto the battlefield, then shuffles.
+MANA: Yavimaya, Cradle of Growth (401) - {T}: Add {G}.
+STACK_ADD: P3 Sisay cast Carpet of Flowers
+STACK_ADD: P1 RogSi triggered Rhystic Study
+MANA: Savannah (371) - {T}: Add {W}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Carpet of Flowers (318), Activator: P3 Sisay, SpellAbility: Carpet of Flowers]
+STACK_RESOLVE: Carpet of Flowers
+MANA: Sol Ring (379) - {T}: Add {C}{C}.
+MANA: Temple Garden (385) - {T}: Add {G}.
+STACK_ADD: P3 Sisay cast Yisan, the Wanderer Bard
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Yisan, the Wanderer Bard (402), Activator: P3 Sisay, SpellAbility: Yisan, the Wanderer Bard - Creature 2 / 3]
+STACK_RESOLVE: Yisan, the Wanderer Bard - Creature 2 / 3
+PHASE: P3 Sisay's Declare Attackers Step
+COMBAT: P3 Sisay assigned Volatile Stormdrake (93) to attack P1 RogSi.
+PHASE: P3 Sisay's Declare Blockers Step
+COMBAT: P1 RogSi didn't block Volatile Stormdrake (93).
+PHASE: P3 Sisay's Combat Damage Step
+DAMAGE: Volatile Stormdrake (93) deals 3 combat damage to P1 RogSi.
+LIFE: Life: P1 RogSi 38 > 35
+PHASE: P3 Sisay's Main phase, postcombat
+STACK_ADD: P3 Sisay triggered Carpet of Flowers targeting [P0 Kinnan]
+STACK_RESOLVE: At the beginning of each of your main phases, if you haven't added mana with this ability this turn, you may add X mana of any one color, where X is the number of Islands target opponent controls. (Targeting: [[P0 Kinnan]]) [Phase: P3 Sisay]
+MANA: Elvish Spirit Guide (329) - Exile Elvish Spirit Guide from your hand: Add {G}.
+STACK_ADD: P3 Sisay activated Marvin, Murderous Mimic
+STACK_RESOLVE: Marvin, Murderous Mimic (361) - Search your library for a creature card with mana value equal to the number of verse counters on Marvin, put it onto the battlefield, then shuffle.
+TURN: Turn 4 (P0 Kinnan)
+PHASE: P0 Kinnan's Upkeep step
+STACK_ADD: P0 Kinnan activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (403) - P0 Kinnan searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+STACK_ADD: P0 Kinnan activated Marvin, Murderous Mimic
+STACK_RESOLVE: Marvin, Murderous Mimic (58) - P0 Kinnan searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+PHASE: P0 Kinnan's Main phase, precombat
+LAND: P0 Kinnan played Gaea's Cradle (40)
+MANA: Gaea's Cradle (40) - {T}: Add {G} for each creature you control.
+DISCARD: P0 Kinnan discards Boseiju, Who Endures (9).
+STACK_ADD: P0 Kinnan activated Boseiju, Who Endures targeting [Carpet of Flowers (318)]
+ZONE_CHANGE: Carpet of Flowers (318) was put into Graveyard from Battlefield.
+EFFECT_REPLACED: Lush Portico enters tapped.
+STACK_RESOLVE: Boseiju, Who Endures (9) - Destroy Carpet of Flowers (318). P3 Sisay may search their library for a land card, put it onto the battlefield, then shuffle.
+STACK_ADD: P3 Sisay triggered Lush Portico
+STACK_RESOLVE: P3 Sisay surveiled 1 card(s) to the graveyard
+STACK_RESOLVE: When Lush Portico enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.) [Zone Changer: Lush Portico (357)]
+MANA: Island (49) - {T}: Add {U}.
+STACK_ADD: P0 Kinnan cast Kinnan, Bonder Prodigy
+STACK_ADD: P1 RogSi triggered Rhystic Study
+MANA: Breeding Pool (11) - {T}: Add {U}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Kinnan, Bonder Prodigy (100), Activator: P0 Kinnan, SpellAbility: Kinnan, Bonder Prodigy - Creature 2 / 2]
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+MANA: Elvish Mystic (27) - {T}: Add {G}.
+LAND: P0 Kinnan picked {U}
+LAND: P0 Kinnan picked {U}
+LAND: P0 Kinnan picked {U}
+MANA: Arcane Signet (2) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Tropical Island (90) - {T}: Add {U}.
+LAND: Shang-Chi, Master of Kung Fu (79) picked {G}
+LAND: Shang-Chi, Master of Kung Fu (79) picked {G}
+LAND: Shang-Chi, Master of Kung Fu (79) picked {G}
+MANA: Shang-Chi, Master of Kung Fu (79) - {T}: Add two mana of any one color. Spend this mana only to activate abilities of creature sources.
+STACK_ADD: P0 Kinnan activated Kinnan, Bonder Prodigy
+EFFECT_REPLACED: You may have Volatile Stormdrake enter as a copy of any artifact or creature on the battlefield, except it's an artifact in addition to its other types.
+STACK_RESOLVE: Kinnan, Bonder Prodigy (100) - P0 Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_ADD: P0 Kinnan triggered Volatile Stormdrake targeting [Yisan, the Wanderer Bard (402)]
+STACK_RESOLVE: When Volatile Stormdrake enters, exchange control of Volatile Stormdrake and target creature an opponent controls. If you do, you get {E}{E}{E}{E}, then sacrifice that creature unless you pay an amount of {E} equal to its mana value. (Targeting: [[Yisan, the Wanderer Bard (402)]]) [Zone Changer: Volatile Stormdrake (71)]
+STACK_ADD: P0 Kinnan cast Citanul Stalwart
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Citanul Stalwart (17), Activator: P0 Kinnan, SpellAbility: Citanul Stalwart - Creature 1 / 1]
+STACK_RESOLVE: Citanul Stalwart - Creature 1 / 1
+TURN: Turn 4 (P1 RogSi)
+PHASE: P1 RogSi's Main phase, precombat
+LIFE: Life: P1 RogSi 35 > 33
+EFFECT_REPLACED: As Watery Grave enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: P1 RogSi played Watery Grave (196)
+MANA: Watery Grave (196) - {T}: Add {B}.
+LAND: P1 RogSi picked {B}
+LAND: P1 RogSi picked {B}
+LAND: P1 RogSi picked {B}
+MANA: Arcane Signet (105) - {T}: Add one mana of any color in your commander's color identity.
+LAND: Rograkh, Son of Rohgahh (202) picked {B}
+LAND: Rograkh, Son of Rohgahh (202) picked {B}
+LAND: Rograkh, Son of Rohgahh (202) picked {B}
+MANA: Rograkh, Son of Rohgahh (202) - {T}: Add one mana of any color.
+STACK_ADD: P1 RogSi cast Yawgmoth's Will
+STACK_RESOLVE: Yawgmoth's Will (199) - Until end of turn, you may play lands and cast spells from your graveyard. If a card would be put into your graveyard from anywhere this turn, exile that card instead.
+EFFECT_REPLACED: If a card would be put into your graveyard from anywhere, exile it instead.
+STACK_ADD: P1 RogSi cast Lotus Petal
+STACK_RESOLVE: Lotus Petal
+LAND: Mox Opal (161) picked {R}
+LAND: Mox Opal (161) picked {R}
+LAND: Mox Opal (161) picked {R}
+MANA: Mox Opal (161) - Metalcraft — {T}: Add one mana of any color. Activate only if you control three or more artifacts.
+MANA: Badlands (107) - {T}: Add {G}.
+MANA: Underground Sea (189) - {T}: Add {G}.
+STACK_ADD: P1 RogSi cast Jeska's Will
+STACK_RESOLVE: Jeska's Will (148) - Add {R} for each card in target opponent's hand. (Targeting: P0 Kinnan) Exile the top three cards of your library. You may play them this turn.
+EFFECT_REPLACED: If a card would be put into your graveyard from anywhere, exile it instead.
+STACK_ADD: P1 RogSi cast Snapback targeting [Kinnan, Bonder Prodigy (100)]
+STACK_RESOLVE: Snapback (180) - Return Kinnan, Bonder Prodigy (100) to its owner's hand.
+EFFECT_REPLACED: If a card would be put into your graveyard from anywhere, exile it instead.
+ZONE_CHANGE: Lotus Petal (150) was put into Exile from Battlefield.
+EFFECT_REPLACED: If a card would be put into your graveyard from anywhere, exile it instead.
+LAND: Lotus Petal (150) picked {U}
+LAND: Lotus Petal (150) picked {U}
+LAND: Lotus Petal (150) picked {U}
+MANA: Lotus Petal (150) - {T}, Sacrifice Lotus Petal: Add one mana of any color.
+STACK_ADD: P1 RogSi cast Geist of Saint Thalia
+STACK_RESOLVE: Geist of Saint Thalia - Creature 1 / 2
+TURN: Turn 4 (P2 RogSi)
+PHASE: P2 RogSi's Main phase, precombat
+STACK_ADD: P2 RogSi cast Mox Amber
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Mox Amber (260), Activator: P2 RogSi, SpellAbility: Mox Amber]
+STACK_RESOLVE: Mox Amber
+MANA: Mox Amber (260) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+MANA: Watery Grave (297) - {T}: Add {B}.
+MANA: Underground Sea (290) - {T}: Add {B}.
+MANA: Ancient Tomb (205) - {T}: Add {G}.
+ZONE_CHANGE: Mox Amber (260) was put into Graveyard from Battlefield.
+STACK_ADD: P2 RogSi cast Beseech the Mirror
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Beseech the Mirror (209), Activator: P2 RogSi, SpellAbility: Search your library for a card, exile it face down, then shuffle. If this spell was bargained, you may cast the exiled card without paying its mana cost if that spell's mana value is 4 or less. Put the exiled card into your hand if it wasn't cast this way.   ]
+STACK_RESOLVE: Beseech the Mirror (209) - P2 RogSi searches their library for a card, exiles it, then shuffles. P2 RogSi may cast without paying their mana cost. P2 RogSi puts a card into their hand.
+TURN: Turn 4 (P3 Sisay)
+PHASE: P3 Sisay's Main phase, precombat
+MANA: Savannah (371) - {T}: Add {W}.
+STACK_ADD: P3 Sisay cast Path to Exile targeting [Captain Sisay (403)]
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Path to Exile (367), Activator: P3 Sisay, SpellAbility: Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle. ]
+ZONE_CHANGE: Captain Sisay (403) was put into Exile from Battlefield.
+STACK_RESOLVE: Path to Exile (367) - Exile Captain Sisay (403). P0 Kinnan may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle their library.
+MANA: Yavimaya, Cradle of Growth (401) - {T}: Add {G}.
+MANA: Temple Garden (385) - {T}: Add {W}.
+MANA: Sol Ring (379) - {T}: Add {C}{C}.
+MANA: Lush Portico (357) - {T}: Add {G}.
+LAND: Birds of Paradise (313) picked {G}
+LAND: Birds of Paradise (313) picked {G}
+LAND: Birds of Paradise (313) picked {G}
+MANA: Birds of Paradise (313) - {T}: Add one mana of any color.
+STACK_ADD: P3 Sisay cast Captain Sisay
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Captain Sisay (403), Activator: P3 Sisay, SpellAbility: Captain Sisay - Creature 2 / 2]
+STACK_RESOLVE: Captain Sisay - Creature 2 / 2
+STACK_ADD: P3 Sisay activated Marvin, Murderous Mimic
+STACK_RESOLVE: Marvin, Murderous Mimic (361) - P3 Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+LAND: P3 Sisay played Gaea's Cradle (341)
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+STACK_ADD: P3 Sisay cast Quirion Ranger
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Quirion Ranger (369), Activator: P3 Sisay, SpellAbility: Quirion Ranger - Creature 1 / 1]
+STACK_RESOLVE: Quirion Ranger - Creature 1 / 1
+STACK_ADD: P3 Sisay activated Quirion Ranger targeting [Marvin, Murderous Mimic (361)]
+STACK_RESOLVE: Quirion Ranger (369) - Untap Marvin, Murderous Mimic (361).
+STACK_ADD: P3 Sisay activated Marvin, Murderous Mimic
+STACK_RESOLVE: Marvin, Murderous Mimic (361) - P3 Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+STACK_ADD: P3 Sisay cast Selvala, Heart of the Wilds
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Selvala, Heart of the Wilds (373), Activator: P3 Sisay, SpellAbility: Selvala, Heart of the Wilds - Creature 2 / 3]
+STACK_RESOLVE: Selvala, Heart of the Wilds - Creature 2 / 3
+TURN: Turn 5 (P0 Kinnan)
+PHASE: P0 Kinnan's Main phase, precombat
+LAND: P0 Kinnan played Forest (37)
+MANA: Island (49) - {T}: Add {U}.
+MANA: Forest (37) - {T}: Add {G}.
+STACK_ADD: P0 Kinnan cast Kinnan, Bonder Prodigy
+STACK_ADD: P1 RogSi triggered Rhystic Study
+MANA: Breeding Pool (11) - {T}: Add {U}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Kinnan, Bonder Prodigy (100), Activator: P0 Kinnan, SpellAbility: Kinnan, Bonder Prodigy - Creature 2 / 2]
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Kinnan, Bonder Prodigy (100)]
+MANA: Gaea's Cradle (40) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 Kinnan cast Archdruid's Charm
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Archdruid's Charm (3), Activator: P0 Kinnan, SpellAbility: Choose one — / • Search your library for a creature or land card and reveal it. Put it onto the battlefield tapped if it's a land card. Otherwise, put it into your hand. Then shuffle. / • Put a +1/+1 counter on target creature you control. Then that creature deals damage equal to its power to target creature you don't control. / • Exile target artifact or enchantment. /  Put a +1/+1 counter on target creature you control. Then that creature deals damage equal to its power to target creature you don't control. ]
+DAMAGE: Yisan, the Wanderer Bard (402) deals 3 damage to Captain Sisay (403).
+STACK_RESOLVE: Archdruid's Charm (3) - Put a +1/+1 counter on Yisan, the Wanderer Bard (402). Then Yisan, the Wanderer Bard (402) deals damage equal to its power to Captain Sisay (403).
+ZONE_CHANGE: Captain Sisay (403) was put into Graveyard from Battlefield.
+LAND: P0 Kinnan picked {U}
+LAND: P0 Kinnan picked {U}
+LAND: P0 Kinnan picked {U}
+MANA: Arcane Signet (2) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Tropical Island (90) - {T}: Add {G}.
+MANA: Elvish Mystic (27) - {T}: Add {G}.
+STACK_ADD: P0 Kinnan cast Rok-Tahk, Budding Scientist
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Rok-Tahk, Budding Scientist (76), Activator: P0 Kinnan, SpellAbility: Rok-Tahk, Budding Scientist - Creature 5 / 5]
+STACK_RESOLVE: Rok-Tahk, Budding Scientist - Creature 5 / 5
+STACK_ADD: P0 Kinnan triggered Rok-Tahk, Budding Scientist
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Rok-Tahk, Budding Scientist (76)]
+STACK_RESOLVE: When Rok-Tahk enters, create Murf, a legendary 0/1 green Ooze Slug creature token with indestructible. [Zone Changer: Rok-Tahk, Budding Scientist (76)]
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Murf (409)]
+MANA: Yisan, the Wanderer Bard (402) - {T}: Add {G}{G}.
+STACK_ADD: P0 Kinnan cast Circle of Dreams Druid
+STACK_ADD: P1 RogSi triggered Rhystic Study
+MANA: Citanul Stalwart (17) - {T}: Add {G}{G}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Circle of Dreams Druid (16), Activator: P0 Kinnan, SpellAbility: Circle of Dreams Druid - Creature 2 / 1]
+STACK_RESOLVE: Circle of Dreams Druid - Creature 2 / 1
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Circle of Dreams Druid (16)]
+LAND: Shang-Chi, Master of Kung Fu (79) picked {U}
+LAND: Shang-Chi, Master of Kung Fu (79) picked {U}
+LAND: Shang-Chi, Master of Kung Fu (79) picked {U}
+MANA: Shang-Chi, Master of Kung Fu (79) - {T}: Add two mana of any one color. Spend this mana only to activate abilities of creature sources.
+MANA: Marvin, Murderous Mimic (58) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (100) - P0 Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_ADD: P0 Kinnan triggered Woodland Bellower
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P0 Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (100) - P0 Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Enduring Vitality (29)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Woodland Bellower (97)]
+STACK_RESOLVE: When Woodland Bellower enters, you may search your library for a nonlegendary green creature card with mana value 3 or less, put it onto the battlefield, then shuffle. [Zone Changer: Woodland Bellower (97)]
+STACK_ADD: P0 Kinnan triggered Formidable Speaker
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Formidable Speaker (38)]
+DISCARD: P0 Kinnan discards Flusterstorm (34).
+STACK_RESOLVE: When this creature enters, you may discard a card. If you do, search your library for a creature card, reveal it, put it into your hand, then shuffle. [Zone Changer: Formidable Speaker (38)]
+TURN: Turn 5 (P1 RogSi)
+PHASE: P1 RogSi's Main phase, precombat
+LAND: P1 RogSi played City of Brass (117)
+MANA: Underground Sea (189) - {T}: Add {U}.
+MANA: Watery Grave (196) - {T}: Add {B}.
+STACK_ADD: P1 RogSi cast Mnemonic Betrayal
+LAND: P1 RogSi picked {B}
+LAND: P1 RogSi picked {B}
+LAND: P1 RogSi picked {B}
+MANA: Arcane Signet (105) - {T}: Add one mana of any color in your commander's color identity.
+STACK_RESOLVE: Mnemonic Betrayal (158) - Exile all card from all opponents' graveyards. At the beginning of the next end step, if any of those cards remain exiled, return them to their owner's graveyards. Exile Mnemonic Betrayal (158).
+STACK_ADD: P1 RogSi cast Mox Amber
+STACK_RESOLVE: Mox Amber
+MANA: Badlands (107) - {T}: Add {B}.
+LAND: Mox Opal (161) picked {B}
+LAND: Mox Opal (161) picked {B}
+LAND: Mox Opal (161) picked {B}
+MANA: Mox Opal (161) - Metalcraft — {T}: Add one mana of any color. Activate only if you control three or more artifacts.
+ZONE_CHANGE: Arcane Signet (105) was put into Graveyard from Battlefield.
+STACK_ADD: P1 RogSi cast Beseech the Mirror
+STACK_ADD: P1 RogSi cast Necropotence
+STACK_RESOLVE: Beseech the Mirror (209) - P1 RogSi searches their library for a card, exiles it, then shuffles. P1 RogSi may cast without paying their mana cost. P1 RogSi puts a card into their hand.
+STACK_RESOLVE: Necropotence
+MANA: Mox Amber (260) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+STACK_ADD: P1 RogSi cast Path to Exile targeting [Kinnan, Bonder Prodigy (100)]
+ZONE_CHANGE: Kinnan, Bonder Prodigy (100) was put into Exile from Battlefield.
+STACK_RESOLVE: Path to Exile (367) - Exile Kinnan, Bonder Prodigy (100). P0 Kinnan may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle their library.
+LIFE: Life: P1 RogSi 33 > 32
+STACK_ADD: P1 RogSi activated Necropotence
+STACK_RESOLVE: Necropotence (164) - Exile the top card of your library face down. Put the exiled card into your hand.
+LIFE: Life: P1 RogSi 32 > 31
+STACK_ADD: P1 RogSi activated Necropotence
+STACK_RESOLVE: Necropotence (164) - Exile the top card of your library face down. Put the exiled card into your hand.
+LIFE: Life: P1 RogSi 31 > 30
+STACK_ADD: P1 RogSi activated Necropotence
+STACK_RESOLVE: Necropotence (164) - Exile the top card of your library face down. Put the exiled card into your hand.
+PHASE: P1 RogSi's End step
+STACK_ADD: P1 RogSi triggered Mnemonic Betrayal
+STACK_ADD: P1 RogSi triggered Necropotence
+STACK_ADD: P1 RogSi triggered Necropotence
+STACK_ADD: P1 RogSi triggered Necropotence
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H3)]) [Phase: P1 RogSi]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H4)]) [Phase: P1 RogSi]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H5)]) [Phase: P1 RogSi]
+STACK_RESOLVE: At the beginning of the next end step, if any of those cards remain exiled, return them to their owner's graveyards. ([Misdirection (257), Mox Amber (260), Beseech the Mirror (209), Marsh Flats (360), Misty Rainforest (362), Carpet of Flowers (318), Badgermole Cub (312), Path to Exile (367), Boseiju, Who Endures (9), Archdruid's Charm (3), Flusterstorm (34)]) [Phase: P1 RogSi]
+PHASE: P1 RogSi's Cleanup step
+DISCARD: P1 RogSi discards Rain of Filth (173).
+DISCARD: P1 RogSi discards Starting Town (183).
+STACK_ADD: P1 RogSi triggered Necropotence
+STACK_ADD: P1 RogSi triggered Necropotence
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Rain of Filth (173), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Starting Town (183), Cause: null]
+TURN: Turn 5 (P2 RogSi)
+PHASE: P2 RogSi's Main phase, precombat
+MANA: Watery Grave (297) - {T}: Add {U}.
+MANA: Underground Sea (290) - {T}: Add {U}.
+DAMAGE: Ancient Tomb (205) deals 2 non-combat damage to P2 RogSi.
+LIFE: Life: P2 RogSi 38 > 36
+MANA: Ancient Tomb (205) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+STACK_ADD: P2 RogSi cast Flash Photography targeting [Rok-Tahk, Budding Scientist (76)]
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Flash Photography (236), Activator: P2 RogSi, SpellAbility: Create a token that's a copy of target permanent.]
+STACK_RESOLVE: Flash Photography (236) - Create a token that's a copy of target permanent. (Targeting: Rok-Tahk, Budding Scientist (76))
+STACK_ADD: P2 RogSi triggered Rok-Tahk, Budding Scientist
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Rok-Tahk, Budding Scientist (412)]
+STACK_RESOLVE: When Rok-Tahk enters, create Murf, a legendary 0/1 green Ooze Slug creature token with indestructible. [Zone Changer: Rok-Tahk, Budding Scientist (412)]
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Murf (414)]
+TURN: Turn 5 (P3 Sisay)
+PHASE: P3 Sisay's Main phase, precombat
+EFFECT_REPLACED: Lush Portico enters tapped.
+LAND: P3 Sisay played Lush Portico (357)
+STACK_ADD: P3 Sisay triggered Lush Portico
+STACK_RESOLVE: P3 Sisay surveiled 1 card(s) to the graveyard
+STACK_RESOLVE: When Lush Portico enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.) [Zone Changer: Lush Portico (357)]
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+STACK_ADD: P3 Sisay cast Ashaya, Soul of the Wild
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Ashaya, Soul of the Wild (308), Activator: P3 Sisay, SpellAbility: Ashaya, Soul of the Wild - Creature * / *]
+STACK_RESOLVE: Ashaya, Soul of the Wild - Creature * / *
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Ashaya, Soul of the Wild (308)]
+MANA: Quirion Ranger (369) - {T}: Add {G}.
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{G}{G}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{G}{G}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{G}{G}{W}{W}{W}{W}
+MANA: Selvala, Heart of the Wilds (373) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control.
+STACK_ADD: P3 Sisay cast Grand Abolisher
+STACK_ADD: P1 RogSi triggered Rhystic Study
+MANA: Yavimaya, Cradle of Growth (401) - {T}: Add {G}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Grand Abolisher (345), Activator: P3 Sisay, SpellAbility: Grand Abolisher - Creature 2 / 2]
+STACK_RESOLVE: Grand Abolisher - Creature 2 / 2
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Grand Abolisher (345)]
+STACK_ADD: P3 Sisay activated Quirion Ranger targeting [Selvala, Heart of the Wilds (373)]
+STACK_RESOLVE: Quirion Ranger (369) - Untap Selvala, Heart of the Wilds (373).
+STACK_ADD: P3 Sisay cast Quirion Ranger
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Quirion Ranger (369), Activator: P3 Sisay, SpellAbility: Quirion Ranger - Creature 1 / 1]
+STACK_RESOLVE: Quirion Ranger - Creature 1 / 1
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Quirion Ranger (369)]
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}
+MANA: Selvala, Heart of the Wilds (373) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control.
+STACK_ADD: P3 Sisay activated Quirion Ranger targeting [Selvala, Heart of the Wilds (373)]
+STACK_RESOLVE: Quirion Ranger (369) - Untap Selvala, Heart of the Wilds (373).
+STACK_ADD: P3 Sisay cast Quirion Ranger
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Quirion Ranger (369), Activator: P3 Sisay, SpellAbility: Quirion Ranger - Creature 1 / 1]
+STACK_RESOLVE: Quirion Ranger - Creature 1 / 1
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Quirion Ranger (369)]
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}
+MANA: Selvala, Heart of the Wilds (373) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control.
+STACK_ADD: P3 Sisay activated Quirion Ranger targeting [Selvala, Heart of the Wilds (373)]
+STACK_RESOLVE: Quirion Ranger (369) - Untap Selvala, Heart of the Wilds (373).
+STACK_ADD: P3 Sisay cast Quirion Ranger
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Quirion Ranger (369), Activator: P3 Sisay, SpellAbility: Quirion Ranger - Creature 1 / 1]
+STACK_RESOLVE: Quirion Ranger - Creature 1 / 1
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Quirion Ranger (369)]
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}
+MANA: Selvala, Heart of the Wilds (373) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control.
+STACK_ADD: P3 Sisay activated Quirion Ranger targeting [Selvala, Heart of the Wilds (373)]
+STACK_RESOLVE: Quirion Ranger (369) - Untap Selvala, Heart of the Wilds (373).
+STACK_ADD: P3 Sisay cast Quirion Ranger
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Quirion Ranger (369), Activator: P3 Sisay, SpellAbility: Quirion Ranger - Creature 1 / 1]
+STACK_RESOLVE: Quirion Ranger - Creature 1 / 1
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Quirion Ranger (369)]
+STACK_ADD: P3 Sisay cast Captain Sisay
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Captain Sisay (403), Activator: P3 Sisay, SpellAbility: Captain Sisay - Creature 2 / 2]
+STACK_RESOLVE: Captain Sisay - Creature 2 / 2
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Captain Sisay (403)]
+STACK_ADD: P3 Sisay activated Marvin, Murderous Mimic
+STACK_RESOLVE: Marvin, Murderous Mimic (361) - P3 Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+STACK_ADD: P3 Sisay cast Emiel the Blessed
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Emiel the Blessed (331), Activator: P3 Sisay, SpellAbility: Emiel the Blessed - Creature 4 / 4]
+STACK_RESOLVE: Emiel the Blessed - Creature 4 / 4
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Emiel the Blessed (331)]
+STACK_ADD: P3 Sisay activated Marvin, Murderous Mimic targeting [Marvin, Murderous Mimic (361)]
+STACK_RESOLVE: Marvin, Murderous Mimic (361) - Untap Marvin, Murderous Mimic (361).
+STACK_ADD: P3 Sisay activated Marvin, Murderous Mimic
+STACK_RESOLVE: Marvin, Murderous Mimic (361) - P3 Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+STACK_ADD: P3 Sisay cast Toph, the Blind Bandit
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Toph, the Blind Bandit (389), Activator: P3 Sisay, SpellAbility: Toph, the Blind Bandit - Creature * / 3]
+STACK_RESOLVE: Toph, the Blind Bandit - Creature * / 3
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (93)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (93)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+MANA: Volatile Stormdrake (93) - {T}: Add {G}.
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (93)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (93)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (93)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}
+MANA: Selvala, Heart of the Wilds (373) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control.
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (93)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (93)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (93)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Quirion Ranger targeting [Selvala, Heart of the Wilds (373)]
+STACK_RESOLVE: Quirion Ranger (369) - Untap Selvala, Heart of the Wilds (373).
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+MANA: Selvala, Heart of the Wilds (373) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control.
+STACK_ADD: P3 Sisay cast Quirion Ranger
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Quirion Ranger (369), Activator: P3 Sisay, SpellAbility: Quirion Ranger - Creature 1 / 1]
+STACK_RESOLVE: Quirion Ranger - Creature 1 / 1
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Quirion Ranger (369)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Quirion Ranger (369)]
+STACK_ADD: P3 Sisay activated Quirion Ranger targeting [Selvala, Heart of the Wilds (373)]
+STACK_RESOLVE: Quirion Ranger (369) - Untap Selvala, Heart of the Wilds (373).
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+MANA: Selvala, Heart of the Wilds (373) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control.
+STACK_ADD: P3 Sisay cast Quirion Ranger
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Quirion Ranger (369), Activator: P3 Sisay, SpellAbility: Quirion Ranger - Creature 1 / 1]
+STACK_RESOLVE: Quirion Ranger - Creature 1 / 1
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Quirion Ranger (369)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Quirion Ranger (369)]
+STACK_ADD: P3 Sisay activated Quirion Ranger targeting [Selvala, Heart of the Wilds (373)]
+STACK_RESOLVE: Quirion Ranger (369) - Untap Selvala, Heart of the Wilds (373).
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+MANA: Selvala, Heart of the Wilds (373) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control.
+STACK_ADD: P3 Sisay cast Quirion Ranger
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Quirion Ranger (369), Activator: P3 Sisay, SpellAbility: Quirion Ranger - Creature 1 / 1]
+STACK_RESOLVE: Quirion Ranger - Creature 1 / 1
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Quirion Ranger (369)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Quirion Ranger (369)]
+STACK_ADD: P3 Sisay activated Quirion Ranger targeting [Selvala, Heart of the Wilds (373)]
+STACK_RESOLVE: Quirion Ranger (369) - Untap Selvala, Heart of the Wilds (373).
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+MANA: Selvala, Heart of the Wilds (373) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control.
+STACK_ADD: P3 Sisay cast Quirion Ranger
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Quirion Ranger (369), Activator: P3 Sisay, SpellAbility: Quirion Ranger - Creature 1 / 1]
+STACK_RESOLVE: Quirion Ranger - Creature 1 / 1
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Quirion Ranger (369)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Quirion Ranger (369)]
+STACK_ADD: P3 Sisay activated Quirion Ranger targeting [Selvala, Heart of the Wilds (373)]
+STACK_RESOLVE: Quirion Ranger (369) - Untap Selvala, Heart of the Wilds (373).
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+MANA: Selvala, Heart of the Wilds (373) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control.
+STACK_ADD: P3 Sisay cast Quirion Ranger
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Quirion Ranger (369), Activator: P3 Sisay, SpellAbility: Quirion Ranger - Creature 1 / 1]
+STACK_RESOLVE: Quirion Ranger - Creature 1 / 1
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Quirion Ranger (369)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Quirion Ranger (369)]
+STACK_ADD: P3 Sisay activated Quirion Ranger targeting [Selvala, Heart of the Wilds (373)]
+STACK_RESOLVE: Quirion Ranger (369) - Untap Selvala, Heart of the Wilds (373).
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+MANA: Selvala, Heart of the Wilds (373) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control.
+STACK_ADD: P3 Sisay cast Quirion Ranger
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Quirion Ranger (369), Activator: P3 Sisay, SpellAbility: Quirion Ranger - Creature 1 / 1]
+STACK_RESOLVE: Quirion Ranger - Creature 1 / 1
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Quirion Ranger (369)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Quirion Ranger (369)]
+STACK_ADD: P3 Sisay activated Marvin, Murderous Mimic targeting [Marvin, Murderous Mimic (361)]
+STACK_RESOLVE: Marvin, Murderous Mimic (361) - Untap Marvin, Murderous Mimic (361).
+STACK_ADD: P3 Sisay activated Marvin, Murderous Mimic
+STACK_RESOLVE: Marvin, Murderous Mimic (361) - P3 Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+STACK_ADD: P3 Sisay cast Linvala, Keeper of Silence
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Linvala, Keeper of Silence (354), Activator: P3 Sisay, SpellAbility: Linvala, Keeper of Silence - Creature 3 / 4]
+STACK_RESOLVE: Linvala, Keeper of Silence - Creature 3 / 4
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Linvala, Keeper of Silence (354)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Linvala, Keeper of Silence (354)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (93)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (93)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (93)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (93)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (93)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (93)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (93)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (93)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (93)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (93)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (93)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay cast Quirion Ranger
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Quirion Ranger (369), Activator: P3 Sisay, SpellAbility: Quirion Ranger - Creature 1 / 1]
+STACK_RESOLVE: Quirion Ranger - Creature 1 / 1
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay activated Marvin, Murderous Mimic targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: Marvin, Murderous Mimic (361) - Untap Volatile Stormdrake (93).
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Quirion Ranger (369)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Quirion Ranger (369)]
+STACK_ADD: P3 Sisay activated Quirion Ranger targeting [Selvala, Heart of the Wilds (373)]
+STACK_RESOLVE: Quirion Ranger (369) - Untap Selvala, Heart of the Wilds (373).
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+MANA: Selvala, Heart of the Wilds (373) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control.
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+MANA: Volatile Stormdrake (71) - {T}: Add {G}.
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (71)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (71)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (71)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (71)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (71)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (71)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (71)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (71)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (71)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (71)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (71)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (71)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (71)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (71)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (71)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (71)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (71)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (71)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (71)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (71)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (71)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (71)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (71)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (71)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (71)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (71)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (71)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (71)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (71)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (71)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (71)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (71)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (71)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (71)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (71)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (71)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay cast Quirion Ranger
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Quirion Ranger (369), Activator: P3 Sisay, SpellAbility: Quirion Ranger - Creature 1 / 1]
+STACK_RESOLVE: Quirion Ranger - Creature 1 / 1
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay activated Marvin, Murderous Mimic targeting [Volatile Stormdrake (71)]
+STACK_RESOLVE: Marvin, Murderous Mimic (361) - Untap Volatile Stormdrake (71).
+STACK_ADD: P3 Sisay activated Quirion Ranger targeting [Selvala, Heart of the Wilds (373)]
+STACK_RESOLVE: Quirion Ranger (369) - Untap Selvala, Heart of the Wilds (373).
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+LAND: P3 Sisay picked {G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{G}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}{W}
+MANA: Selvala, Heart of the Wilds (373) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control.
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Quirion Ranger (369)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Quirion Ranger (369)]
+STACK_ADD: P3 Sisay activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (383) - P3 Sisay puts Talon Gates of Madara (383) from their hand onto the battlefield.
+STACK_ADD: P3 Sisay triggered Talon Gates of Madara targeting [Geist of Saint Thalia (141)]
+STACK_ADD: P1 RogSi triggered Geist of Saint Thalia
+LIFE: Life: P3 Sisay 36 > 34
+STACK_RESOLVE: Ward—Pay 2 life. (Whenever this permanent becomes the target of a spell or ability an opponent controls, counter it unless that player pays 2 life.) [Source: Talon Gates of Madara (383), Target: Geist of Saint Thalia (141)]
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[Geist of Saint Thalia (141)]]) [Zone Changer: Talon Gates of Madara (383)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Birds of Paradise (313)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Birds of Paradise (313)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Birds of Paradise (313)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Birds of Paradise (313)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Birds of Paradise (313)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Birds of Paradise (313)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Birds of Paradise (313)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Birds of Paradise (313)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Birds of Paradise (313)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Birds of Paradise (313)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Birds of Paradise (313)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Birds of Paradise (313)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Birds of Paradise (313)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Birds of Paradise (313)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Birds of Paradise (313)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Birds of Paradise (313)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Birds of Paradise (313)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Birds of Paradise (313)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Birds of Paradise (313)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Birds of Paradise (313)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Birds of Paradise (313)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Birds of Paradise (313)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Birds of Paradise (313)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Birds of Paradise (313)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Birds of Paradise (313)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Birds of Paradise (313)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Birds of Paradise (313)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Birds of Paradise (313)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Birds of Paradise (313)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Birds of Paradise (313)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Birds of Paradise (313)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Birds of Paradise (313)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+MANA: Volatile Stormdrake (93) - {T}: Add {G}.
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (93)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (93)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (93)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_ADD: P3 Sisay cast Quirion Ranger
+STACK_ADD: P1 RogSi triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Quirion Ranger (369), Activator: P3 Sisay, SpellAbility: Quirion Ranger - Creature 1 / 1]
+STACK_RESOLVE: Quirion Ranger - Creature 1 / 1
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay activated Quirion Ranger targeting [Volatile Stormdrake (93)]
+STACK_RESOLVE: Quirion Ranger (369) - Untap Volatile Stormdrake (93).
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Quirion Ranger (369)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Quirion Ranger (369)]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [Toph, the Blind Bandit (389)]
+ZONE_CHANGE: Toph, the Blind Bandit (389) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile Toph, the Blind Bandit (389). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered Toph, the Blind Bandit targeting [Volatile Stormdrake (71)]
+STACK_RESOLVE: When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volatile Stormdrake (71)]]) [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: Toph, the Blind Bandit (389)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Toph, the Blind Bandit (389)]
+PHASE: P3 Sisay's Declare Attackers Step
+COMBAT: P3 Sisay assigned Volatile Stormdrake (93) to attack P0 Kinnan. / P3 Sisay assigned Birds of Paradise (313) to attack P1 RogSi. / P3 Sisay assigned Volatile Stormdrake (71) to attack P2 RogSi.
+PHASE: P3 Sisay's Declare Blockers Step
+COMBAT: P0 Kinnan didn't block Volatile Stormdrake (93).
+COMBAT: P1 RogSi didn't block Birds of Paradise (313).
+COMBAT: P2 RogSi didn't block Volatile Stormdrake (71).
+PHASE: P3 Sisay's Combat Damage Step
+DAMAGE: Volatile Stormdrake (93) deals 44 combat damage to P0 Kinnan.
+DAMAGE: Birds of Paradise (313) deals 32 combat damage to P1 RogSi.
+DAMAGE: Volatile Stormdrake (71) deals 38 combat damage to P2 RogSi.
+LIFE: Life: P0 Kinnan 38 > -6
+LIFE: Life: P1 RogSi 30 > -2
+LIFE: Life: P2 RogSi 36 > -2
+PLAYER_CONTROL: P0 Kinnan has restored control over themself
+PLAYER_CONTROL: P1 RogSi has restored control over themself
+PLAYER_CONTROL: P2 RogSi has restored control over themself
+PLAYER_CONTROL: P3 Sisay has restored control over themself
+GAME_OUTCOME: Match Duration 39m : 55s
+GAME_OUTCOME: P0 Kinnan has lost because life total reached 0
+GAME_OUTCOME: P1 RogSi has lost because life total reached 0
+GAME_OUTCOME: P2 RogSi has lost because life total reached 0
+GAME_OUTCOME: P3 Sisay has won because all opponents have lost
+MATCH_RESULTS: P0 Kinnan: 0 P1 RogSi: 0 P2 RogSi: 0 P3 Sisay: 1

@@ -1,0 +1,14 @@
+Winner: P3 Sisay Turn 5.
+P0 Kinnan has lost because life total reached 0
+P1 RogSi has lost because life total reached 0
+P2 RogSi has lost because life total reached 0
+P3 Sisay has won because all opponents have lost
+OUTCOME P0 Kinnan: loss
+OUTCOME P1 RogSi: loss
+OUTCOME P2 RogSi: loss
+OUTCOME P3 Sisay: win
+
+P0 Kinnan: decisions 134, tokens executed 154, timeouts 0
+P1 RogSi: decisions 124, tokens executed 139, timeouts 0
+P2 RogSi: decisions 57, tokens executed 61, timeouts 0
+P3 Sisay: decisions 189, tokens executed 722, timeouts 0

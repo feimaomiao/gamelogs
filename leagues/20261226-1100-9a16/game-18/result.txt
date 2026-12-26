@@ -1,0 +1,14 @@
+Winner: P2 Sisay Turn 7.
+P0 Yuriko has lost because life total reached 0
+P1 Kinnan has lost because life total reached 0
+P2 Sisay has won because all opponents have lost
+P3 Tayam has lost because life total reached 0
+OUTCOME P0 Yuriko: loss
+OUTCOME P1 Kinnan: loss
+OUTCOME P2 Sisay: win
+OUTCOME P3 Tayam: loss
+
+P0 Yuriko: decisions 156, tokens executed 178, timeouts 0
+P1 Kinnan: decisions 239, tokens executed 262, timeouts 0
+P2 Sisay: decisions 209, tokens executed 1246, timeouts 0
+P3 Tayam: decisions 158, tokens executed 221, timeouts 0

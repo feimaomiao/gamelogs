@@ -1,0 +1,14 @@
+Winner: P2 Winota Turn 12.
+P0 Sisay has lost because life total reached 0
+P1 Sisay has lost because life total reached 0
+P2 Winota has won because all opponents have lost
+P3 BlueFarm has lost because life total reached 0
+OUTCOME P0 Sisay: loss
+OUTCOME P1 Sisay: loss
+OUTCOME P2 Winota: win
+OUTCOME P3 BlueFarm: loss
+
+P0 Sisay: decisions 116, tokens executed 143, timeouts 0
+P1 Sisay: decisions 154, tokens executed 189, timeouts 0
+P2 Winota: decisions 159, tokens executed 275, timeouts 0
+P3 BlueFarm: decisions 44, tokens executed 49, timeouts 0

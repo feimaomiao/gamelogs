@@ -1,0 +1,381 @@
+MULLIGAN: P1 Kinnan has mulliganed down to 7 cards.
+MULLIGAN: P2 BlueFarm has mulliganed down to 7 cards.
+MULLIGAN: P1 Kinnan has mulliganed down to 6 cards.
+MULLIGAN: P2 BlueFarm has mulliganed down to 6 cards.
+MULLIGAN: P2 BlueFarm has mulliganed down to 5 cards.
+MULLIGAN: P0 BlueFarm has kept a hand of 7 cards
+MULLIGAN: P1 Kinnan has kept a hand of 6 cards
+MULLIGAN: P2 BlueFarm has kept a hand of 5 cards
+MULLIGAN: P3 Tayam has kept a hand of 7 cards
+TURN: Turn 1 (P0 BlueFarm)
+PHASE: P0 BlueFarm's Main phase, precombat
+LAND: P0 BlueFarm played Marsh Flats (50)
+LIFE: Life: P0 BlueFarm 40 > 39
+ZONE_CHANGE: Marsh Flats (50) was put into Graveyard from Battlefield.
+STACK_ADD: P0 BlueFarm activated Marsh Flats
+STACK_RESOLVE: Marsh Flats (50) - P0 BlueFarm searches their library for a Plains or Swamp card, puts it onto the battlefield, then shuffles.
+STACK_ADD: P0 BlueFarm cast Chrome Mox
+STACK_RESOLVE: Chrome Mox
+STACK_ADD: P0 BlueFarm triggered Chrome Mox
+STACK_RESOLVE: Imprint — When Chrome Mox enters, you may exile a nonartifact, nonland card from your hand. [Zone Changer: Chrome Mox (15)]
+STACK_ADD: P0 BlueFarm cast Lion's Eye Diamond
+STACK_RESOLVE: Lion's Eye Diamond
+TURN: Turn 1 (P1 Kinnan)
+PHASE: P1 Kinnan's Main phase, precombat
+LAND: P1 Kinnan played Otawara, Soaring City (168)
+TURN: Turn 1 (P2 BlueFarm)
+PHASE: P2 BlueFarm's Main phase, precombat
+LAND: P2 BlueFarm played Spire of Industry (284)
+TURN: Turn 1 (P3 Tayam)
+PHASE: P3 Tayam's Main phase, precombat
+LAND: P3 Tayam played Yavimaya, Cradle of Growth (401)
+PHASE: P3 Tayam's End step
+MANA: Tundra (88) - {T}: Add {W}.
+STACK_ADD: P0 BlueFarm cast Enlightened Tutor
+STACK_RESOLVE: Enlightened Tutor (24) - P0 BlueFarm searches their library for an artifact or enchantment card, reveals it, puts it, then shuffles.
+TURN: Turn 2 (P0 BlueFarm)
+PHASE: P0 BlueFarm's Main phase, precombat
+LAND: P0 BlueFarm played Ancient Tomb (3)
+MANA: Tundra (88) - {T}: Add {U}.
+DAMAGE: Ancient Tomb (3) deals 2 non-combat damage to P0 BlueFarm.
+LIFE: Life: P0 BlueFarm 39 > 37
+MANA: Ancient Tomb (3) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+STACK_ADD: P0 BlueFarm cast Rhystic Study
+STACK_RESOLVE: Rhystic Study
+TURN: Turn 2 (P1 Kinnan)
+PHASE: P1 Kinnan's Main phase, precombat
+LAND: P1 Kinnan played Waterlogged Grove (195)
+MANA: Waterlogged Grove (195) - {T}: Add {G}.
+MANA: Otawara, Soaring City (168) - {T}: Add {U}.
+STACK_ADD: P1 Kinnan cast Kinnan, Bonder Prodigy
+STACK_ADD: P0 BlueFarm triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Kinnan, Bonder Prodigy (201), Activator: P1 Kinnan, SpellAbility: Kinnan, Bonder Prodigy - Creature 2 / 2]
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+TURN: Turn 2 (P2 BlueFarm)
+TURN: Turn 2 (P3 Tayam)
+PHASE: P3 Tayam's Main phase, precombat
+LAND: P3 Tayam played Plains (372)
+MANA: Yavimaya, Cradle of Growth (401) - {T}: Add {G}.
+MANA: Plains (372) - {T}: Add {G}.
+STACK_ADD: P3 Tayam cast Devoted Druid
+STACK_ADD: P0 BlueFarm triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Devoted Druid (332), Activator: P3 Tayam, SpellAbility: Devoted Druid - Creature 0 / 2]
+STACK_RESOLVE: Devoted Druid - Creature 0 / 2
+TURN: Turn 3 (P0 BlueFarm)
+PHASE: P0 BlueFarm's Main phase, precombat
+LAND: P0 BlueFarm played Underground Sea (89)
+MANA: Underground Sea (89) - {T}: Add {U}.
+MANA: Chrome Mox (15) - {T}: Add one mana of any of the exiled card's colors.
+DAMAGE: Ancient Tomb (3) deals 2 non-combat damage to P0 BlueFarm.
+LIFE: Life: P0 BlueFarm 37 > 35
+MANA: Ancient Tomb (3) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+MANA: Tundra (88) - {T}: Add {U}.
+STACK_ADD: P0 BlueFarm cast Kraum, Ludevic's Opus
+STACK_RESOLVE: Kraum, Ludevic's Opus - Creature 4 / 4
+PHASE: P0 BlueFarm's Declare Attackers Step
+COMBAT: P0 BlueFarm assigned Kraum, Ludevic's Opus (99) to attack P1 Kinnan.
+PHASE: P0 BlueFarm's Declare Blockers Step
+COMBAT: P1 Kinnan didn't block Kraum, Ludevic's Opus (99).
+PHASE: P0 BlueFarm's Combat Damage Step
+DAMAGE: Kraum, Ludevic's Opus (99) deals 4 combat damage to P1 Kinnan.
+LIFE: Life: P1 Kinnan 40 > 36
+TURN: Turn 3 (P1 Kinnan)
+PHASE: P1 Kinnan's Main phase, precombat
+LAND: P1 Kinnan played Gemstone Caverns (142)
+MANA: Otawara, Soaring City (168) - {T}: Add {U}.
+MANA: Gemstone Caverns (142) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_ADD: P1 Kinnan cast Volatile Stormdrake
+STACK_ADD: P0 BlueFarm triggered Rhystic Study
+MANA: Waterlogged Grove (195) - {T}: Add {G}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Volatile Stormdrake (194), Activator: P1 Kinnan, SpellAbility: Volatile Stormdrake - Creature 3 / 2]
+STACK_RESOLVE: Volatile Stormdrake - Creature 3 / 2
+STACK_ADD: P1 Kinnan triggered Volatile Stormdrake targeting [Kraum, Ludevic's Opus (99)]
+ZONE_CHANGE: Kraum, Ludevic's Opus (99) was put into Graveyard from Battlefield.
+STACK_RESOLVE: When Volatile Stormdrake enters, exchange control of Volatile Stormdrake and target creature an opponent controls. If you do, you get {E}{E}{E}{E}, then sacrifice that creature unless you pay an amount of {E} equal to its mana value. (Targeting: [[Kraum, Ludevic's Opus (99)]]) [Zone Changer: Volatile Stormdrake (194)]
+TURN: Turn 3 (P2 BlueFarm)
+TURN: Turn 3 (P3 Tayam)
+PHASE: P3 Tayam's Main phase, precombat
+MANA: Yavimaya, Cradle of Growth (401) - {T}: Add {G}.
+STACK_ADD: P3 Tayam cast Sol Ring
+STACK_ADD: P0 BlueFarm triggered Rhystic Study
+MANA: Devoted Druid (332) - {T}: Add {G}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Sol Ring (385), Activator: P3 Tayam, SpellAbility: Sol Ring]
+STACK_RESOLVE: Sol Ring
+MANA: Plains (372) - {T}: Add {W}.
+MANA: Sol Ring (385) - {T}: Add {C}{C}.
+STACK_ADD: P3 Tayam cast Eidolon of Rhetoric
+STACK_ADD: P0 BlueFarm triggered Rhystic Study
+STACK_ADD: P3 Tayam activated Devoted Druid
+STACK_RESOLVE: Devoted Druid (332) - Untap Devoted Druid (332).
+MANA: Devoted Druid (332) - {T}: Add {G}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Eidolon of Rhetoric (336), Activator: P3 Tayam, SpellAbility: Eidolon of Rhetoric - Creature 1 / 4]
+STACK_RESOLVE: Eidolon of Rhetoric - Creature 1 / 4
+TURN: Turn 4 (P0 BlueFarm)
+PHASE: P0 BlueFarm's Main phase, precombat
+MANA: Tundra (88) - {T}: Add {W}.
+MANA: Underground Sea (89) - {T}: Add {B}.
+MANA: Chrome Mox (15) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: P0 BlueFarm cast Tymna the Weaver
+STACK_RESOLVE: Tymna the Weaver - Creature 2 / 2
+PHASE: P0 BlueFarm's Declare Attackers Step
+COMBAT: P0 BlueFarm assigned Volatile Stormdrake (194) to attack P1 Kinnan.
+PHASE: P0 BlueFarm's Declare Blockers Step
+COMBAT: P1 Kinnan didn't block Volatile Stormdrake (194).
+PHASE: P0 BlueFarm's Combat Damage Step
+DAMAGE: Volatile Stormdrake (194) deals 3 combat damage to P1 Kinnan.
+LIFE: Life: P1 Kinnan 36 > 33
+PHASE: P0 BlueFarm's Main phase, postcombat
+STACK_ADD: P0 BlueFarm triggered Tymna the Weaver
+LIFE: Life: P0 BlueFarm 35 > 34
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: P0 BlueFarm]
+TURN: Turn 4 (P1 Kinnan)
+PHASE: P1 Kinnan's Main phase, precombat
+LAND: P1 Kinnan played Forbidden Orchard (136)
+MANA: Waterlogged Grove (195) - {T}: Add {G}.
+MANA: Gemstone Caverns (142) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_ADD: P1 Kinnan cast Devoted Druid
+STACK_ADD: P0 BlueFarm triggered Rhystic Study
+MANA: Otawara, Soaring City (168) - {T}: Add {U}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Devoted Druid (126), Activator: P1 Kinnan, SpellAbility: Devoted Druid - Creature 0 / 2]
+STACK_RESOLVE: Devoted Druid - Creature 0 / 2
+TURN: Turn 4 (P2 BlueFarm)
+PHASE: P2 BlueFarm's Cleanup step
+DISCARD: P2 BlueFarm discards Rite of Flame (273).
+TURN: Turn 4 (P3 Tayam)
+PHASE: P3 Tayam's Main phase, precombat
+LAND: P3 Tayam played Dryad Arbor (334)
+MANA: Yavimaya, Cradle of Growth (401) - {T}: Add {G}.
+MANA: Plains (372) - {T}: Add {W}.
+MANA: Devoted Druid (332) - {T}: Add {G}.
+STACK_ADD: P3 Tayam cast Faeburrow Elder
+STACK_ADD: P0 BlueFarm triggered Rhystic Study
+MANA: Sol Ring (385) - {T}: Add {C}{C}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Faeburrow Elder (343), Activator: P3 Tayam, SpellAbility: Faeburrow Elder - Creature 0 / 0]
+STACK_RESOLVE: Faeburrow Elder - Creature 0 / 0
+TURN: Turn 5 (P0 BlueFarm)
+PHASE: P0 BlueFarm's Main phase, precombat
+MANA: Underground Sea (89) - {T}: Add {B}.
+MANA: Chrome Mox (15) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: P0 BlueFarm cast Demonic Tutor
+STACK_RESOLVE: Demonic Tutor (22) - Search your library for a card, put that card into your hand, then shuffle.
+PHASE: P0 BlueFarm's Declare Attackers Step
+COMBAT: P0 BlueFarm assigned Tymna the Weaver (101) to attack P2 BlueFarm. / P0 BlueFarm assigned Volatile Stormdrake (194) to attack P3 Tayam.
+PHASE: P0 BlueFarm's Declare Blockers Step
+COMBAT: P2 BlueFarm didn't block Tymna the Weaver (101).
+COMBAT: P3 Tayam didn't block Volatile Stormdrake (194).
+PHASE: P0 BlueFarm's Combat Damage Step
+DAMAGE: Tymna the Weaver (101) deals 2 combat damage to P2 BlueFarm.
+LIFE: Life: P0 BlueFarm 34 > 36
+DAMAGE: Volatile Stormdrake (194) deals 3 combat damage to P3 Tayam.
+LIFE: Life: P2 BlueFarm 40 > 38
+LIFE: Life: P3 Tayam 40 > 37
+PHASE: P0 BlueFarm's Main phase, postcombat
+STACK_ADD: P0 BlueFarm triggered Tymna the Weaver
+LIFE: Life: P0 BlueFarm 36 > 34
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: P0 BlueFarm]
+PHASE: P0 BlueFarm's Cleanup step
+DISCARD: P0 BlueFarm discards Ranger-Captain of Eos (68).
+DISCARD: P0 BlueFarm discards Cabal Ritual (12).
+TURN: Turn 5 (P1 Kinnan)
+PHASE: P1 Kinnan's Main phase, precombat
+MANA: Gemstone Caverns (142) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_ADD: P1 Kinnan cast Sol Ring
+STACK_ADD: P0 BlueFarm triggered Rhystic Study
+MANA: Waterlogged Grove (195) - {T}: Add {G}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Sol Ring (182), Activator: P1 Kinnan, SpellAbility: Sol Ring]
+MANA: Tundra (88) - {T}: Add {U}.
+DAMAGE: Ancient Tomb (3) deals 2 non-combat damage to P0 BlueFarm.
+LIFE: Life: P0 BlueFarm 34 > 32
+MANA: Ancient Tomb (3) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+STACK_ADD: P0 BlueFarm cast Intuition
+STACK_RESOLVE: Intuition (42) - P0 BlueFarm searches their library for three cards reveals them. P3 Tayam chooses one. P0 BlueFarm puts that card into their hand and the rest into their graveyard. Then P0 BlueFarm shuffles.
+STACK_RESOLVE: Sol Ring
+MANA: Devoted Druid (126) - {T}: Add {G}.
+MANA: Sol Ring (182) - {T}: Add {C}{C}.
+MANA: Otawara, Soaring City (168) - {T}: Add {U}.
+MANA: Forbidden Orchard (136) - {T}: Add {G}.
+STACK_ADD: P1 Kinnan activated Kinnan, Bonder Prodigy
+STACK_ADD: P1 Kinnan triggered Forbidden Orchard targeting [P2 BlueFarm]
+STACK_RESOLVE: Whenever you tap Forbidden Orchard for mana, target opponent creates a 1/1 colorless Spirit creature token. (Targeting: [[P2 BlueFarm]]) [Tapped for Mana: Forbidden Orchard (136) Produced: {G}]
+STACK_RESOLVE: Kinnan, Bonder Prodigy (201) - P1 Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+TURN: Turn 5 (P2 BlueFarm)
+PHASE: P2 BlueFarm's Main phase, precombat
+STACK_ADD: P2 BlueFarm cast Rograkh, Son of Rohgahh
+STACK_ADD: P0 BlueFarm triggered Rhystic Study
+MANA: Spire of Industry (284) - {T}: Add {C}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Rograkh, Son of Rohgahh (274), Activator: P2 BlueFarm, SpellAbility: Rograkh, Son of Rohgahh - Creature 0 / 1]
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 5 (P3 Tayam)
+PHASE: P3 Tayam's Main phase, precombat
+LAND: P3 Tayam played Bloodstained Mire (316)
+LIFE: Life: P3 Tayam 37 > 36
+ZONE_CHANGE: Bloodstained Mire (316) was put into Graveyard from Battlefield.
+STACK_ADD: P3 Tayam activated Bloodstained Mire
+STACK_RESOLVE: Bloodstained Mire (316) - P3 Tayam searches their library for a Swamp or Mountain card, puts it onto the battlefield, then shuffles.
+MANA: Plains (372) - {T}: Add {W}.
+MANA: Scrubland (381) - {T}: Add {B}.
+MANA: Yavimaya, Cradle of Growth (401) - {T}: Add {G}.
+MANA: Sol Ring (385) - {T}: Add {C}{C}.
+STACK_ADD: P3 Tayam cast Tayam, Luminous Enigma
+STACK_ADD: P0 BlueFarm triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Tayam, Luminous Enigma (403), Activator: P3 Tayam, SpellAbility: Tayam, Luminous Enigma - Creature 3 / 3]
+STACK_RESOLVE: Tayam, Luminous Enigma - Creature 3 / 3
+PHASE: P3 Tayam's End step
+STACK_ADD: P0 BlueFarm cast Snapback targeting [Eidolon of Rhetoric (336)]
+STACK_RESOLVE: Snapback (80) - Return Eidolon of Rhetoric (336) to its owner's hand.
+STACK_ADD: P2 BlueFarm cast Snapback targeting [Tayam, Luminous Enigma (403)]
+STACK_ADD: P0 BlueFarm triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Snapback (282), Activator: P2 BlueFarm, SpellAbility: Return target creature to its owner's hand. (You may exile a blue card from your hand rather than pay this spell's mana cost.) ]
+EFFECT_REPLACED: If a commander would be put into its owner's hand or library from anywhere, its owner may put it into the command zone instead.
+STACK_RESOLVE: Snapback (282) - Return Tayam, Luminous Enigma (403) to its owner's hand.
+TURN: Turn 6 (P0 BlueFarm)
+PHASE: P0 BlueFarm's Main phase, precombat
+LAND: P0 BlueFarm played Mana Confluence (48)
+MANA: Tundra (88) - {T}: Add {W}.
+STACK_ADD: P0 BlueFarm cast Silence
+STACK_RESOLVE: Silence (77) - Your opponents can't cast spells this turn.
+MANA: Underground Sea (89) - {T}: Add {B}.
+STACK_ADD: P0 BlueFarm cast Dark Ritual
+STACK_RESOLVE: Dark Ritual (19) - P0 BlueFarm adds {B}{B}{B}.
+MANA: Chrome Mox (15) - {T}: Add one mana of any of the exiled card's colors.
+ZONE_CHANGE: Chrome Mox (15) was put into Graveyard from Battlefield.
+STACK_ADD: P0 BlueFarm cast Beseech the Mirror
+STACK_ADD: P0 BlueFarm cast Underworld Breach
+STACK_RESOLVE: Beseech the Mirror (7) - P0 BlueFarm searches their library for a card, exiles it, then shuffles. P0 BlueFarm may cast without paying their mana cost. P0 BlueFarm puts a card into their hand.
+STACK_RESOLVE: Underworld Breach
+LIFE: Life: P0 BlueFarm 32 > 31
+LAND: Mana Confluence (48) picked {U}
+LAND: Mana Confluence (48) picked {U}
+LAND: Mana Confluence (48) picked {U}
+MANA: Mana Confluence (48) - {T}, Pay 1 life: Add one mana of any color.
+MANA: Ancient Tomb (3) - {T}: Add {G}.
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm triggered Brain Freeze
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_RESOLVE: Storm (When you cast this spell, copy it for each other spell that was cast before it this turn. You may choose new targets for the copies.) [Card: Brain Freeze (11), Activator: P0 BlueFarm, SpellAbility: Target player mills three cards.]
+ZONE_CHANGE: P0 BlueFarm milled Necrodominance (60), Necropotence (61) and Mystic Remora (58).
+STACK_RESOLVE: Brain Freeze (408) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled Mockingbird (54), City of Brass (16) and Sol Ring (81).
+STACK_RESOLVE: Brain Freeze (409) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled Lotus Petal (47), Mental Misstep (51) and Arcane Signet (4).
+STACK_RESOLVE: Brain Freeze (410) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled Flare of Duplication (30), Ad Nauseam (1) and An Offer You Can't Refuse (2).
+STACK_RESOLVE: Brain Freeze (411) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled Borne Upon a Wind (10), Culling the Weak (18) and Esper Sentinel (25).
+STACK_RESOLVE: Brain Freeze (11) - P0 BlueFarm mills three cards.
+DISCARD: P0 BlueFarm discards Force of Negation (33).
+DISCARD: P0 BlueFarm discards Verdant Catacombs (93).
+ZONE_CHANGE: Lion's Eye Diamond (45) was put into Graveyard from Battlefield.
+LAND: Lion's Eye Diamond (45) picked {U}
+LAND: Lion's Eye Diamond (45) picked {U}
+LAND: Lion's Eye Diamond (45) picked {U}
+MANA: Lion's Eye Diamond (45) - Discard your hand, Sacrifice Lion's Eye Diamond: Add three mana of any one color. Activate only as an instant.
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm triggered Brain Freeze
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_RESOLVE: Storm (When you cast this spell, copy it for each other spell that was cast before it this turn. You may choose new targets for the copies.) [Card: Brain Freeze (11), Activator: P0 BlueFarm, SpellAbility: Escape— {1}{U}, Exile three other cards from your graveyard (You may cast this card from your graveyard for its escape cost.)]
+ZONE_CHANGE: P0 BlueFarm milled Thassa's Oracle (86), Wishclaw Talisman (98) and Fellwar Stone (27).
+STACK_RESOLVE: Brain Freeze (412) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled Rite of Flame (71), Grand Abolisher (38) and Wheel of Fortune (96).
+STACK_RESOLVE: Brain Freeze (413) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled Spire of Industry (82), Diabolic Intent (23) and Birgi, God of Storytelling (8).
+STACK_RESOLVE: Brain Freeze (414) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled Chain of Vapor (14), Plateau (64) and Arid Mesa (5).
+STACK_RESOLVE: Brain Freeze (415) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled Tataru Taru (85), The Queen of Dale (87) and Mox Opal (57).
+STACK_RESOLVE: Brain Freeze (416) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled Deflecting Swat (20), Cavern of Souls (13) and Gleaming Splendor (37).
+STACK_RESOLVE: Brain Freeze (11) - P0 BlueFarm mills three cards. (Escaped)
+STACK_ADD: P0 BlueFarm cast Lion's Eye Diamond
+STACK_RESOLVE: Lion's Eye Diamond (Escaped)
+ZONE_CHANGE: Lion's Eye Diamond (45) was put into Graveyard from Battlefield.
+LAND: Lion's Eye Diamond (45) picked {U}
+LAND: Lion's Eye Diamond (45) picked {U}
+LAND: Lion's Eye Diamond (45) picked {U}
+MANA: Lion's Eye Diamond (45) - Discard your hand, Sacrifice Lion's Eye Diamond: Add three mana of any one color. Activate only as an instant.
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm triggered Brain Freeze
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_RESOLVE: Storm (When you cast this spell, copy it for each other spell that was cast before it this turn. You may choose new targets for the copies.) [Card: Brain Freeze (11), Activator: P0 BlueFarm, SpellAbility: Escape— {1}{U}, Exile three other cards from your graveyard (You may cast this card from your graveyard for its escape cost.)]
+ZONE_CHANGE: P0 BlueFarm milled Samut, Tyrant of Naktamun (73), Ragavan, Nimble Pilferer (66) and Into the Flood Maw (41).
+STACK_RESOLVE: Brain Freeze (417) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled Polluted Delta (65), Hexing Squelcher (39) and Jeska's Will (43).
+STACK_RESOLVE: Brain Freeze (418) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled Exotic Orchard (26), Sevinne's Reclamation (76) and Misty Rainforest (52).
+STACK_RESOLVE: Brain Freeze (419) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled Voice of Victory (94), Flusterstorm (32) and Flooded Strand (31).
+STACK_RESOLVE: Brain Freeze (420) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled Mox Amber (55), Windswept Heath (97) and Smothering Tithe (79).
+STACK_RESOLVE: Brain Freeze (421) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled Last Chance (44), Rograkh, Son of Rohgahh (72) and Mystical Tutor (59).
+STACK_RESOLVE: Brain Freeze (422) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled Mana Vault (49), Tarnished Citadel (84) and Demonic Consultation (21).
+STACK_RESOLVE: Brain Freeze (423) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled Vampiric Tutor (92), Fierce Guardianship (28) and Otawara, Soaring City (62).
+STACK_RESOLVE: Brain Freeze (11) - P0 BlueFarm mills three cards. (Escaped)
+STACK_ADD: P0 BlueFarm cast Lion's Eye Diamond
+STACK_RESOLVE: Lion's Eye Diamond (Escaped)
+ZONE_CHANGE: Lion's Eye Diamond (45) was put into Graveyard from Battlefield.
+LAND: Lion's Eye Diamond (45) picked {U}
+LAND: Lion's Eye Diamond (45) picked {U}
+LAND: Lion's Eye Diamond (45) picked {U}
+MANA: Lion's Eye Diamond (45) - Discard your hand, Sacrifice Lion's Eye Diamond: Add three mana of any one color. Activate only as an instant.
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm triggered Brain Freeze
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_ADD: P0 BlueFarm cast Brain Freeze targeting [P0 BlueFarm]
+STACK_RESOLVE: Storm (When you cast this spell, copy it for each other spell that was cast before it this turn. You may choose new targets for the copies.) [Card: Brain Freeze (11), Activator: P0 BlueFarm, SpellAbility: Escape— {1}{U}, Exile three other cards from your graveyard (You may cast this card from your graveyard for its escape cost.)]
+ZONE_CHANGE: P0 BlueFarm milled Badlands (6), Lotho, Corrupt Shirriff (46) and Volcanic Island (95).
+STACK_RESOLVE: Brain Freeze (424) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled Scalding Tarn (74), Gemstone Caverns (36) and Gamble (35).
+STACK_RESOLVE: Brain Freeze (425) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled Mox Diamond (56), Imperial Seal (40) and Simian Spirit Guide (78).
+STACK_RESOLVE: Brain Freeze (426) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled Mnemonic Betrayal (53), Command Tower (17) and Bloodstained Mire (9).
+STACK_RESOLVE: Brain Freeze (427) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled Rain of Filth (67), Red Elemental Blast (69) and Scrubland (75).
+STACK_RESOLVE: Brain Freeze (428) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled Tainted Pact (83).
+STACK_RESOLVE: Brain Freeze (429) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled .
+STACK_RESOLVE: Brain Freeze (430) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled .
+STACK_RESOLVE: Brain Freeze (431) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled .
+STACK_RESOLVE: Brain Freeze (432) - P0 BlueFarm mills three cards.
+ZONE_CHANGE: P0 BlueFarm milled .
+STACK_RESOLVE: Brain Freeze (11) - P0 BlueFarm mills three cards. (Escaped)
+STACK_ADD: P0 BlueFarm cast Thassa's Oracle
+STACK_RESOLVE: Thassa's Oracle - Creature 1 / 3 (Escaped)
+STACK_ADD: P0 BlueFarm triggered Thassa's Oracle
+PLAYER_CONTROL: P0 BlueFarm has restored control over themself
+PLAYER_CONTROL: P1 Kinnan has restored control over themself
+PLAYER_CONTROL: P2 BlueFarm has restored control over themself
+PLAYER_CONTROL: P3 Tayam has restored control over themself
+GAME_OUTCOME: Match Duration 18m : 48s
+GAME_OUTCOME: P0 BlueFarm has won due to effect of 'Thassa's Oracle'
+GAME_OUTCOME: P1 Kinnan has lost because an opponent has won by spell 'Thassa's Oracle'
+GAME_OUTCOME: P2 BlueFarm has lost because an opponent has won by spell 'Thassa's Oracle'
+GAME_OUTCOME: P3 Tayam has lost because an opponent has won by spell 'Thassa's Oracle'
+MATCH_RESULTS: P0 BlueFarm: 1 P1 Kinnan: 0 P2 BlueFarm: 0 P3 Tayam: 0
+STACK_RESOLVE: When Thassa's Oracle enters, look at the top X cards of your library, where X is your devotion to blue. Put up to one of them on top of your library and the rest on the bottom of your library in a random order. If X is greater than or equal to the number of cards in your library, you win the game. [Zone Changer: Thassa's Oracle (86)]

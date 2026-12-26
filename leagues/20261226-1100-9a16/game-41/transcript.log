@@ -1,0 +1,493 @@
+[   1.4] P0 HAND: Polluted Delta; Submerge; Sea Gate Restoration; Verdant Catacombs; Ornithopter; Faerie Dreamthief; Contagion
+[  15.0] P0 REASON: Keep: 3 lands (2 fetch + Sea Gate MDFC), Ornithopter, Dreamthief for T2 Yuriko, free Submerge (opps have Forests) and Contagion as interaction vs creature combo. Path = Yuriko flips; no faster stop than free removal.
+[  15.2] P0: P0 Yuriko, you are going first! / Do you want to keep your hand? -> ok [Keep]
+[  15.2] P1 HAND: Elves of Deep Shadow; Gavony Township; The Cabbage Merchant; Quirion Ranger; Yavimaya, Cradle of Growth; Formidable Speaker; City of Brass
+[  22.3] P1 REASON: Keep: T1 Yavimaya (makes all lands Forests, so taps G) + Elves of Deep Shadow. T2 City + Formidable Speaker discarding Cabbage/Quirion, tutor Wall of Roots or Devoted Druid. T3 Tayam (W City, B Elves, G Yavimaya, Township). Key piece: Tayam + engine turn 3, win ~turn 5-6 via Druid/Garden. Stops faster opponents: nothing in hand; Speaker can fetch Drannith/Interrupter-ish hate.
+[  22.7] P1: P0 Yuriko is going first. / P1 Tayam, you are going 2nd. / Do you want to keep your hand? -> ok [Keep]
+[  22.7] P2 HAND: Misty Rainforest; Green Sun's Zenith; Spellseeker; Birds of Paradise; Pia, Aether Ascetic; Magus of the Candelabra; Deserted Temple
+[  26.1] P2 REASON: Keep: Misty (fetch Tropical/Pool), Temple, Birds, Magus, Pia, Spellseeker, GSZ. T1 Rograkh+Birds, T2 more. Key piece: Cradle via creatures/GSZ line, turn ~4. No counter in hand, but accelerating hand.
+[  26.4] P2: P0 Yuriko is going first. / P2 RogThras, you are going 3rd. / Do you want to keep your hand? -> ok [Keep]
+[  26.4] P3 HAND: Cursed Totem; Splinter, Hamato Yoshi; Gush; Force of Will; Mystical Tutor; Underground Sea; Misdirection
+[  29.7] P3 REASON: Mulligan plan. This seven has one land (Underground Sea) and no creature castable on turn 1-2 without more mana. Cursed Totem costs 2, Splinter needs an extra {B} source, Mystical Tutor needs {U}. Force of Will and Misdirection are free only with a blue card to pitch, and Gush needs two Islands. My best case is Sea plus a second land by turn 2, then Totem or Tutor on turn 3. That does not win by turn 5-7, and the table has Tayam and RogThras, both fast. Expected win turn: none from this hand. Stopper: nothing reliable. Mulligan for a real turn-2 Yuriko plus land.
+[  29.9] P3: P0 Yuriko is going first. / P3 Yuriko, you are going 4th. / Do you want to keep your hand? -> cancel [Mulligan]
+[  30.1] P3 HAND: Shizo, Death's Storehouse; Yuriko, Hope from the Shadows; Bloodstained Mire; Wingcrafter; Misty Rainforest; Silver-Fur Master; Samut, Tyrant of Naktamun
+[  35.6] P3 REASON: Keep plan for this six... seven. Lands: Misty Rainforest (fetches an Island), Shizo (B), Bloodstained Mire (fetches a Swamp). Turn 1: Misty for Island, Wingcrafter. Turn 2: attack with Wingcrafter and, if unblocked, commander ninjutsu Yuriko for UB, which draws off the top card. Turn 3: Silver-Fur Master or Samut plus Hope from the Shadows, and more ninja hits. Expected win turn 5 to 6 with Ninja hits and a card draw. Stoppers against a faster opponent: Hope from the Shadows is a flash blocker or -X/-0 trick, and Samut is a body. The hand is no turbo answer, so I risk Tayam or RogThras going first. Expected stop: nothing in hand. I accept the risk because I cannot mulligan again sensibly.
+[  35.7] P3: P0 Yuriko is going first. / P3 Yuriko, you are going 4th. / Do you want to keep your hand? -> ok [Keep]
+[  35.9] P0 HAND: Polluted Delta; Submerge; Sea Gate Restoration; Verdant Catacombs; Ornithopter; Faerie Dreamthief; Contagion; Changeling Outcast
+[  39.1] P0 -> #65.0 [Play land Polluted Delta]
+[  39.2] P0 HAND: Submerge; Sea Gate Restoration; Verdant Catacombs; Ornithopter; Faerie Dreamthief; Contagion; Changeling Outcast
+[  40.6] P0 -> #65.0 [Activate Polluted Delta]
+[  42.2] P0: Pay 1 life? -> ok [Yes]
+[  44.1] P0: Select a card from your library -> 4 [Underground Sea #93]
+[  45.8] P0 -> #5.0 [Cast Changeling Outcast] ok
+[  46.0] P0 HAND: Submerge; Sea Gate Restoration; Verdant Catacombs; Ornithopter; Faerie Dreamthief; Contagion
+[  47.8] P0 -> #63.0 [Cast Ornithopter]
+[  48.0] P0 HAND: Submerge; Sea Gate Restoration; Verdant Catacombs; Faerie Dreamthief; Contagion
+[  49.9] P0 -> yield
+[  50.5] P1 HAND: Elves of Deep Shadow; Gavony Township; The Cabbage Merchant; Quirion Ranger; Yavimaya, Cradle of Growth; Formidable Speaker; City of Brass; Rishkar, Peema Renegade
+[  55.2] P1 REASON: T1: Yavimaya (G), cast Elves. No win. Plan T2 City + Speaker/Rishkar, T3 Tayam.
+[  55.6] P1 -> #199.0 [Play land Yavimaya, Cradle of Growth] #135.0 [Elves of Deep Shadow] ok
+[  57.9] P0 -> pass
+[  57.9] P1 HAND: Gavony Township; The Cabbage Merchant; Quirion Ranger; Formidable Speaker; City of Brass; Rishkar, Peema Renegade
+[  61.3] P1 -> yield
+[  63.8] P0 -> yield
+[  64.0] P2 HAND: Misty Rainforest; Green Sun's Zenith; Spellseeker; Birds of Paradise; Pia, Aether Ascetic; Magus of the Candelabra; Deserted Temple; Chain of Vapor
+[  66.7] P2 -> #259.0 [Play land Misty Rainforest]
+[  66.8] P2 HAND: Green Sun's Zenith; Spellseeker; Birds of Paradise; Pia, Aether Ascetic; Magus of the Candelabra; Deserted Temple; Chain of Vapor
+[  68.6] P2 -> #259.0 [Activate Misty Rainforest]
+[  70.1] P2: Pay 1 life? -> ok [Yes]
+[  71.8] P0 -> resolve
+[  73.5] P2: Select a card from your library -> 5 [Tropical Island #292]
+[  75.3] P2 -> #301.0 [Cast Rograkh, Son of Rohgahh [from Command]] #206.0 [Birds of Paradise] g
+[  75.4] P2 !! '#206.0' is not an available action now. Dropped the rest of your sequence: g
+[  76.9] P2 -> pass
+[  78.8] P0 -> resolve
+[  80.8] P2 -> #206.0 [Cast Birds of Paradise] #292.m1 [Tropical Island]
+[  82.6] P0 -> resolve
+[  82.6] P2 HAND: Green Sun's Zenith; Spellseeker; Pia, Aether Ascetic; Magus of the Candelabra; Deserted Temple; Chain of Vapor
+[  84.2] P2 -> yield
+[  86.0] P0 -> yield
+[  86.2] P3 HAND: Shizo, Death's Storehouse; Yuriko, Hope from the Shadows; Bloodstained Mire; Wingcrafter; Misty Rainforest; Silver-Fur Master; Samut, Tyrant of Naktamun; Underground River
+[  92.5] P3 REASON: Turn 1 (I am on the draw, seat 4). Mana: Underground River (U or B, pings me 1). Plan: River plus Wingcrafter now. Turn 2: Misty Rainforest fetches an Island, Shizo gives B, which makes UB for commander ninjutsu after Wingcrafter connects. Not a win turn: Yuriko ninjutsu on turn 2 is my first real threat. Expecting a Birds or Elves block, so the attack may not connect. The opponents are at Elves and Birds, and Rograkh is a 0/1 first strike blocker. Nothing to say to the table now.
+[  92.7] P3 -> #395.0 [Play land Underground River] #400.0 [Wingcrafter] ok
+[  94.3] P0 -> resolve
+[  94.5] P3 HAND: Shizo, Death's Storehouse; Yuriko, Hope from the Shadows; Bloodstained Mire; Misty Rainforest; Silver-Fur Master; Samut, Tyrant of Naktamun
+[  96.3] P3 -> yield
+[  98.2] P0 -> yield
+[ 100.5] P0 -> pass
+[ 100.7] P0 HAND: Submerge; Sea Gate Restoration; Verdant Catacombs; Faerie Dreamthief; Contagion; Thousand-Faced Shadow
+[ 107.1] P0 -> #95.0 [Play land Verdant Catacombs]
+[ 107.1] P0 HAND: Submerge; Sea Gate Restoration; Faerie Dreamthief; Contagion; Thousand-Faced Shadow
+[ 108.9] P0 -> #95.0 [Activate Verdant Catacombs] ok
+[ 111.2] P0: Select a card from your library -> 1 [Swamp #87]
+[ 113.2] P0 -> pass
+[ 116.0] P0: Select creatures to attack P1 Tayam or select player/card you wish to attack. -> p1 [Tayam] #5 [Changeling Outcast] #63 [Ornithopter] ok
+[ 117.7] P0 -> #100.0 [Activate Yuriko, the Tiger's Shadow [from Command]]
+[ 119.2] P0: Yuriko, the Tiger's Shadow (100) - Commander Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from … -> ok [pay automatically using [Underground Sea#93, Swamp#87]]
+[ 120.7] P0: Yuriko, the Tiger's Shadow (100) /  - Commander Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield fr… -> #63 [Ornithopter]
+[ 120.8] P0 HAND: Submerge; Sea Gate Restoration; Faerie Dreamthief; Contagion; Thousand-Faced Shadow; Ornithopter
+[ 122.4] P0 -> pass
+[ 124.0] P0: Select order for simultaneous abilities [first in your list = Resolve first] -> ok
+[ 125.5] P0 -> pass
+[ 125.6] P0 HAND: Submerge; Sea Gate Restoration; Faerie Dreamthief; Contagion; Thousand-Faced Shadow; Ornithopter; City of Brass
+[ 127.2] P0 -> pass
+[ 127.4] P0 HAND: Submerge; Sea Gate Restoration; Faerie Dreamthief; Contagion; Thousand-Faced Shadow; Ornithopter; City of Brass; Command Tower
+[ 129.5] P0 -> #63.0 [Cast Ornithopter]
+[ 129.7] P0 HAND: Submerge; Sea Gate Restoration; Faerie Dreamthief; Contagion; Thousand-Faced Shadow; City of Brass; Command Tower
+[ 132.1] P0 -> yield
+[ 132.4] P1 HAND: Gavony Township; The Cabbage Merchant; Quirion Ranger; Formidable Speaker; City of Brass; Rishkar, Peema Renegade; Hermit Druid
+[ 146.6] P1 REASON: T2: mana G(Yav) B(Elves) + Township. Cast Rishkar, counters on Elves + Rishkar -> both tap G. T3: City + 5 mana -> Tayam + Quirion/Hermit. No win possible.
+[ 147.1] P1 -> #146.0 [Play land Gavony Township] #176.0 [Rishkar, Peema Renegade] ok
+[ 149.1] P0 -> resolve
+[ 149.1] P1 HAND: The Cabbage Merchant; Quirion Ranger; Formidable Speaker; City of Brass; Hermit Druid
+[ 151.8] P1: Rishkar, Peema Renegade (176) - When Rishkar, Peema Renegade enters, put a +1/+1 counter on each of up to two target creatures. [Zone Changer: Rishkar, Peema Re… -> #135 [Elves of Deep Shadow] #176 [Rishkar, Peema Renegade] ok
+[ 153.5] P0 -> resolve
+[ 156.5] P1 -> yield
+[ 158.4] P0 -> yield
+[ 160.5] P2 -> pass
+[ 160.7] P2 HAND: Green Sun's Zenith; Spellseeker; Pia, Aether Ascetic; Magus of the Candelabra; Deserted Temple; Chain of Vapor; Shifting Woodland
+[ 164.6] P2 -> #277.0 [Play land Shifting Woodland]
+[ 164.7] P2 HAND: Green Sun's Zenith; Spellseeker; Pia, Aether Ascetic; Magus of the Candelabra; Deserted Temple; Chain of Vapor
+[ 166.9] P2 -> #303.0 [Cast Thrasios, Triton Hero [from Command]] #292.m0 [Tropical Island] #277.m0 [Shifting Woodland] #252.0 [Magus of the Candelabra] #206.m0 [Birds of Paradise] g
+[ 167.0] P2 !! '#252.0' is not an available action now. Dropped the rest of your sequence: #206.m0 g
+[ 168.7] P2 -> pass
+[ 170.3] P0 -> resolve
+[ 172.2] P2 -> #252.0 [Cast Magus of the Candelabra] #206.m0 [Birds of Paradise] g
+[ 173.9] P0 -> resolve
+[ 173.9] P2 HAND: Green Sun's Zenith; Spellseeker; Pia, Aether Ascetic; Deserted Temple; Chain of Vapor
+[ 175.4] P2 -> yield
+[ 178.5] P0 -> yield
+[ 185.9] P3 -> pass
+[ 186.1] P3 HAND: Shizo, Death's Storehouse; Yuriko, Hope from the Shadows; Bloodstained Mire; Misty Rainforest; Silver-Fur Master; Samut, Tyrant of Naktamun; Snow-Covered Island
+[ 209.3] P3 REASON: Turn 2 (my second turn). Mana: Underground River (U or B, 1 life) and Shizo (B, no pain), so UB is available after I play Shizo. Board: P0's Yuriko and Outcast hit Tayam for 3 total. Their blockers are Rishkar 3/3, Thrasios 1/3, Magus 1/2, Rograkh 0/1 first strike, and P0's new Ornithopter 0/2 flier. My Wingcrafter 1/1 would be blocked, so I will not attack, and ninjutsu needs an unblocked attacker. Plan: play Shizo, hold River and Shizo open, and flash Yuriko, Hope from the Shadows (U) at their end step, surveiling 2 to fill my graveyard for her -X/-0. Next turn I can give Hope fear with Shizo ({B}) and attack. Win turn about 5 to 6. Risk: P0's Yuriko with Outcast unblockable drains me each turn, and RogThras Thrasios draws soon. Nothing to say to the table.
+[ 209.5] P3 -> #377.0 [Play land Shizo, Death's Storehouse]
+[ 209.5] P3 HAND: Yuriko, Hope from the Shadows; Bloodstained Mire; Misty Rainforest; Silver-Fur Master; Samut, Tyrant of Naktamun; Snow-Covered Island
+[ 213.0] P3 -> pass
+[ 214.2] P3: Select creatures to attack P0 Yuriko or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 215.6] P3 -> pass
+[ 216.8] P3 -> pass
+[ 218.9] P0 -> yield
+[ 220.5] P0 -> pass
+[ 220.7] P0 HAND: Submerge; Sea Gate Restoration; Faerie Dreamthief; Contagion; Thousand-Faced Shadow; City of Brass; Command Tower; Enter the Infinite
+[ 228.8] P0 -> #8.0 [Play land Command Tower]
+[ 228.8] P0 HAND: Submerge; Sea Gate Restoration; Faerie Dreamthief; Contagion; Thousand-Faced Shadow; City of Brass; Enter the Infinite
+[ 233.4] P0 -> #22.0 [Cast Faerie Dreamthief] ok
+[ 235.1] P3 -> pass
+[ 235.2] P0 HAND: Submerge; Sea Gate Restoration; Contagion; Thousand-Faced Shadow; City of Brass; Enter the Infinite
+[ 236.8] P0 -> pass
+[ 238.3] P3 -> pass
+[ 240.5] P0: Demonic Tutor (16) / Put Demonic Tutor on the top of library or graveyard? -> ok [Library]
+[ 243.8] P0 -> pass
+[ 245.5] P0: Select creatures to attack P1 Tayam or select player/card you wish to attack. -> p1 [Tayam] #5 [Changeling Outcast] ok
+[ 247.4] P0 -> pass
+[ 249.3] P0 -> pass
+[ 250.9] P3 -> pass
+[ 251.1] P0 HAND: Submerge; Sea Gate Restoration; Contagion; Thousand-Faced Shadow; City of Brass; Enter the Infinite; Demonic Tutor
+[ 255.3] P0 -> #16.0 [Cast Demonic Tutor] ok
+[ 257.0] P3 -> pass
+[ 257.0] P0 HAND: Submerge; Sea Gate Restoration; Contagion; Thousand-Faced Shadow; City of Brass; Enter the Infinite
+[ 258.5] P0: Select a card from your library -> 7 [Cursed Totem]
+[ 258.5] P0 HAND: Submerge; Sea Gate Restoration; Contagion; Thousand-Faced Shadow; City of Brass; Enter the Infinite; Cursed Totem
+[ 260.5] P0 -> yield
+[ 262.9] P3 -> #402.0 [Cast Yuriko, Hope from the Shadows] ok
+[ 265.5] P0 -> resolve
+[ 265.6] P3 HAND: Bloodstained Mire; Misty Rainforest; Silver-Fur Master; Samut, Tyrant of Naktamun; Snow-Covered Island
+[ 266.9] P3: Select order for simultaneous abilities [first in your list = Resolve first] -> ok
+[ 267.8] P3: P3 Yuriko activated Yuriko, Hope from the Shadows - Choose a mode -> 1 [Yuriko, Hope from the Shadows: Surveil 2. (Look at the top two cards of your lib…]
+[ 269.5] P0 -> resolve
+[ 270.6] P3 -> pass
+[ 271.7] P3: Wingcrafter (400) / Select a card to pair with -> #400 [Wingcrafter] ok
+[ 278.8] P3: Select cards to be put into the graveyard [Cards to put in the graveyard] -> 0 [Signal Pest #378]
+[ 281.2] P0 -> yield
+[ 283.4] P3 -> pass
+[ 283.6] P1 HAND: The Cabbage Merchant; Quirion Ranger; Formidable Speaker; City of Brass; Hermit Druid; The Queen of Dale
+[ 292.2] P1 REASON: T3: 5 mana (City W, Elves B, Yav G, Township, Rishkar G). Cast Tayam then Quirion Ranger (vig counter) -> 3 counters for next activation. No win.
+[ 292.7] P1 -> #123.0 [Play land City of Brass] #201.0 [Tayam, Luminous Enigma] #123.m0 [City of Brass]
+[ 292.8] P1 HAND: The Cabbage Merchant; Quirion Ranger; Formidable Speaker; Hermit Druid; The Queen of Dale
+[ 296.0] P1: Select Mana to Produce -> w
+[ 298.5] P1: Tayam, Luminous Enigma - Creature 3 / 3 / Pay Mana Cost: {1}{B}{G} -> ok [pay automatically using [Elves of Deep Shadow#135, Yavimaya, Cradle of Growth#19…]
+[ 300.3] P3 -> pass
+[ 303.6] P0 -> resolve
+[ 304.8] P3 -> pass
+[ 307.2] P1 -> #173.0 [Cast Quirion Ranger] ok
+[ 308.4] P3 -> pass
+[ 311.9] P0 -> resolve
+[ 312.0] P1 HAND: The Cabbage Merchant; Formidable Speaker; Hermit Druid; The Queen of Dale
+[ 314.9] P1 -> yield
+[ 316.4] P3 -> pass
+[ 319.6] P0 -> yield
+[ 321.7] P2 -> pass
+[ 321.9] P2 HAND: Green Sun's Zenith; Spellseeker; Pia, Aether Ascetic; Deserted Temple; Chain of Vapor; Mockingbird
+[ 334.8] P2 -> #223.0 [Play land Deserted Temple]
+[ 334.9] P2 HAND: Green Sun's Zenith; Spellseeker; Pia, Aether Ascetic; Chain of Vapor; Mockingbird
+[ 336.6] P2 -> #244.0 [Cast Green Sun's Zenith]
+[ 336.7] P2 HAND: Spellseeker; Pia, Aether Ascetic; Chain of Vapor; Mockingbird
+[ 338.2] P2: Choose X for Green Sun's Zenith -> 3
+[ 339.6] P2: Green Sun's Zenith (244) - Search your library for a green creature card with mana value X or less, put it onto the battlefield, then shuffle. Shuffle into its … -> ok [pay automatically using [Tropical Island#292, Deserted Temple#223, Shifting Wood…]
+[ 342.0] P3 -> pass
+[ 344.6] P0 -> resolve
+[ 347.4] P1 -> yield
+[ 349.0] P2: Select a card from your library -> 8 [Formidable Speaker #239]
+[ 350.5] P2 -> pass
+[ 351.5] P3 -> pass
+[ 355.2] P0 -> resolve
+[ 358.2] P1 -> yield
+[ 359.9] P2: Formidable Speaker (239) / Select 1 more card to discard. -> #260 [Mockingbird]
+[ 359.9] P2 HAND: Spellseeker; Pia, Aether Ascetic; Chain of Vapor
+[ 361.5] P2: Select a card from your library -> 20 [Sowing Mycospawn #281]
+[ 361.5] P2 HAND: Spellseeker; Pia, Aether Ascetic; Chain of Vapor; Sowing Mycospawn
+[ 363.6] P2 -> yield
+[ 365.5] P3 -> pass
+[ 367.5] P0 -> yield
+[ 369.2] P3 -> pass
+[ 369.4] P3 HAND: Bloodstained Mire; Misty Rainforest; Silver-Fur Master; Samut, Tyrant of Naktamun; Snow-Covered Island; Mystical Tutor
+[ 383.9] P3 REASON: Turn 3 (my second real turn). Mana: Snow-Covered Island (U, this drop), Underground River (U or B, 1 life), Shizo (B). Opponents now have Tayam on board 3/3, Rishkar and Elves tapped, Quirion Ranger, P0's Yuriko, Outcast, Ornithopter and Dreamthief (flying blockers), RogThras with Thrasios, Speaker 2/4, Magus and Rograkh. Attack plan: Wingcrafter and Hope, both flying, into two flying blockers (Ornithopter 0/2 and Dreamthief 1/1). If either is unblocked: commander ninjutsu for U+B (Snow for U, Shizo for B), returning the unblocked attacker. Returning Hope lets me recast her for U with flash, and her ETB can surveil. Win turn: not this turn; I need ninja hits on turns 3 to 5. Opponents hold free-ish answers, and RogThras can Fierce Guardianship. Nothing to say to the table yet.
+[ 384.1] P3 -> #382.0 [Play land Snow-Covered Island]
+[ 384.2] P3 HAND: Bloodstained Mire; Misty Rainforest; Silver-Fur Master; Samut, Tyrant of Naktamun; Mystical Tutor
+[ 385.4] P3 -> pass
+[ 388.7] P3: Select creatures to attack P0 Yuriko or select player/card you wish to attack. -> p1 [Tayam] #400 [Wingcrafter] #402 [Yuriko, Hope from the Shadows] ok
+[ 392.4] P1 -> yield
+[ 397.0] P3 -> #403.0 [Activate Yuriko, the Tiger's Shadow [from Command]]
+[ 398.7] P3: Yuriko, the Tiger's Shadow (403) - Commander Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from … -> ok [pay automatically using [Snow-Covered Island#382, Shizo, Death's Storehouse#377]]
+[ 399.7] P3: Yuriko, the Tiger's Shadow (403) /  - Commander Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield fr… -> #400 [Wingcrafter] ok
+[ 401.7] P0 -> resolve
+[ 404.0] P1 -> yield
+[ 406.2] P2 -> yield
+[ 406.3] P3 HAND: Bloodstained Mire; Misty Rainforest; Silver-Fur Master; Samut, Tyrant of Naktamun; Mystical Tutor; Wingcrafter
+[ 408.0] P3 -> pass
+[ 409.2] P3: Select order for simultaneous abilities [first in your list = Resolve first] -> ok
+[ 410.8] P3 -> pass
+[ 412.5] P0 -> resolve
+[ 415.6] P1 -> yield
+[ 417.1] P2 -> yield
+[ 417.2] P3 HAND: Bloodstained Mire; Misty Rainforest; Silver-Fur Master; Samut, Tyrant of Naktamun; Mystical Tutor; Wingcrafter; Force of Despair
+[ 420.8] P3 -> pass
+[ 421.0] P3 HAND: Bloodstained Mire; Misty Rainforest; Silver-Fur Master; Samut, Tyrant of Naktamun; Mystical Tutor; Wingcrafter; Force of Despair; Swamp
+[ 423.4] P3 -> #400.0 [Cast Wingcrafter] ok
+[ 425.6] P0 -> resolve
+[ 429.1] P1 -> yield
+[ 430.7] P2 -> yield
+[ 432.3] P0 -> yield
+[ 434.9] P1 -> yield
+[ 436.9] P2 -> yield
+[ 436.9] P3 HAND: Bloodstained Mire; Misty Rainforest; Silver-Fur Master; Samut, Tyrant of Naktamun; Mystical Tutor; Force of Despair; Swamp
+[ 438.7] P3: Wingcrafter (400) / Select a card to pair with -> #403 [Yuriko, the Tiger's Shadow] ok
+[ 448.9] P0 -> pass
+[ 449.1] P0 HAND: Submerge; Sea Gate Restoration; Contagion; Thousand-Faced Shadow; City of Brass; Enter the Infinite; Cursed Totem; Scalding Tarn
+[ 451.9] P0 -> #71.0 [Play land Scalding Tarn]
+[ 452.0] P0 HAND: Submerge; Sea Gate Restoration; Contagion; Thousand-Faced Shadow; City of Brass; Enter the Infinite; Cursed Totem
+[ 453.5] P0 -> #71.0 [Activate Scalding Tarn] ok
+[ 458.8] P1 -> yield
+[ 461.9] P2 -> yield
+[ 461.9] P3 !! An opponent acted, so the rest of your sequence was dropped: ok
+[ 463.9] P3 -> pass
+[ 465.9] P0: Select a card from your library -> 0 [Island #44]
+[ 468.0] P0 -> #12.0 [Cast Cursed Totem] #87.m0 [Swamp] #8.m0 [Command Tower]
+[ 475.3] P1 -> yield
+[ 480.4] P2 -> yield
+[ 483.0] P3 -> pass
+[ 483.1] P0 HAND: Submerge; Sea Gate Restoration; Contagion; Thousand-Faced Shadow; City of Brass; Enter the Infinite
+[ 486.0] P0 -> pass
+[ 487.9] P0: Select creatures to attack P1 Tayam or select player/card you wish to attack. -> p1 [Tayam] #5 [Changeling Outcast] ok
+[ 489.6] P0 -> pass
+[ 491.4] P0 -> pass
+[ 493.0] P3 -> pass
+[ 493.0] P0 HAND: Submerge; Sea Gate Restoration; Contagion; Thousand-Faced Shadow; City of Brass; Enter the Infinite; Prosperous Thief
+[ 495.5] P0 -> pass
+[ 497.8] P0 -> #91.0 [Cast Thousand-Faced Shadow] #44.m0 [Island]
+[ 501.0] P3 -> pass
+[ 501.1] P0 HAND: Submerge; Sea Gate Restoration; Contagion; City of Brass; Enter the Infinite; Prosperous Thief
+[ 502.8] P0 -> yield
+[ 505.0] P3 -> pass
+[ 507.5] P1 -> pass
+[ 507.7] P1 HAND: The Cabbage Merchant; Formidable Speaker; Hermit Druid; The Queen of Dale; Centaur Garden
+[ 517.5] P1 REASON: T4: Cursed Totem shuts all my creature abilities. 4 lands. Cast Formidable Speaker (trigger not blocked by Totem), discard Cabbage Merchant, fetch Manglehorn to kill Totem next turn. No win possible.
+[ 518.0] P1 -> #121.0 [Play land Centaur Garden] #144.0 [Formidable Speaker] #199.m0 [Yavimaya, Cradle of Growth]
+[ 520.9] P1: Formidable Speaker - Creature 2 / 4 / Pay Mana Cost: {2} -> ok [pay automatically using [Gavony Township#146, Centaur Garden#121]]
+[ 523.1] P3 -> pass
+[ 525.4] P0 -> resolve
+[ 526.4] P3 -> pass
+[ 528.2] P0 -> resolve
+[ 528.2] P1 HAND: The Cabbage Merchant; Hermit Druid; The Queen of Dale
+[ 530.9] P1: Formidable Speaker (144) / Select 1 more card to discard. -> #189 [The Cabbage Merchant]
+[ 530.9] P1 HAND: Hermit Druid; The Queen of Dale
+[ 533.5] P1: Select a card from your library -> 23 [Manglehorn]
+[ 533.5] P1 HAND: Hermit Druid; The Queen of Dale; Manglehorn
+[ 543.2] P1 -> pass
+[ 546.5] P1: Select creatures to attack P2 RogThras or select player/card you wish to attack. -> p3 [Yuriko] #135 [Elves of Deep Shadow] #176 [Rishkar, Peema Renegade] ok
+[ 549.5] P3 -> pass
+[ 551.8] P3: Select creatures to block Elves of Deep Shadow (135) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[ 554.6] P1 -> yield
+[ 555.9] P3 -> pass
+[ 559.0] P0 -> yield
+[ 561.5] P2 -> pass
+[ 561.7] P2 HAND: Spellseeker; Pia, Aether Ascetic; Chain of Vapor; Sowing Mycospawn; Mystic Remora
+[ 580.2] P2 -> #282.0 [Cast Spellseeker]
+[ 581.9] P2: Spellseeker - Creature 1 / 1 / Pay Mana Cost: {2}{U} -> ok [pay automatically using [Tropical Island#292, Deserted Temple#223, Shifting Wood…]
+[ 584.0] P3 -> pass
+[ 586.3] P0 -> resolve
+[ 588.0] P3 -> pass
+[ 589.6] P0 -> resolve
+[ 589.6] P2 HAND: Pia, Aether Ascetic; Chain of Vapor; Sowing Mycospawn; Mystic Remora
+[ 591.3] P2: Use triggered ability of Spellseeker (282)? / Triggered by: Spellseeker (282) -> ok [Yes]
+[ 593.4] P2: Select a card from your library -> 2 [Crop Rotation #220]
+[ 593.4] P2 HAND: Pia, Aether Ascetic; Chain of Vapor; Sowing Mycospawn; Mystic Remora; Crop Rotation
+[ 595.1] P2 -> yield
+[ 597.4] P3 -> pass
+[ 600.0] P0 -> yield
+[ 601.3] P3 -> pass
+[ 601.5] P3 HAND: Bloodstained Mire; Misty Rainforest; Silver-Fur Master; Samut, Tyrant of Naktamun; Mystical Tutor; Force of Despair; Swamp; Disrupting Shoal
+[ 621.1] P3 REASON: Turn 5 (my third turn). Mana: Swamp (new, untapped B), River (U/B, 1 life), Snow-Covered Island (U), Shizo (B). Commander Yuriko is already on the battlefield, so her ninjutsu is not available again (this is the game-14 mistake; I am checking it now). My ninjas: Yuriko commander 1/3 flying, Hope 1/1 ninja, and Silver-Fur Master in hand (UB ninjutsu). Board: P0 has Ornithopter 0/2 flier, Dreamthief 1/1 flier, Thousand-Faced Shadow 1/1 flier, Outcast tapped; P1 has Tayam 3/3, Quirion Ranger, Speaker 2/4 (untapped), Elves and Rishkar tapped; P2 has Birds, Thrasios, Magus, Speaker, Spellseeker and Rograkh. Plan: Swamp, Shizo gives Hope fear (only Ornithopter and Dreamthief can block her), then attack with Commander, Hope and Wingcrafter. Any unblocked ninja drains. If Wingcrafter is unblocked, return it to hand for Silver-Fur ninjutsu (UB from River and Snow), a second ninja hit. Win turn 6-7. Risk: I am at 27 and P0 drains me too. Nothing to say to the table yet.
+[ 621.3] P3 -> #390.0 [Play land Swamp]
+[ 621.3] P3 HAND: Bloodstained Mire; Misty Rainforest; Silver-Fur Master; Samut, Tyrant of Naktamun; Mystical Tutor; Force of Despair; Disrupting Shoal
+[ 623.4] P3 -> #377.0 [Activate Shizo, Death's Storehouse]
+[ 627.0] P3: Shizo, Death's Storehouse (377) - {B}, {T}: Target legendary creature gains fear until end of turn. / Select target legendary creature -> #402 [Yuriko, Hope from the Shadows] #390.m0 [Swamp] ok
+[ 630.0] P0 -> resolve
+[ 631.4] P3 -> pass
+[ 635.0] P3: Select creatures to attack P0 Yuriko or select player/card you wish to attack. -> p1 [Tayam] #402 [Yuriko, Hope from the Shadows] #403 [Yuriko, the Tiger's Shadow] #400 [Wingcrafter] ok
+[ 638.1] P1: Select creatures to block Yuriko, Hope from the Shadows (402) or select another attacker to declare blockers for. -> #402 [Yuriko, Hope from the Shadows] #201 [Tayam, Luminous Enigma] ok
+[ 641.5] P3 -> #379.0 [Activate Silver-Fur Master]
+[ 642.5] P3: Silver-Fur Master (379) - Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped an… -> ok [pay automatically using [Underground River#395, Snow-Covered Island#382]]
+[ 643.6] P3: Silver-Fur Master (379) /  - Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped… -> #400 [Wingcrafter] ok
+[ 646.9] P0 -> resolve
+[ 649.4] P0 -> resolve
+[ 651.6] P0 -> yield
+[ 651.7] P3 !! 'ok' is not available now.
+[ 651.7] P3 HAND: Bloodstained Mire; Misty Rainforest; Samut, Tyrant of Naktamun; Mystical Tutor; Force of Despair; Disrupting Shoal; Wingcrafter; Morphic Pool; Changeling Outcast
+[ 656.3] P3: Cleanup Phase / Select 2 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #305 [Bloodstained Mire] #373 [Samut, Tyrant of Naktamun] ok
+[ 659.4] P0 -> pass
+[ 659.7] P0 HAND: Submerge; Sea Gate Restoration; Contagion; City of Brass; Enter the Infinite; Prosperous Thief; Samut, Tyrant of Naktamun
+[ 669.6] P0 -> #7.0 [Play land City of Brass]
+[ 669.7] P0 HAND: Submerge; Sea Gate Restoration; Contagion; Enter the Infinite; Prosperous Thief; Samut, Tyrant of Naktamun
+[ 671.8] P0 -> pass
+[ 674.4] P0: Select creatures to attack P1 Tayam or select player/card you wish to attack. -> p1 [Tayam] #5 [Changeling Outcast] #63 [Ornithopter] #22 [Faerie Dreamthief] #91 [Thousand-Faced Shadow] ok
+[ 676.7] P0 -> #67.0 [Activate Prosperous Thief] #44.m0 [Island] #8.m0 [Command Tower]
+[ 678.5] P0: Prosperous Thief (67) /  - Ninjutsu {1}{U} ({1}{U}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped a… -> #63 [Ornithopter]
+[ 678.7] P3 !! An opponent acted, so the rest of your sequence was dropped: ok
+[ 678.7] P3 HAND: Misty Rainforest; Mystical Tutor; Force of Despair; Disrupting Shoal; Wingcrafter; Morphic Pool; Changeling Outcast
+[ 687.9] P3 -> pass
+[ 688.0] P0 HAND: Submerge; Sea Gate Restoration; Contagion; Enter the Infinite; Samut, Tyrant of Naktamun; Ornithopter
+[ 689.7] P0 -> pass
+[ 692.2] P0: Select order for simultaneous abilities [first in your list = Resolve first] -> 3,0,1,2 [Prosperous Thief: Prosperous Thief (67): Whenever one or more Ninja or Rogue cre…; Yuriko, the Tiger's Shadow: Whenever a Ninja you control deals combat damage to …; Yuriko, the Tiger's Shadow: Whenever a Ninja you control deals combat damage to …; Yuriko, the Tiger's Shadow: Whenever a Ninja you control deals combat damage to …]
+[ 694.2] P0 -> pass
+[ 698.9] P3 -> pass
+[ 700.7] P0 -> pass
+[ 701.7] P3 -> pass
+[ 701.8] P0 HAND: Submerge; Sea Gate Restoration; Contagion; Enter the Infinite; Samut, Tyrant of Naktamun; Ornithopter; Deadly Rollick
+[ 705.3] P0 -> pass
+[ 706.9] P3 -> pass
+[ 707.0] P0 HAND: Submerge; Sea Gate Restoration; Contagion; Enter the Infinite; Samut, Tyrant of Naktamun; Ornithopter; Deadly Rollick; Lim-Dûl's Vault
+[ 724.6] P0 REASON: P1 Tayam at 6, one Thief trigger left on stack. Casting Lim-Dul's Vault in response to dig for Shadow of Mortality/Temporal Trespass so the revealed card kills Tayam and drains others; Tayam holds Manglehorn that kills Totem, so removing him now is valuable. Silence is fine.
+[ 724.9] P0 -> #46.0 [Cast Lim-Dûl's Vault] #93.m0 [Underground Sea] #87.m0 [Swamp]
+[ 728.6] P3 -> pass
+[ 728.7] P0 HAND: Submerge; Sea Gate Restoration; Contagion; Enter the Infinite; Samut, Tyrant of Naktamun; Ornithopter; Deadly Rollick
+[ 732.2] P0: Do you want to pay 1 life? -> ok [Yes]
+[ 734.1] P0: Choose order of cards to put into the library [first in your list = Closest to bottom] -> ok
+[ 737.0] P0: Do you want to pay 1 life? -> ok [Yes] ok
+[ 740.5] P0: Do you want to pay 1 life? -> ok [Yes] ok
+[ 749.4] P0: Do you want to pay 1 life? -> cancel [No]
+[ 751.4] P0: Choose order of cards to put into the library [first in your list = Closest to top] -> 4,3,0,1,2 [Shadow of Mortality #73; Orcish Bowmasters #62; Chrome Mox #6; Lotus Petal #47; Misdirection #52]
+[ 753.4] P0 -> pass
+[ 754.5] P3 -> pass
+[ 754.7] P0 HAND: Submerge; Sea Gate Restoration; Contagion; Enter the Infinite; Samut, Tyrant of Naktamun; Ornithopter; Deadly Rollick; Shadow of Mortality
+[ 764.8] P0 -> #63.0 [Cast Ornithopter]
+[ 784.7] P3 -> pass
+[ 784.7] P0 HAND: Submerge; Sea Gate Restoration; Contagion; Enter the Infinite; Samut, Tyrant of Naktamun; Deadly Rollick; Shadow of Mortality
+[ 787.3] P0 -> yield
+[ 792.2] P3 -> pass
+[ 843.2] P2 -> pass
+[ 843.4] P2 HAND: Pia, Aether Ascetic; Chain of Vapor; Sowing Mycospawn; Mystic Remora; Crop Rotation; Emergence Zone
+[ 850.3] P2 -> #227.0 [Play land Emergence Zone]
+[ 850.4] P2 HAND: Pia, Aether Ascetic; Chain of Vapor; Sowing Mycospawn; Mystic Remora; Crop Rotation
+[ 853.9] P2 -> #227.m0 [Emergence Zone]
+[ 856.3] P2 -> #220.0 [Cast Crop Rotation]
+[ 858.1] P2: Crop Rotation (220) - P2 RogThras searches their library for a land card, puts it onto the battlefield, then shuffles. / Pay Mana Cost: {G} -> #277 [Shifting Woodland]
+[ 858.1] P2 HAND: Pia, Aether Ascetic; Chain of Vapor; Sowing Mycospawn; Mystic Remora
+[ 859.7] P2: Crop Rotation (220) /  - As an additional cost to cast this spell, sacrifice a land. / Search your library for a land card, put that card onto the battlefield, … -> #227 [Emergence Zone]
+[ 864.5] P3 -> pass
+[ 867.5] P0 -> resolve
+[ 869.5] P2: Select a card from your library -> 9 [Gaea's Cradle #240]
+[ 875.9] P2 -> #214.0 [Cast Chain of Vapor]
+[ 876.0] P2 HAND: Pia, Aether Ascetic; Sowing Mycospawn; Mystic Remora
+[ 878.2] P2: Chain of Vapor (214) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may … -> #12 [Cursed Totem]
+[ 879.8] P2: Chain of Vapor (214) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may … -> ok [pay automatically using [Tropical Island#292]]
+[ 887.3] P3 REASON: Tayam is out (its controller went to -9 from ninja drains). I am at 5, RogThras at 9, P0 at 30. RogThras is casting Chain of Vapor on P0's Cursed Totem. Totem shuts off Thrasios, Magus, Speaker and Birds, which are RogThras's whole win, and it does nothing against my deck, which has no creature activated abilities. If Chain resolves, P0 can sacrifice a land and copy it to bounce my commander or Silver-Fur. So I counter it with Disrupting Shoal for X=1, exiling Wingcrafter, which is my least useful card. Keeping Tutor and Force. Win plan: keep the Totem out, then attack RogThras (9) with drains from Yuriko and Changeling Outcast. Force of Despair stays for Ninja or creature entries. I will say nothing to the table.
+[ 887.4] P3 -> #321.1 [Cast Disrupting Shoal] #400 [Wingcrafter]
+[ 887.6] P3 !! This decision needs numbers, not '#400'.
+[ 887.6] P3 HAND: Misty Rainforest; Mystical Tutor; Force of Despair; Wingcrafter; Morphic Pool; Changeling Outcast
+[ 888.7] P3: Choose X for Disrupting Shoal -> 1
+[ 889.7] P3: Select target spell -> ok
+[ 891.3] P3: Disrupting Shoal (321) /  -  (You may exile a blue card with mana value X from your hand rather than pay this spell's mana cost.)  Counter target spell if its m… -> #400 [Wingcrafter] ok
+[ 945.1] TALK P3 has answered P2's Chain of Vapor with Disrupting Shoal. This opens a conversation (P2's turn 5, Main phase, precombat, Disrupting Shoal on the stack).
+[ 945.1] TALK P2 RogThras: "P0 just cast Lim-Dul's Vault and looked at Shadow of Mortality. One Ninja hit with it on top costs each opponent 15 life: that kills both P3 (5 life) and me (9). P3, you and I are on the same side against P0's Yuriko this turn."
+[ 945.1] P3 HAND: Misty Rainforest; Mystical Tutor; Force of Despair; Morphic Pool; Changeling Outcast
+[ 950.7] TALK P3 Yuriko: "Shoal is on Chain of Vapor because I want Totem to stay in play. It shuts off your Thrasios and Birds. I will block P0's ninjas where I can. You are right that one ninja hit with 15 on top kills us both."
+[ 952.5] TALK The conversation ends (nobody has more to say). The game goes on.
+[ 954.3] P0 -> resolve
+[ 956.5] P2 -> pass
+[ 959.3] P2 -> #240.m0 [Gaea's Cradle]
+[ 962.4] P2 -> #281.0 [Cast Sowing Mycospawn]
+[ 964.1] P2: Choose optional costs [Optional Costs] (for Sowing Mycospawn #281 (Hand)) -> none
+[ 965.7] P2: Sowing Mycospawn - Creature 3 / 3 / Pay Mana Cost: {3}{G} -> ok [pay automatically with your floating mana]
+[ 965.7] P2 HAND: Pia, Aether Ascetic; Mystic Remora
+[ 967.6] P2 -> pass
+[ 970.5] P3 -> pass
+[ 973.1] P0 -> resolve
+[ 976.3] P2: Select a card from your library -> 5 [Command Tower #219]
+[ 978.6] P2 -> pass
+[ 980.2] P3 -> pass
+[ 986.8] P2 -> #223.0 [Activate Deserted Temple]
+[ 988.6] P2: Deserted Temple (223) - {1}, {T}: Untap target land. / Select target land -> #240 [Gaea's Cradle]
+[ 990.2] P2: Deserted Temple (223) - {1}, {T}: Untap target land. / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[ 992.4] P3 -> pass
+[ 997.9] P0 -> resolve
+[1002.5] P2 -> #240.m0 [Gaea's Cradle]
+[1005.0] P2 -> #268.0 [Cast Pia, Aether Ascetic]
+[1006.7] P2: Pia, Aether Ascetic - Creature 2 / 2 / Pay Mana Cost: {2}{G} -> ok [pay automatically with your floating mana]
+[1008.8] P3 -> pass
+[1011.9] P0 -> resolve
+[1013.5] P3 -> pass
+[1015.2] P0 -> resolve
+[1015.3] P2 HAND: Mystic Remora
+[1017.0] P2: Pia, Aether Ascetic (268) / Select 1 more card to discard. -> #263 [Mystic Remora]
+[1017.0] P2 HAND: empty
+[1019.3] P2: Select a card from your library -> 2 [Rhystic Study #272]
+[1019.3] P2 HAND: Rhystic Study
+[1023.7] P2 -> #272.0 [Cast Rhystic Study]
+[1025.6] P2: Rhystic Study / Pay Mana Cost: {2}{U} -> ok [pay automatically using [Command Tower#219]]
+[1027.6] P3 -> pass
+[1029.8] P0 -> resolve
+[1029.9] P2 HAND: empty
+[1032.3] P2 -> yield
+[1034.5] P3 -> pass
+[1036.9] P0 -> yield
+[1070.6] P3 REASON: Turn 5 for me (table turn 5). I am at 5, P2 RogThras 9, P0 30, Tayam is out. Shadow of Mortality costs BB for me at my life total (40 minus 5 = 35 off the generic cost), so it is castable if drawn. Mana: Swamp, Snow, River, Shizo, plus Morphic Pool (untapped, since two opponents remain). Plan: play Morphic Pool. Mystical Tutor (U from Snow) finds Dismember and puts it on top, for next turn, to kill P0's Yuriko (the drain engine, 1/3, black, so Snuff Out cannot). Cast Changeling Outcast (B from Pool), an unblockable ninja for next turn. Keep River, Swamp and Shizo open for Force of Despair (1BB, exile not needed) during P0's turn, to kill any creature that enters then, such as a ninjutsu attacker. I am not attacking into eight untapped blockers. Win turn: nothing realistic before turn 8. What stops them: nothing in hand; this is a race I am losing. Nothing to say to the table.
+[1070.7] P3 -> pass
+[1070.8] P3 HAND: Misty Rainforest; Mystical Tutor; Force of Despair; Morphic Pool; Changeling Outcast; Ornithopter
+[1074.4] P3 -> #359.0 [Play land Morphic Pool] #366.0 [Ornithopter] ok
+[1074.5] P3 !! An opponent acted, so the rest of your sequence was dropped: ok
+[1074.5] P3 HAND: Misty Rainforest; Mystical Tutor; Force of Despair; Changeling Outcast
+[1077.9] P3 -> pass
+[1081.0] P0 -> resolve
+[1082.7] P3: Rhystic Study (272) / Rhystic Study (272) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[1084.5] P2: Do you want to draw a  card? -> ok [Yes]
+[1087.1] P3 -> pass
+[1090.1] P3 -> #308.0 [Cast Changeling Outcast] #359.m0 [Morphic Pool] ok
+[1090.3] P3 !! An opponent acted, so the rest of your sequence was dropped: ok
+[1090.3] P3 HAND: Misty Rainforest; Mystical Tutor; Force of Despair
+[1091.8] P3 -> pass
+[1094.4] P0 -> resolve
+[1097.2] P3: Rhystic Study (272) / Rhystic Study (272) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[1097.2] P2 HAND: Veil of Summer
+[1099.1] P2: Do you want to draw a  card? -> ok [Yes]
+[1101.2] P3 -> pass
+[1103.3] P3 -> #363.0 [Cast Mystical Tutor] #382.m0 [Snow-Covered Island] ok
+[1103.4] P3 !! An opponent acted, so the rest of your sequence was dropped: ok
+[1103.4] P3 HAND: Misty Rainforest; Force of Despair
+[1105.2] P3 -> pass
+[1118.7] P0 -> resolve
+[1120.3] P3: Rhystic Study (272) / Rhystic Study (272) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[1120.4] P2 HAND: Veil of Summer; Lotus Petal
+[1122.6] P2: Do you want to draw a  card? -> ok [Yes]
+[1123.6] P3 -> pass
+[1126.8] P3: Select a card from your library -> 9 [Dismember]
+[1129.0] P3 -> pass
+[1130.0] P3: Select creatures to attack P0 Yuriko or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1132.7] P3 -> yield
+[1134.9] P0 -> yield
+[1163.0] P0 -> pass
+[1163.1] P0 HAND: Submerge; Sea Gate Restoration; Contagion; Enter the Infinite; Samut, Tyrant of Naktamun; Deadly Rollick; Shadow of Mortality; Orcish Bowmasters
+[1199.3] P0 REASON: Turn 6: P3 at 5 life, P2 at 9 (Rhystic taxes me 1 per spell). Plan: play Sea Gate (3 life) for mana, free Rollick on P3 Yuriko, Submerge on SFM, Contagion on Ornithopter (pitch Shadow of Mortality) to clear all P3 blockers, pay Rhystic each time, attack P3 with all non-Yuriko ninjas/fliers for lethal, hold Bowmasters mana as backup. Killing P3 leaves P2 alone; Totem still holds Rog. Silence is better.
+[1199.6] P0 -> #72.1 [Play land Sea Gate Restoration]
+[1199.7] P0 HAND: Submerge; Sea Gate, Reborn; Contagion; Enter the Infinite; Samut, Tyrant of Naktamun; Deadly Rollick; Shadow of Mortality; Orcish Bowmasters
+[1202.7] P0: Do you want to pay 3 life? -> ok [Yes]
+[1202.7] P0 HAND: Submerge; Contagion; Enter the Infinite; Samut, Tyrant of Naktamun; Deadly Rollick; Shadow of Mortality; Orcish Bowmasters
+[1204.8] P0 -> #14.1 [Cast Deadly Rollick]
+[1205.0] P0 HAND: Submerge; Contagion; Enter the Infinite; Samut, Tyrant of Naktamun; Shadow of Mortality; Orcish Bowmasters
+[1207.0] P0: Deadly Rollick (14) - Exile target creature. (If you control a commander, you may cast this spell without paying its mana cost.)  / Select target creature -> #403 [Yuriko, the Tiger's Shadow]
+[1209.2] P0 -> pass
+[1211.4] P3 -> pass
+[1213.6] P0: Rhystic Study (272) / Rhystic Study (272) -  / Pay Mana Cost: {1} -> #72 [Sea Gate, Reborn]
+[1215.3] P0 -> pass
+[1216.9] P3 -> pass
+[1218.9] P3: Yuriko, the Tiger's Shadow: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were check… -> ok [Yes]
+[1223.5] P0 -> #86.1 [Cast Submerge] #379 [Silver-Fur Master]
+[1223.7] P0 HAND: Contagion; Enter the Infinite; Samut, Tyrant of Naktamun; Shadow of Mortality; Orcish Bowmasters
+[1225.9] P0 -> pass
+[1228.0] P3 -> pass
+[1229.8] P0: Rhystic Study (272) / Rhystic Study (272) -  / Pay Mana Cost: {1} -> ok [pay automatically using [Island#44]]
+[1231.6] P0 -> pass
+[1232.7] P3 -> pass
+[1237.7] P0 -> #10.1 [Cast Contagion]
+[1237.8] P0 HAND: Enter the Infinite; Samut, Tyrant of Naktamun; Shadow of Mortality; Orcish Bowmasters
+[1241.6] P0: Contagion (10) - Distribute two -2/-1 counters among one or two target creatures. (You may pay 1 life and exile a black card from your hand rather than pay this… -> #366 [Ornithopter]
+[1243.4] P0: Contagion (10) - Distribute two -2/-1 counters among one or two target creatures. (You may pay 1 life and exile a black card from your hand rather than pay this… -> ok
+[1245.1] P0: Pay 1 life? - P0 Yuriko distributes two -2/-1 counters among Ornithopter (2 counters). -> ok [Yes]
+[1247.0] P0: Contagion (10) /  - Distribute two -2/-1 counters among one or two target creatures. (You may pay 1 life and exile a black card from your hand rather than pay t… -> #73 [Shadow of Mortality]
+[1247.2] P0 HAND: Enter the Infinite; Samut, Tyrant of Naktamun; Orcish Bowmasters
+[1249.6] P0 -> pass
+[1251.2] P3 -> pass
+[1253.2] P0: Rhystic Study (272) / Rhystic Study (272) -  / Pay Mana Cost: {1} -> #8 [Command Tower]
+[1255.3] P0 -> pass
+[1256.5] P3 -> pass
+[1260.7] P0 -> pass
+[1262.7] P0: Select creatures to attack P2 RogThras or select player/card you wish to attack. -> p3 [Yuriko] #5 [Changeling Outcast] #100 [Yuriko, the Tiger's Shadow] #22 [Faerie Dreamthief] #91 [Thousand-Faced Shadow] #67 [Prosperous Thief] ok
+[1267.0] P3 -> pass
+[1268.9] P0 -> pass
+[1271.1] P0: Select order for simultaneous abilities [first in your list = Resolve first] -> 4,0,1,2,3 [Prosperous Thief: Prosperous Thief (67): Whenever one or more Ninja or Rogue cre…; Yuriko, the Tiger's Shadow: Whenever a Ninja you control deals combat damage to …; Yuriko, the Tiger's Shadow: Whenever a Ninja you control deals combat damage to …; Yuriko, the Tiger's Shadow: Whenever a Ninja you control deals combat damage to …; Yuriko, the Tiger's Shadow: Whenever a Ninja you control deals combat damage to …]
+[1273.5] P0 -> resolve
+[1273.7] GAME OVER Winner: P0 Yuriko Turn 6.
+P0 Yuriko has won because all opponents have lost
+P1 Tayam has lost because life total reached 0
+P2 RogThras has lost because life total reached 0
+P3 Yuriko has lost because life total reached 0
+OUTCOME P0 Yuriko: win
+OUTCOME P1 Tayam: loss
+OUTCOME P2 RogThras: loss
+OUTCOME P3 Yuriko: loss
+
+P0 Yuriko: decisions 143, tokens executed 176, timeouts 0
+P1 Tayam: decisions 29, tokens executed 45, timeouts 0
+P2 RogThras: decisions 69, tokens executed 73, timeouts 0
+P3 Yuriko: decisions 109, tokens executed 129, timeouts 0
+

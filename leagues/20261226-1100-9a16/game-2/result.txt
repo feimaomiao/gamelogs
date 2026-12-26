@@ -1,0 +1,11 @@
+Draw by time limit. Turn 4.
+Time was called and the last player's turn was not finished 20 minutes later.
+OUTCOME P0 Tayam: draw
+OUTCOME P1 Tayam: draw
+OUTCOME P2 Sisay: draw
+OUTCOME P3 RogSi: draw
+
+P0 Tayam: decisions 28, tokens executed 2212, timeouts 0
+P1 Tayam: decisions 36, tokens executed 47, timeouts 0
+P2 Sisay: decisions 25, tokens executed 34, timeouts 0
+P3 RogSi: decisions 37, tokens executed 45, timeouts 0

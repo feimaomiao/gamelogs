@@ -1,0 +1,678 @@
+[   1.5] P0 HAND: Crippling Fear; Demonic Tutor; Lim-Dûl's Vault; Brainstorm; Moon-Circuit Hacker; Sakashima's Student; Splinter, Hamato Yoshi
+[  10.8] P0 REASON: Zero lands in hand: no plan, mulligan.
+[  11.0] P0: P0 Yuriko, you are going first! / Do you want to keep your hand? -> cancel [Mulligan]
+[  11.3] P1 HAND: Crop Rotation; Survival of the Fittest; Gavony Township; Quirion Ranger; Faeburrow Elder; Solitude; The Cabbage Merchant
+[  26.5] P1 REASON: One colorless land (Township), no green source; can't cast anything. Mulligan (free).
+[  26.9] P1: P0 Yuriko is going first. / P1 Tayam, you are going 2nd. / Do you want to keep your hand? -> cancel [Mulligan]
+[  27.1] P2 HAND: Misty Rainforest; Oboro Breezecaller; Dryad Arbor; Polluted Delta; Gaea's Cradle; Wild Growth; Gemstone Caverns
+[  30.1] P2 REASON: Keep: 5 lands incl Cradle, Dryad Arbor, Rograkh free, Breezecaller, Wild Growth. Plan: Rograkh T1, fetch, Arbor, build Cradle. Key piece: Cradle with creatures; no counter in hand though, risk accepted.
+[  30.3] P2: P0 Yuriko is going first. / P2 RogThras, you are going 3rd. / Do you want to keep your hand? -> ok [Keep]
+[  30.4] P3 HAND: Insidious Dreams; Signal Pest; Snow-Covered Island; Faerie Dreamthief; Island; Deadly Rollick; Skullsnatcher
+[  35.0] P3 REASON: Mulligan plan. Hand: Snow-Covered Island, Island, Signal Pest, Faerie Dreamthief, Skullsnatcher, Insidious Dreams, Deadly Rollick. Two blue-only lands and no black source, so every black card (Dreamthief, Skullsnatcher ninjutsu {B}, Yuriko's {U}{B}, Dreams, Rollick's mana) is stuck. Turn 2 Yuriko needs a Swamp-type source to pay {U}{B}. Signal Pest alone does not win. Winning line would need a black source by turn 2 and a Ninja hit, which is under 40 percent. Mulligan, the first is free.
+[  35.2] P3: P0 Yuriko is going first. / P3 Yuriko, you are going 4th. / Do you want to keep your hand? -> cancel [Mulligan]
+[  35.4] P0 HAND: Grafdigger's Cage; City of Brass; Irma, Part-Time Mutant; Flusterstorm; Mausoleum Wanderer; Gush; Sea Gate Restoration
+[  38.8] P0 REASON: Keep: City of Brass, Sea Gate MDFC, Wanderer, Cage (hurts Tayam), Flusterstorm, Gush. Plan: T1 land+Wanderer, T2 Cage, build. Key piece: Cage turn 2. Weak but a mull to 6 is not clearly better.
+[  39.1] P0: P0 Yuriko, you are going first! / Do you want to keep your hand? -> ok [Keep]
+[  39.1] P1 HAND: Temple Garden; Weathered Wayfarer; Elves of Deep Shadow; Emperor of Bones; City of Brass; Manglehorn; Faeburrow Elder
+[  44.6] P1 REASON: Keep: T1 Temple Garden + Elves of Deep Shadow; T2 City + Faeburrow Elder (or Emperor); T3 Tayam (WBG from Garden/City/Elves). Key piece Tayam turn 3, dominance ~turn 5. Stops faster opponents: nothing really (Manglehorn vs artifacts, Emperor for graveyard). Yurikos are tempo, RogThras creature combo; ok.
+[  45.0] P1: P0 Yuriko is going first. / P1 Tayam, you are going 2nd. / Do you want to keep your hand? -> ok [Keep]
+[  45.1] P3 HAND: Snuff Out; Chrome Mox; Polluted Delta; Silver-Fur Master; Brainstorm; Mystical Tutor; Gemstone Caverns
+[  62.8] P3 REASON: Keep plan for seven: Snuff Out, Chrome Mox, Polluted Delta, Silver-Fur Master, Brainstorm, Mystical Tutor, Gemstone Caverns. Turn 1 (my first turn): Delta fetches a Swamp untapped, Chrome Mox imprints Brainstorm for blue, and Silver-Fur Master is cast for UB. Turn 2: Silver-Fur attacks. If unblocked, I return it and commander-ninjutsu Yuriko, whose cost Silver-Fur reduces by 1, so one of U or B is enough. Caverns or the second land gives the spare mana. Yuriko then drains and draws. Mystical Tutor is a fallback for Shadow of Mortality or Enter the Infinite. Backup: Snuff Out with a Swamp for 4 life on an early blocker. Win target is turn 4 to 5 from this hand. What stops a faster deck: nothing before turn 2, except Snuff Out or Tutor-found answers. Accepting the risk of a counter on Silver-Fur.
+[  62.9] P3: P0 Yuriko is going first. / P3 Yuriko, you are going 4th. / Do you want to keep your hand? -> ok [Keep]
+[  65.7] P2: Choose cards to activate from opening hand and their order [Activate first] -> 0 [Gemstone Caverns #242 (Hand)]
+[  65.7] P2 HAND: Misty Rainforest; Oboro Breezecaller; Dryad Arbor; Polluted Delta; Gaea's Cradle; Wild Growth
+[  67.1] P2: Gemstone Caverns (242) /  - If you do, exile a card from your hand. / Select a card from your hand -> #299 [Wild Growth]
+[  68.5] P3: Choose cards to activate from opening hand and their order [Activate first] -> none
+[  68.7] P0 HAND: Grafdigger's Cage; City of Brass; Irma, Part-Time Mutant; Flusterstorm; Mausoleum Wanderer; Gush; Sea Gate Restoration; Silver-Fur Master
+[  71.8] P0 -> #7.0 [Play land City of Brass]
+[  71.9] P0 HAND: Grafdigger's Cage; Irma, Part-Time Mutant; Flusterstorm; Mausoleum Wanderer; Gush; Sea Gate Restoration; Silver-Fur Master
+[  74.3] P0 -> #49.0 [Cast Mausoleum Wanderer] ok
+[  74.7] P0 HAND: Grafdigger's Cage; Irma, Part-Time Mutant; Flusterstorm; Gush; Sea Gate Restoration; Silver-Fur Master
+[  76.2] P0 -> nextturn
+[  76.7] P1 HAND: Temple Garden; Weathered Wayfarer; Elves of Deep Shadow; Emperor of Bones; City of Brass; Manglehorn; Faeburrow Elder; Bloom Tender
+[  82.7] P1 REASON: T1: Temple Garden untapped, Elves of Deep Shadow. Can't win. Next turn City + Elder/Tender, T3 Tayam.
+[  83.1] P1 -> #188.0 [Play land Temple Garden]
+[  87.1] P1: Do you want to pay 2 life? -> ok [Yes] #135.0 [Elves of Deep Shadow] ok
+[  87.3] P1 HAND: Weathered Wayfarer; Emperor of Bones; City of Brass; Manglehorn; Faeburrow Elder; Bloom Tender
+[  93.3] P1 -> yield
+[  93.8] P2 HAND: Misty Rainforest; Oboro Breezecaller; Dryad Arbor; Polluted Delta; Gaea's Cradle; Nature's Rhythm
+[  96.7] P2 -> #224.0 [Play land Dryad Arbor]
+[  96.8] P2 HAND: Misty Rainforest; Oboro Breezecaller; Polluted Delta; Gaea's Cradle; Nature's Rhythm
+[  98.0] P2 -> #301.0 [Cast Rograkh, Son of Rohgahh [from Command]]
+[ 100.2] P2 -> yield
+[ 100.7] P3 HAND: Snuff Out; Chrome Mox; Polluted Delta; Silver-Fur Master; Brainstorm; Mystical Tutor; Gemstone Caverns; Agadeem's Awakening
+[ 103.8] P3 -> #368.0 [Play land Polluted Delta]
+[ 103.8] P3 HAND: Snuff Out; Chrome Mox; Silver-Fur Master; Brainstorm; Mystical Tutor; Gemstone Caverns; Agadeem's Awakening
+[ 105.5] P3 -> #368.0 [Activate Polluted Delta]
+[ 106.5] P3: Pay 1 life? -> ok [Yes]
+[ 110.0] P3: Select a card from your library -> 3 [Swamp #390]
+[ 111.4] P3 -> #309.0 [Cast Chrome Mox]
+[ 111.5] P3 HAND: Snuff Out; Silver-Fur Master; Brainstorm; Mystical Tutor; Gemstone Caverns; Agadeem's Awakening
+[ 112.8] P3 -> pass
+[ 113.8] P3: Use triggered ability of Chrome Mox (309)? / Triggered by: Chrome Mox (309) -> ok [Yes]
+[ 114.9] P3: Chrome Mox (309) / Select a card from your hand -> #307 [Brainstorm] ok
+[ 115.0] P3 HAND: Snuff Out; Silver-Fur Master; Mystical Tutor; Gemstone Caverns; Agadeem's Awakening
+[ 116.4] P3 -> #379.0 [Cast Silver-Fur Master] #309.m0 [Chrome Mox] #390.m0 [Swamp]
+[ 116.6] P3 HAND: Snuff Out; Mystical Tutor; Gemstone Caverns; Agadeem's Awakening
+[ 118.9] P3 -> yield
+[ 119.5] P0 HAND: Grafdigger's Cage; Irma, Part-Time Mutant; Flusterstorm; Gush; Sea Gate Restoration; Silver-Fur Master; Lim-Dûl's Vault
+[ 124.3] P0 -> #72.1 [Play land Sea Gate Restoration]
+[ 124.3] P0 HAND: Grafdigger's Cage; Irma, Part-Time Mutant; Flusterstorm; Gush; Sea Gate, Reborn; Silver-Fur Master; Lim-Dûl's Vault
+[ 125.8] P0: Do you want to pay 3 life? -> ok [Yes]
+[ 125.9] P0 HAND: Grafdigger's Cage; Irma, Part-Time Mutant; Flusterstorm; Gush; Silver-Fur Master; Lim-Dûl's Vault
+[ 127.6] P0 -> pass
+[ 129.7] P0: Select creatures to attack P1 Tayam or select player/card you wish to attack. -> p2 [RogThras] #49 [Mausoleum Wanderer] ok
+[ 131.4] P0 -> #100.0 [Activate Yuriko, the Tiger's Shadow [from Command]]
+[ 132.9] P0: Yuriko, the Tiger's Shadow (100) - Commander Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from … -> ok [pay automatically using [City of Brass#7, Sea Gate, Reborn#72]]
+[ 134.5] P0: Yuriko, the Tiger's Shadow (100) /  - Commander Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield fr… -> #49 [Mausoleum Wanderer]
+[ 137.3] P3 -> yield
+[ 139.0] P3 -> yield
+[ 139.3] P0 HAND: Grafdigger's Cage; Irma, Part-Time Mutant; Flusterstorm; Gush; Silver-Fur Master; Lim-Dûl's Vault; Mausoleum Wanderer; Crippling Fear
+[ 142.2] P0: Cleanup Phase / Select 1 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #37 [Gush]
+[ 142.4] P1 HAND: Weathered Wayfarer; Emperor of Bones; City of Brass; Manglehorn; Faeburrow Elder; Bloom Tender; Enduring Vitality
+[ 152.6] P1 REASON: T2: 3 mana (Garden G/W, City any, Elves B). Play City, cast Faeburrow Elder -> next turn ~6 mana for Tayam + extra. No win.
+[ 153.2] P1 -> #123.0 [Play land City of Brass] #141.0 [Faeburrow Elder] #188.m1 [Temple Garden] #123.m0 [City of Brass] w #135.m0 [Elves of Deep Shadow]
+[ 160.6] P3 -> pass
+[ 161.6] P3 -> yield
+[ 161.7] P1 HAND: Weathered Wayfarer; Emperor of Bones; Manglehorn; Bloom Tender; Enduring Vitality
+[ 167.9] P1 -> yield
+[ 168.5] P2 HAND: Misty Rainforest; Oboro Breezecaller; Polluted Delta; Gaea's Cradle; Nature's Rhythm; Emergence Zone
+[ 184.1] P2 REASON: T2: all opps tapped out. Play Cradle, Thrasios (Caverns U + Arbor G), then Cradle for 3 into Nature's Rhythm X=1 for Birds. Build creature count; hold Breezecaller for the win turn.
+[ 184.4] P2 -> #240.0 [Play land Gaea's Cradle]
+[ 184.5] P2 HAND: Misty Rainforest; Oboro Breezecaller; Polluted Delta; Nature's Rhythm; Emergence Zone
+[ 186.7] P2 -> #303.0 [Cast Thrasios, Triton Hero [from Command]] #242.m0 [Gemstone Caverns] u #224.m0 [Dryad Arbor]
+[ 193.1] P3 -> pass
+[ 194.9] P2 -> #264.0 [Cast Nature's Rhythm]
+[ 194.9] P2 HAND: Misty Rainforest; Oboro Breezecaller; Polluted Delta; Emergence Zone
+[ 196.7] P2: Choose X for Nature's Rhythm -> 1
+[ 198.0] P2: Nature's Rhythm (264) - Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle. (X=1) / Pay Mana Cost: {1}… -> ok [pay automatically using [Gaea's Cradle#240]]
+[ 199.3] P3 -> pass
+[ 209.5] P2: Select a card from your library -> 4 [Magus of the Candelabra #252]
+[ 211.2] P2 -> yield
+[ 215.0] P3 -> yield
+[ 216.4] P3 -> pass
+[ 216.5] P3 HAND: Snuff Out; Mystical Tutor; Gemstone Caverns; Agadeem's Awakening; Otawara, Soaring City
+[ 222.8] P3 -> #367.0 [Play land Otawara, Soaring City]
+[ 222.8] P3 HAND: Snuff Out; Mystical Tutor; Gemstone Caverns; Agadeem's Awakening
+[ 224.4] P3 -> pass
+[ 226.3] P3: Select creatures to attack P0 Yuriko or select player/card you wish to attack. -> p2 [RogThras] #379 [Silver-Fur Master] ok
+[ 231.4] P2: Select creatures to block Silver-Fur Master (379) or select another attacker to declare blockers for. -> #379 [Silver-Fur Master] #303 [Thrasios, Triton Hero] ok
+[ 237.0] P3 -> pass
+[ 240.6] P3 -> #403.0 [Cast Yuriko, the Tiger's Shadow [from Command]] #367.m0 [Otawara, Soaring City] #390.m0 [Swamp] #309.m0 [Chrome Mox]
+[ 242.1] P3 -> yield
+[ 242.3] P0 HAND: Grafdigger's Cage; Irma, Part-Time Mutant; Flusterstorm; Silver-Fur Master; Lim-Dûl's Vault; Mausoleum Wanderer; Crippling Fear
+[ 246.0] P0 -> pass
+[ 246.1] P0 HAND: Grafdigger's Cage; Irma, Part-Time Mutant; Flusterstorm; Silver-Fur Master; Lim-Dûl's Vault; Mausoleum Wanderer; Crippling Fear; Fierce Guardianship
+[ 253.0] P0 -> #36.0 [Cast Grafdigger's Cage] ok
+[ 255.0] P3 -> yield
+[ 255.1] P0 HAND: Irma, Part-Time Mutant; Flusterstorm; Silver-Fur Master; Lim-Dûl's Vault; Mausoleum Wanderer; Crippling Fear; Fierce Guardianship
+[ 257.2] P0 -> #49.0 [Cast Mausoleum Wanderer] ok
+[ 258.4] P3 -> yield
+[ 258.5] P0 HAND: Irma, Part-Time Mutant; Flusterstorm; Silver-Fur Master; Lim-Dûl's Vault; Crippling Fear; Fierce Guardianship
+[ 260.9] P0 -> yield
+[ 261.5] P1 HAND: Weathered Wayfarer; Emperor of Bones; Manglehorn; Bloom Tender; Enduring Vitality; Sylvan Safekeeper
+[ 279.0] P1 REASON: T3: 6 mana (Garden, City, Elves B, Elder GWB). No win. Cast Tayam + Bloom Tender. Leave Grafdigger's Cage alone for now: it hurts RogThras (Rhythm/GSZ/Chord) a lot; Manglehorn held for later.
+[ 279.4] P1 -> #141.m0 [Faeburrow Elder]
+[ 288.4] P1 -> #201.0 [Cast Tayam, Luminous Enigma [from Command]] #135.m0 [Elves of Deep Shadow] #123.m0 [City of Brass] g
+[ 293.2] P1: Tayam, Luminous Enigma - Creature 3 / 3 / Pay Mana Cost: {1}{W} -> ok [pay automatically with your floating mana]
+[ 295.9] P3 -> yield
+[ 298.4] P1 -> #195.0 [Cast Weathered Wayfarer] ok
+[ 300.0] P3 -> yield
+[ 300.1] P1 HAND: Emperor of Bones; Manglehorn; Bloom Tender; Enduring Vitality; Sylvan Safekeeper
+[ 302.8] P1 -> yield
+[ 306.7] P2 -> pass
+[ 306.9] P2 HAND: Misty Rainforest; Oboro Breezecaller; Polluted Delta; Emergence Zone; Chain of Vapor
+[ 349.4] P2 REASON: T3: opps nearly all tapped out (only P0 Sea Gate U + Wanderer, which only hits instants/sorceries). Play Misty->Tropical, cast Breezecaller (5 creatures), Cradle 5 + Arbor, Magus untap, Breezecaller untaps returning tapped lands, Thrasios digs for Talon Gates/Crop Rotation. Say nothing to table.
+[ 349.7] P2 -> #259.0 [Play land Misty Rainforest]
+[ 349.7] P2 HAND: Oboro Breezecaller; Polluted Delta; Emergence Zone; Chain of Vapor
+[ 351.7] P2 -> #259.0 [Activate Misty Rainforest]
+[ 353.2] P2: Pay 1 life? -> ok [Yes]
+[ 354.3] P3 -> yield
+[ 356.2] P2: Select a card from your library -> 4 [Tropical Island #292]
+[ 358.1] P2 -> #265.0 [Cast Oboro Breezecaller] #292.m0 [Tropical Island] #242.m0 [Gemstone Caverns] u
+[ 362.6] P3 -> pass
+[ 362.7] P2 HAND: Polluted Delta; Emergence Zone; Chain of Vapor
+[ 368.0] P2 -> #240.m0 [Gaea's Cradle]
+[ 370.0] P2 -> #252.0 [Activate Magus of the Candelabra]
+[ 371.8] P2: Choose X for Magus of the Candelabra -> 1
+[ 373.3] P2: Magus of the Candelabra (252) - {X}, {T}: Untap X target lands. / Select X target lands -> #240 [Gaea's Cradle]
+[ 374.8] P2: Magus of the Candelabra (252) - {X}, {T}: Untap X target lands. / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[ 377.1] P3 -> #384.1 [Cast Snuff Out] =Oboro Breezecaller
+[ 377.2] P3 !! '=Oboro Breezecaller' is not a valid answer here.
+[ 377.2] P3 HAND: Mystical Tutor; Gemstone Caverns; Agadeem's Awakening
+[ 378.3] P3: Snuff Out (384) - Destroy target nonblack creature. It can't be regenerated. (If you control a Swamp, you may pay 4 life rather than pay this spell's mana cost.… -> #265 [Oboro Breezecaller]
+[ 379.3] P3: Pay 4 life? - Destroy Oboro Breezecaller. It can't be regenerated. -> ok [Yes]
+[ 382.2] P0 -> pass
+[ 415.3] P2 -> #265.0 [Activate Oboro Breezecaller]
+[ 417.0] P2: Oboro Breezecaller (265) - {2}, Return a land you control to its owner's hand: Untap target land. / Select target land -> #240 [Gaea's Cradle]
+[ 418.6] P2: Oboro Breezecaller (265) - {2}, Return a land you control to its owner's hand: Untap target land. / Pay Mana Cost: {2} -> ok [pay automatically with your floating mana]
+[ 420.8] P2: Oboro Breezecaller (265) /  - {2}, Return a land you control to its owner's hand: Untap target land. / Return 1 land card(s) to Hand -> #242 [Gemstone Caverns]
+[ 423.9] P0 -> resolve
+[ 424.0] P2 HAND: Polluted Delta; Emergence Zone; Chain of Vapor; Gemstone Caverns
+[ 426.5] P2 -> #240.m0 [Gaea's Cradle]
+[ 429.0] P2 -> #265.0 [Activate Oboro Breezecaller] #240 [Gaea's Cradle] ok
+[ 430.7] P2: Oboro Breezecaller (265) /  - {2}, Return a land you control to its owner's hand: Untap target land. / Return 1 land card(s) to Hand -> #292 [Tropical Island]
+[ 433.1] P0 -> resolve
+[ 433.2] P2 HAND: Polluted Delta; Emergence Zone; Chain of Vapor; Gemstone Caverns; Tropical Island
+[ 436.5] P2 -> #240.m0 [Gaea's Cradle]
+[ 440.8] P2 -> #303.0 [Activate Thrasios, Triton Hero] ok
+[ 442.6] P0 -> resolve
+[ 444.9] P2: Mindbreak Trap (258) / Put Mindbreak Trap on the top or bottom of your library? -> cancel [Bottom]
+[ 445.0] P2 HAND: Polluted Delta; Emergence Zone; Chain of Vapor; Gemstone Caverns; Tropical Island; Mox Amber
+[ 447.3] P2 -> #303.0 [Activate Thrasios, Triton Hero] ok
+[ 449.0] P0 -> resolve
+[ 452.9] P2: Minamo, School at Water's Edge (257) / Put Minamo, School at Water's Edge on the top or bottom of your library? -> ok [Top]
+[ 466.3] P2 -> #265.0 [Activate Oboro Breezecaller] #240 [Gaea's Cradle] ok
+[ 469.0] P2: Oboro Breezecaller (265) /  - {2}, Return a land you control to its owner's hand: Untap target land. / Return 1 land card(s) to Hand -> #257 [Minamo, School at Water's Edge]
+[ 470.9] P0 -> resolve
+[ 471.0] P2 HAND: Polluted Delta; Emergence Zone; Chain of Vapor; Gemstone Caverns; Tropical Island; Mox Amber; Minamo, School at Water's Edge
+[ 473.9] P2 -> #240.m0 [Gaea's Cradle]
+[ 477.1] P2 -> #303.0 [Activate Thrasios, Triton Hero] ok
+[ 478.8] P0 -> resolve
+[ 481.4] P2: Shifting Woodland (277) / Put Shifting Woodland on the top or bottom of your library? -> cancel [Bottom]
+[ 481.4] P2 HAND: Polluted Delta; Emergence Zone; Chain of Vapor; Gemstone Caverns; Tropical Island; Mox Amber; Minamo, School at Water's Edge; Formidable Speaker
+[ 484.8] P2 -> pass
+[ 525.1] P2 -> #261.0 [Cast Mox Amber]
+[ 527.3] P0 -> resolve
+[ 527.4] P2 HAND: Polluted Delta; Emergence Zone; Chain of Vapor; Gemstone Caverns; Tropical Island; Minamo, School at Water's Edge; Formidable Speaker
+[ 529.6] P2 -> #239.0 [Cast Formidable Speaker]
+[ 531.4] P2: Formidable Speaker - Creature 2 / 4 / Pay Mana Cost: {2}{G} -> #224.m0 [Dryad Arbor] #261.m0 [Mox Amber]
+[ 531.4] P2 HAND: Polluted Delta; Emergence Zone; Chain of Vapor; Gemstone Caverns; Tropical Island; Minamo, School at Water's Edge
+[ 533.3] P2: Select Mana to Produce -> 0 [GREEN]
+[ 535.2] P2: Formidable Speaker - Creature 2 / 4 / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[ 537.3] P2 -> pass
+[ 539.9] P2: Formidable Speaker (239) / Select 1 more card to discard. -> #242 [Gemstone Caverns]
+[ 539.9] P2 HAND: Polluted Delta; Emergence Zone; Chain of Vapor; Tropical Island; Minamo, School at Water's Edge
+[ 585.7] P2: Select a card from your library -> 8 [Eternal Witness]
+[ 585.7] P2 HAND: Polluted Delta; Emergence Zone; Chain of Vapor; Tropical Island; Minamo, School at Water's Edge; Eternal Witness
+[ 589.0] P2 -> #229.0 [Cast Eternal Witness] #240.m0 [Gaea's Cradle]
+[ 589.2] P2 HAND: Polluted Delta; Emergence Zone; Chain of Vapor; Tropical Island; Minamo, School at Water's Edge
+[ 591.8] P2: Eternal Witness (229) - When Eternal Witness enters, you may return target card from your graveyard to your hand. [Zone Changer: Eternal Witness (229)] / Select… -> #265 [Oboro Breezecaller]
+[ 593.5] P2: Use triggered ability of Eternal Witness (229)? / Triggered by: Eternal Witness (229) -> ok [Yes]
+[ 593.5] P2 HAND: Polluted Delta; Emergence Zone; Chain of Vapor; Tropical Island; Minamo, School at Water's Edge; Oboro Breezecaller
+[ 596.2] P2 -> yield
+[ 604.0] P3 -> pass
+[ 604.1] P3 HAND: Mystical Tutor; Gemstone Caverns; Agadeem's Awakening; Underground Sea
+[ 626.3] P3 -> #396.0 [Play land Underground Sea]
+[ 626.4] P3 HAND: Mystical Tutor; Gemstone Caverns; Agadeem's Awakening
+[ 628.0] P3 -> #363.0 [Cast Mystical Tutor] #367.m0 [Otawara, Soaring City]
+[ 630.7] P0 -> resolve
+[ 630.8] P3 HAND: Gemstone Caverns; Agadeem's Awakening
+[ 642.7] P3: Select a card from your library -> 4 [Deadly Rollick]
+[ 645.3] P3 -> yield
+[ 647.8] P0 -> pass
+[ 648.0] P0 HAND: Irma, Part-Time Mutant; Flusterstorm; Silver-Fur Master; Lim-Dûl's Vault; Crippling Fear; Fierce Guardianship; Contagion
+[ 657.2] P0 -> pass
+[ 659.0] P0: Select creatures to attack P1 Tayam or select player/card you wish to attack. -> p2 [RogThras] #49 [Mausoleum Wanderer] ok
+[ 661.6] P0 -> #76.0 [Activate Silver-Fur Master] ok
+[ 663.8] P0: Silver-Fur Master (76) /  - Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped … -> #49 [Mausoleum Wanderer]
+[ 663.8] P0 HAND: Irma, Part-Time Mutant; Flusterstorm; Silver-Fur Master; Lim-Dûl's Vault; Crippling Fear; Fierce Guardianship; Contagion; Mausoleum Wanderer
+[ 665.8] P0 -> pass
+[ 667.6] P0 -> pass
+[ 667.7] P0 HAND: Irma, Part-Time Mutant; Flusterstorm; Lim-Dûl's Vault; Crippling Fear; Fierce Guardianship; Contagion; Mausoleum Wanderer
+[ 669.6] P0 -> pass
+[ 671.3] P0 -> pass
+[ 671.6] P0 HAND: Irma, Part-Time Mutant; Flusterstorm; Lim-Dûl's Vault; Crippling Fear; Fierce Guardianship; Contagion; Mausoleum Wanderer; Otawara, Soaring City
+[ 673.4] P0 -> #64.0 [Play land Otawara, Soaring City] #49.0 [Mausoleum Wanderer] ok
+[ 673.6] P0 HAND: Irma, Part-Time Mutant; Flusterstorm; Lim-Dûl's Vault; Crippling Fear; Fierce Guardianship; Contagion
+[ 675.8] P0 -> yield
+[ 705.3] P1 REASON: T4 upkeep: Wayfarer (Garden W) for Gaea's Cradle. Main: ~9 mana: Tender, Safekeeper, Emperor, Vitality; hold Manglehorn to kill Cage later when going off (Cage also hurts RogThras now). Can't win this turn.
+[ 705.7] P1 -> #195.0 [Activate Weathered Wayfarer] #188.m0 [Temple Garden]
+[ 707.9] P0 -> resolve
+[ 710.3] P1: Select a card from your library -> 11 [Gaea's Cradle]
+[ 710.5] P1 HAND: Emperor of Bones; Manglehorn; Bloom Tender; Enduring Vitality; Sylvan Safekeeper; Gaea's Cradle; Savannah
+[ 725.7] P1 -> #145.0 [Play land Gaea's Cradle] #115.0 [Bloom Tender] #123.m0 [City of Brass] g #135.m0 [Elves of Deep Shadow]
+[ 729.3] P0 -> pass
+[ 730.9] P0 -> pass
+[ 731.0] P1 HAND: Emperor of Bones; Manglehorn; Enduring Vitality; Sylvan Safekeeper; Savannah
+[ 733.3] P1 -> #141.m0 [Faeburrow Elder]
+[ 736.4] P1 -> #186.0 [Cast Sylvan Safekeeper] ok #137.0 [Emperor of Bones] ok
+[ 741.6] P0 -> pass
+[ 744.8] P0 -> pass
+[ 744.9] P1 HAND: Manglehorn; Enduring Vitality; Savannah
+[ 749.1] P1 -> #145.m0 [Gaea's Cradle] #138.0 [Enduring Vitality] ok #157.0 [Manglehorn] ok
+[ 749.3] P1 !! '#157.0' is not an available action now. Dropped the rest of your sequence: ok
+[ 749.3] P1 HAND: Manglehorn; Savannah
+[ 752.3] P1 -> pass
+[ 755.8] P0 -> pass
+[ 763.7] P1 -> #157.0 [Cast Manglehorn] ok
+[ 766.5] P0 -> pass
+[ 766.6] P1 HAND: Savannah
+[ 769.1] P1: Manglehorn (157) - When Manglehorn enters, you may destroy target artifact. [Zone Changer: Manglehorn (157)] / Choose target artifact -> #36 [Grafdigger's Cage]
+[ 771.6] P1 -> pass
+[ 773.7] P0 -> pass
+[ 776.1] P1: Use triggered ability of Manglehorn (157)? / Triggered by: Manglehorn (157) -> ok [Yes]
+[ 783.1] P1 -> #137.0 [Activate Emperor of Bones] #201.m0 [Tayam, Luminous Enigma] b
+[ 785.6] P1: Emperor of Bones (137) - {1}{B}: Adapt 2 / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[ 788.7] P0 -> pass
+[ 792.6] P1 -> pass
+[ 794.4] P0 -> pass
+[ 796.8] P1 -> yield
+[ 800.2] P1: Emperor of Bones (137) - At the beginning of combat on your turn, exile up to one target card from a graveyard. [Phase: P1 Tayam] / Select up to one target card… -> #264 [Nature's Rhythm] ok
+[ 801.9] P0 -> pass
+[ 804.2] P0 -> yield
+[ 811.5] P2 -> pass
+[ 811.7] P2 HAND: Polluted Delta; Emergence Zone; Chain of Vapor; Tropical Island; Minamo, School at Water's Edge; Oboro Breezecaller; Fierce Guardianship
+[ 844.6] P2 REASON: T4: Cage gone (Tayam's Manglehorn). Tayam has big board+Cradle, must win soon. Plan: Minamo, Breezecaller (Minamo U + Arbor), Cradle 7 x several untaps (Magus, Speaker, Breezecaller), Thrasios digs for Gates/Crop Rotation/Snap etc. Hold free Fierce Guardianship for noncreature spells and Chain of Vapor.
+[ 844.9] P2 -> #257.0 [Play land Minamo, School at Water's Edge]
+[ 845.0] P2 HAND: Polluted Delta; Emergence Zone; Chain of Vapor; Tropical Island; Oboro Breezecaller; Fierce Guardianship
+[ 852.3] P2 -> #265.0 [Cast Oboro Breezecaller] #257.m0 [Minamo, School at Water's Edge] #224.m0 [Dryad Arbor]
+[ 861.5] P0 -> pass
+[ 861.6] P1 !! An opponent acted, so the rest of your sequence was dropped: ok
+[ 867.2] TALK P1 Tayam opens a conversation (P2's turn 4, Main phase, precombat, Oboro Breezecaller on the stack).
+[ 867.2] TALK P1 Tayam: "Breezecaller + Cradle for 7 + Minamo + Formidable Speaker is a lot of untaps — RogThras can likely go off this turn with Thrasios. I have nothing to stop it; Yurikos, if you hold a counter for a creature, this is the one."
+[ 867.2] P2 HAND: Polluted Delta; Emergence Zone; Chain of Vapor; Tropical Island; Fierce Guardianship
+[ 872.3] TALK The conversation ends (nobody has more to say). P1 now has to decide.
+[ 875.8] P1 -> yield
+[ 877.5] P2 -> pass
+[ 879.1] P0 -> pass
+[ 881.1] P2 -> #240.m0 [Gaea's Cradle]
+[ 883.1] P2 -> #252.0 [Activate Magus of the Candelabra] 1 #240 [Gaea's Cradle] ok
+[ 890.6] P0 REASON: Rog/Thras has Breezecaller+Cradle+Minamo+Magus; cannot counter creatures. Free Contagion now: kill Breezecaller (1 counter) and Rograkh/Witness (1 counter) to cut Cradle mana and untap engine. Say nothing.
+[ 890.8] P0 -> #10.1 [Cast Contagion]
+[ 890.9] P0 HAND: Irma, Part-Time Mutant; Flusterstorm; Lim-Dûl's Vault; Crippling Fear; Fierce Guardianship
+[ 893.8] P0: Contagion (10) - Distribute two -2/-1 counters among one or two target creatures. (You may pay 1 life and exile a black card from your hand rather than pay this… -> #265 [Oboro Breezecaller] #224 [Dryad Arbor]
+[ 895.6] P0: Pay 1 life? - P0 Yuriko distributes two -2/-1 counters among Oboro Breezecaller (1 counter) and Dryad Arbor (1 counter). -> ok [Yes]
+[ 897.2] P0: Contagion (10) /  - Distribute two -2/-1 counters among one or two target creatures. (You may pay 1 life and exile a black card from your hand rather than pay t… -> #11 [Crippling Fear]
+[ 899.8] P1 -> yield
+[ 903.3] P2 REASON: Countering P0 Contagion (kills Breezecaller + Arbor) with free Fierce Guardianship; protects my win engine. Say nothing.
+[ 903.6] P2 -> #232.1 [Cast Fierce Guardianship]
+[ 903.8] P2 HAND: Polluted Delta; Emergence Zone; Chain of Vapor; Tropical Island
+[ 905.4] P2: Select target noncreature spell -> ok
+[ 905.5] P0 HAND: Irma, Part-Time Mutant; Flusterstorm; Lim-Dûl's Vault; Fierce Guardianship
+[ 910.6] P0 -> #26.1 [Cast Fierce Guardianship]
+[ 910.7] P0 HAND: Irma, Part-Time Mutant; Flusterstorm; Lim-Dûl's Vault
+[ 912.5] P0: Select target noncreature spell -> ok
+[ 925.8] P1 -> yield
+[ 928.1] P2 -> #265.0 [Activate Oboro Breezecaller] #240 [Gaea's Cradle] ok
+[ 931.4] P2: Oboro Breezecaller (265) /  - {2}, Return a land you control to its owner's hand: Untap target land. / Return 1 land card(s) to Hand -> #224 [Dryad Arbor]
+[ 933.5] P0 -> pass
+[ 937.7] P1 -> yield
+[ 937.7] P2 HAND: Polluted Delta; Emergence Zone; Chain of Vapor; Tropical Island; Dryad Arbor
+[ 939.8] P2 -> #240.m0 [Gaea's Cradle]
+[ 943.4] P2 -> #239.0 [Activate Formidable Speaker] #240 [Gaea's Cradle] ok
+[ 946.0] P0 -> pass
+[ 949.5] P1 -> nextturn
+[ 951.3] P2 -> #240.m0 [Gaea's Cradle]
+[ 954.2] P2 -> #265.0 [Activate Oboro Breezecaller] #240 [Gaea's Cradle] ok
+[ 956.2] P2: Oboro Breezecaller (265) /  - {2}, Return a land you control to its owner's hand: Untap target land. / Return 1 land card(s) to Hand -> #257 [Minamo, School at Water's Edge]
+[ 958.1] P0 -> pass
+[ 958.1] P2 HAND: Polluted Delta; Emergence Zone; Chain of Vapor; Tropical Island; Dryad Arbor; Minamo, School at Water's Edge
+[ 960.6] P2 -> #240.m0 [Gaea's Cradle]
+[ 963.8] P2 -> #214.0 [Cast Chain of Vapor]
+[ 963.8] P2 HAND: Polluted Delta; Emergence Zone; Tropical Island; Dryad Arbor; Minamo, School at Water's Edge
+[ 965.1] P2: Chain of Vapor (214) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may … -> #265 [Oboro Breezecaller]
+[ 967.0] P2: Chain of Vapor (214) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may … -> ok [pay automatically using [Mox Amber#261]] u
+[ 967.1] P2 !! 'u' is not an available action now.
+[ 972.7] P2 -> #303.0 [Activate Thrasios, Triton Hero] ok
+[ 975.2] P0 -> pass
+[ 978.7] P2: Earthcraft (225) / Put Earthcraft on the top or bottom of your library? -> cancel [Bottom]
+[ 978.8] P2 HAND: Polluted Delta; Emergence Zone; Tropical Island; Dryad Arbor; Minamo, School at Water's Edge; Finale of Devastation
+[ 986.9] P2 -> #303.0 [Activate Thrasios, Triton Hero] ok
+[ 991.7] P0 -> pass
+[ 994.2] P2: Invasion of Ikoria (245) / Put Invasion of Ikoria on the top or bottom of your library? -> cancel [Bottom]
+[ 994.3] P2 HAND: Polluted Delta; Emergence Zone; Tropical Island; Dryad Arbor; Minamo, School at Water's Edge; Finale of Devastation; Samut, Tyrant of Naktamun
+[ 997.7] P2 -> #303.0 [Activate Thrasios, Triton Hero] ok
+[ 999.5] P0 -> pass
+[1002.8] P2: Boseiju, Who Endures (208) / Put Boseiju, Who Endures on the top or bottom of your library? -> cancel [Bottom]
+[1002.9] P2 HAND: Polluted Delta; Emergence Zone; Tropical Island; Dryad Arbor; Minamo, School at Water's Edge; Finale of Devastation; Samut, Tyrant of Naktamun; Faerie Mastermind
+[1005.8] P2 -> #303.0 [Activate Thrasios, Triton Hero] ok
+[1007.8] P0 -> pass
+[1009.3] P2: Force of Will (237) / Put Force of Will on the top or bottom of your library? -> ok [Top]
+[1009.4] P2 HAND: Polluted Delta; Emergence Zone; Tropical Island; Dryad Arbor; Minamo, School at Water's Edge; Finale of Devastation; Samut, Tyrant of Naktamun; Faerie Mastermind; Force of Will
+[1012.2] P2 -> pass
+[1013.9] P0 -> pass
+[1014.0] P2 HAND: Polluted Delta; Emergence Zone; Tropical Island; Dryad Arbor; Minamo, School at Water's Edge; Finale of Devastation; Samut, Tyrant of Naktamun; Faerie Mastermind; Force of Will; Oboro Breezecaller
+[1016.6] P2: Chain of Vapor (214) / Select land to sacrifice (1 left) -> cancel
+[1018.3] P2 -> pass
+[1020.8] P0 -> pass
+[1022.7] P2 -> pass
+[1024.4] P0 -> pass
+[1104.6] P2 -> #240.m0 [Gaea's Cradle]
+[1108.6] P2 -> #303.0 [Activate Thrasios, Triton Hero] ok
+[1110.6] P2: Taiga (288) / Put Taiga on the top or bottom of your library? -> cancel [Bottom]
+[1113.8] P2 -> #303.0 [Activate Thrasios, Triton Hero] ok
+[1118.3] P2: Mox Diamond (262) / Put Mox Diamond on the top or bottom of your library? -> ok [Top]
+[1118.4] P2 HAND: Polluted Delta; Emergence Zone; Tropical Island; Dryad Arbor; Minamo, School at Water's Edge; Finale of Devastation; Samut, Tyrant of Naktamun; Faerie Mastermind; Force of Will; Oboro Breezecaller; Mox Diamond
+[1121.3] P2 -> #262.0 [Cast Mox Diamond]
+[1121.6] P2 HAND: Polluted Delta; Emergence Zone; Tropical Island; Dryad Arbor; Minamo, School at Water's Edge; Finale of Devastation; Samut, Tyrant of Naktamun; Faerie Mastermind; Force of Will; Oboro Breezecaller
+[1124.5] P2: Select order for replacement effects -> 1,0 [Mox Diamond (262) - If Mox Diamond would enter, you may discard a land card inst…; Manglehorn (157) - Artifacts your opponents control enter tapped.]
+[1126.3] P2: Mox Diamond (262) /  -     / Discard 1 card(s) -> #269 [Polluted Delta]
+[1126.3] P2 HAND: Emergence Zone; Tropical Island; Dryad Arbor; Minamo, School at Water's Edge; Finale of Devastation; Samut, Tyrant of Naktamun; Faerie Mastermind; Force of Will; Oboro Breezecaller
+[1129.4] P2 -> yield
+[1131.8] P2: Cleanup Phase / Select 2 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #227 [Emergence Zone] #224 [Dryad Arbor]
+[1132.1] P3 HAND: Gemstone Caverns; Agadeem's Awakening; Deadly Rollick
+[1173.7] P3 -> #338.0 [Play land Gemstone Caverns]
+[1173.7] P3 HAND: Agadeem's Awakening; Deadly Rollick
+[1177.2] P3 REASON: Turn 4 (my fourth turn, seat P3). Mana: Swamp, Otawara, Underground Sea, Chrome Mox (blue only, imprinted Brainstorm), Gemstone Caverns (colorless). No win this turn: P1's board has many untapped blockers and my ninjutsu needs an unblocked attacker. The threat is RogThras's Cradle plus Speaker/Magus untaps, with Finale of Devastation seen in its hand (X=10 or more gives +X/+X and haste to everything). Exiling Formidable Speaker now is the best use of free Deadly Rollick: it is tapped and the RogThras mana is tapped too, so there is no ability response. Risks: Fierce Guardianship (free with a commander) and P0 Mausoleum Wanderer, which can counter instants unless I pay 1. I accept that. Nothing else to do with my mana. I will say nothing to the table.
+[1178.2] P3 -> #317.1 [Cast Deadly Rollick]
+[1178.4] P3 HAND: Agadeem's Awakening
+[1179.6] P3: Deadly Rollick (317) - Exile target creature. (If you control a commander, you may cast this spell without paying its mana cost.)  / Select target creature -> #239 [Formidable Speaker]
+[1182.3] P0 -> pass
+[1182.4] P2 HAND: Tropical Island; Minamo, School at Water's Edge; Finale of Devastation; Samut, Tyrant of Naktamun; Faerie Mastermind; Force of Will; Oboro Breezecaller
+[1185.8] P2 REASON: Let Deadly Rollick on Speaker resolve: keep Force of Will (needs blue card exile) for the winning turn; Speaker is replaceable. P3 down to 1 card.
+[1186.1] P2 -> pass
+[1188.6] P3 -> yield
+[1213.3] P0 -> pass
+[1213.5] P0 HAND: Irma, Part-Time Mutant; Flusterstorm; Lim-Dûl's Vault; Mox Amber
+[1216.9] P0 -> #58.0 [Cast Mox Amber] ok
+[1219.6] P2 -> pass
+[1219.8] P0 HAND: Irma, Part-Time Mutant; Flusterstorm; Lim-Dûl's Vault
+[1225.2] P0 -> #46.0 [Cast Lim-Dûl's Vault] #7.m0 [City of Brass] b #72.m0 [Sea Gate, Reborn]
+[1225.4] P0 HAND: Irma, Part-Time Mutant; Flusterstorm
+[1227.0] P0 -> pass
+[1234.8] P2 -> pass
+[1236.5] P0 -> pass
+[1238.2] P2 -> pass
+[1240.8] P0: Do you want to pay 1 life? -> ok [Yes]
+[1243.4] P0: Choose order of cards to put into the library [first in your list = Closest to bottom] -> ok
+[1246.3] P0: Do you want to pay 1 life? -> ok [Yes] ok
+[1249.0] P0: Do you want to pay 1 life? -> ok [Yes]
+[1250.6] P0: Choose order of cards to put into the library [first in your list = Closest to bottom] -> ok
+[1253.6] P0: Do you want to pay 1 life? -> ok [Yes]
+[1255.4] P0: Choose order of cards to put into the library [first in your list = Closest to bottom] -> ok
+[1257.8] P0: Do you want to pay 1 life? -> ok [Yes]
+[1259.4] P0: Choose order of cards to put into the library [first in your list = Closest to bottom] -> ok
+[1261.6] P0: Do you want to pay 1 life? -> ok [Yes]
+[1263.2] P0: Choose order of cards to put into the library [first in your list = Closest to bottom] -> ok
+[1276.9] P0: Do you want to pay 1 life? -> cancel [No]
+[1279.3] P0: Choose order of cards to put into the library [first in your list = Closest to top] -> 4,2,1,0,3 [Swamp #87; Shadow of Mortality #73; Lotus Petal #47; Fblthp, Impossibly Lost #24; Skullsnatcher #78]
+[1288.2] P0 -> pass
+[1290.2] P0: Select creatures to attack P1 Tayam or select player/card you wish to attack. -> p2 [RogThras] #100 [Yuriko, the Tiger's Shadow] #49 [Mausoleum Wanderer] ok
+[1299.3] P2: Select creatures to block Yuriko, the Tiger's Shadow (100) or select another attacker to declare blockers for. -> #100 [Yuriko, the Tiger's Shadow] #303 [Thrasios, Triton Hero] ok
+[1357.6] P1 REASON: T5: ~23 mana (Cradle 9, Elder 3, Tender 3, Vitality on all creatures, lands). Can't win from hand (only Savannah). Line: Wayfarer->Gavony Township, Township +9 counters, then ~6 Tayam activations milling 18 to assemble Cauldron+Signaler (Elder/Tender w/ +1/+1 counter) infinite, or Wolf/Feeder/Earthcraft, then Bowmasters+outlet. Go now: RogThras has 7 cards and is close; Yurikos can't counter abilities.
+[1358.0] P1 -> #195.0 [Activate Weathered Wayfarer] #188.m0 [Temple Garden]
+[1361.5] P1: Select a card from your library -> 11 [Gavony Township]
+[1361.6] P1 HAND: Savannah; Gavony Township
+[1364.5] P1 -> pass
+[1364.8] P1 HAND: Savannah; Gavony Township; Carpet of Flowers
+[1370.4] P1 -> #146.0 [Play land Gavony Township] #145.m0 [Gaea's Cradle]
+[1370.6] P1 HAND: Savannah; Carpet of Flowers
+[1374.3] P1 -> #157.m0 [Manglehorn] w #146.0 [Gavony Township]
+[1377.0] P1: Gavony Township (146) - {2}{G}{W}, {T}: Put a +1/+1 counter on each creature you control. / Pay Mana Cost: {2}{W}{G} -> ok [pay automatically with your floating mana]
+[1382.7] P1 -> pass #201.0 [Tayam, Luminous Enigma]
+[1386.7] P1: Tayam, Luminous Enigma (201) - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3 or… -> ok [pay automatically with your floating mana]
+[1389.7] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #137 [Emperor of Bones]
+[1392.4] P1: Select type of counters to remove -> 1 [P1P1]
+[1395.7] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #137 [Emperor of Bones] 1
+[1399.4] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #137 [Emperor of Bones] 1
+[1403.6] P1: Select a card from your graveyard -> 0 [Carrion Feeder #119 (Graveyard)]
+[1409.7] P1 -> #201.0 [Activate Tayam, Luminous Enigma] ok #195 [Weathered Wayfarer] 0 #195 [Weathered Wayfarer] 1 #157 [Manglehorn] 0
+[1409.8] P1 !! '1' is not a valid answer here. Dropped the rest of your sequence: #157 0
+[1412.7] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #157 [Manglehorn]
+[1415.8] P1: Select type of counters to remove -> 0 [Vigilance]
+[1419.5] P1: Select a card from your graveyard -> 2 [Sol Ring #183 (Graveyard)]
+[1425.1] P1 -> #183.m0 [Sol Ring] #137.m0 [Emperor of Bones] c #201.0 [Tayam, Luminous Enigma]
+[1425.3] P1 !! This decision needs numbers, not 'c'. Dropped the rest of your sequence: #201.0
+[1429.0] P1: Select Mana to Produce -> b #201.0 [Tayam, Luminous Enigma]
+[1432.5] P1: Tayam, Luminous Enigma (201) - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3 or… -> ok [pay automatically with your floating mana]
+[1436.2] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #186 [Sylvan Safekeeper] 0
+[1439.0] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #186 [Sylvan Safekeeper]
+[1441.5] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #157 [Manglehorn]
+[1449.8] P1: Select a card from your graveyard -> 4 [Polluted Delta #171 (Graveyard)]
+[1453.3] P1 -> #171.0 [Activate Polluted Delta]
+[1456.6] P1: Pay 1 life? -> ok [Yes]
+[1459.3] P1: Select a card from your library -> 0 [Bayou #111]
+[1470.6] P1 -> #201.0 [Activate Tayam, Luminous Enigma] #123 [City of Brass] #186 [Sylvan Safekeeper] #138 [Enduring Vitality]
+[1470.7] P1 !! This decision needs numbers, not '#186'. Dropped the rest of your sequence: #138
+[1473.3] P1: Select Mana to Produce -> g
+[1475.8] P1: Tayam, Luminous Enigma (201) - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3 or… -> #186 [Sylvan Safekeeper] g
+[1478.3] P1: Tayam, Luminous Enigma (201) - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3 or… -> #138 [Enduring Vitality] g
+[1482.2] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #138 [Enduring Vitality] 0
+[1485.8] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #138 [Enduring Vitality]
+[1488.9] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #119 [Carrion Feeder]
+[1492.3] P1 -> pass pass
+[1497.3] P1: Select a card from your graveyard -> 8 [Tyvar, Jubilant Brawler #191 (Graveyard)]
+[1513.2] P1 -> #141.m0 [Faeburrow Elder]
+[1516.8] P1 -> #191.0 [Activate Tyvar, Jubilant Brawler]
+[1519.5] P1: Tyvar, Jubilant Brawler (191) - +1: Untap up to one target creature. / Select target creature -> #141 [Faeburrow Elder] ok
+[1523.3] P1 -> #201.0 [Activate Tayam, Luminous Enigma] ok #115 [Bloom Tender] 0
+[1526.5] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #137 [Emperor of Bones]
+[1529.3] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #135 [Elves of Deep Shadow]
+[1548.5] P1: Select a card from your graveyard -> 5 [Knight of the Reliquary #153 (Graveyard)]
+[1552.6] P1 -> #153.0 [Activate Knight of the Reliquary]
+[1558.2] P1: Knight of the Reliquary (153) /  - {T}, Sacrifice a Forest or Plains: Search your library for a land card, put it onto the battlefield, then shuffle. / Select F… -> #188 [Temple Garden]
+[1563.7] P1: Select a card from your library -> 13 [Phyrexian Tower #169]
+[1573.5] P1 -> #119.0 [Activate Carrion Feeder]
+[1576.5] P1: Carrion Feeder (119) /  - Sacrifice a creature: Put a +1/+1 counter on Carrion Feeder. / Select creature to sacrifice (1 left) -> #195 [Weathered Wayfarer]
+[1580.3] P1 -> #115.m0 [Bloom Tender] #201.0 [Tayam, Luminous Enigma] ok
+[1583.4] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #153 [Knight of the Reliquary]
+[1586.9] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #119 [Carrion Feeder]
+[1589.6] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #201 [Tayam, Luminous Enigma]
+[1594.9] P1: Select a card from your graveyard -> 9 [Scryb Ranger #180 (Graveyard)]
+[1602.8] P1 -> #111.m1 [Bayou] #141.m0 [Faeburrow Elder] #180.0 [Scryb Ranger]
+[1605.8] P1: Scryb Ranger (180) - Return a Forest you control to its owner's hand: Untap target creature. Activate only once each turn. / Select target creature -> #141 [Faeburrow Elder]
+[1609.6] P1: Scryb Ranger (180) /  - Return a Forest you control to its owner's hand: Untap target creature. Activate only once each turn. / Return 1 Forest card(s) to Hand -> #111 [Bayou]
+[1609.8] P1 HAND: Savannah; Carpet of Flowers; Bayou
+[1615.8] P1 -> #137.0 [Activate Emperor of Bones] ok
+[1621.9] P1 -> pass #119.0 [Carrion Feeder] #157 [Manglehorn]
+[1625.7] P1 -> #135.m0 [Elves of Deep Shadow] #201.0 [Tayam, Luminous Enigma] ok #137 [Emperor of Bones]
+[1628.8] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #137 [Emperor of Bones]
+[1632.0] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #119 [Carrion Feeder]
+[1649.5] P1: Select a card from your graveyard -> 16 [White Plume Adventurer #196 (Graveyard)]
+[1652.4] P1 -> pass
+[1655.1] P1 -> pass
+[1658.9] P1 -> pass
+[1662.2] P1: Select a card from your library -> 0 [Forest #143]
+[1662.3] P1 HAND: Savannah; Carpet of Flowers; Bayou; Forest
+[1680.8] P1 REASON: Can't find win this turn. Plan: combat Emperor exiles Solitude from my yard, adapt -> Solitude exiles Thrasios (RogThras's draw engine, the nearest threat). Keep ~7 mana and counters for instant-speed Tayam in opponents' turns (Deafening Silence in yard etc.). Next turn: big Cradle, return Survival, dig for Devoted Druid + Centaur Garden (Knight) + Bowmasters loop.
+[1681.2] P1 -> pass
+[1684.1] P1: Emperor of Bones (137) - At the beginning of combat on your turn, exile up to one target card from a graveyard. [Phase: P1 Tayam] / Select up to one target card… -> #184 [Solitude] ok
+[1689.8] P1: Select creatures to attack P2 RogThras or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1695.1] P1 -> upkeep:on
+[1697.9] P1 -> pass
+[1701.2] P1 -> pass
+[1738.2] P2 -> pass
+[1741.3] P1 -> pass
+[1746.2] P1: White Plume Adventurer (196) / Select a creature to untap -> #115 [Bloom Tender]
+[1748.6] P2 -> pass
+[1755.6] P1 -> watch:on
+[1758.8] P1 -> yield
+[1759.0] P2 HAND: Tropical Island; Minamo, School at Water's Edge; Finale of Devastation; Samut, Tyrant of Naktamun; Faerie Mastermind; Force of Will; Oboro Breezecaller; Summoner's Pact
+[1780.4] P2 REASON: T5 go-off: P1 Tayam engine just went huge (Tyvar, Knight, graveyard full), must win now. Line: Tropical, Samut (split second) via Amber U+Forest, Cradle tap -> Finale X=3 (uncounterable) fetch Spellseeker -> Snap; Magus untap Cradle; Snap on Witness untapping Cradle+Tropical, recast Witness to rebuy Snap, loop net +2. FoW backup (exile Mastermind/Breezecaller). Then Thrasios to find Brain Freeze. Say nothing.
+[1780.6] P2 -> #292.0 [Play land Tropical Island]
+[1780.7] P2 HAND: Minamo, School at Water's Edge; Finale of Devastation; Samut, Tyrant of Naktamun; Faerie Mastermind; Force of Will; Oboro Breezecaller; Summoner's Pact
+[1783.9] P2 -> #274.0 [Cast Samut, Tyrant of Naktamun] #261.m0 [Mox Amber]
+[1784.0] P2 HAND: Minamo, School at Water's Edge; Finale of Devastation; Faerie Mastermind; Force of Will; Oboro Breezecaller; Summoner's Pact
+[1785.8] P2: Select Mana to Produce -> u
+[1787.5] P2: Samut, Tyrant of Naktamun - Creature 2 / 1 / Pay Mana Cost: {1} -> #238.m0 [Forest]
+[1798.2] P1 -> pass
+[1801.3] P2 -> #240.m0 [Gaea's Cradle] #233.0 [Finale of Devastation] 3
+[1803.4] P2: Finale of Devastation (233) - P2 RogThras searches their library and/or graveyard for a creature card, puts it onto the battlefield, then shuffles if they searc… -> ok [pay automatically with your floating mana]
+[1807.2] P1 -> pass
+[1807.3] P2 HAND: Minamo, School at Water's Edge; Faerie Mastermind; Force of Will; Oboro Breezecaller; Summoner's Pact
+[1809.2] P2: Would you like to search your library with this ability? If you do, your library will be shuffled. 1 cards match your searching type in Alternate Zones. -> ok [Yes]
+[1811.0] P2: Search your graveyard? -> cancel [No]
+[1813.7] P2: Select a card from your library -> 18 [Spellseeker #282]
+[1815.9] P2 -> pass
+[1828.1] P1 -> pass
+[1830.0] P2: Use triggered ability of Spellseeker (282)? / Triggered by: Spellseeker (282) -> ok [Yes]
+[1831.9] P2: Select a card from your library -> 9 [Snap #279]
+[1832.1] P2 HAND: Minamo, School at Water's Edge; Faerie Mastermind; Force of Will; Oboro Breezecaller; Summoner's Pact; Snap
+[1844.4] P2 -> #252.0 [Activate Magus of the Candelabra] 1 #240 [Gaea's Cradle]
+[1846.4] P2: Magus of the Candelabra (252) - {X}, {T}: Untap X target lands. / Pay Mana Cost: {1} -> #262.m0 [Mox Diamond] g
+[1856.3] P1 REASON: RogThras holds Snap (revealed) with Eternal Witness + Cradle + Samut split second: Snap/Witness loop = infinite mana into Thrasios. Must break now while no split-second spell on stack: adapt Emperor -> Solitude (haste) exiles Eternal Witness. Yurikos can't counter split second spells, so it has to be me. Will tell table.
+[1856.8] P1 -> #137.0 [Activate Emperor of Bones] #119.m0 [Carrion Feeder] b #180.m0 [Scryb Ranger] g
+[1864.5] P2 -> pass
+[1876.5] P2 -> pass
+[1879.5] P1 -> pass
+[1882.5] P1: Solitude (184) - When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. [Zone Changer: Solitude … -> #229 [Eternal Witness] ok
+[1928.4] P2 -> pass
+[1931.2] P2 -> pass
+[1937.9] TALK P1 Tayam opens a conversation (P2's turn 5, Main phase, precombat, Magus of the Candelabra on the stack).
+[1937.9] TALK P1 Tayam: "Heads up: RogThras fetched Snap with Spellseeker and has Samut, so their instants/sorceries have split second — counterspells can't touch them. I took Eternal Witness to break the Snap loop; watch Thrasios mana."
+[1944.1] TALK The conversation ends (nobody has more to say). P1 now has to decide.
+[1946.6] P1 -> pass
+[1948.5] P2 -> pass
+[2039.4] P2 REASON: Witness was exiled by Solitude (Emperor adapt) so Snap loop dead. New plan: Pact for Squirrel Girl, Cradle+Snap(Magus)+Breezecaller untaps to double squirrels to ~64 before end of turn; next turn Cradle ~70 and lethal swing via doublings. FoW (exile Mastermind) held. Pact upkeep paid from Cradle.
+[2039.7] P2 -> #286.0 [Cast Summoner's Pact]
+[2043.3] P1 -> pass
+[2043.4] P2 HAND: Minamo, School at Water's Edge; Faerie Mastermind; Force of Will; Oboro Breezecaller; Snap
+[2046.3] P2: Select a card from your library -> 15 [The Unbeatable Squirrel Girl #290]
+[2046.5] P2 HAND: Minamo, School at Water's Edge; Faerie Mastermind; Force of Will; Oboro Breezecaller; Snap; The Unbeatable Squirrel Girl
+[2049.3] P2 -> #240.m0 [Gaea's Cradle] #290.0 [The Unbeatable Squirrel Girl]
+[2051.4] P2: The Unbeatable Squirrel Girl - Creature 4 / 4 / Pay Mana Cost: {1}{G}{G}{G} -> ok [pay automatically with your floating mana]
+[2055.4] P1 -> pass
+[2055.6] P2 HAND: Minamo, School at Water's Edge; Faerie Mastermind; Force of Will; Oboro Breezecaller; Snap
+[2057.5] P2 -> pass
+[2067.0] P1 REASON: RogThras has cast 2 noncreature spells this turn and holds Snap; Squirrel Girl + Cradle threatens to snowball. Tayam now (no split second on stack) returning Deafening Silence locks them out of further noncreature spells this turn (Snap, Breach, Brain Freeze). Costs 3 mana+3 counters; I keep the rest.
+[2067.4] P1 -> #201.0 [Activate Tayam, Luminous Enigma] #141.m0 [Faeburrow Elder]
+[2071.6] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #184 [Solitude]
+[2075.5] P1: Select type of counters to remove -> 0 [FINALITY]
+[2078.3] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #184 [Solitude]
+[2081.0] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #137 [Emperor of Bones]
+[2083.9] P2 -> pass
+[2091.0] P1: Select a card from your graveyard -> 0 [Archon of Emeria #104 (Graveyard)]
+[2099.5] P1 -> pass
+[2111.3] P2 -> yield
+[2117.3] P1 -> #119.0 [Activate Carrion Feeder] #184 [Solitude]
+[2121.2] P1 -> yield
+[2124.5] P1 -> pass #141 [Faeburrow Elder]
+[2128.0] P2 -> yield
+[2135.5] P1 -> yield
+[2135.9] P3 HAND: Agadeem's Awakening; Thousand-Faced Shadow
+[2148.5] P3 REASON: Turn 5 (my fifth turn). Hand: Agadeem's Awakening and Thousand-Faced Shadow. The board is full. Almost all of P1's creatures are tapped, but P2 keeps Rograkh, Thrasios, Samut, Spellseeker, Squirrel Girl and a token untapped, and P1 keeps Faeburrow, Tayam, Tender, White Plume and Archon untapped. Every ninjutsu attack would be blocked, so I do not attack. I hold Thousand-Faced Shadow for ninjutsu (about {1}{U}{U} with Silver-Fur) rather than casting it as a 1/1 flyer. Agadeem's stays a spell, because it needs my dead creatures. I win only if I dig to Doomsday, Oracle or Enter the Infinite. P2 has Summoner's Pact, so it must pay 2GG next upkeep or lose; I will watch for that. Nothing to say to the table.
+[2149.6] P3 -> pass
+[2151.4] P3: Select creatures to attack P0 Yuriko or select player/card you wish to attack. -> ok [finish declaring attackers]
+[2153.7] P3 -> yield
+[2159.0] P1 -> pass #153 [Knight of the Reliquary]
+[2161.9] P2 -> yield
+[2170.0] P1 -> pass
+[2170.4] P0 HAND: Irma, Part-Time Mutant; Flusterstorm; Swamp
+[2200.4] P0 -> #87.0 [Play land Swamp]
+[2200.5] P0 HAND: Irma, Part-Time Mutant; Flusterstorm
+[2204.8] P0 -> #43.0 [Cast Irma, Part-Time Mutant] #72.m0 [Sea Gate, Reborn] #64.m0 [Otawara, Soaring City] #87.m0 [Swamp]
+[2207.7] P1 -> pass
+[2210.5] P2 -> yield
+[2210.7] P0 HAND: Flusterstorm
+[2212.6] P0 -> pass
+[2217.4] P0: Irma, Part-Time Mutant (43) - Irma, Part-Time Mutant (43): At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you c… -> #100 [Yuriko, the Tiger's Shadow]
+[2220.8] P1 -> pass
+[2223.2] P2 -> yield
+[2227.8] P0: Select creatures to attack P1 Tayam or select player/card you wish to attack. -> p3 [Yuriko] #100 [Yuriko, the Tiger's Shadow] #76 [Silver-Fur Master] #49 [Mausoleum Wanderer] ok
+[2246.7] P3: Select creatures to block Yuriko, the Tiger's Shadow (100) or select another attacker to declare blockers for. -> #403 [Yuriko, the Tiger's Shadow] #100 [Yuriko, the Tiger's Shadow] #379 [Silver-Fur Master] #76 [Silver-Fur Master] ok
+[2250.3] P0: Yuriko, the Tiger's Shadow #100 (Battlefield) deals 2 combat damage among Yuriko, the Tiger's Shadow #403 (Battlefield, P3 Yuriko), Silver-Fur Master #379 (Batt… -> 1 [divide it yourself]
+[2252.2] P0: Damage to Yuriko, the Tiger's Shadow #403 (Battlefield, P3 Yuriko) (2 left) -> 0
+[2255.9] P0: Yuriko, the Tiger's Shadow: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were check… -> ok [Yes]
+[2262.7] P0 -> pass
+[2265.7] P1 -> pass
+[2269.1] P2 -> yield
+[2269.4] P0 HAND: Flusterstorm; Shadow of Mortality
+[2283.8] P0 -> pass
+[2311.8] P1 -> pass
+[2312.2] P0 HAND: Flusterstorm; Shadow of Mortality; Lotus Petal
+[2316.4] P0 -> yield
+[2339.6] P1 REASON: At 10 life; P0 Yuriko stacked top with Vault and holds Shadow of Mortality — next P0 turn likely kills me. Must win on my turn 6. P0 end step: spend mana (untaps) on Tayam digs for Devoted Druid/Recruiter/Bowmasters/Centaur Garden. Plan next turn: Forest, Knight sac Forest->Centaur Garden, Druid+Garden+Tyvar infinite Tayam, Bowmasters+Feeder for 56 damage.
+[2340.0] P1 -> #201.0 [Activate Tayam, Luminous Enigma] #141.m0 [Faeburrow Elder]
+[2343.0] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #137 [Emperor of Bones]
+[2345.7] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #119 [Carrion Feeder]
+[2348.6] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #180 [Scryb Ranger]
+[2445.2] P2 -> pass
+[2451.7] P1: Select a card from your graveyard -> 14 [Survival of the Fittest #185 (Graveyard)]
+[2456.1] P1 -> #137.0 [Activate Emperor of Bones] #201.m0 [Tayam, Luminous Enigma] b #153.m0 [Knight of the Reliquary] g
+[2459.8] P2 -> pass
+[2464.1] P1 -> pass
+[2466.5] P2 -> pass
+[2470.8] P1 -> #115.m0 [Bloom Tender] #201.0 [Tayam, Luminous Enigma] ok #137 [Emperor of Bones]
+[2474.8] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #137 [Emperor of Bones]
+[2477.3] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #196 [White Plume Adventurer]
+[2480.6] P2 -> pass
+[2495.3] P1: Select a card from your graveyard -> 11 [Marvin, Murderous Mimic #159 (Graveyard)]
+[2501.6] P1 -> #159.m3 [Marvin, Murderous Mimic] #201.0 [Tayam, Luminous Enigma] ok #104 [Archon of Emeria]
+[2504.5] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #159 [Marvin, Murderous Mimic]
+[2507.5] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #141 [Faeburrow Elder]
+[2518.9] P2 -> pass
+[2522.4] P1: Select a card from your graveyard -> 14 [Patrol Signaler #168 (Graveyard)]
+[2528.7] P1 -> #159.3 [Activate Marvin, Murderous Mimic] #196.m0 [White Plume Adventurer] w #104.m0 [Archon of Emeria] c
+[2528.8] P1 !! This decision needs numbers, not 'c'.
+[2531.6] P1: Select Mana to Produce -> g
+[2536.6] P2 -> pass
+[2543.3] P1 -> #159.m3 [Marvin, Murderous Mimic]
+[2551.3] P1 -> #159.4 [Activate Marvin, Murderous Mimic] ok
+[2553.9] P2 -> pass
+[2577.5] P1 REASON: Going for the win now in P0's end step: Marvin (with Tender's mana ability + Signaler's untap) loops for mana and Soldiers with vigilance counters (Tyvar gives haste for abilities). Then Tayam mills library, returns Orcish Bowmasters each loop, sacrificed to Carrion Feeder: 56 damage. Window: P0 at end step with few cards, P2 locked by Archon this turn already passed; Yurikos' counterspells don't stop abilities. Safekeeper ready to shroud Marvin vs Otawara. No talk needed.
+[2578.0] P1 -> loop 100 #159.m3 [Marvin, Murderous Mimic] #159.4 [Marvin, Murderous Mimic] ok
+[2581.0] P2 -> pass
+[2584.6] P2 -> pass
+[2592.2] P0: P1 Tayam demonstrates a loop and proposes a shortcut. -> agree
+[2594.5] P2: P1 Tayam demonstrates a loop and proposes a shortcut. -> agree
+[2596.2] P3: P1 Tayam demonstrates a loop and proposes a shortcut. -> agree
+[2596.2] LOOP P1 proposed max 100: #159.m3 #159.4 ok | everyone agreed
+[2779.4] LOOP by P1 ended after 94 complete repetitions: the table plays a loop for at most 180 seconds in one go, and this one is slow on a board this large. The position is as the engine reached it. P1 goes on from here, and can start the loop again. (183162 ms)
+[2792.0] P1 -> #201.0 [Activate Tayam, Luminous Enigma] ok
+[2800.3] P1: Tayam, Luminous Enigma (201) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #410 [Kithkin Soldier Token] #412 [Kithkin Soldier Token] #414 [Kithkin Soldier Token]
+[2805.9] P2 -> pass
+[2822.5] P1: Select a card from your graveyard -> #155 [Lion's Eye Diamond]
+[2822.5] P1 !! This decision needs numbers, not '#155'.
+[2830.0] P1: Select a card from your graveyard -> 12 [Lion's Eye Diamond #155 (Graveyard)]
+[2837.4] P1 -> #155.m0 [Lion's Eye Diamond] g #201.0 [Tayam, Luminous Enigma] ok #416 [Kithkin Soldier Token] #418 #420
+[2838.2] P1 !! 'g' is not a valid answer here. Dropped the rest of your sequence: #201.0 ok #416 #418 #420
+[2844.8] P1: Do you want to discard your hand? -> ok [Yes]
+[2847.4] P1 HAND: empty
+[2850.8] P1: Select Mana to Produce -> 4 [GREEN] #201.0 [Tayam, Luminous Enigma] ok #416 [Kithkin Soldier Token] #418 #420
+[2858.7] P2 -> pass
+[2875.1] P1: Select a card from your graveyard -> 3 [Bartolomé del Presidio] #201.0 [Tayam, Luminous Enigma] ok #422 #424 #426
+[2884.5] P2 -> resolve
+[2902.9] P1: Select a card from your graveyard -> 0 [Ancient Tomb] #201.0 [Tayam, Luminous Enigma] ok #428 #430 #432
+[2913.0] P2 -> resolve
+[2923.5] P1: Select a card from your graveyard -> 1 [Avacyn's Pilgrim] #201.0 [Tayam, Luminous Enigma] ok #434 #436 #438
+[2932.8] P2 -> resolve
+[2943.7] P1: Select a card from your graveyard -> 4 [Birds of Paradise] #201.0 [Tayam, Luminous Enigma] ok #440 #442 #444
+[2952.9] P2 -> resolve
+[2965.5] P1: Select a card from your graveyard -> 3 [Bayou] #201.0 [Tayam, Luminous Enigma] ok #446 #448 #450
+[2973.7] P2 -> resolve
+[2982.7] P1: Select a card from your graveyard -> 0 [Agatha's Soul Cauldron] #201.0 [Tayam, Luminous Enigma] ok #452 #454 #456
+[2993.6] P2 -> resolve
+[3007.0] P1: Select a card from your graveyard -> 0 [Arid Mesa] #201.0 [Tayam, Luminous Enigma] ok #458 #460 #462
+[3016.7] P2 -> resolve
+[3028.6] P1: Select a card from your graveyard -> 28 [Recruiter of the Guard]
+[3040.0] P1 -> pass
+[3045.5] P2 -> resolve
+[3052.0] P1: Use triggered ability of Recruiter of the Guard (175)? / Triggered by: Recruiter of the Guard (175) -> ok [Yes]
+[3056.4] P1: Select a card from your library -> 4 [Orcish Bowmasters #166]
+[3059.9] P1 HAND: Orcish Bowmasters
+[3064.2] P1 -> #166.0 [Cast Orcish Bowmasters] ok
+[3082.6] P2 -> pass
+[3090.4] P1 HAND: empty
+[3100.9] P1: Orcish Bowmasters (166) - When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish… -> p3 [Yuriko]
+[3113.9] P1 -> pass #119.0 [Carrion Feeder] #166 [Orcish Bowmasters] #201.0 [Tayam, Luminous Enigma] ok #464 #466 #468
+[3119.9] P2 -> resolve
+[3150.4] P2 -> resolve
+[3167.5] P1: Select a card from your graveyard -> 28 [Orcish Bowmasters] p3 [Yuriko]
+[3194.7] P1 -> pass
+[3240.2] P1 -> #119.0 [Activate Carrion Feeder] #166 [Orcish Bowmasters] #201.0 [Tayam, Luminous Enigma] ok #470 #472 #474
+[3251.5] P2 -> resolve
+[3263.5] P1: Select a card from your graveyard -> 30 [Orcish Bowmasters] p3 [Yuriko]
+[3277.3] P1 -> pass #119.0 [Carrion Feeder] #166 [Orcish Bowmasters] #201.0 [Tayam, Luminous Enigma] ok #476 #478 #480
+[3297.5] P2 -> resolve
+[3309.1] P1: Select a card from your graveyard -> 33 [Orcish Bowmasters] p3 [Yuriko] pass #119.0 [Carrion Feeder] #166 [Orcish Bowmasters] #201.0 [Tayam, Luminous Enigma] ok #482 #484 #486
+[3336.0] P2 -> resolve
+[3346.4] P1: Select a card from your graveyard -> 35 [Orcish Bowmasters] p3 [Yuriko] pass #119.0 [Carrion Feeder] #166 [Orcish Bowmasters] #201.0 [Tayam, Luminous Enigma] ok #488 #490 #492
+[3373.5] P2 -> resolve
+[3384.3] P1: Select a card from your graveyard -> 36 [Orcish Bowmasters] p3 [Yuriko] pass #119.0 [Carrion Feeder] #166 [Orcish Bowmasters] #201.0 [Tayam, Luminous Enigma] ok #494 #496 #498
+[3411.5] P2 -> resolve
+[3422.5] P1: Select a card from your graveyard -> 38 [Orcish Bowmasters] p3 [Yuriko] pass #119.0 [Carrion Feeder] #166 [Orcish Bowmasters] #201.0 [Tayam, Luminous Enigma] ok #500 #502 #504
+[3450.2] P2 -> resolve
+[3463.4] P1: Select a card from your graveyard -> 38 [Orcish Bowmasters] p3 [Yuriko] pass #119.0 [Carrion Feeder] #166 [Orcish Bowmasters] #201.0 [Tayam, Luminous Enigma] ok #506 #508 #510 38 p3 [Yuriko] pass #119.0 [Carrion Feeder] #166 [Orcish Bowmasters] #201.0 [Tayam, Luminous Enigma] ok #512 #514 #516 38 p3 [Yuriko] pass #119.0 [Carrion Feeder] #166 [Orcish Bowmasters] #201.0 [Tayam, Luminous Enigma] ok #518 #520 #522 38 p3 [Yuriko] pass #119.0 [Carrion Feeder] #166 [Orcish Bowmasters] #201.0 [Tayam, Luminous Enigma] ok #524 #526 #528 38 p3 [Yuriko] pass #119.0 [Carrion Feeder] #166 [Orcish Bowmasters] #201.0 [Tayam, Luminous Enigma] ok #530 #532 #534 38 p3 [Yuriko] pass
+[3485.7] P1 !! '38' is not an available action now. Dropped the rest of your sequence: p3 pass #119.0 #166 #201.0 ok #512 #514 #516 38 p3 pass #119.0 #166 #201.0 ok #518 #520 #522 38 p3 pass #119.0 #166 #201.0 ok #524 #526 #528 38 p3 pass #119.0 #166 #201.0 ok #530 #532 #534 38 p3 pass
+[3493.3] P1 -> pass 38 p3 [Yuriko] pass #119.0 [Carrion Feeder] #166 [Orcish Bowmasters] #201.0 [Tayam, Luminous Enigma] ok #512 #514 #516 pass 38 p3 [Yuriko] pass #119.0 [Carrion Feeder] #166 [Orcish Bowmasters] #201.0 [Tayam, Luminous Enigma] ok #518 #520 #522 pass 38 p3 [Yuriko] pass #119.0 [Carrion Feeder] #166 [Orcish Bowmasters] #201.0 [Tayam, Luminous Enigma] ok #524 #526 #528 pass 38 p3 [Yuriko] pass #119.0 [Carrion Feeder] #166 [Orcish Bowmasters] #201.0 [Tayam, Luminous Enigma] ok #530 #532 #534 pass 38 p3 [Yuriko] pass
+[3502.3] P2 -> resolve
+[3539.8] P2 -> resolve
+[3574.3] P2 -> resolve
+[3607.0] P2 -> resolve
+[3638.9] P2 -> resolve
+[3670.3] P1 -> loop 100 #159.m3 [Marvin, Murderous Mimic] #159.4 [Marvin, Murderous Mimic] ok
+[3670.3] P1 !! 'loop 100 #159.m3 #159.4 ok' is not an available action now.
+[3674.9] P1 -> #159.m3 [Marvin, Murderous Mimic]
+[3683.2] P1 -> #159.5 [Activate Marvin, Murderous Mimic] ok
+[3689.8] P2 -> resolve
+[3706.7] P1 -> #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok #159.m3 [Marvin, Murderous Mimic] #159.5 [Marvin, Murderous Mimic] ok
+[3932.0] HARNESS ERROR: the engine stopped. The error is in stdout.txt.
+[3932.0] GAME OVER Aborted by an engine error. Turn 6.
+This game has no result. Tell the person who runs the league.
+
+P0 Yuriko: decisions 100, tokens executed 126, timeouts 0
+P1 Tayam: decisions 191, tokens executed 801, timeouts 0
+P2 RogThras: decisions 169, tokens executed 213, timeouts 0
+P3 Yuriko: decisions 50, tokens executed 63, timeouts 0
+

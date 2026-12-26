@@ -1,0 +1,455 @@
+MULLIGAN: P0 Yuriko has mulliganed down to 7 cards.
+MULLIGAN: P0 Yuriko has kept a hand of 7 cards
+MULLIGAN: P1 Sisay has kept a hand of 7 cards
+MULLIGAN: P2 Winota has kept a hand of 7 cards
+MULLIGAN: P3 Kinnan has kept a hand of 7 cards
+TURN: Turn 1 (P0 Yuriko)
+PHASE: P0 Yuriko's Main phase, precombat
+EFFECT_REPLACED: Morphic Pool enters tapped unless you have two or more opponents.
+LAND: P0 Yuriko played Morphic Pool (56)
+LAND: P0 Yuriko picked {U}
+LAND: P0 Yuriko picked {U}
+LAND: P0 Yuriko picked {U}
+MANA: Morphic Pool (56) - {T}: Add {U} or {B}.
+STACK_ADD: P0 Yuriko cast Signal Pest
+STACK_RESOLVE: Signal Pest - Creature 0 / 1
+TURN: Turn 1 (P1 Sisay)
+PHASE: P1 Sisay's Main phase, precombat
+LAND: P1 Sisay played Brushland (115)
+MANA: Brushland (115) - {T}: Add {C}.
+STACK_ADD: P1 Sisay cast Mana Vault
+STACK_RESOLVE: Mana Vault
+TURN: Turn 1 (P2 Winota)
+PHASE: P2 Winota's Main phase, precombat
+LAND: P2 Winota played Mountain (255)
+MANA: Mountain (255) - {T}: Add {R}.
+STACK_ADD: P2 Winota cast Ragavan, Nimble Pilferer
+STACK_RESOLVE: Ragavan, Nimble Pilferer - Creature 2 / 1
+TURN: Turn 1 (P3 Kinnan)
+PHASE: P3 Kinnan's Main phase, precombat
+LAND: P3 Kinnan played Tropical Island (393)
+STACK_ADD: P3 Kinnan cast Mox Diamond
+DISCARD: P3 Kinnan discards Command Tower (324).
+EFFECT_REPLACED: If Mox Diamond would enter, you may discard a land card instead. If you do, put Mox Diamond onto the battlefield. If you don't, put it into its owner's graveyard.
+STACK_RESOLVE: Mox Diamond
+MANA: Tropical Island (393) - {T}: Add {U}.
+LAND: Mox Diamond (366) picked {G}
+LAND: Mox Diamond (366) picked {G}
+LAND: Mox Diamond (366) picked {G}
+MANA: Mox Diamond (366) - {T}: Add one mana of any color.
+STACK_ADD: P3 Kinnan cast Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+TURN: Turn 2 (P0 Yuriko)
+PHASE: P0 Yuriko's Main phase, precombat
+LAND: P0 Yuriko played Verdant Catacombs (95)
+LIFE: Life: P0 Yuriko 40 > 39
+ZONE_CHANGE: Verdant Catacombs (95) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Yuriko activated Verdant Catacombs
+STACK_RESOLVE: Verdant Catacombs (95) - P0 Yuriko searches their library for a Swamp or Forest card, puts it onto the battlefield, then shuffles.
+PHASE: P0 Yuriko's Declare Attackers Step
+COMBAT: P0 Yuriko assigned Signal Pest (75) to attack P1 Sisay.
+STACK_ADD: P0 Yuriko triggered Signal Pest
+STACK_RESOLVE: Battle cry (Whenever this creature attacks, each other attacking creature gets +1/+0 until end of turn.) [Attacker: Signal Pest (75)]
+PHASE: P0 Yuriko's Declare Blockers Step
+COMBAT: P1 Sisay didn't block Signal Pest (75).
+LAND: P0 Yuriko picked {U}
+LAND: P0 Yuriko picked {U}
+LAND: P0 Yuriko picked {U}
+MANA: Morphic Pool (56) - {T}: Add {U} or {B}.
+MANA: Swamp (87) - {T}: Add {B}.
+STACK_ADD: P0 Yuriko activated Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Yuriko, the Tiger's Shadow (100) - Put Yuriko, the Tiger's Shadow (100) onto the battlefield.
+PHASE: P0 Yuriko's Combat Damage Step
+DAMAGE: Yuriko, the Tiger's Shadow (100) deals 1 combat damage to P1 Sisay.
+LIFE: Life: P1 Sisay 40 > 39
+STACK_ADD: P0 Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, the Tiger's Shadow (100), Damaged: P1 Sisay, Amount: 1]
+PHASE: P0 Yuriko's Cleanup step
+DISCARD: P0 Yuriko discards Entomb (21).
+TURN: Turn 2 (P1 Sisay)
+PHASE: P1 Sisay's Upkeep step
+STACK_ADD: P1 Sisay triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P1 Sisay]
+PHASE: P1 Sisay's Main phase, precombat
+LAND: P1 Sisay played Command Tower (120)
+MANA: Mana Vault (157) - {T}: Add {C}{C}{C}.
+LAND: P1 Sisay picked {W}
+LAND: P1 Sisay picked {W}
+LAND: P1 Sisay picked {W}
+DAMAGE: Brushland (115) deals 1 non-combat damage to P1 Sisay.
+LIFE: Life: P1 Sisay 39 > 38
+MANA: Brushland (115) - {T}: Add {G} or {W}. Brushland deals 1 damage to you.
+LAND: P1 Sisay picked {G}
+LAND: P1 Sisay picked {G}
+LAND: P1 Sisay picked {G}
+MANA: Command Tower (120) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P1 Sisay cast Captain Sisay
+STACK_RESOLVE: Captain Sisay - Creature 2 / 2
+TURN: Turn 2 (P2 Winota)
+PHASE: P2 Winota's Main phase, precombat
+EFFECT_REPLACED: As Cavern of Souls enters, choose a creature type.
+LAND: P2 Winota played Cavern of Souls (218)
+TURN: Turn 2 (P3 Kinnan)
+PHASE: P3 Kinnan's Main phase, precombat
+LAND: Mox Diamond (366) picked {G}
+LAND: Mox Diamond (366) picked {G}
+LAND: Mox Diamond (366) picked {G}
+MANA: Mox Diamond (366) - {T}: Add one mana of any color.
+STACK_ADD: P3 Kinnan cast Badgermole Cub
+STACK_RESOLVE: Badgermole Cub - Creature 2 / 2
+STACK_ADD: P3 Kinnan triggered Badgermole Cub targeting [Tropical Island (393)]
+STACK_RESOLVE: When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Tropical Island (393)]]) [Zone Changer: Badgermole Cub (307)]
+TURN: Turn 3 (P0 Yuriko)
+PHASE: P0 Yuriko's Main phase, precombat
+LAND: P0 Yuriko played Snow-Covered Island (79)
+MANA: Swamp (87) - {T}: Add {B}.
+STACK_ADD: P0 Yuriko cast Signal Pest
+STACK_RESOLVE: Signal Pest - Creature 0 / 1
+TURN: Turn 3 (P1 Sisay)
+PHASE: P1 Sisay's Upkeep step
+STACK_ADD: P1 Sisay triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P1 Sisay]
+PHASE: P1 Sisay's Draw step
+STACK_ADD: P1 Sisay triggered Mana Vault
+DAMAGE: Mana Vault (157) deals 1 non-combat damage to P1 Sisay.
+LIFE: Life: P1 Sisay 38 > 37
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: P1 Sisay]
+PHASE: P1 Sisay's Main phase, precombat
+LAND: P1 Sisay picked {W}
+LAND: P1 Sisay picked {W}
+LAND: P1 Sisay picked {W}
+DAMAGE: Brushland (115) deals 1 non-combat damage to P1 Sisay.
+LIFE: Life: P1 Sisay 37 > 36
+MANA: Brushland (115) - {T}: Add {G} or {W}. Brushland deals 1 damage to you.
+LAND: P1 Sisay picked {W}
+LAND: P1 Sisay picked {W}
+LAND: P1 Sisay picked {W}
+MANA: Command Tower (120) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P1 Sisay cast Grand Abolisher
+STACK_RESOLVE: Grand Abolisher - Creature 2 / 2
+TURN: Turn 3 (P2 Winota)
+PHASE: P2 Winota's Main phase, precombat
+MANA: Mountain (255) - {T}: Add {R}.
+MANA: Cavern of Souls (218) - {T}: Add {C}.
+STACK_ADD: P2 Winota cast Thorn of Amethyst
+STACK_RESOLVE: Thorn of Amethyst
+TURN: Turn 3 (P3 Kinnan)
+PHASE: P3 Kinnan's Main phase, precombat
+LAND: P3 Kinnan played Boseiju, Who Endures (312)
+LAND: Mox Diamond (366) picked {G}
+LAND: Mox Diamond (366) picked {G}
+LAND: Mox Diamond (366) picked {G}
+MANA: Mox Diamond (366) - {T}: Add one mana of any color.
+MANA: Boseiju, Who Endures (312) - {T}: Add {G}.
+MANA: Tropical Island (393) - {T}: Add {G}.
+STACK_ADD: P3 Kinnan cast Seedborn Muse
+STACK_RESOLVE: Seedborn Muse - Creature 2 / 4
+TURN: Turn 4 (P0 Yuriko)
+PHASE: P0 Yuriko's Main phase, precombat
+LAND: P0 Yuriko played Polluted Delta (65)
+LIFE: Life: P0 Yuriko 39 > 38
+ZONE_CHANGE: Polluted Delta (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Yuriko activated Polluted Delta
+STACK_RESOLVE: Polluted Delta (65) - P0 Yuriko searches their library for an Island or Swamp card, puts it onto the battlefield, then shuffles.
+PHASE: P0 Yuriko's Declare Attackers Step
+COMBAT: P0 Yuriko assigned Signal Pest (75) to attack P3 Kinnan.
+STACK_ADD: P0 Yuriko triggered Signal Pest
+STACK_RESOLVE: Battle cry (Whenever this creature attacks, each other attacking creature gets +1/+0 until end of turn.) [Attacker: Signal Pest (75)]
+PHASE: P0 Yuriko's Declare Blockers Step
+COMBAT: P3 Kinnan didn't block Signal Pest (75).
+PHASE: P0 Yuriko's Main phase, postcombat
+MANA: Snow-Covered Island (79) - {T}: Add {U}.
+MANA: Swamp (87) - {T}: Add {B}.
+MANA: Island (44) - {T}: Add {U}.
+LAND: P0 Yuriko picked {U}
+LAND: P0 Yuriko picked {U}
+LAND: P0 Yuriko picked {U}
+MANA: Morphic Pool (56) - {T}: Add {U} or {B}.
+STACK_ADD: P0 Yuriko cast Rhystic Study
+STACK_RESOLVE: Rhystic Study
+TURN: Turn 4 (P1 Sisay)
+PHASE: P1 Sisay's Upkeep step
+STACK_ADD: P1 Sisay triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P1 Sisay]
+PHASE: P1 Sisay's Draw step
+STACK_ADD: P1 Sisay triggered Mana Vault
+DAMAGE: Mana Vault (157) deals 1 non-combat damage to P1 Sisay.
+LIFE: Life: P1 Sisay 36 > 35
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: P1 Sisay]
+TURN: Turn 4 (P2 Winota)
+PHASE: P2 Winota's End step
+STACK_ADD: P1 Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (201) - P1 Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+LAND: P1 Sisay picked {G}
+LAND: P1 Sisay picked {G}
+LAND: P1 Sisay picked {G}
+MANA: Command Tower (120) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Brushland (115) - {T}: Add {C}.
+STACK_ADD: P1 Sisay cast Worldly Tutor
+STACK_ADD: P0 Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Worldly Tutor (197), Activator: P1 Sisay, SpellAbility: Search your library for a creature card, reveal it, then shuffle and put the card on top.]
+STACK_RESOLVE: Worldly Tutor (197) - P1 Sisay searches their library for a creature card, reveals it, puts it, then shuffles.
+TURN: Turn 4 (P3 Kinnan)
+PHASE: P3 Kinnan's Main phase, precombat
+LAND: Mox Diamond (366) picked {U}
+LAND: Mox Diamond (366) picked {U}
+LAND: Mox Diamond (366) picked {U}
+MANA: Mox Diamond (366) - {T}: Add one mana of any color.
+MANA: Boseiju, Who Endures (312) - {T}: Add {G}.
+MANA: Tropical Island (393) - {T}: Add {G}.
+STACK_ADD: P3 Kinnan cast Riptide Shapeshifter
+STACK_ADD: P0 Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Riptide Shapeshifter (378), Activator: P3 Kinnan, SpellAbility: Riptide Shapeshifter - Creature 3 / 3]
+STACK_RESOLVE: Riptide Shapeshifter - Creature 3 / 3
+TURN: Turn 5 (P0 Yuriko)
+PHASE: P0 Yuriko's Main phase, precombat
+LAND: P0 Yuriko played Flooded Strand (29)
+LIFE: Life: P0 Yuriko 38 > 37
+ZONE_CHANGE: Flooded Strand (29) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Yuriko activated Flooded Strand
+STACK_RESOLVE: Flooded Strand (29) - P0 Yuriko searches their library for a Plains or Island card, puts it onto the battlefield, then shuffles.
+MANA: Swamp (87) - {T}: Add {B}.
+LAND: P0 Yuriko picked {B}
+LAND: P0 Yuriko picked {B}
+LAND: P0 Yuriko picked {B}
+MANA: Morphic Pool (56) - {T}: Add {U} or {B}.
+MANA: Snow-Covered Island (79) - {T}: Add {U}.
+MANA: Island (44) - {T}: Add {U}.
+MANA: Underground Sea (93) - {T}: Add {B}.
+STACK_ADD: P0 Yuriko cast Fell the Profane targeting [Kinnan, Bonder Prodigy (403)]
+ZONE_CHANGE: Kinnan, Bonder Prodigy (403) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Fell the Profane (25) - Destroy Kinnan, Bonder Prodigy (403).
+TURN: Turn 5 (P1 Sisay)
+PHASE: P1 Sisay's Upkeep step
+STACK_ADD: P1 Sisay triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P1 Sisay]
+PHASE: P1 Sisay's Draw step
+STACK_ADD: P1 Sisay triggered Mana Vault
+DAMAGE: Mana Vault (157) deals 1 non-combat damage to P1 Sisay.
+LIFE: Life: P1 Sisay 35 > 34
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: P1 Sisay]
+PHASE: P1 Sisay's Main phase, precombat
+LAND: P1 Sisay played Eiganjo, Seat of the Empire (124)
+LAND: P1 Sisay picked {G}
+LAND: P1 Sisay picked {G}
+LAND: P1 Sisay picked {G}
+MANA: Command Tower (120) - {T}: Add one mana of any color in your commander's color identity.
+LAND: P1 Sisay picked {G}
+LAND: P1 Sisay picked {G}
+LAND: P1 Sisay picked {G}
+DAMAGE: Brushland (115) deals 1 non-combat damage to P1 Sisay.
+LIFE: Life: P1 Sisay 34 > 33
+MANA: Brushland (115) - {T}: Add {G} or {W}. Brushland deals 1 damage to you.
+MANA: Eiganjo, Seat of the Empire (124) - {T}: Add {W}.
+STACK_ADD: P1 Sisay cast Selvala, Heart of the Wilds
+STACK_ADD: P0 Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Selvala, Heart of the Wilds (171), Activator: P1 Sisay, SpellAbility: Selvala, Heart of the Wilds - Creature 2 / 3]
+STACK_RESOLVE: Selvala, Heart of the Wilds - Creature 2 / 3
+TURN: Turn 5 (P2 Winota)
+PHASE: P2 Winota's Main phase, precombat
+MANA: Cavern of Souls (218) - {T}: Add {C}.
+STACK_ADD: P2 Winota cast Chrome Mox
+STACK_ADD: P0 Yuriko triggered Rhystic Study
+MANA: Mountain (255) - {T}: Add {R}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Chrome Mox (219), Activator: P2 Winota, SpellAbility: Chrome Mox]
+STACK_RESOLVE: Chrome Mox
+STACK_ADD: P2 Winota triggered Chrome Mox
+STACK_RESOLVE: Imprint — When Chrome Mox enters, you may exile a nonartifact, nonland card from your hand. [Zone Changer: Chrome Mox (219)]
+TURN: Turn 5 (P3 Kinnan)
+PHASE: P3 Kinnan's Main phase, precombat
+LAND: Mox Diamond (366) picked {G}
+LAND: Mox Diamond (366) picked {G}
+LAND: Mox Diamond (366) picked {G}
+MANA: Mox Diamond (366) - {T}: Add one mana of any color.
+MANA: Tropical Island (393) - {T}: Add {U}.
+MANA: Boseiju, Who Endures (312) - {T}: Add {G}.
+STACK_ADD: P3 Kinnan cast Kinnan, Bonder Prodigy
+STACK_ADD: P0 Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Kinnan, Bonder Prodigy (403), Activator: P3 Kinnan, SpellAbility: Kinnan, Bonder Prodigy - Creature 2 / 2]
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+STACK_ADD: P1 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Kinnan, Bonder Prodigy (403)]
+TURN: Turn 6 (P0 Yuriko)
+PHASE: P0 Yuriko's Main phase, precombat
+MANA: Snow-Covered Island (79) - {T}: Add {U}.
+MANA: Island (44) - {T}: Add {U}.
+STACK_ADD: P0 Yuriko cast Mystic Remora
+STACK_RESOLVE: Mystic Remora
+PHASE: P0 Yuriko's Cleanup step
+DISCARD: P0 Yuriko discards Temporal Trespass (89).
+TURN: Turn 6 (P1 Sisay)
+PHASE: P1 Sisay's Upkeep step
+STACK_ADD: P1 Sisay triggered Mana Vault
+STACK_ADD: P1 Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (201) - P1 Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P1 Sisay]
+PHASE: P1 Sisay's Draw step
+STACK_ADD: P1 Sisay triggered Mana Vault
+DAMAGE: Mana Vault (157) deals 1 non-combat damage to P1 Sisay.
+LIFE: Life: P1 Sisay 33 > 32
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: P1 Sisay]
+PHASE: P1 Sisay's Main phase, precombat
+LAND: P1 Sisay picked {G}
+LAND: P1 Sisay picked {G}
+LAND: P1 Sisay picked {G}
+MANA: Command Tower (120) - {T}: Add one mana of any color in your commander's color identity.
+LAND: P1 Sisay picked {W}{W}
+LAND: P1 Sisay picked {W}{W}
+LAND: P1 Sisay picked {W}{W}
+MANA: Selvala, Heart of the Wilds (171) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control.
+MANA: Eiganjo, Seat of the Empire (124) - {T}: Add {W}.
+MANA: Brushland (115) - {T}: Add {C}.
+STACK_ADD: P1 Sisay cast Linvala, Keeper of Silence
+STACK_ADD: P0 Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Linvala, Keeper of Silence (152), Activator: P1 Sisay, SpellAbility: Linvala, Keeper of Silence - Creature 3 / 4]
+STACK_RESOLVE: Linvala, Keeper of Silence - Creature 3 / 4
+STACK_ADD: P1 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Linvala, Keeper of Silence (152)]
+TURN: Turn 6 (P2 Winota)
+PHASE: P2 Winota's Main phase, precombat
+MANA: Chrome Mox (219) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Cavern of Souls (218) - {T}: Add {C}.
+STACK_ADD: P2 Winota cast Swords to Plowshares targeting [Captain Sisay (201)]
+STACK_ADD: P0 Yuriko triggered Mystic Remora
+STACK_ADD: P0 Yuriko triggered Rhystic Study
+MANA: Swamp (87) - {T}: Add {B}.
+STACK_ADD: P0 Yuriko cast Misdirection targeting [Exile target creature. Its controller gains life equal to its power.]
+STACK_RESOLVE: Misdirection (52) - Change the target of target spell with a single target. (You may exile a blue card from your hand rather than pay this spell's mana cost.)
+MANA: Mountain (255) - {T}: Add {R}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Swords to Plowshares (292), Activator: P2 Winota, SpellAbility: Exile target creature. Its controller gains life equal to its power.]
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Swords to Plowshares (292), Activator: P2 Winota, SpellAbility: Exile target creature. Its controller gains life equal to its power.]
+ZONE_CHANGE: Kinnan, Bonder Prodigy (403) was put into Exile from Battlefield.
+LIFE: Life: P3 Kinnan 40 > 42
+STACK_RESOLVE: Swords to Plowshares (292) - Exile Kinnan, Bonder Prodigy (403). P3 Kinnan gains life equal to its power.
+TURN: Turn 6 (P3 Kinnan)
+TURN: Turn 7 (P0 Yuriko)
+PHASE: P0 Yuriko's Upkeep step
+STACK_ADD: P0 Yuriko triggered Mystic Remora
+MANA: Snow-Covered Island (79) - {T}: Add {U}.
+STACK_RESOLVE: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.) [Phase: P0 Yuriko]
+PHASE: P0 Yuriko's Main phase, precombat
+LIFE: Life: P0 Yuriko 37 > 35
+EFFECT_REPLACED: As Watery Grave enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: P0 Yuriko played Watery Grave (96)
+MANA: Island (44) - {T}: Add {U}.
+MANA: Swamp (87) - {T}: Add {B}.
+LIFE: Life: P0 Yuriko 35 > 31
+STACK_ADD: P0 Yuriko cast Dismember targeting [Linvala, Keeper of Silence (152)]
+STACK_RESOLVE: Dismember (17) - Linvala, Keeper of Silence (152) gets -5/-5 until end of turn.
+ZONE_CHANGE: Linvala, Keeper of Silence (152) was put into Graveyard from Battlefield.
+PHASE: P0 Yuriko's Declare Attackers Step
+COMBAT: P0 Yuriko assigned Signal Pest (75) to attack P1 Sisay.
+STACK_ADD: P0 Yuriko triggered Signal Pest
+STACK_RESOLVE: Battle cry (Whenever this creature attacks, each other attacking creature gets +1/+0 until end of turn.) [Attacker: Signal Pest (75)]
+PHASE: P0 Yuriko's Declare Blockers Step
+COMBAT: P1 Sisay didn't block Signal Pest (75).
+LAND: P0 Yuriko picked {U}
+LAND: P0 Yuriko picked {U}
+LAND: P0 Yuriko picked {U}
+MANA: Morphic Pool (56) - {T}: Add {U} or {B}.
+MANA: Underground Sea (93) - {T}: Add {B}.
+MANA: Watery Grave (96) - {T}: Add {B}.
+STACK_ADD: P0 Yuriko activated Kaito, Bane of Nightmares
+EFFECT_REPLACED: Kaito, Bane of Nightmares enters with four loyalty counters on it.
+STACK_RESOLVE: Kaito, Bane of Nightmares (45) - P0 Yuriko puts Kaito, Bane of Nightmares (45) from their hand onto the battlefield tapped and attacking.
+STACK_ADD: P1 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Kaito, Bane of Nightmares (45)]
+PHASE: P0 Yuriko's Combat Damage Step
+DAMAGE: Kaito, Bane of Nightmares (45) deals 3 combat damage to P1 Sisay.
+LIFE: Life: P1 Sisay 32 > 29
+STACK_ADD: P0 Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: P1 Sisay 29 > 28
+LIFE: Life: P2 Winota 40 > 39
+LIFE: Life: P3 Kinnan 42 > 41
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Kaito, Bane of Nightmares (45), Damaged: P1 Sisay, Amount: 3]
+PHASE: P0 Yuriko's Main phase, postcombat
+STACK_ADD: P0 Yuriko activated Kaito, Bane of Nightmares
+STACK_RESOLVE: P0 Yuriko surveiled 1 card(s) to the top of the library and 1 card(s) to the graveyard
+STACK_RESOLVE: Kaito, Bane of Nightmares (45) - P0 Yuriko surveils (2). P0 Yuriko draws a card for each opponent who lost life this turn.
+PHASE: P0 Yuriko's Cleanup step
+DISCARD: P0 Yuriko discards Mystical Tutor (60).
+DISCARD: P0 Yuriko discards Imperial Seal (40).
+DISCARD: P0 Yuriko discards Faerie Dreamthief (22).
+TURN: Turn 7 (P1 Sisay)
+PHASE: P1 Sisay's Upkeep step
+STACK_ADD: P1 Sisay triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P1 Sisay]
+PHASE: P1 Sisay's Draw step
+STACK_ADD: P1 Sisay triggered Mana Vault
+DAMAGE: Mana Vault (157) deals 1 non-combat damage to P1 Sisay.
+LIFE: Life: P1 Sisay 28 > 27
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: P1 Sisay]
+PHASE: P1 Sisay's Cleanup step
+DISCARD: P1 Sisay discards Mox Diamond (161).
+TURN: Turn 7 (P2 Winota)
+PHASE: P2 Winota's Main phase, precombat
+MANA: Mountain (255) - {T}: Add {R}.
+MANA: Chrome Mox (219) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: P2 Winota cast Red Elemental Blast
+STACK_ADD: P0 Yuriko triggered Mystic Remora
+STACK_ADD: P0 Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Red Elemental Blast (280), Activator: P2 Winota, SpellAbility: Choose one — / • Counter target blue spell. / • Destroy target blue permanent. /  Destroy target blue permanent.]
+STACK_RESOLVE: Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}. [Card: Red Elemental Blast (280), Activator: P2 Winota, SpellAbility: Choose one — / • Counter target blue spell. / • Destroy target blue permanent. /  Destroy target blue permanent.]
+ZONE_CHANGE: Kaito, Bane of Nightmares (45) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Red Elemental Blast (280) - Destroy target blue permanent. (Targeting: Kaito, Bane of Nightmares (45))
+MANA: Cavern of Souls (218) - {T}: Add {C}.
+STACK_ADD: P2 Winota cast Signal Pest
+STACK_ADD: P0 Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Signal Pest (285), Activator: P2 Winota, SpellAbility: Signal Pest - Creature 0 / 1]
+STACK_RESOLVE: Signal Pest - Creature 0 / 1
+STACK_ADD: P1 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Signal Pest (285)]
+TURN: Turn 7 (P3 Kinnan)
+PHASE: P3 Kinnan's Main phase, precombat
+LAND: P3 Kinnan played Mana Confluence (359)
+MANA: Tropical Island (393) - {T}: Add {G}.
+MANA: Boseiju, Who Endures (312) - {T}: Add {G}.
+LAND: Mox Diamond (366) picked {G}
+LAND: Mox Diamond (366) picked {G}
+LAND: Mox Diamond (366) picked {G}
+MANA: Mox Diamond (366) - {T}: Add one mana of any color.
+STACK_ADD: P3 Kinnan cast Ulvenwald Oddity
+STACK_ADD: P0 Yuriko triggered Rhystic Study
+LIFE: Life: P3 Kinnan 41 > 40
+LAND: Mana Confluence (359) picked {G}
+LAND: Mana Confluence (359) picked {G}
+LAND: Mana Confluence (359) picked {G}
+MANA: Mana Confluence (359) - {T}, Pay 1 life: Add one mana of any color.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Ulvenwald Oddity (394), Activator: P3 Kinnan, SpellAbility: Ulvenwald Oddity - Creature 4 / 4]
+STACK_RESOLVE: Ulvenwald Oddity - Creature 4 / 4
+STACK_ADD: P1 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Ulvenwald Oddity (394)]
+TURN: Turn 8 (P0 Yuriko)
+PHASE: P0 Yuriko's Upkeep step
+STACK_ADD: P0 Yuriko triggered Mystic Remora
+MANA: Underground Sea (93) - {T}: Add {U}.
+MANA: Watery Grave (96) - {T}: Add {U}.
+STACK_RESOLVE: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.) [Phase: P0 Yuriko]
+PHASE: P0 Yuriko's Main phase, precombat
+LAND: P0 Yuriko played City of Brass (7)
+MANA: Snow-Covered Island (79) - {T}: Add {U}.
+MANA: Island (44) - {T}: Add {U}.
+STACK_ADD: P0 Yuriko cast Thassa's Oracle
+STACK_RESOLVE: Thassa's Oracle - Creature 1 / 3
+STACK_ADD: P0 Yuriko triggered Thassa's Oracle
+STACK_ADD: P1 Sisay triggered Selvala, Heart of the Wilds
+MANA: Swamp (87) - {T}: Add {B}.
+LAND: P0 Yuriko picked {U}
+LAND: P0 Yuriko picked {U}
+LAND: P0 Yuriko picked {U}
+MANA: Morphic Pool (56) - {T}: Add {U} or {B}.
+STACK_ADD: P0 Yuriko cast Demonic Consultation
+STACK_RESOLVE: P0 Yuriko names Black Lotus (Demonic Consultation (15)).
+STACK_RESOLVE: Demonic Consultation (15) - P0 Yuriko names a card. P0 Yuriko exiles the top six cards of their library. P0 Yuriko exiles cards from their library until they exile a named card. Put that card into their hand and exile all other cards revealed this way.
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Thassa's Oracle (90)]
+PLAYER_CONTROL: P0 Yuriko has restored control over themself
+PLAYER_CONTROL: P1 Sisay has restored control over themself
+PLAYER_CONTROL: P2 Winota has restored control over themself
+PLAYER_CONTROL: P3 Kinnan has restored control over themself
+GAME_OUTCOME: Match Duration 18m : 13s
+GAME_OUTCOME: P0 Yuriko has won due to effect of 'Thassa's Oracle'
+GAME_OUTCOME: P1 Sisay has lost because an opponent has won by spell 'Thassa's Oracle'
+GAME_OUTCOME: P2 Winota has lost because an opponent has won by spell 'Thassa's Oracle'
+GAME_OUTCOME: P3 Kinnan has lost because an opponent has won by spell 'Thassa's Oracle'
+MATCH_RESULTS: P0 Yuriko: 1 P1 Sisay: 0 P2 Winota: 0 P3 Kinnan: 0
+STACK_RESOLVE: When Thassa's Oracle enters, look at the top X cards of your library, where X is your devotion to blue. Put up to one of them on top of your library and the rest on the bottom of your library in a random order. If X is greater than or equal to the number of cards in your library, you win the game. [Zone Changer: Thassa's Oracle (90)]

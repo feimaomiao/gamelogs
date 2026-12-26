@@ -1,0 +1,264 @@
+MULLIGAN: P0 Tayam has mulliganed down to 7 cards.
+MULLIGAN: P1 Yuriko has mulliganed down to 7 cards.
+MULLIGAN: P2 RogThras has mulliganed down to 7 cards.
+MULLIGAN: P0 Tayam has mulliganed down to 6 cards.
+MULLIGAN: P0 Tayam has kept a hand of 6 cards
+MULLIGAN: P1 Yuriko has kept a hand of 7 cards
+MULLIGAN: P2 RogThras has kept a hand of 7 cards
+MULLIGAN: P3 Sisay has kept a hand of 7 cards
+TURN: Turn 1 (P0 Tayam)
+PHASE: P0 Tayam's Main phase, precombat
+LAND: P0 Tayam played Windswept Heath (96)
+LIFE: Life: P0 Tayam 40 > 39
+ZONE_CHANGE: Windswept Heath (96) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Tayam activated Windswept Heath
+STACK_RESOLVE: Windswept Heath (96) - P0 Tayam searches their library for a Forest or Plains card, puts it onto the battlefield, then shuffles.
+MANA: Savannah (76) - {T}: Add {G}.
+STACK_ADD: P0 Tayam cast Delighted Halfling
+STACK_RESOLVE: Delighted Halfling - Creature 1 / 2
+TURN: Turn 1 (P1 Yuriko)
+PHASE: P1 Yuriko's Main phase, precombat
+LAND: P1 Yuriko played Swamp (188)
+MANA: Swamp (188) - {T}: Add {B}.
+STACK_ADD: P1 Yuriko cast Faerie Dreamthief
+STACK_RESOLVE: Faerie Dreamthief - Creature 1 / 1
+STACK_ADD: P1 Yuriko triggered Faerie Dreamthief
+STACK_RESOLVE: P1 Yuriko surveiled 1 card(s) to the graveyard
+STACK_RESOLVE: When Faerie Dreamthief enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.) [Zone Changer: Faerie Dreamthief (123)]
+TURN: Turn 1 (P2 RogThras)
+PHASE: P2 RogThras' Main phase, precombat
+LAND: P2 RogThras played Forest (238)
+MANA: Forest (238) - {T}: Add {G}.
+STACK_ADD: P2 RogThras cast Llanowar Elves
+STACK_RESOLVE: Llanowar Elves - Creature 1 / 1
+STACK_ADD: P2 RogThras cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 1 (P3 Sisay)
+PHASE: P3 Sisay's Main phase, precombat
+EFFECT_REPLACED: Lush Portico enters tapped.
+LAND: P3 Sisay played Lush Portico (357)
+STACK_ADD: P3 Sisay triggered Lush Portico
+STACK_RESOLVE: P3 Sisay surveiled 1 card(s) to the graveyard
+STACK_RESOLVE: When Lush Portico enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.) [Zone Changer: Lush Portico (357)]
+MANA: Elvish Spirit Guide (329) - Exile Elvish Spirit Guide from your hand: Add {G}.
+STACK_ADD: P3 Sisay cast Elvish Mystic
+STACK_RESOLVE: Elvish Mystic - Creature 1 / 1
+TURN: Turn 2 (P0 Tayam)
+PHASE: P0 Tayam's Main phase, precombat
+EFFECT_REPLACED: As Overgrown Tomb enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: P0 Tayam played Overgrown Tomb (66)
+MANA: Savannah (76) - {T}: Add {G}.
+MANA: Delighted Halfling (28) - {T}: Add {C}.
+STACK_ADD: P0 Tayam cast Wall of Roots
+STACK_RESOLVE: Wall of Roots - Creature 0 / 5
+TURN: Turn 2 (P1 Yuriko)
+PHASE: P1 Yuriko's Main phase, precombat
+LAND: P1 Yuriko played Polluted Delta (166)
+LIFE: Life: P1 Yuriko 40 > 39
+ZONE_CHANGE: Polluted Delta (166) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Yuriko activated Polluted Delta
+STACK_RESOLVE: Polluted Delta (166) - P1 Yuriko searches their library for an Island or Swamp card, puts it onto the battlefield, then shuffles.
+PHASE: P1 Yuriko's Declare Attackers Step
+COMBAT: P1 Yuriko assigned Faerie Dreamthief (123) to attack P0 Tayam.
+PHASE: P1 Yuriko's Declare Blockers Step
+COMBAT: P0 Tayam didn't block Faerie Dreamthief (123).
+MANA: Underground Sea (194) - {T}: Add {U}.
+MANA: Swamp (188) - {T}: Add {B}.
+STACK_ADD: P1 Yuriko activated Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Yuriko, the Tiger's Shadow (201) - Put Yuriko, the Tiger's Shadow (201) onto the battlefield.
+PHASE: P1 Yuriko's Combat Damage Step
+DAMAGE: Yuriko, the Tiger's Shadow (201) deals 1 combat damage to P0 Tayam.
+LIFE: Life: P0 Tayam 39 > 38
+STACK_ADD: P1 Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: P2 RogThras 40 > 38
+LIFE: Life: P3 Sisay 40 > 38
+LIFE: Life: P0 Tayam 38 > 36
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, the Tiger's Shadow (201), Damaged: P0 Tayam, Amount: 1]
+PHASE: P1 Yuriko's Main phase, postcombat
+STACK_ADD: P1 Yuriko cast Mox Amber
+STACK_RESOLVE: Mox Amber
+MANA: Mox Amber (159) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+STACK_ADD: P1 Yuriko cast Dark Ritual
+STACK_RESOLVE: Dark Ritual (114) - P1 Yuriko adds {B}{B}{B}.
+STACK_ADD: P1 Yuriko cast Demonic Tutor
+STACK_RESOLVE: Demonic Tutor (117) - Search your library for a card, put that card into your hand, then shuffle.
+STACK_ADD: P1 Yuriko cast Faerie Dreamthief
+STACK_RESOLVE: Faerie Dreamthief - Creature 1 / 1
+STACK_ADD: P1 Yuriko triggered Faerie Dreamthief
+STACK_RESOLVE: P1 Yuriko surveiled 1 card(s) to the graveyard
+STACK_RESOLVE: When Faerie Dreamthief enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.) [Zone Changer: Faerie Dreamthief (123)]
+TURN: Turn 2 (P2 RogThras)
+PHASE: P2 RogThras' Main phase, precombat
+LAND: P2 RogThras played Minamo, School at Water's Edge (257)
+STACK_ADD: P2 RogThras cast Lotus Petal
+STACK_RESOLVE: Lotus Petal
+MANA: Forest (238) - {T}: Add {G}.
+MANA: Minamo, School at Water's Edge (257) - {T}: Add {U}.
+MANA: Llanowar Elves (249) - {T}: Add {G}.
+ZONE_CHANGE: Lotus Petal (250) was put into Graveyard from Battlefield.
+LAND: Lotus Petal (250) picked {G}
+LAND: Lotus Petal (250) picked {G}
+LAND: Lotus Petal (250) picked {G}
+MANA: Lotus Petal (250) - {T}, Sacrifice Lotus Petal: Add one mana of any color.
+STACK_ADD: P2 RogThras cast Sowing Mycospawn
+STACK_ADD: P2 RogThras triggered Sowing Mycospawn
+STACK_RESOLVE: When you cast this spell, search your library for a land card, put it onto the battlefield, then shuffle. [Card: Sowing Mycospawn (281), Activator: P2 RogThras, SpellAbility: Sowing Mycospawn - Creature 3 / 3]
+STACK_RESOLVE: Sowing Mycospawn - Creature 3 / 3
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras cast Carnivorous Cultivator
+EFFECT_REPLACED: This creature enters prepared.
+STACK_RESOLVE: Carnivorous Cultivator - Creature 2 / 3
+STACK_ADD: P2 RogThras cast Enroot
+STACK_RESOLVE: Enroot (405) - P2 RogThras searches their library for a land card, puts it into its owner's graveyard, then shuffles.
+TURN: Turn 2 (P3 Sisay)
+PHASE: P3 Sisay's Main phase, precombat
+LAND: P3 Sisay played Eiganjo, Seat of the Empire (326)
+MANA: Elvish Mystic (328) - {T}: Add {G}.
+STACK_ADD: P3 Sisay cast Avacyn's Pilgrim
+STACK_RESOLVE: Avacyn's Pilgrim - Creature 1 / 1
+MANA: Lush Portico (357) - {T}: Add {G}.
+MANA: Eiganjo, Seat of the Empire (326) - {T}: Add {W}.
+STACK_ADD: P3 Sisay cast Hope Tender
+STACK_RESOLVE: Hope Tender - Creature 2 / 2
+TURN: Turn 3 (P0 Tayam)
+PHASE: P0 Tayam's Main phase, precombat
+LAND: P0 Tayam played Phyrexian Tower (68)
+MANA: Phyrexian Tower (68) - {T}: Add {C}.
+STACK_ADD: P0 Tayam cast Sol Ring
+STACK_RESOLVE: Sol Ring
+MANA: Wall of Roots (93) - Put a -0/-1 counter on Wall of Roots: Add {G}. Activate only once each turn.
+MANA: Delighted Halfling (28) - {T}: Add {C}.
+STACK_ADD: P0 Tayam cast Cryptolith Rite
+STACK_RESOLVE: Cryptolith Rite
+TURN: Turn 3 (P1 Yuriko)
+PHASE: P1 Yuriko's Main phase, precombat
+LAND: P1 Yuriko played Bloodstained Mire (103)
+LIFE: Life: P1 Yuriko 39 > 38
+ZONE_CHANGE: Bloodstained Mire (103) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Yuriko activated Bloodstained Mire
+MANA: Overgrown Tomb (66) - {T}: Add {B}.
+MANA: Sol Ring (82) - {T}: Add {C}{C}.
+STACK_ADD: P0 Tayam cast Opposition Agent
+STACK_ADD: P1 Yuriko cast Disrupting Shoal targeting [Opposition Agent - Creature 3 / 2]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Disrupting Shoal (119) - Counter Opposition Agent (64). (X=3)
+LIFE: Life: P1 Yuriko 38 > 36
+EFFECT_REPLACED: As Watery Grave enters, you may pay 2 life. If you don't, it enters tapped.
+STACK_RESOLVE: Bloodstained Mire (103) - P1 Yuriko searches their library for a Swamp or Mountain card, puts it onto the battlefield, then shuffles.
+MANA: Swamp (188) - {T}: Add {B}.
+MANA: Watery Grave (197) - {T}: Add {U}.
+STACK_ADD: P1 Yuriko cast Cursed Totem
+STACK_RESOLVE: Cursed Totem
+PHASE: P1 Yuriko's Declare Attackers Step
+COMBAT: P1 Yuriko assigned Faerie Dreamthief (123) to attack P2 RogThras.
+PHASE: P1 Yuriko's Declare Blockers Step
+COMBAT: P2 RogThras didn't block Faerie Dreamthief (123).
+MANA: Mox Amber (159) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+MANA: Underground Sea (194) - {T}: Add {B}.
+STACK_ADD: P1 Yuriko activated Ingenious Infiltrator
+STACK_RESOLVE: Ingenious Infiltrator (142) - P1 Yuriko puts Ingenious Infiltrator (142) from their hand onto the battlefield tapped and attacking.
+PHASE: P1 Yuriko's Combat Damage Step
+DAMAGE: Ingenious Infiltrator (142) deals 2 combat damage to P2 RogThras.
+LIFE: Life: P2 RogThras 38 > 36
+STACK_ADD: P1 Yuriko triggered Ingenious Infiltrator
+STACK_ADD: P1 Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: P2 RogThras 36 > 35
+LIFE: Life: P3 Sisay 38 > 37
+LIFE: Life: P0 Tayam 36 > 35
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Ingenious Infiltrator (142), Damaged: P2 RogThras, Amount: 2]
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, draw a card. [Damage Source: Ingenious Infiltrator (142), Damaged: P2 RogThras, Amount: 2]
+TURN: Turn 3 (P2 RogThras)
+PHASE: P2 RogThras' Main phase, precombat
+LAND: P2 RogThras played Taiga (288)
+MANA: Forest (238) - {T}: Add {G}.
+STACK_ADD: P2 RogThras cast Sol Ring
+STACK_RESOLVE: Sol Ring
+MANA: Minamo, School at Water's Edge (257) - {T}: Add {U}.
+MANA: Taiga (288) - {T}: Add {G}.
+STACK_ADD: P2 RogThras cast Thrasios, Triton Hero
+STACK_RESOLVE: Thrasios, Triton Hero - Creature 1 / 3
+PHASE: P2 RogThras' Declare Attackers Step
+COMBAT: P2 RogThras assigned Carnivorous Cultivator (212) to attack P1 Yuriko.
+PHASE: P2 RogThras' Declare Blockers Step
+COMBAT: P1 Yuriko didn't block Carnivorous Cultivator (212).
+PHASE: P2 RogThras' Combat Damage Step
+DAMAGE: Carnivorous Cultivator (212) deals 2 combat damage to P1 Yuriko.
+LIFE: Life: P1 Yuriko 36 > 34
+STACK_ADD: P2 RogThras triggered Carnivorous Cultivator targeting [Misty Rainforest (259)]
+STACK_RESOLVE: Whenever this creature deals combat damage to a player, return target land card from your graveyard to your hand. (Targeting: [[Misty Rainforest (259)]]) [Damage Source: Carnivorous Cultivator (212), Damaged: P1 Yuriko, Amount: 2]
+TURN: Turn 3 (P3 Sisay)
+PHASE: P3 Sisay's Main phase, precombat
+LAND: P3 Sisay played Snow-Covered Plains (378)
+MANA: Lush Portico (357) - {T}: Add {G}.
+MANA: Eiganjo, Seat of the Empire (326) - {T}: Add {W}.
+MANA: Snow-Covered Plains (378) - {T}: Add {W}.
+STACK_ADD: P3 Sisay cast Yisan, the Wanderer Bard
+STACK_RESOLVE: Yisan, the Wanderer Bard - Creature 2 / 3
+TURN: Turn 4 (P0 Tayam)
+PHASE: P0 Tayam's Main phase, precombat
+LAND: P0 Tayam played Command Tower (24)
+MANA: Savannah (76) - {T}: Add {W}.
+MANA: Phyrexian Tower (68) - {T}: Add {C}.
+STACK_ADD: P0 Tayam cast Ethersworn Canonist
+STACK_RESOLVE: Ethersworn Canonist - Creature 2 / 2
+TURN: Turn 4 (P1 Yuriko)
+TURN: Turn 4 (P2 RogThras)
+PHASE: P2 RogThras' Main phase, precombat
+LAND: P2 RogThras played Misty Rainforest (259)
+LIFE: Life: P2 RogThras 35 > 34
+ZONE_CHANGE: Misty Rainforest (259) was put into Graveyard from Battlefield.
+STACK_ADD: P2 RogThras activated Misty Rainforest
+STACK_RESOLVE: Misty Rainforest (259) - P2 RogThras searches their library for a Forest or Island card, puts it onto the battlefield, then shuffles.
+MANA: Sol Ring (280) - {T}: Add {C}{C}.
+MANA: Forest (238) - {T}: Add {G}.
+STACK_ADD: P2 RogThras cast Six
+STACK_RESOLVE: Six - Creature 2 / 4
+PHASE: P2 RogThras' Declare Attackers Step
+COMBAT: P2 RogThras assigned Carnivorous Cultivator (212) to attack P1 Yuriko.
+PHASE: P2 RogThras' Declare Blockers Step
+COMBAT: P1 Yuriko didn't block Carnivorous Cultivator (212).
+PHASE: P2 RogThras' Combat Damage Step
+DAMAGE: Carnivorous Cultivator (212) deals 2 combat damage to P1 Yuriko.
+LIFE: Life: P1 Yuriko 34 > 32
+STACK_ADD: P2 RogThras triggered Carnivorous Cultivator targeting [Misty Rainforest (259)]
+STACK_RESOLVE: Whenever this creature deals combat damage to a player, return target land card from your graveyard to your hand. (Targeting: [[Misty Rainforest (259)]]) [Damage Source: Carnivorous Cultivator (212), Damaged: P1 Yuriko, Amount: 2]
+TURN: Turn 4 (P3 Sisay)
+PHASE: P3 Sisay's Main phase, precombat
+LAND: P3 Sisay played Emergence Zone (330)
+MANA: Eiganjo, Seat of the Empire (326) - {T}: Add {W}.
+MANA: Emergence Zone (330) - {T}: Add {C}.
+STACK_ADD: P3 Sisay cast Gleaming Splendor
+STACK_RESOLVE: Gleaming Splendor
+TURN: Turn 5 (P0 Tayam)
+PHASE: P0 Tayam's Main phase, precombat
+LAND: P0 Tayam played Arid Mesa (4)
+PHASE: P0 Tayam's End step
+MANA: Swamp (188) - {T}: Add {B}.
+MANA: Mox Amber (159) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+MANA: Underground Sea (194) - {T}: Add {B}.
+MANA: Watery Grave (197) - {T}: Add {B}.
+STACK_ADD: P1 Yuriko cast Fell the Profane targeting [Ethersworn Canonist (38)]
+ZONE_CHANGE: Ethersworn Canonist (38) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Fell the Profane (126) - Destroy Ethersworn Canonist (38).
+TURN: Turn 5 (P1 Yuriko)
+PHASE: P1 Yuriko's Main phase, precombat
+MANA: Underground Sea (194) - {T}: Add {U}.
+MANA: Watery Grave (197) - {T}: Add {U}.
+STACK_ADD: P1 Yuriko cast Thassa's Oracle
+STACK_RESOLVE: Thassa's Oracle - Creature 1 / 3
+STACK_ADD: P1 Yuriko triggered Thassa's Oracle
+MANA: Swamp (188) - {T}: Add {B}.
+STACK_ADD: P1 Yuriko cast Demonic Consultation
+STACK_RESOLVE: P1 Yuriko names Black Lotus (Demonic Consultation (116)).
+STACK_RESOLVE: Demonic Consultation (116) - P1 Yuriko names a card. P1 Yuriko exiles the top six cards of their library. P1 Yuriko exiles cards from their library until they exile a named card. Put that card into their hand and exile all other cards revealed this way.
+PLAYER_CONTROL: P0 Tayam has restored control over themself
+PLAYER_CONTROL: P1 Yuriko has restored control over themself
+PLAYER_CONTROL: P2 RogThras has restored control over themself
+PLAYER_CONTROL: P3 Sisay has restored control over themself
+GAME_OUTCOME: Match Duration 11m : 22s
+GAME_OUTCOME: P0 Tayam has lost because an opponent has won by spell 'Thassa's Oracle'
+GAME_OUTCOME: P1 Yuriko has won due to effect of 'Thassa's Oracle'
+GAME_OUTCOME: P2 RogThras has lost because an opponent has won by spell 'Thassa's Oracle'
+GAME_OUTCOME: P3 Sisay has lost because an opponent has won by spell 'Thassa's Oracle'
+MATCH_RESULTS: P0 Tayam: 0 P1 Yuriko: 1 P2 RogThras: 0 P3 Sisay: 0
+STACK_RESOLVE: When Thassa's Oracle enters, look at the top X cards of your library, where X is your devotion to blue. Put up to one of them on top of your library and the rest on the bottom of your library in a random order. If X is greater than or equal to the number of cards in your library, you win the game. [Zone Changer: Thassa's Oracle (191)]

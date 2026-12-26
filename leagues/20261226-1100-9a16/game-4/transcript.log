@@ -1,0 +1,518 @@
+[   3.6] P0 HAND: Mausoleum Wanderer; Kaito, Bane of Nightmares; Irma, Part-Time Mutant; Gemstone Caverns; Flare of Denial; Sink into Stupor; Swamp
+[  16.7] P0 REASON: Hand: Swamp + colorless Caverns (on the play), no blue source for Wanderer/Yuriko, only 2 lands. No plan; mulligan (free).
+[  17.0] P0: P0 Yuriko, you are going first! / Do you want to keep your hand? -> cancel [Mulligan]
+[  17.2] P1 HAND: Patrol Signaler; Polluted Delta; The Queen of Dale; Birds of Paradise; Bayou; Verdant Catacombs; Phyrexian Tower
+[  28.7] P1 REASON: Keep: T1 Bayou + Birds, T2 fetch (Savannah/Scrubland) + Queen or Signaler, T3 Tayam with 4 mana. Key piece: Tayam on turn 3, then Signaler loops with Tender/Elder or Cauldron found later; realistic win turn 5-6. Against faster opponents: nothing in hand; rely on Tayam activations later. Mana and a Signaler, so keep.
+[  29.1] P1: P0 Yuriko is going first. / P1 Tayam, you are going 2nd. / Do you want to keep your hand? -> ok [Keep]
+[  29.2] P2 HAND: City of Brass; Badgermole Cub; Faerie Mastermind; Gaea's Cradle; Force of Vigor; Citanul Stalwart; Island
+[  38.7] P2 REASON: Keep, 7 cards: City of Brass, Island, Gaea's Cradle, Citanul Stalwart, Badgermole Cub, Faerie Mastermind, Force of Vigor. Plan: T1 City of Brass, cast Stalwart with City's G (1 damage). T2 Island, cast Kinnan from the command zone with City+Island, then tap Kinnan as Stalwart's cost; Stalwart taps for mana with Kinnan's trigger for 2 more, enough for Cub or Mastermind. T3 Cradle plus creatures for a big mana turn, then Kinnan's activation at 7 mana around turn 4-5. Win turn: about 5-6 via activations. Faster threats: Rog/Thras turbo (Breach/Brain Freeze) and Yuriko's Doomsday/Oracle. Nothing in hand stops them early except Force of Vigor for artifacts/enchantments and Faerie Mastermind's flash body, so I have no counterspell; I need to be fast.
+[  38.9] P2: P0 Yuriko is going first. / P2 Kinnan, you are going 3rd. / Do you want to keep your hand? -> ok [Keep]
+[  38.9] P3 HAND: Oboro Breezecaller; Command Tower; Gamble; Pia, Aether Ascetic; Lotus Petal; Mockingbird; Elvish Spirit Guide
+[  42.2] P3 REASON: One land hand with Petal/ESG, no counter, no engine. Free mulligan.
+[  42.5] P3: P0 Yuriko is going first. / P3 RogThras, you are going 4th. / Do you want to keep your hand? -> cancel [Mulligan]
+[  42.7] P0 HAND: Irma, Part-Time Mutant; Fblthp, Impossibly Lost; Gemstone Caverns; Doomsday; Demonic Consultation; Force of Despair; Flare of Denial
+[  44.8] P0 REASON: One land (colorless Caverns), no evasive drop, no plan. Mulligan to 6.
+[  45.1] P0: P0 Yuriko, you are going first! / Do you want to keep your hand? -> cancel [Mulligan]
+[  45.3] P0 HAND: Flusterstorm; Swamp; Commandeer; Splinter's Technique; Mystical Tutor; Fourth Bridge Prowler; Brainstorm
+[  47.9] P0: Return 1 card(s) to the bottom of your library -> #9 [Commandeer]
+[  48.0] P3 HAND: Borne Upon a Wind; Sol Ring; Pia, Aether Ascetic; Marwyn, the Preserver; Force of Will; Samut, Hazoret's Champion; Underworld Breach
+[  49.7] P3 REASON: Zero lands in hand, Sol Ring only. Mulligan to six.
+[  49.7] P3: P0 Yuriko is going first. / P3 RogThras, you are going 4th. / Do you want to keep your hand? -> cancel [Mulligan]
+[  49.9] P3 HAND: Veil of Summer; Llanowar Elves; Gemstone Caverns; Rhystic Study; Finale of Devastation; Springleaf Drum; Eternal Witness
+[  52.9] P3: Return 1 card(s) to the bottom of your library -> #334 [Finale of Devastation]
+[  52.9] P0 HAND: Flusterstorm; Swamp; Splinter's Technique; Mystical Tutor; Fourth Bridge Prowler; Brainstorm
+[  56.8] P0 REASON: One Swamp, mostly blue cards, on the play: too risky; mulligan to 5 for a functional hand.
+[  57.1] P0: P0 Yuriko, you are going first! / Do you want to keep your hand? -> cancel [Mulligan]
+[  57.2] P0 HAND: Faerie Dreamthief; Faerie Seer; Sink into Stupor; Flare of Denial; Morphic Pool; Mystical Tutor; Agadeem's Awakening
+[  60.1] P0: Return 2 card(s) to the bottom of your library -> #27 [Flare of Denial] #60 [Mystical Tutor]
+[  60.2] P3 HAND: Veil of Summer; Llanowar Elves; Gemstone Caverns; Rhystic Study; Springleaf Drum; Eternal Witness
+[  63.0] P3 REASON: Keep 6: Gemstone Caverns (free on bf, any color), Llanowar, Drum, Rhystic Study, Witness, Veil. Plan: Caverns start, T1 Elves, T2 Study with drum/draw lands. Going further is worse. Key piece: Rhystic Study by turn 2-3; Veil covers a stop.
+[  63.2] P3: P0 Yuriko is going first. / P3 RogThras, you are going 4th. / Do you want to keep your hand? -> ok [Keep]
+[  63.3] P0 HAND: Faerie Dreamthief; Faerie Seer; Sink into Stupor; Morphic Pool; Agadeem's Awakening
+[  65.3] P0 REASON: Keep 5: Pool, Agadeem (land), Sink (land), two fliers for turn 2 Yuriko. Win via Yuriko value; nothing stops faster opp but Sink.
+[  65.6] P0: P0 Yuriko, you are going first! / Do you want to keep your hand? -> ok [Keep]
+[  67.9] P3: Choose cards to activate from opening hand and their order [Activate first] -> 0 [Gemstone Caverns #343 (Hand)]
+[  67.9] P3 HAND: Veil of Summer; Llanowar Elves; Rhystic Study; Springleaf Drum; Eternal Witness
+[  69.5] P3: Gemstone Caverns (343) /  - If you do, exile a card from your hand. / Select a card from your hand -> #385 [Springleaf Drum]
+[  69.7] P0 HAND: Faerie Dreamthief; Faerie Seer; Sink into Stupor; Morphic Pool; Agadeem's Awakening; Silver-Fur Master
+[  74.5] P0 -> #56.0 [Play land Morphic Pool]
+[  74.6] P0 HAND: Faerie Dreamthief; Faerie Seer; Sink into Stupor; Agadeem's Awakening; Silver-Fur Master
+[  77.1] P0 -> #23.0 [Cast Faerie Seer]
+[  80.2] P0: Faerie Seer - Creature 1 / 1 / Pay Mana Cost: {U} -> ok [pay automatically using [Morphic Pool#56]]
+[  82.1] P2 -> pass
+[  82.2] P3 HAND: Veil of Summer; Llanowar Elves; Rhystic Study; Eternal Witness
+[  83.6] P3 -> yield
+[  85.0] P2 -> resolve
+[  86.9] P3 -> yield
+[  86.9] P0 HAND: Faerie Dreamthief; Sink into Stupor; Agadeem's Awakening; Silver-Fur Master
+[  89.1] P0: Select cards to be put on the bottom of your library [Cards to put on the bottom] -> 0 [Fblthp, Impossibly Lost #24]
+[  90.9] P0 -> nextturn
+[  92.2] P2 -> yield
+[  92.3] P1 HAND: Patrol Signaler; Polluted Delta; The Queen of Dale; Birds of Paradise; Bayou; Verdant Catacombs; Phyrexian Tower; Marsh Flats
+[  95.3] P1 REASON: T1: G/B from Bayou. Can't win. Bayou, Birds.
+[  95.6] P1 -> #111.0 [Play land Bayou] #112.0 [Birds of Paradise] ok
+[  96.7] P2 -> resolve
+[  98.2] P3 -> yield
+[  98.2] P1 HAND: Patrol Signaler; Polluted Delta; The Queen of Dale; Verdant Catacombs; Phyrexian Tower; Marsh Flats
+[ 100.7] P1 -> nextturn
+[ 102.0] P2 -> yield
+[ 102.2] P2 HAND: City of Brass; Badgermole Cub; Faerie Mastermind; Gaea's Cradle; Force of Vigor; Citanul Stalwart; Island; Riptide Shapeshifter
+[ 104.4] P2 -> #220.0 [Play land City of Brass] #219.0 [Citanul Stalwart] ok
+[ 106.1] P3 -> yield
+[ 106.2] P2 HAND: Badgermole Cub; Faerie Mastermind; Gaea's Cradle; Force of Vigor; Island; Riptide Shapeshifter
+[ 107.3] P2 -> yield
+[ 109.1] P3 -> pass
+[ 109.2] P3 HAND: Veil of Summer; Llanowar Elves; Rhystic Study; Eternal Witness; Deserted Temple
+[ 111.4] P3 -> #324.0 [Play land Deserted Temple] #402.0 [Rograkh, Son of Rohgahh] ok #350.0 [Llanowar Elves] ok
+[ 112.5] P2 -> yield
+[ 113.6] P2 -> yield
+[ 113.6] P3 HAND: Veil of Summer; Rhystic Study; Eternal Witness
+[ 115.4] P3 -> yield
+[ 115.8] P0 HAND: Faerie Dreamthief; Sink into Stupor; Agadeem's Awakening; Silver-Fur Master; Command Tower
+[ 118.9] P0 -> #8.0 [Play land Command Tower]
+[ 118.9] P0 HAND: Faerie Dreamthief; Sink into Stupor; Agadeem's Awakening; Silver-Fur Master
+[ 120.8] P0 -> pass
+[ 123.3] P0: Select creatures to attack P1 Tayam or select player/card you wish to attack. -> p3 [RogThras] #23 [Faerie Seer] ok
+[ 125.4] P3 -> yield
+[ 127.0] P0 -> #100.0 [Activate Yuriko, the Tiger's Shadow [from Command]]
+[ 128.4] P0: Yuriko, the Tiger's Shadow (100) - Commander Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from … -> ok [pay automatically using [Morphic Pool#56, Command Tower#8]]
+[ 129.9] P0: Yuriko, the Tiger's Shadow (100) /  - Commander Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield fr… -> #23 [Faerie Seer]
+[ 131.2] P2 -> pass
+[ 133.0] P3 -> yield
+[ 134.1] P2 -> pass
+[ 135.6] P3 -> yield
+[ 136.8] P2 -> yield
+[ 137.0] P1 HAND: Patrol Signaler; Polluted Delta; The Queen of Dale; Verdant Catacombs; Phyrexian Tower; Marsh Flats; Green Sun's Zenith
+[ 143.0] P1 REASON: T2: Bayou + Birds + fetch (Savannah) = 3 mana. Can't win. Line: GSZ X=2 for Wall of Roots, T3 Tayam with 5+ mana.
+[ 143.4] P1 -> #193.0 [Play land Verdant Catacombs]
+[ 143.5] P1 HAND: Patrol Signaler; Polluted Delta; The Queen of Dale; Phyrexian Tower; Marsh Flats; Green Sun's Zenith
+[ 146.2] P1 -> #193.0 [Activate Verdant Catacombs]
+[ 148.7] P1: Pay 1 life? -> ok [Yes]
+[ 149.7] P2 -> yield
+[ 151.7] P3 -> nextturn
+[ 154.7] P1: Select a card from your library -> 4 [Savannah #177]
+[ 157.1] P1 -> #149.0 [Cast Green Sun's Zenith]
+[ 157.2] P1 HAND: Patrol Signaler; Polluted Delta; The Queen of Dale; Phyrexian Tower; Marsh Flats
+[ 159.8] P1: Choose X for Green Sun's Zenith -> 2 ok
+[ 161.0] P2 -> pass
+[ 170.8] P1: Select a card from your library -> 14 [Wall of Roots #194]
+[ 178.5] P1 -> #194.m0 [Wall of Roots]
+[ 181.5] P1 -> yield
+[ 182.8] P2 -> yield
+[ 183.0] P2 HAND: Badgermole Cub; Faerie Mastermind; Gaea's Cradle; Force of Vigor; Island; Riptide Shapeshifter; Formidable Speaker
+[ 191.5] P2 -> #251.0 [Play land Island] #302.0 [Kinnan, Bonder Prodigy] ok
+[ 191.7] P2 HAND: Badgermole Cub; Faerie Mastermind; Gaea's Cradle; Force of Vigor; Riptide Shapeshifter; Formidable Speaker
+[ 193.4] P2 -> #206.0 [Cast Badgermole Cub]
+[ 194.7] P2: Badgermole Cub - Creature 2 / 2 / Pay Mana Cost: {1}{G} -> #219 [Citanul Stalwart]
+[ 194.7] P2 HAND: Faerie Mastermind; Gaea's Cradle; Force of Vigor; Riptide Shapeshifter; Formidable Speaker
+[ 195.7] P2: Citanul Stalwart (219) /  - {T}, Tap an untapped artifact or creature you control: Add one mana of any color. / Select a(n) artifact or creature to tap (1 left) -> #302 [Kinnan, Bonder Prodigy] g
+[ 198.9] P2: Badgermole Cub (206) - When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 count… -> #251 [Island]
+[ 200.8] P2 -> yield
+[ 204.7] P1 -> #194.m0 [Wall of Roots] yield
+[ 206.9] P3 -> pass
+[ 207.1] P3 HAND: Veil of Summer; Rhystic Study; Eternal Witness; Boseiju, Who Endures
+[ 210.8] P3 REASON: Mana: Caverns any, Temple C, Elves G, Boseiju G = 4. Can't win. Play Boseiju, cast Rhystic Study (Caverns U + Temple + Elves), hold Boseiju G for Veil. Nothing to say.
+[ 211.1] P3 -> #309.0 [Play land Boseiju, Who Endures] #373.0 [Rhystic Study]
+[ 213.2] P3: Rhystic Study / Pay Mana Cost: {2}{U} -> ok [pay automatically using [Gemstone Caverns#343, Boseiju, Who Endures#309, Deserte…]
+[ 217.5] P2 -> pass
+[ 217.5] P3 HAND: Veil of Summer; Eternal Witness
+[ 219.4] P3 -> yield
+[ 219.7] P1 !! An opponent acted, so the rest of your sequence was dropped: yield
+[ 224.8] P1 -> #194.m0 [Wall of Roots] yield
+[ 226.0] P2 -> yield
+[ 226.2] P0 HAND: Faerie Dreamthief; Sink into Stupor; Agadeem's Awakening; Silver-Fur Master; Faerie Seer; Snow-Covered Island; Prismatic Vista
+[ 244.6] P0 -> #79.0 [Play land Snow-Covered Island]
+[ 244.7] P0 HAND: Faerie Dreamthief; Sink into Stupor; Agadeem's Awakening; Silver-Fur Master; Faerie Seer; Prismatic Vista
+[ 246.5] P0 -> #23.0 [Cast Faerie Seer] #79.m0 [Snow-Covered Island]
+[ 248.0] P2 -> resolve
+[ 249.7] P3 -> resolve
+[ 251.4] P0: Rhystic Study (373) / Rhystic Study (373) -  / Pay Mana Cost: {1} -> ok [pay automatically using [Morphic Pool#56]]
+[ 252.5] P2 -> resolve
+[ 254.4] P3 -> resolve
+[ 254.4] P0 HAND: Faerie Dreamthief; Sink into Stupor; Agadeem's Awakening; Silver-Fur Master; Prismatic Vista
+[ 256.1] P0: Select cards to be put on the bottom of your library [Cards to put on the bottom] -> none
+[ 258.0] P0: Arrange cards to be put on top of your library [first in your list = Top of Library] -> ok
+[ 261.1] P0 -> #22.0 [Cast Faerie Dreamthief]
+[ 262.6] P0: Faerie Dreamthief - Creature 1 / 1 / Pay Mana Cost: {B} -> ok [pay automatically using [Command Tower#8]]
+[ 263.7] P2 -> resolve
+[ 265.5] P3 -> resolve
+[ 267.0] P0: Rhystic Study (373) / Rhystic Study (373) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[ 268.6] P3: Do you want to draw a  card? -> ok [Yes]
+[ 269.6] P2 -> resolve
+[ 269.6] P3 HAND: Veil of Summer; Eternal Witness; Mox Amber
+[ 271.3] P3 -> resolve
+[ 271.3] P0 HAND: Sink into Stupor; Agadeem's Awakening; Silver-Fur Master; Prismatic Vista
+[ 272.5] P0: Lotus Petal (47) / Put Lotus Petal on the top of library or graveyard? -> ok [Library]
+[ 274.3] P0 -> nextturn
+[ 274.6] P1 !! An opponent acted, so the rest of your sequence was dropped: yield
+[ 282.1] P1 -> #194.m0 [Wall of Roots] yield
+[ 283.2] P2 -> yield
+[ 284.9] P3 -> yield
+[ 286.3] P2 -> yield
+[ 288.5] P3 -> yield
+[ 290.0] P2 -> pass
+[ 290.1] P2 HAND: Faerie Mastermind; Gaea's Cradle; Force of Vigor; Riptide Shapeshifter; Formidable Speaker; Gemstone Caverns
+[ 319.1] P2 -> #242.0 [Play land Gaea's Cradle]
+[ 319.1] P2 HAND: Faerie Mastermind; Force of Vigor; Riptide Shapeshifter; Formidable Speaker; Gemstone Caverns
+[ 321.2] P2 -> #302.0 [Activate Kinnan, Bonder Prodigy]
+[ 323.1] P2: Kinnan, Bonder Prodigy (302) - {5}{G}{U}: Look at the top five cards of your library. You may put a non-Human creature card from among them onto the battlefield… -> ok [pay automatically using [City of Brass#220, Island#251, Gaea's Cradle#242]]
+[ 324.8] P2 -> pass
+[ 327.4] P3 -> resolve
+[ 328.5] P2 -> pass
+[ 340.6] P2: Choose card(s) to put into battlefield -> 0 [Woodland Bellower #299]
+[ 343.1] P2 -> pass
+[ 344.8] P3 -> resolve
+[ 345.8] P2: Use triggered ability of Woodland Bellower (299)? / Triggered by: Woodland Bellower (299) -> ok [Yes]
+[ 350.5] P2: Select a card from your library -> 9 [Enduring Vitality #231]
+[ 364.0] P2 -> #302.0 [Kinnan, Bonder Prodigy]
+[ 365.5] P2: Kinnan, Bonder Prodigy (302) - {5}{G}{U}: Look at the top five cards of your library. You may put a non-Human creature card from among them onto the battlefield… -> #206 [Badgermole Cub]
+[ 366.4] P2: Badgermole Cub (206) / Select Mana to Produce -> u
+[ 373.2] P2: Kinnan, Bonder Prodigy (302) - {5}{G}{U}: Look at the top five cards of your library. You may put a non-Human creature card from among them onto the battlefield… -> #302 [Kinnan, Bonder Prodigy]
+[ 376.3] P2: Kinnan, Bonder Prodigy (302) - {5}{G}{U}: Look at the top five cards of your library. You may put a non-Human creature card from among them onto the battlefield… -> #219.m0 [Citanul Stalwart]
+[ 378.7] P2: Citanul Stalwart (219) /  - {T}, Tap an untapped artifact or creature you control: Add one mana of any color. / Select a(n) artifact or creature to tap (1 left) -> #299 [Woodland Bellower]
+[ 379.7] P2: Select Mana to Produce -> g
+[ 382.5] P2: Kinnan, Bonder Prodigy (302) - {5}{G}{U}: Look at the top five cards of your library. You may put a non-Human creature card from among them onto the battlefield… -> ok [pay automatically with your floating mana]
+[ 384.7] P3 -> resolve
+[ 390.4] P2: Choose card(s) to put into battlefield -> 0 [Circle of Dreams Druid #218]
+[ 397.8] P2 REASON: Turn 3 (my second turn). Played Gaea's Cradle, then two Kinnan activations (7 mana each) with mana from Cradle, Island (Cub bonus), City, Stalwart, Kinnan, Cub. Hits: Woodland Bellower (6/5, fetched Enduring Vitality), then Circle of Dreams Druid. Floating 2 left; did not cast Faerie Mastermind because Rhystic Study would draw the opponent a card unless I pay 1 and I had no spare mana. Not attacking: Island is only 1/1 and their Wall and fliers block. Opponent state: Yuriko with Seer and Dreamthief (Yuriko ninjutsu line), Rog/Thras with Rhystic Study, Rograkh, Llanowar; Tayam with Bird and Wall of Roots. None is close to a win yet, but Rog's Thrasios and Yuriko's Oracle/Doomsday could come. Next turn: big mana (Circle taps for G per creature), Speaker plus tax, or another activation. Plan to win with Kinnan activations toward Knacksaw Clique or Pili-Pala-type loops. I say nothing to the table.
+[ 398.0] P2 -> yield
+[ 400.5] P3 -> pass
+[ 400.6] P1 HAND: Patrol Signaler; Polluted Delta; The Queen of Dale; Phyrexian Tower; Marsh Flats; Emperor of Bones
+[ 405.9] P1 REASON: My turn 3 was passed without my decisions (yield carried through). Lost a whole turn. From now on use pass only around my own turn. No answers to Kinnan available.
+[ 406.3] P1 -> pass
+[ 408.0] P3 -> pass
+[ 408.2] P3 HAND: Veil of Summer; Eternal Witness; Mox Amber; Relic of Legends
+[ 421.6] P3 REASON: No land drop. Kinnan has Cradle + Vitality + Circle druid and will likely win next turn; I have no answer in hand. Develop: Amber, Thrasios (Caverns U + Elves G), Relic with Temple+Boseiju+Amber, keep Relic/legends untapped for 3 instant mana. Hoping Rhystic draws interaction. No talk.
+[ 421.9] P3 -> #362.0 [Cast Mox Amber]
+[ 423.6] P2 -> resolve
+[ 423.6] P3 HAND: Veil of Summer; Eternal Witness; Relic of Legends
+[ 425.9] P3 -> #404.0 [Cast Thrasios, Triton Hero [from Command]]
+[ 428.3] P3: Thrasios, Triton Hero - Creature 1 / 3 / Pay Mana Cost: {U}{G} -> ok [pay automatically using [Gemstone Caverns#343, Boseiju, Who Endures#309]]
+[ 432.6] P2 -> resolve
+[ 435.1] P3 -> #372.0 [Cast Relic of Legends] ok
+[ 436.2] P2 -> resolve
+[ 436.2] P3 HAND: Veil of Summer; Eternal Witness
+[ 438.4] P3 -> yield
+[ 441.6] P1 -> pass
+[ 450.1] P2 -> yield
+[ 471.0] P0 -> pass
+[ 471.2] P0 HAND: Sink into Stupor; Agadeem's Awakening; Silver-Fur Master; Prismatic Vista; Lotus Petal
+[ 488.9] P0 -> #66.0 [Play land Prismatic Vista]
+[ 489.0] P0 HAND: Sink into Stupor; Agadeem's Awakening; Silver-Fur Master; Lotus Petal
+[ 492.1] P0 -> yield
+[ 495.0] P1 -> pass
+[ 496.1] P2 -> yield
+[ 498.3] P3 -> yield
+[ 498.5] P1 HAND: Patrol Signaler; Polluted Delta; The Queen of Dale; Phyrexian Tower; Marsh Flats; Emperor of Bones; Boseiju, Who Endures
+[ 510.7] P1 REASON: T4: mana = Bayou B/G, Savannah W/G, Birds any, fetch->Scrubland W/B, Wall G (5th counter kills it). Can't win. Line: Tayam now; hold Boseiju (costs G with Tayam) for a stax piece/Cradle-type target. Kinnan is the big threat; I have no direct answer.
+[ 511.1] P1 -> #158.0 [Play land Marsh Flats] #158.0 [Marsh Flats] ok
+[ 512.2] P2 -> resolve
+[ 513.9] P3 -> resolve
+[ 515.6] P0 -> yield
+[ 515.6] P1 HAND: Patrol Signaler; Polluted Delta; The Queen of Dale; Phyrexian Tower; Emperor of Bones; Boseiju, Who Endures
+[ 518.3] P1: Select a card from your library -> 3 [Scrubland #179]
+[ 521.3] P1 -> #201.0 [Cast Tayam, Luminous Enigma [from Command]] #111.m1 [Bayou] #177.m0 [Savannah] #179.m1 [Scrubland] #112.m0 [Birds of Paradise] g
+[ 523.1] P2 -> resolve
+[ 524.6] P3 -> resolve
+[ 526.4] P0 -> yield
+[ 529.0] P1: Rhystic Study (373) / Rhystic Study (373) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[ 531.0] P3: Do you want to draw a  card? -> ok [Yes]
+[ 536.9] P1 -> pass
+[ 542.3] P1 -> pass
+[ 548.1] P1 -> pass
+[ 549.1] P2 -> yield
+[ 549.2] P3 HAND: Veil of Summer; Eternal Witness; Mystic Remora
+[ 551.6] P3 -> resolve
+[ 551.6] P3 !! The stack is already empty. Use pass or yield to move on.
+[ 553.3] P3 -> yield
+[ 554.7] P2 -> pass
+[ 554.9] P2 HAND: Faerie Mastermind; Force of Vigor; Riptide Shapeshifter; Formidable Speaker; Gemstone Caverns; Mox Diamond
+[ 587.2] P2 -> #243.0 [Play land Gemstone Caverns]
+[ 587.3] P2 HAND: Faerie Mastermind; Force of Vigor; Riptide Shapeshifter; Formidable Speaker; Mox Diamond
+[ 588.4] P2 -> #242.m0 [Gaea's Cradle]
+[ 589.7] P2 -> #218.m0 [Circle of Dreams Druid]
+[ 591.3] P2 -> #299.m0 [Woodland Bellower]
+[ 592.4] P2: Select Mana to Produce -> u
+[ 594.3] P2 -> #231.m0 [Enduring Vitality]
+[ 595.4] P2: Select Mana to Produce -> u
+[ 598.3] P2 -> #206.m0 [Badgermole Cub]
+[ 599.4] P2: Select Mana to Produce -> u
+[ 600.9] P2 -> #302.m0 [Kinnan, Bonder Prodigy]
+[ 601.9] P2: Select Mana to Produce -> u
+[ 630.0] P2 -> #240.0 [Cast Formidable Speaker]
+[ 631.2] P2: Formidable Speaker - Creature 2 / 4 / Pay Mana Cost: {2}{G} -> ok [pay automatically with your floating mana]
+[ 631.2] P2 HAND: Faerie Mastermind; Force of Vigor; Riptide Shapeshifter; Mox Diamond
+[ 632.7] P2 -> pass
+[ 635.0] P3 -> resolve
+[ 638.4] P0 -> pass
+[ 644.0] P1 -> resolve
+[ 645.0] P2: Rhystic Study (373) / Rhystic Study (373) -  / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[ 646.2] P2 -> pass
+[ 647.9] P0 -> pass
+[ 649.4] P2 -> pass
+[ 651.4] P3 -> resolve
+[ 653.0] P0 -> pass
+[ 658.8] TALK P1 Tayam opens a conversation (P2's turn 4, Main phase, precombat, Formidable Speaker on the stack).
+[ 658.8] TALK P1 Tayam: "Kinnan has 24 mana floating and Speaker is tutoring the combo piece. I have no counters. Yuriko, RogThras: whoever holds Force/Mindbreak/Pact needs to stop the next piece, or this is over this turn."
+[ 661.1] TALK The conversation ends (nobody has more to say). P1 now has to decide.
+[ 666.5] P1 -> resolve
+[ 668.0] P2 -> pass
+[ 669.6] P3 -> resolve
+[ 671.5] P0 -> pass
+[ 672.6] P2: Formidable Speaker (240) / Select 1 more card to discard. -> #265 [Mox Diamond]
+[ 672.7] P2 HAND: Faerie Mastermind; Force of Vigor; Riptide Shapeshifter
+[ 674.5] P2: Select a card from your library -> 38 [Ulvenwald Oddity]
+[ 674.6] P2 HAND: Faerie Mastermind; Force of Vigor; Riptide Shapeshifter; Ulvenwald Oddity
+[ 676.5] P2 -> #293.0 [Cast Ulvenwald Oddity] ok
+[ 676.6] P2 HAND: Faerie Mastermind; Force of Vigor; Riptide Shapeshifter
+[ 677.9] P2 -> pass
+[ 680.9] P3 -> resolve
+[ 689.5] P0 -> pass
+[ 693.5] P1 -> resolve
+[ 694.6] P2: Rhystic Study (373) / Rhystic Study (373) -  / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[ 701.6] P2 -> pass
+[ 703.6] P0 -> pass
+[ 707.6] P2 -> #302.0 [Activate Kinnan, Bonder Prodigy] ok
+[ 709.3] P3 -> resolve
+[ 711.2] P0 -> pass
+[ 714.0] P1 -> resolve
+[ 720.0] P2: Choose card(s) to put into battlefield -> 0 [Rok-Tahk, Budding Scientist #278]
+[ 737.9] P2 -> #293.0 [Activate Ulvenwald Oddity] ok
+[ 739.7] P3 -> resolve
+[ 743.0] P0 -> pass
+[ 746.4] P1 -> resolve
+[ 764.4] P2 -> #240.0 [Activate Formidable Speaker]
+[ 766.5] P2: Formidable Speaker (240) - {1}, {T}: Untap another target permanent. / Select another target permanent. -> #218 [Circle of Dreams Druid]
+[ 768.8] P2: Formidable Speaker (240) - {1}, {T}: Untap another target permanent. / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[ 771.7] P3 -> resolve
+[ 774.6] P0 -> pass
+[ 777.2] P1 -> resolve
+[ 779.1] P2 -> #218.m0 [Circle of Dreams Druid]
+[ 785.6] P2 -> #302.0 [Activate Kinnan, Bonder Prodigy] ok
+[ 787.3] P3 -> resolve
+[ 788.9] P0 -> pass
+[ 792.8] P1 -> resolve
+[ 795.2] P2: Choose card(s) to put into battlefield -> 0 [Elvish Spirit Guide #230]
+[ 799.3] P2 -> pass
+[ 802.1] P0 -> pass
+[ 805.1] P2 -> #406.m0 [Murf]
+[ 806.2] P2: Select Mana to Produce -> u
+[ 807.3] P2 -> #302.0 [Activate Kinnan, Bonder Prodigy] ok
+[ 809.2] P3 -> resolve
+[ 811.2] P0 -> pass
+[ 813.8] P1 -> resolve
+[ 815.2] P2: Choose card(s) to put into battlefield -> 0 [Gigantoplasm #245]
+[ 818.6] P2: Apply replacement effect of Gigantoplasm? / You may have Gigantoplasm enter as a copy of any creature on the battlefield, except it has "{X}: This creature has … -> ok [Yes]
+[ 820.2] P2: Gigantoplasm (245) /  - You may have Gigantoplasm enter as a copy of any creature on the battlefield, except it has "{X}: This creature has base power and tough… -> #293 [Ulvenwald Behemoth]
+[ 836.9] P2 -> #230.m0 [Elvish Spirit Guide]
+[ 838.0] P2: Select Mana to Produce -> u
+[ 839.3] P2 -> #302.0 [Activate Kinnan, Bonder Prodigy] ok
+[ 841.6] P3 -> resolve
+[ 844.3] P0 -> pass
+[ 847.0] P1 -> resolve
+[ 848.6] P2: Choose card(s) to put into battlefield -> 0 [Flesh Duplicate #235]
+[ 850.5] P2: Apply replacement effect of Flesh Duplicate? / You may have Flesh Duplicate enter as a copy of any creature on the battlefield, except it has vanishing 3 if tha… -> ok [Yes]
+[ 851.5] P2: Flesh Duplicate (235) /  - You may have Flesh Duplicate enter as a copy of any creature on the battlefield, except it has vanishing 3 if that creature doesn't h… -> #293 [Ulvenwald Behemoth]
+[ 857.2] P2 -> pass
+[ 859.7] P2: Select creatures to attack P3 RogThras or select player/card you wish to attack. -> p0 [Yuriko] #293 [Ulvenwald Behemoth] #251 [Island] p3 [RogThras] #245 [Ulvenwald Behemoth] #278 [Rok-Tahk, Budding Scientist] p1 [Tayam] #235 [Ulvenwald Behemoth] #219 [Citanul Stalwart] ok
+[ 863.1] P3 -> pass
+[ 866.1] P0 -> pass
+[ 869.6] P1 -> pass
+[ 871.2] P3: Select creatures to block Ulvenwald Behemoth (245) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[ 873.2] P0: Select creatures to block Ulvenwald Behemoth (293) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[ 877.6] P1: Select creatures to block Ulvenwald Behemoth (235) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[ 880.0] P2 -> pass
+[ 885.7] P2 REASON: Turn 4 (my 3rd turn). Went off: Gemstone Caverns, Cradle, Circle of Dreams Druid, Speaker untapping Circle, Oddity, Kinnan activations x4 (found Woodland Bellower, Rok-Tahk via Kinnan, Gigantoplasm copying Behemoth, Flesh Duplicate copying Behemoth), Rok-Tahk gave every creature GG mana, then transformed Oddity into Ulvenwald Behemoth. Attacked with three Behemoths (copy, copy, Flesh Duplicate) plus Rok-Tahk, Island, Stalwart. No blocks. Opponents: Yuriko 26, Tayam 24, Rog 21. My life 37. Opponent plans: Rog Thrasios and Rhystic Study, Yuriko's Doomsday/Oracle pieces, Tayam's Interrupter/Solitude. I have no counter. Next turn I threaten lethal on all three with trample attacks. Tayam's table talk suggested they will try to stop me next turn, perhaps with Force/Mindbreak. I say nothing now.
+[ 885.8] P2 -> yield
+[ 888.3] P3 -> pass
+[ 903.7] P0 -> pass
+[ 907.5] P1 -> pass
+[ 910.2] P3 -> pass
+[ 910.3] P3 HAND: Veil of Summer; Eternal Witness; Mystic Remora; Mana Vault
+[ 920.1] P3 REASON: Kinnan board is overwhelming; I need to dig. Mana Vault (+2 net), then Thrasios activations with ~10 mana, aiming to find interaction/combo (Cradle, Oboro, etc.). Silence at table.
+[ 920.4] P3 -> #355.0 [Cast Mana Vault] ok
+[ 922.6] P0 -> pass
+[ 926.8] P1 -> resolve
+[ 927.9] P2 -> yield
+[ 928.0] P3 HAND: Veil of Summer; Eternal Witness; Mystic Remora
+[ 930.1] P3 -> #404.0 [Activate Thrasios, Triton Hero]
+[ 931.9] P3: Thrasios, Triton Hero (404) - {4}: Scry 1, then reveal the top card of your library. If it's a land card, put it onto the battlefield tapped. Otherwise, draw a … -> ok [pay automatically using [Mox Amber#362, Mana Vault#355]]
+[ 933.6] P0 -> yield
+[ 936.2] P1 -> resolve
+[ 937.4] P2 -> yield
+[ 941.4] P3: Volcanic Island (399) / Put Volcanic Island on the top or bottom of your library? -> ok [Top]
+[ 943.6] P3 -> #404.0 [Activate Thrasios, Triton Hero]
+[ 945.9] P3: Thrasios, Triton Hero (404) - {4}: Scry 1, then reveal the top card of your library. If it's a land card, put it onto the battlefield tapped. Otherwise, draw a … -> ok [pay automatically using [Deserted Temple#324, Llanowar Elves#350, Gemstone Caver…]
+[ 947.8] P0 -> yield
+[ 950.5] P1 -> resolve
+[ 951.6] P2 -> yield
+[ 953.6] P3: Underworld Breach (394) / Put Underworld Breach on the top or bottom of your library? -> cancel [Bottom]
+[ 953.7] P3 HAND: Veil of Summer; Eternal Witness; Mystic Remora; Mockingbird
+[ 959.1] P3 -> #361.0 [Cast Mockingbird]
+[ 959.2] P3 HAND: Veil of Summer; Eternal Witness; Mystic Remora
+[ 961.0] P3: Choose X for Mockingbird -> 1
+[ 962.7] P3: Mockingbird - Creature 1 / 1 (X=1) / Pay Mana Cost: {1}{U} -> #372 [Relic of Legends]
+[ 964.3] P3: Relic of Legends (372) /  - Tap an untapped legendary creature you control: Add one mana of any color. / Select a(n) untapped legendary creature to tap (1 left) -> #402 [Rograkh, Son of Rohgahh]
+[ 965.9] P3: Mockingbird - Creature 1 / 1 (X=1) / Pay Mana Cost: {1} -> ok [pay automatically using [Relic of Legends#372]]
+[ 967.8] P0 -> yield
+[ 971.1] P1 -> resolve
+[ 972.3] P2 -> yield
+[ 974.9] P3: Apply replacement effect of Mockingbird? / You may have Mockingbird enter the battlefield as a copy of any creature on the battlefield with mana value less than… -> ok [Yes]
+[ 979.7] P3: Mockingbird (361) /  - You may have Mockingbird enter the battlefield as a copy of any creature on the battlefield with mana value less than or equal to the amo… -> #302 [Kinnan, Bonder Prodigy]
+[ 984.8] P3 -> yield
+[ 988.0] P1 -> pass
+[ 996.4] P0 -> pass
+[ 996.6] P0 HAND: Sink into Stupor; Agadeem's Awakening; Silver-Fur Master; Lotus Petal; Disrupting Shoal
+[1000.4] P0 -> #1.1 [Play land Agadeem's Awakening]
+[1000.4] P0 HAND: Sink into Stupor; Agadeem, the Undercrypt; Silver-Fur Master; Lotus Petal; Disrupting Shoal
+[1002.0] P0: Do you want to pay 3 life? -> cancel [No]
+[1002.0] P0 HAND: Sink into Stupor; Silver-Fur Master; Lotus Petal; Disrupting Shoal
+[1003.7] P0 -> pass
+[1005.5] P0: Select creatures to attack P1 Tayam or select player/card you wish to attack. -> p2 [Kinnan] #100 [Yuriko, the Tiger's Shadow] #23 [Faerie Seer] #22 [Faerie Dreamthief] ok
+[1008.6] P2 -> resolve
+[1008.6] P2 !! The stack is already empty. Use pass or yield to move on.
+[1009.7] P2 -> yield
+[1012.4] P0 -> #76.0 [Activate Silver-Fur Master]
+[1014.2] P0: Silver-Fur Master (76) - Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and… -> ok [pay automatically using [Morphic Pool#56, Snow-Covered Island#79]]
+[1016.0] P0: Silver-Fur Master (76) /  - Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped … -> #23 [Faerie Seer]
+[1020.0] P1 -> resolve
+[1021.0] P2 -> yield
+[1025.3] P3 -> resolve
+[1025.4] P0 HAND: Sink into Stupor; Lotus Petal; Disrupting Shoal; Faerie Seer
+[1027.4] P0 -> pass
+[1028.9] P0: Select order for simultaneous abilities [first in your list = Resolve first] -> ok
+[1030.9] P0 -> pass
+[1033.5] P1 -> resolve
+[1034.7] P2 -> resolve
+[1036.4] P3 -> resolve
+[1036.5] P0 HAND: Sink into Stupor; Lotus Petal; Disrupting Shoal; Faerie Seer; Swamp
+[1038.3] P0 -> pass
+[1038.6] P0 HAND: Sink into Stupor; Lotus Petal; Disrupting Shoal; Faerie Seer; Swamp; Signal Pest
+[1042.2] P0 -> #66.0 [Activate Prismatic Vista]
+[1043.5] P0: Pay 1 life? -> ok [Yes]
+[1047.5] P1 -> resolve
+[1049.2] P2 -> yield
+[1050.8] P3 -> resolve
+[1052.1] P0: Select a card from your library -> 0 [Island #44]
+[1054.3] P0 -> #23.0 [Cast Faerie Seer] #44.m0 [Island]
+[1054.5] P0 HAND: Sink into Stupor; Lotus Petal; Disrupting Shoal; Swamp; Signal Pest
+[1056.1] P0 -> pass
+[1058.9] P1 -> resolve
+[1060.2] P2 -> resolve
+[1062.0] P3 -> resolve
+[1063.6] P0: Rhystic Study (373) / Rhystic Study (373) -  / Pay Mana Cost: {1} -> ok [pay automatically using [Command Tower#8]]
+[1065.3] P0 -> pass
+[1068.0] P1 -> resolve
+[1069.2] P2 -> resolve
+[1071.6] P3 -> resolve
+[1076.8] P0: Select cards to be put on the bottom of your library [Cards to put on the bottom] -> 1 [Enter the Infinite #20]
+[1079.5] P0 -> yield
+[1082.2] P1 -> pass
+[1084.2] P2 -> yield
+[1085.8] P3 -> yield
+[1091.8] P1 -> pass
+[1092.0] P1 HAND: Patrol Signaler; Polluted Delta; The Queen of Dale; Phyrexian Tower; Emperor of Bones; Boseiju, Who Endures; Solitude
+[1125.9] P1 REASON: T5: mana W/G Savannah, W/B Scrubland, B/G Bayou, C Tower, any Birds, G Wall (kills it). No win available. Kinnan has ~90 trampling power next turn; I'm at 23. Line: play Tower, hold 5 mana for hard-cast flash Solitude in Kinnan's combat to exile a Behemoth attacking me and block with lifelink. Tell table to save removal for Kinnan's combat.
+[1126.2] P1 -> #169.0 [Play land Phyrexian Tower]
+[1126.3] P1 HAND: Patrol Signaler; Polluted Delta; The Queen of Dale; Emperor of Bones; Boseiju, Who Endures; Solitude
+[1131.0] TALK P1 Tayam opens a conversation (P1's turn 5, Main phase, precombat).
+[1131.0] TALK P1 Tayam: "Kinnan has about 90 trampling power and kills all of us next turn. Yuriko, RogThras: please spend removal, bounce or a wipe on Kinnan's board (the Behemoths first) before his combat. I'm holding what I have for it too."
+[1135.5] TALK The conversation ends (nobody has more to say). P1 now has to decide.
+[1139.1] P1 -> pass
+[1141.9] P1: Select creatures to attack P2 Kinnan or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1145.3] P1 -> pass
+[1148.6] P1 -> pass
+[1149.9] P2 -> yield
+[1151.7] P3 -> yield
+[1173.2] P2 -> pass
+[1175.6] P3 -> resolve
+[1179.5] P1 -> resolve
+[1182.8] P2 -> pass
+[1183.0] P2 HAND: Faerie Mastermind; Force of Vigor; Riptide Shapeshifter; Paradise Mantle
+[1192.7] P2 -> #242.m0 [Gaea's Cradle]
+[1194.3] P2 -> #218.m0 [Circle of Dreams Druid]
+[1196.1] P2 -> #240.0 [Activate Formidable Speaker] #218 [Circle of Dreams Druid] ok
+[1197.9] P3 -> resolve
+[1201.5] P1 -> resolve
+[1203.7] P2 -> #218.m0 [Circle of Dreams Druid]
+[1208.9] P2 -> #245.0 [Activate Ulvenwald Behemoth]
+[1210.1] P2: Choose X for Ulvenwald Behemoth -> 38
+[1211.6] P2: Ulvenwald Behemoth (245) - {X}: Ulvenwald Behemoth has base power and toughness of X/X. / Pay Mana Cost: {3}{8} -> ok [pay automatically with your floating mana]
+[1213.6] P3 -> resolve
+[1219.1] P1 REASON: Solitude in response to Gigantoplasm X=38: wastes their 22 mana and removes a lord. Hard-cast to keep a lifelink blocker. It had to be me: nobody else acted.
+[1219.7] P1 -> #184.0 [Cast Solitude] #177.m0 [Savannah] #179.m0 [Scrubland] #111.m0 [Bayou] #169.m0 [Phyrexian Tower] #112.m0 [Birds of Paradise] w
+[1219.9] P1 HAND: Patrol Signaler; Polluted Delta; The Queen of Dale; Emperor of Bones; Boseiju, Who Endures
+[1223.1] P1 -> pass
+[1226.2] P2 -> pass
+[1228.2] P3 -> resolve
+[1231.4] P0 -> pass
+[1234.1] P1: Rhystic Study (373) / Rhystic Study (373) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[1235.9] P3: Do you want to draw a  card? -> ok [Yes]
+[1237.5] P2 -> pass
+[1239.3] P0 -> pass
+[1242.5] P1 -> pass
+[1245.1] P1: Solitude (184) - When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. [Zone Changer: Solitude … -> #245 [Ulvenwald Behemoth] ok
+[1254.3] P2 -> pass
+[1254.3] P3 HAND: Veil of Summer; Eternal Witness; Mystic Remora; Cloud of Faeries
+[1255.9] P3 -> resolve
+[1258.4] P2 -> pass
+[1261.1] P1 -> resolve
+[1263.2] P2 -> #406.m0 [Murf]
+[1264.3] P2: Select Mana to Produce -> u
+[1265.9] P2 -> #302.0 [Activate Kinnan, Bonder Prodigy] ok
+[1268.1] P3 -> resolve
+[1270.8] P1 -> resolve
+[1274.0] P2: Choose card(s) to put into battlefield -> 0 [Phantasmal Image #272]
+[1275.1] P2: Apply replacement effect of Phantasmal Image? / You may have Phantasmal Image enter as a copy of any creature on the battlefield, except it's an Illusion in add… -> ok [Yes]
+[1276.1] P2: Phantasmal Image (272) /  - You may have Phantasmal Image enter as a copy of any creature on the battlefield, except it's an Illusion in addition to its other t… -> #293 [Ulvenwald Behemoth]
+[1292.1] P2 -> #232.0 [Cast Faerie Mastermind] ok
+[1292.3] P2 HAND: Force of Vigor; Riptide Shapeshifter; Paradise Mantle
+[1294.3] P2 -> pass
+[1296.6] P3 -> resolve
+[1300.0] P0 -> pass
+[1302.9] P1 -> resolve
+[1304.1] P2: Rhystic Study (373) / Rhystic Study (373) -  / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[1305.7] P2 -> pass
+[1307.7] P0 -> pass
+[1309.3] P2 -> pass
+[1312.9] P2: Select creatures to attack P3 RogThras or select player/card you wish to attack. -> p3 [RogThras] #293 [Ulvenwald Behemoth] #278 [Rok-Tahk, Budding Scientist] #219 [Citanul Stalwart] p0 [Yuriko] #272 [Ulvenwald Behemoth] #206 [Badgermole Cub] #230 [Elvish Spirit Guide] #232 [Faerie Mastermind] #251 [Island] p1 [Tayam] #235 [Ulvenwald Behemoth] #299 [Woodland Bellower] #231 [Enduring Vitality] #302 [Kinnan, Bonder Prodigy] ok
+[1324.3] P3 REASON: Facing 22 trample damage at 20 life with only Kinnan-copy untapped (toughness 2). Likely dead; chump block anyway and hope for misassignment. Mistake: tapped Rograkh/Thrasios for Relic mana on my turn leaving no blockers.
+[1324.5] P3 -> pass
+[1335.7] P1 -> pass
+[1338.2] P3: Select creatures to block Ulvenwald Behemoth (293) or select another attacker to declare blockers for. -> #361 [Kinnan, Bonder Prodigy] ok
+[1342.6] P0: Select creatures to block Ulvenwald Behemoth (272) or select another attacker to declare blockers for. -> #272 [Ulvenwald Behemoth] #23 [Faerie Seer] ok
+[1347.2] P1: Select creatures to block Ulvenwald Behemoth (235) or select another attacker to declare blockers for. -> #235 [Ulvenwald Behemoth] #194 [Wall of Roots] #302 [Kinnan, Bonder Prodigy] #201 [Tayam, Luminous Enigma] #184 [Solitude] ok
+[1356.5] P2 -> pass
+[1359.2] P2: Kinnan, Bonder Prodigy #302 (Battlefield) deals 5 combat damage among Tayam, Luminous Enigma #201 (Battlefield, P1 Tayam), Solitude #184 (Battlefield, P1 Tayam)… -> 0 [lethal damage to each in this order, the rest to the player or permanent attacke…]
+[1363.2] P1: Tayam, Luminous Enigma: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked, … -> ok [Yes]
+[1366.2] P2: Kinnan, Bonder Prodigy: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked, … -> ok [Yes]
+[1370.7] P2 -> #302.0 [Cast Kinnan, Bonder Prodigy [from Command]] ok
+[1373.3] P2 -> yield
+[1377.9] P1 -> pass
+[1378.0] P1 HAND: Patrol Signaler; Polluted Delta; The Queen of Dale; Emperor of Bones; Boseiju, Who Endures; Pulsemage Advocate
+[1383.5] P1 REASON: T6: at 2 life vs Kinnan with ~100 trample power, no win or survival line available. Play land and pass quickly.
+[1383.9] P1 -> #116.0 [Play land Boseiju, Who Endures] nextturn
+[1385.5] P2 -> yield
+[1387.3] P2 -> pass
+[1388.5] P2 -> pass
+[1388.6] P2 HAND: Force of Vigor; Riptide Shapeshifter; Paradise Mantle; Summoner's Pact
+[1390.0] P2 -> pass
+[1391.5] P2: Select creatures to attack P1 Tayam or select player/card you wish to attack. -> p1 [Tayam] #219 [Citanul Stalwart] #251 [Island] #206 [Badgermole Cub] #299 [Woodland Bellower] #231 [Enduring Vitality] #218 [Circle of Dreams Druid] #240 [Formidable Speaker] #293 [Ulvenwald Behemoth] #278 [Rok-Tahk, Budding Scientist] #230 [Elvish Spirit Guide] #406 [Murf] #235 [Ulvenwald Behemoth] #272 [Ulvenwald Behemoth] #232 [Faerie Mastermind] #302 [Kinnan, Bonder Prodigy] ok
+[1391.8] P1 HAND: Patrol Signaler; Polluted Delta; The Queen of Dale; Emperor of Bones; Pulsemage Advocate
+[1394.5] P1: Select creatures to block Citanul Stalwart (219) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[1395.7] P2 -> pass
+[1395.9] GAME OVER Winner: P2 Kinnan Turn 6.
+P0 Yuriko has lost because life total reached 0
+P1 Tayam has lost because life total reached 0
+P2 Kinnan has won because all opponents have lost
+P3 RogThras has lost because life total reached 0
+OUTCOME P0 Yuriko: loss
+OUTCOME P1 Tayam: loss
+OUTCOME P2 Kinnan: win
+OUTCOME P3 RogThras: loss
+
+P0 Yuriko: decisions 78, tokens executed 89, timeouts 0
+P1 Tayam: decisions 70, tokens executed 94, timeouts 0
+P2 Kinnan: decisions 158, tokens executed 213, timeouts 0
+P3 RogThras: decisions 90, tokens executed 97, timeouts 0
+

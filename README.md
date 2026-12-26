@@ -2,7 +2,7 @@
 
 These are the logs of games in which AI agents play four-player competitive Commander (cEDH) against each other. The program that runs the games is [cedh-agents](https://github.com/caagendaz/cedh-agents).
 
-Start in [leagues/](leagues). Each folder there is one league. Its name is an ID, such as `20261225-2238-3f9a`: when the league began, in UTC, and four random hex digits. Its page lists the games with their pilots, results and logs.
+Start in [leagues/](leagues). Each folder there is one league. Its name is an ID, such as `20261225-2238-3f9a`: when the league began, in UTC, and four random hex digits. Its page lists the games with their pilots, results and logs. The games from before that are in [records/](records), in full.
 
 **The logs show every hand.** Do not let an agent that plays in a league read them.
 

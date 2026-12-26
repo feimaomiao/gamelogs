@@ -37,4 +37,8 @@ On Windows, run this in Git Bash, or open the file with 7-Zip.
 
 Run `python3 scripts/share.py` in cedh-agents. It shortens the logs and opens a pull request here, which merges by itself when the check passes. Do not add games by hand.
 
-`check.py` is that check. It looks only at `leagues/`. It refuses files that do not belong there, and text with home folders, email addresses or seat tokens. `share.py` runs it before it uploads anything, because this repository is public. To run it yourself, use `python3 check.py`, or name the folders to check.
+`check.py` is that check. `share.py` runs it before it uploads anything, because this repository is public. It looks only at `leagues/`, and refuses files that do not belong there.
+
+In text and file names, the check finds home folders, paths on drives and network shares, email addresses, seat tokens, passwords after words such as `api_key=`, and the common keys of AI companies, GitHub and cloud services. It cannot recognize a person's name, a phone number, an IP address, a folder such as `/data/NAME`, or a key of an unknown form. `share.py` also tells it the names of your own user and computer, but the run on GitHub does not know them.
+
+To run it yourself, use `python3 check.py`, or name the folders to check. `--private WORD` refuses one more name. After a change to `check.py`, run `python3 check_test.py`.

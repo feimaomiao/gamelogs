@@ -1,0 +1,3 @@
+# share.py of cedh-agents runs check.py on the computer of whoever shares, so nobody should change it alone.
+/check.py @feimaomiao @caagendaz
+/.github/ @feimaomiao @caagendaz

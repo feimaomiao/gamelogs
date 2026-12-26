@@ -42,7 +42,8 @@ def kind(what, pattern, web=True):
 
 
 # The patterns are in lower case, because problems() makes the line so. This is several times faster than IGNORECASE,
-# most of all for patterns that begin with a rare character.
+# most of all for patterns that begin with a rare character. A repeat such as {0,200} has an end, because a long line
+# without spaces would otherwise take minutes.
 KINDS = (
     # C:\Users\NAME, /home/NAME and C%3A%5CUsers%5CNAME
     kind(
@@ -53,7 +54,7 @@ KINDS = (
     # -Users-NAME-code, C--Users-NAME-code and -mnt-c-Users-NAME: how Claude Code names the folder of a project
     kind(
         "a home folder",
-        r"-(?:(?<![\w-]-)|(?<=\\[nrt]-)|(?<=[a-z]-)(?<![\w-].-)-)(?:[\w.-]*-)?(?:users|home)-\w",
+        r"-(?:(?<![\w-]-)|(?<=\\[nrt]-)|(?<=[a-z]-)(?<![\w-].-)-)(?:[\w.-]{0,200}-)?(?:users|home)-\w",
     ),
     # .claude/projects/D--Work-NAME, for folders outside the home folder
     kind("a project folder", rf"\.claude{SEP}+projects{SEP}+[\w-]"),
@@ -82,31 +83,36 @@ KINDS = (
     # Slack, Hugging Face, Groq, xAI, npm. Last is a JWT, which the logins of coding agents use.
     kind(
         "a key",
-        r"sk-(?:ant|proj|or-v1)-[\w-]{8}|sk-(?<![^\W_]sk-)(?=[\w-]*\d)[\w-]{20}|gh[a-z]_\w{20}|github_pat_\w{20}"
+        r"sk-(?:ant|proj|or-v1)-[\w-]{8}|sk-(?<![^\W_]sk-)(?=[\w-]{0,200}\d)[\w-]{20}|gh[a-z]_\w{20}|github_pat_\w{20}"
         r"|glpat-[\w-]{20}|a[ks]ia[0-9a-z]{16}|aiza[\w-]{30}|gocspx-[\w-]{20}|ya29\.[\w-]{20}|xox[a-z]-[\w-]{10}"
-        r"|hf_\w{30}|gsk_\w{30}|xai-\w{30}|npm_\w{30}|eyj[\w-]{10,}\.eyj[\w-]{10}",
+        r"|hf_\w{30}|gsk_\w{30}|xai-\w{30}|npm_\w{30}|eyj[\w-]{10,1000}\.eyj[\w-]{10}",
     ),
     kind("a key", r"-----begin [a-z ]*private key"),
-    # api_key=... and password: ... A "token" alone is a word of the game.
+    # api_key=..., OPENAI_KEY=... and password: ... A "token" alone is a word of the game.
     kind(
         "a password",
-        r"(?:(?:api|secret|access)[_-]?(?:key|token)|passw(?:or)?d)[\"']?\s*[:=]\s*[\"']?(?=[^\s\"']*\d)[\w/+.-]{12}",
+        r"(?:(?:api|secret|access)[_-]?(?:key|token)|_key|passw(?:or)?d)[\"']?\s*[:=]\s*[\"']?"
+        r"(?=[^\s\"']{0,200}\d)[\w/+.-]{12}",
     ),
-    # Authorization: Bearer ... and https://NAME:PASSWORD@HOST
-    kind("a password", r"bearer\s+(?=[^\s\"']*\d)[\w/+.-]{20}|://[^\s/:@]+:[^\s/@]+@"),
+    # Authorization: Bearer ..., Authorization: Basic ... and https://NAME:PASSWORD@HOST
+    kind(
+        "a password", r"(?:bearer|basic)\s+(?=[^\s\"']{0,200}\d)[\w/+.-]{20}|://[^\s/:@]+:[^\s/@]+@"
+    ),
     # start.sh of cedh-agents makes one for each seat: random, and the port of table 1 to 10
     kind("a seat token", r"-(?:8099|810[0-8])(?!\d)(?<=[0-9a-f]{16}-....)"),
 )
 
 
 def private(words):
-    """Names that only the computer which shares knows. ALICE, alice_1 and alice-smith have alice, but malice does not."""
-    words = [" ".join(word.lower().split()) for word in words]
+    """Names that only the computer which shares knows.
+
+    ALICE, alice_1, alice2, alices-laptop and alice-smith have alice, but malice and alicebot do not."""
+    words = [" ".join(re.split(r"[\s_.-]+", word.lower())).strip() for word in words]
     names = "|".join(
         re.escape(word[0]) + FIRST + r"[\s_.-]+".join(map(re.escape, word[1:].split(" ")))
         for word in filter(None, words)
     )
-    return [kind("a private name", rf"(?:{names})(?![^\W_])")] if names else []
+    return [kind("a private name", rf"(?:{names})s?\d*(?![^\W_])")] if names else []
 
 
 def problems(line, kinds):
@@ -149,6 +155,9 @@ def findings(path, name, kinds):
         text = (unpack(data) if path.name == FULL else data).decode("utf-8")
     except (lzma.LZMAError, ValueError) as error:  # also if it is not UTF-8
         yield None, f"cannot be read: {error}"
+        return
+    if "\0" in text:  # UTF-16 can pass as UTF-8, and then no pattern fits
+        yield None, "is not plain text"
         return
     lines = text.split("\n")
     # A transcript repeats most of its lines, so each different one is searched once.

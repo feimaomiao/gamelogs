@@ -98,10 +98,16 @@ FOUND = {
         "SOME_API_KEY=" + "a1B2" * 4,
         '"access_token": "' + "a1B2" * 4 + '"',
         "password: " + "a1B2" * 4,
+        "SOME_KEY=" + "a1B2" * 4,
         "Authorization: Bearer " + "a1B2" * 6,
+        "Authorization: Basic " + "a1B2" * 6,
         "https://robin:" + "a1B2" + "@example.com/repo.git",
     ),
-    "a seat token": ("0123456789abcdef-8099", "TOKEN=fedcba9876543210-8108."),
+    "a seat token": (
+        "0123456789abcdef-8099",
+        "0123456789abcdef-8100",
+        "TOKEN=fedcba9876543210-8108.",
+    ),
     "a private name": (
         "alice",
         "ALICE's deck",
@@ -112,6 +118,10 @@ FOUND = {
         "robin  example",
         "Robin.Example",
         "on ROBINS-LAPTOP.",
+        "robins_laptop",
+        "robins laptop",
+        "alices-desktop",
+        "alice2",
     ),
 }
 PASS = (
@@ -144,6 +154,10 @@ PASS = (
 )
 
 
+# A pattern without an end would take minutes for these.
+LONG = ("sk-" * 40_000, "-a." * 40_000, "api_key=" * 15_000, "eyj" * 40_000, "bearer " * 15_000)
+
+
 def check(files, *folders, links=()):
     """What check.py prints about these files, and its exit code. A name that ends in / is an empty folder."""
     with tempfile.TemporaryDirectory() as folder:
@@ -155,13 +169,17 @@ def check(files, *folders, links=()):
             if name.endswith("/"):
                 path.mkdir()
                 continue
-            data = text if isinstance(text, bytes) else text.encode()
-            path.write_bytes(lzma.compress(data) if path.suffix == ".xz" else data)
+            data = text if isinstance(text, bytes) else lzma.compress(text.encode())
+            if path.suffix != ".xz" and isinstance(text, str):
+                data = text.encode()
+            path.write_bytes(data)
         for name, target in links:
             (root / name).symlink_to(target)
         names = [f"--private={word}" for word in PRIVATE]
         command = [sys.executable, "check.py", *names, *folders]
-        done = subprocess.run(command, cwd=root, capture_output=True, encoding="utf-8", check=False)
+        done = subprocess.run(
+            command, cwd=root, capture_output=True, encoding="utf-8", check=False, timeout=60
+        )
     return done.stdout + done.stderr, done.returncode
 
 
@@ -198,6 +216,8 @@ def main():
     names = ("game-0/talk.log", "game-0/transcript-full.log.xz", "notebooks/pilots/pilot-1/a.md")
     expect("harmless lines pass", check({f"{LEAGUE}/{name}": lines for name in names}), [])
 
+    expect("long lines take no long time", check({f"{GAME}/game.log": "\n".join(LONG)}), [])
+
     slug = f"{LEAGUE}/notebooks/by-pilot"
     names = {
         f"{slug}/alice-1/pilot-1/kinnan.md": f"{slug}/***/pilot-1/kinnan.md: has a private name in its name",
@@ -229,6 +249,16 @@ def main():
         f"{GAME}/talk.log: has more than 512 KB",
     ]
     expect("refuses what is too big or no text", output, wanted)
+
+    packed = lzma.compress(b"x" * 100)
+    for what, data, problem in (
+        ("cut off", packed[:-8], "is cut off, or has something after its end"),
+        ("too big", lzma.compress(b"x" * (64 * 2**20 + 1)), "unpacks to more than 64 MB"),
+    ):
+        wanted = [f"{name}: cannot be read: {problem}"]
+        expect(f"refuses a full transcript that is {what}", check({name: data}), wanted)
+    output = check({f"{GAME}/game.log": "C:\\Users\\alice".encode("utf-16-le")})
+    expect("refuses UTF-16", output, [f"{GAME}/game.log: is not plain text"])
 
     try:
         links = check({f"{GAME}/result.txt": "x"}, links=[(f"{GAME}/talk.log", "result.txt")])

@@ -1,0 +1,2 @@
+# gamelogs
+logs and transcripts

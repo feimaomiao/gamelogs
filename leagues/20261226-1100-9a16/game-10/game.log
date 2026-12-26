@@ -1,0 +1,700 @@
+MULLIGAN: P0 BlueFarm has mulliganed down to 7 cards.
+MULLIGAN: P2 Yuriko has mulliganed down to 7 cards.
+MULLIGAN: P0 BlueFarm has kept a hand of 7 cards
+MULLIGAN: P1 Kinnan has kept a hand of 7 cards
+MULLIGAN: P2 Yuriko has kept a hand of 7 cards
+MULLIGAN: P3 Sisay has kept a hand of 7 cards
+TURN: Turn 1 (P0 BlueFarm)
+PHASE: P0 BlueFarm's Main phase, precombat
+LAND: P0 BlueFarm played Polluted Delta (65)
+LIFE: Life: P0 BlueFarm 40 > 39
+ZONE_CHANGE: Polluted Delta (65) was put into Graveyard from Battlefield.
+STACK_ADD: P0 BlueFarm activated Polluted Delta
+STACK_RESOLVE: Polluted Delta (65) - P0 BlueFarm searches their library for an Island or Swamp card, puts it onto the battlefield, then shuffles.
+TURN: Turn 1 (P1 Kinnan)
+PHASE: P1 Kinnan's Main phase, precombat
+LAND: P1 Kinnan played Island (150)
+STACK_ADD: P1 Kinnan cast Chrome Mox
+STACK_RESOLVE: Chrome Mox
+STACK_ADD: P1 Kinnan triggered Chrome Mox
+STACK_RESOLVE: Imprint — When Chrome Mox enters, you may exile a nonartifact, nonland card from your hand. [Zone Changer: Chrome Mox (116)]
+STACK_ADD: P1 Kinnan cast Paradise Mantle
+STACK_RESOLVE: Paradise Mantle
+MANA: Chrome Mox (116) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: P1 Kinnan cast Gene Pollinator
+STACK_RESOLVE: Gene Pollinator - Creature 1 / 2
+TURN: Turn 1 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+LAND: P2 Yuriko played Command Tower (210)
+LAND: P2 Yuriko picked {B}
+LAND: P2 Yuriko picked {B}
+LAND: P2 Yuriko picked {B}
+MANA: Command Tower (210) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P2 Yuriko cast Fourth Bridge Prowler
+STACK_RESOLVE: Fourth Bridge Prowler - Creature 1 / 1
+STACK_ADD: P2 Yuriko triggered Fourth Bridge Prowler targeting [Gene Pollinator (143)]
+STACK_RESOLVE: When Fourth Bridge Prowler enters, you may have target creature get -1/-1 until end of turn. (Targeting: [[Gene Pollinator (143)]]) [Zone Changer: Fourth Bridge Prowler (236)]
+TURN: Turn 1 (P3 Sisay)
+PHASE: P3 Sisay's Main phase, precombat
+EFFECT_REPLACED: As Temple Garden enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: P3 Sisay played Temple Garden (385)
+TURN: Turn 2 (P0 BlueFarm)
+PHASE: P0 BlueFarm's Main phase, precombat
+LAND: P0 BlueFarm played Misty Rainforest (52)
+LIFE: Life: P0 BlueFarm 39 > 38
+ZONE_CHANGE: Misty Rainforest (52) was put into Graveyard from Battlefield.
+STACK_ADD: P0 BlueFarm activated Misty Rainforest
+STACK_RESOLVE: Misty Rainforest (52) - P0 BlueFarm searches their library for a Forest or Island card, puts it onto the battlefield, then shuffles.
+TURN: Turn 2 (P1 Kinnan)
+PHASE: P1 Kinnan's Main phase, precombat
+LAND: P1 Kinnan played Boseiju, Who Endures (110)
+MANA: Island (150) - {T}: Add {U}.
+MANA: Boseiju, Who Endures (110) - {T}: Add {G}.
+STACK_ADD: P1 Kinnan cast Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+MANA: Chrome Mox (116) - {T}: Add one mana of any of the exiled card's colors.
+LAND: Gene Pollinator (143) picked {U}
+LAND: Gene Pollinator (143) picked {U}
+LAND: Gene Pollinator (143) picked {U}
+MANA: Gene Pollinator (143) - {T}, Tap an untapped Permanent you control: Add one mana of any color.
+STACK_ADD: P1 Kinnan cast Knacksaw Clique
+STACK_RESOLVE: Knacksaw Clique - Creature 1 / 4
+PHASE: P1 Kinnan's End step
+MANA: Volcanic Island (95) - {T}: Add {U}.
+STACK_ADD: P0 BlueFarm cast Chain of Vapor targeting [Kinnan, Bonder Prodigy (201)]
+EFFECT_REPLACED: If a commander would be put into its owner's hand or library from anywhere, its owner may put it into the command zone instead.
+STACK_RESOLVE: Chain of Vapor (14) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may copy this spell and may choose a new target for that copy. (Targeting: Kinnan, Bonder Prodigy (201))
+TURN: Turn 2 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+EFFECT_REPLACED: As Fell Mire enters, you may pay 3 life. If you don't, it enters tapped.
+LAND: P2 Yuriko played Fell Mire (227)
+LAND: P2 Yuriko picked {U}
+LAND: P2 Yuriko picked {U}
+LAND: P2 Yuriko picked {U}
+MANA: Command Tower (210) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P2 Yuriko cast Sol Ring
+STACK_RESOLVE: Sol Ring
+TURN: Turn 2 (P3 Sisay)
+PHASE: P3 Sisay's Main phase, precombat
+LAND: P3 Sisay played Plains (368)
+MANA: Temple Garden (385) - {T}: Add {G}.
+MANA: Plains (368) - {T}: Add {W}.
+STACK_ADD: P3 Sisay cast Green Sun's Zenith
+STACK_RESOLVE: Green Sun's Zenith (346) - Search your library for a green creature card with mana value X or less, put it onto the battlefield, then shuffle. Shuffle into its owner's library. (X=1)
+TURN: Turn 3 (P0 BlueFarm)
+PHASE: P0 BlueFarm's Main phase, precombat
+MANA: Underground Sea (89) - {T}: Add {B}.
+MANA: Volcanic Island (95) - {T}: Add {R}.
+STACK_ADD: P0 BlueFarm cast Tainted Pact
+STACK_RESOLVE: Tainted Pact (83) - Exile the top card of your library. You may put that card into your hand unless it has the same name as another card exiled this way. Repeat this process until you put a card into your hand or you exile two cards with the same name, whichever comes first.
+TURN: Turn 3 (P1 Kinnan)
+PHASE: P1 Kinnan's Main phase, precombat
+MANA: Island (150) - {T}: Add {U}.
+MANA: Boseiju, Who Endures (110) - {T}: Add {G}.
+MANA: Chrome Mox (116) - {T}: Add one mana of any of the exiled card's colors.
+LAND: Gene Pollinator (143) picked {U}
+LAND: Gene Pollinator (143) picked {U}
+LAND: Gene Pollinator (143) picked {U}
+MANA: Gene Pollinator (143) - {T}, Tap an untapped Permanent you control: Add one mana of any color.
+STACK_ADD: P1 Kinnan cast Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+TURN: Turn 3 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+LAND: P2 Yuriko played Island (246)
+MANA: Fell Mire (227) - {T}: Add {B}.
+MANA: Sol Ring (284) - {T}: Add {C}{C}.
+MANA: Island (246) - {T}: Add {U}.
+STACK_ADD: P2 Yuriko cast Snuff Out targeting [Kinnan, Bonder Prodigy (201)]
+STACK_ADD: P1 Kinnan cast Fierce Guardianship targeting [Destroy target nonblack creature. It can't be regenerated.]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Fierce Guardianship (132) - Counter Snuff Out (283).
+STACK_ADD: P2 Yuriko cast Mox Amber
+STACK_RESOLVE: Mox Amber
+TURN: Turn 3 (P3 Sisay)
+PHASE: P3 Sisay's Main phase, precombat
+MANA: Delighted Halfling (325) - {T}: Add {C}.
+STACK_ADD: P3 Sisay cast Sol Ring
+STACK_RESOLVE: Sol Ring
+MANA: Sol Ring (379) - {T}: Add {C}{C}.
+MANA: Temple Garden (385) - {T}: Add {G}.
+MANA: Plains (368) - {T}: Add {W}.
+STACK_ADD: P3 Sisay cast Captain Sisay
+STACK_RESOLVE: Captain Sisay - Creature 2 / 2
+TURN: Turn 4 (P0 BlueFarm)
+PHASE: P0 BlueFarm's Main phase, precombat
+MANA: Underground Sea (89) - {T}: Add {B}.
+STACK_ADD: P0 BlueFarm cast Dark Ritual
+STACK_RESOLVE: Dark Ritual (19) - P0 BlueFarm adds {B}{B}{B}.
+MANA: Volcanic Island (95) - {T}: Add {U}.
+STACK_ADD: P0 BlueFarm cast Borne Upon a Wind
+STACK_RESOLVE: Borne Upon a Wind (10) - You may cast spells this turn as though they had flash. P0 BlueFarm draws a card.
+TURN: Turn 4 (P1 Kinnan)
+PHASE: P1 Kinnan's Main phase, precombat
+MANA: Island (150) - {T}: Add {U}.
+STACK_ADD: P1 Kinnan activated Paradise Mantle targeting [Knacksaw Clique (152)]
+STACK_RESOLVE: Paradise Mantle (170) - Attach Paradise Mantle (170) to Knacksaw Clique (152).
+MANA: Chrome Mox (116) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Boseiju, Who Endures (110) - {T}: Add {G}.
+LAND: Gene Pollinator (143) picked {U}
+LAND: Gene Pollinator (143) picked {U}
+LAND: Gene Pollinator (143) picked {U}
+MANA: Gene Pollinator (143) - {T}, Tap an untapped Permanent you control: Add one mana of any color.
+LAND: Knacksaw Clique (152) picked {G}
+LAND: Knacksaw Clique (152) picked {G}
+LAND: Knacksaw Clique (152) picked {G}
+MANA: Knacksaw Clique (152) - {T}: Add one mana of any color.
+STACK_ADD: P1 Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (201) - P1 Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_ADD: P1 Kinnan triggered Rok-Tahk, Budding Scientist
+STACK_RESOLVE: When Rok-Tahk enters, create Murf, a legendary 0/1 green Ooze Slug creature token with indestructible. [Zone Changer: Rok-Tahk, Budding Scientist (177)]
+TURN: Turn 4 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+EFFECT_REPLACED: As Agadeem, the Undercrypt enters, you may pay 3 life. If you don't, it enters tapped.
+LAND: P2 Yuriko played Agadeem, the Undercrypt (203)
+MANA: Island (246) - {T}: Add {U}.
+STACK_ADD: P2 Yuriko cast Mothdust Changeling
+STACK_RESOLVE: Mothdust Changeling - Creature 1 / 1
+PHASE: P2 Yuriko's Declare Attackers Step
+COMBAT: P2 Yuriko assigned Fourth Bridge Prowler (236) to attack P0 BlueFarm.
+PHASE: P2 Yuriko's Declare Blockers Step
+COMBAT: P0 BlueFarm didn't block Fourth Bridge Prowler (236).
+LAND: P2 Yuriko picked {U}
+LAND: P2 Yuriko picked {U}
+LAND: P2 Yuriko picked {U}
+MANA: Command Tower (210) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Fell Mire (227) - {T}: Add {B}.
+STACK_ADD: P2 Yuriko activated Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Yuriko, the Tiger's Shadow (302) - Put Yuriko, the Tiger's Shadow (302) onto the battlefield.
+PHASE: P2 Yuriko's Combat Damage Step
+DAMAGE: Yuriko, the Tiger's Shadow (302) deals 1 combat damage to P0 BlueFarm.
+LIFE: Life: P0 BlueFarm 38 > 37
+STACK_ADD: P2 Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, the Tiger's Shadow (302), Damaged: P0 BlueFarm, Amount: 1]
+PHASE: P2 Yuriko's Main phase, postcombat
+MANA: Mox Amber (260) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+STACK_ADD: P2 Yuriko cast Fourth Bridge Prowler
+STACK_RESOLVE: Fourth Bridge Prowler - Creature 1 / 1
+STACK_ADD: P2 Yuriko triggered Fourth Bridge Prowler targeting [Murf (407)]
+STACK_RESOLVE: When Fourth Bridge Prowler enters, you may have target creature get -1/-1 until end of turn. (Targeting: [[Murf (407)]]) [Zone Changer: Fourth Bridge Prowler (236)]
+ZONE_CHANGE: Murf (407) was put into Graveyard from Battlefield.
+TURN: Turn 4 (P3 Sisay)
+PHASE: P3 Sisay's Upkeep step
+STACK_ADD: P3 Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (403) - P3 Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+PHASE: P3 Sisay's Main phase, precombat
+LAND: Delighted Halfling (325) picked {W}
+LAND: Delighted Halfling (325) picked {W}
+LAND: Delighted Halfling (325) picked {W}
+MANA: Delighted Halfling (325) - {T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered.
+MANA: Plains (368) - {T}: Add {W}.
+MANA: Sol Ring (379) - {T}: Add {C}{C}.
+STACK_ADD: P3 Sisay cast Linvala, Keeper of Silence
+STACK_RESOLVE: Linvala, Keeper of Silence - Creature 3 / 4
+MANA: Temple Garden (385) - {T}: Add {G}.
+STACK_ADD: P3 Sisay cast Magus of the Candelabra
+STACK_RESOLVE: Magus of the Candelabra - Creature 1 / 2
+TURN: Turn 5 (P0 BlueFarm)
+PHASE: P0 BlueFarm's Main phase, precombat
+MANA: Underground Sea (89) - {T}: Add {B}.
+STACK_ADD: P0 BlueFarm cast Demonic Consultation
+STACK_RESOLVE: P0 BlueFarm names Badlands (Demonic Consultation (21)).
+STACK_RESOLVE: Demonic Consultation (21) - P0 BlueFarm names a card. P0 BlueFarm exiles the top six cards of their library. P0 BlueFarm exiles cards from their library until they exile a named card. Put that card into their hand and exile all other cards revealed this way.
+LAND: P0 BlueFarm played Badlands (6)
+MANA: Volcanic Island (95) - {T}: Add {U}.
+MANA: Badlands (6) - {T}: Add {B}.
+STACK_ADD: P0 BlueFarm cast Samut, Tyrant of Naktamun
+STACK_RESOLVE: Samut, Tyrant of Naktamun - Creature 2 / 1
+TURN: Turn 5 (P1 Kinnan)
+PHASE: P1 Kinnan's Main phase, precombat
+MANA: Island (150) - {T}: Add {U}.
+MANA: Boseiju, Who Endures (110) - {T}: Add {G}.
+MANA: Chrome Mox (116) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: P1 Kinnan cast Enduring Vitality
+STACK_RESOLVE: Enduring Vitality - Creature 3 / 3
+TURN: Turn 5 (P2 Yuriko)
+PHASE: P2 Yuriko's Declare Attackers Step
+COMBAT: P2 Yuriko assigned Mothdust Changeling (259), Yuriko, the Tiger's Shadow (302) and Fourth Bridge Prowler (236) to attack P0 BlueFarm.
+PHASE: P2 Yuriko's Declare Blockers Step
+COMBAT: P0 BlueFarm didn't block Mothdust Changeling (259). / P0 BlueFarm assigned Samut, Tyrant of Naktamun (73) to block Yuriko, the Tiger's Shadow (302). / P0 BlueFarm didn't block Fourth Bridge Prowler (236).
+PHASE: P2 Yuriko's Combat Damage Step
+DAMAGE: Mothdust Changeling (259) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Yuriko, the Tiger's Shadow (302) deals 1 damage to Samut, Tyrant of Naktamun (73).
+DAMAGE: Fourth Bridge Prowler (236) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Samut, Tyrant of Naktamun (73) deals 2 damage to Yuriko, the Tiger's Shadow (302).
+LIFE: Life: P0 BlueFarm 37 > 35
+ZONE_CHANGE: Samut, Tyrant of Naktamun (73) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: P3 Sisay 40 > 39
+LIFE: Life: P0 BlueFarm 35 > 34
+LIFE: Life: P1 Kinnan 40 > 39
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Mothdust Changeling (259), Damaged: P0 BlueFarm, Amount: 1]
+PHASE: P2 Yuriko's Main phase, postcombat
+LAND: P2 Yuriko played Marsh Flats (250)
+LIFE: Life: P2 Yuriko 40 > 39
+ZONE_CHANGE: Marsh Flats (250) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Yuriko activated Marsh Flats
+STACK_RESOLVE: Marsh Flats (250) - P2 Yuriko searches their library for a Plains or Swamp card, puts it onto the battlefield, then shuffles.
+MANA: Fell Mire (227) - {T}: Add {B}.
+STACK_ADD: P2 Yuriko cast Changeling Outcast
+STACK_RESOLVE: Changeling Outcast - Creature 1 / 1
+MANA: Island (246) - {T}: Add {U}.
+MANA: Sol Ring (284) - {T}: Add {C}{C}.
+MANA: Agadeem, the Undercrypt (203) - {T}: Add {B}.
+MANA: Mox Amber (260) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+STACK_ADD: P2 Yuriko cast Gush
+STACK_RESOLVE: Gush (239) - P2 Yuriko draws two cards.
+TURN: Turn 5 (P3 Sisay)
+PHASE: P3 Sisay's Upkeep step
+MANA: Temple Garden (385) - {T}: Add {G}.
+ZONE_CHANGE: Plains (368) was put into Graveyard from Battlefield.
+STACK_ADD: P3 Sisay cast Crop Rotation
+STACK_RESOLVE: Crop Rotation (323) - P3 Sisay searches their library for a land card, puts it onto the battlefield, then shuffles.
+STACK_ADD: P3 Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (403) - P3 Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+PHASE: P3 Sisay's Main phase, precombat
+LAND: Delighted Halfling (325) picked {G}
+LAND: Delighted Halfling (325) picked {G}
+LAND: Delighted Halfling (325) picked {G}
+MANA: Delighted Halfling (325) - {T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+STACK_ADD: P3 Sisay cast Ashaya, Soul of the Wild
+STACK_RESOLVE: Ashaya, Soul of the Wild - Creature * / *
+MANA: Sol Ring (379) - {T}: Add {C}{C}.
+STACK_ADD: P3 Sisay cast Marvin, Murderous Mimic
+STACK_RESOLVE: Marvin, Murderous Mimic - Creature 2 / 2
+TURN: Turn 6 (P0 BlueFarm)
+PHASE: P0 BlueFarm's Main phase, precombat
+MANA: Volcanic Island (95) - {T}: Add {U}.
+MANA: Underground Sea (89) - {T}: Add {U}.
+MANA: Badlands (6) - {T}: Add {B}.
+STACK_ADD: P0 BlueFarm cast Mnemonic Betrayal
+STACK_RESOLVE: Mnemonic Betrayal (53) - Exile all card from all opponents' graveyards. At the beginning of the next end step, if any of those cards remain exiled, return them to their owner's graveyards. Exile Mnemonic Betrayal (53).
+LIFE: Life: P0 BlueFarm 34 > 30
+STACK_ADD: P0 BlueFarm cast Snuff Out targeting [Ashaya, Soul of the Wild (308)]
+ZONE_CHANGE: Ashaya, Soul of the Wild (308) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Snuff Out (283) - Destroy Ashaya, Soul of the Wild (308). It can't be regenerated.
+STACK_ADD: P0 BlueFarm cast Gush
+STACK_RESOLVE: Gush (239) - P0 BlueFarm draws two cards.
+STACK_ADD: P0 BlueFarm cast Mox Diamond
+DISCARD: P0 BlueFarm discards Volcanic Island (95).
+EFFECT_REPLACED: If Mox Diamond would enter, you may discard a land card instead. If you do, put Mox Diamond onto the battlefield. If you don't, put it into its owner's graveyard.
+STACK_RESOLVE: Mox Diamond
+LAND: P0 BlueFarm played Command Tower (17)
+LAND: P0 BlueFarm picked {W}
+LAND: P0 BlueFarm picked {W}
+LAND: P0 BlueFarm picked {W}
+MANA: Command Tower (17) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P0 BlueFarm cast Esper Sentinel
+STACK_RESOLVE: Esper Sentinel - Creature 1 / 1
+LAND: Mox Diamond (56) picked {R}
+LAND: Mox Diamond (56) picked {R}
+LAND: Mox Diamond (56) picked {R}
+MANA: Mox Diamond (56) - {T}: Add one mana of any color.
+STACK_ADD: P0 BlueFarm cast Gamble
+DISCARD: P0 BlueFarm discards Ad Nauseam (1).
+STACK_RESOLVE: Gamble (35) - P0 BlueFarm searches their library for a card, reveals it, puts it into their hand, then shuffles. P0 BlueFarm discards a card at random. P0 BlueFarm shuffles their library.
+PHASE: P0 BlueFarm's End step
+STACK_ADD: P0 BlueFarm triggered Mnemonic Betrayal
+STACK_RESOLVE: At the beginning of the next end step, if any of those cards remain exiled, return them to their owner's graveyards. ([Fierce Guardianship (132), Snuff Out (283), Marsh Flats (250), Gush (239), Plains (368), Crop Rotation (323)]) [Phase: P0 BlueFarm]
+TURN: Turn 6 (P1 Kinnan)
+PHASE: P1 Kinnan's Main phase, precombat
+MANA: Chrome Mox (116) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: P1 Kinnan cast Marvin, Murderous Mimic
+STACK_RESOLVE: Marvin, Murderous Mimic - Creature 2 / 2
+PHASE: P1 Kinnan's Declare Attackers Step
+COMBAT: P1 Kinnan assigned Rok-Tahk, Budding Scientist (177) and Enduring Vitality (130) to attack P3 Sisay.
+PHASE: P1 Kinnan's Declare Blockers Step
+COMBAT: P3 Sisay assigned Marvin, Murderous Mimic (361) to block Rok-Tahk, Budding Scientist (177). / P3 Sisay assigned Linvala, Keeper of Silence (354) to block Enduring Vitality (130).
+PHASE: P1 Kinnan's Combat Damage Step
+DAMAGE: Rok-Tahk, Budding Scientist (177) deals 5 damage to Marvin, Murderous Mimic (361).
+DAMAGE: Enduring Vitality (130) deals 3 damage to Linvala, Keeper of Silence (354).
+DAMAGE: Marvin, Murderous Mimic (361) deals 2 damage to Rok-Tahk, Budding Scientist (177).
+DAMAGE: Linvala, Keeper of Silence (354) deals 3 damage to Enduring Vitality (130).
+ZONE_CHANGE: Enduring Vitality (130) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Marvin, Murderous Mimic (361) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Kinnan triggered Enduring Vitality
+STACK_RESOLVE: When Enduring Vitality dies, if it was a creature, return it to the battlefield under its owner's control. It's an enchantment. (It's not a creature.) [Zone Changer: Enduring Vitality (130)]
+TURN: Turn 6 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+LAND: P2 Yuriko played Prismatic Vista (268)
+MANA: Fell Mire (227) - {T}: Add {B}.
+STACK_ADD: P2 Yuriko cast Imperial Seal
+STACK_ADD: P0 BlueFarm triggered Esper Sentinel
+MANA: Agadeem, the Undercrypt (203) - {T}: Add {B}.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Imperial Seal (242), Activator: P2 Yuriko, SpellAbility: Search your library for a card, then shuffle and put that card on top. You lose 2 life. ]
+LIFE: Life: P2 Yuriko 39 > 37
+STACK_RESOLVE: Imperial Seal (242) - P2 Yuriko searches their library for a card, reveals it, puts it, then shuffles. P2 Yuriko loses 2 life.
+PHASE: P2 Yuriko's Declare Attackers Step
+COMBAT: P2 Yuriko assigned Changeling Outcast (207), Yuriko, the Tiger's Shadow (302), Fourth Bridge Prowler (236) and Mothdust Changeling (259) to attack P0 BlueFarm.
+PHASE: P2 Yuriko's Declare Blockers Step
+COMBAT: P0 BlueFarm didn't block Changeling Outcast (207). / P0 BlueFarm assigned Esper Sentinel (25) to block Yuriko, the Tiger's Shadow (302). / P0 BlueFarm didn't block Fourth Bridge Prowler (236). / P0 BlueFarm didn't block Mothdust Changeling (259).
+PHASE: P2 Yuriko's Combat Damage Step
+DAMAGE: Changeling Outcast (207) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Yuriko, the Tiger's Shadow (302) deals 1 damage to Esper Sentinel (25).
+DAMAGE: Fourth Bridge Prowler (236) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Mothdust Changeling (259) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Esper Sentinel (25) deals 1 damage to Yuriko, the Tiger's Shadow (302).
+LIFE: Life: P0 BlueFarm 30 > 27
+ZONE_CHANGE: Esper Sentinel (25) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_ADD: P2 Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: P3 Sisay 39 > 38
+LIFE: Life: P0 BlueFarm 27 > 26
+LIFE: Life: P1 Kinnan 39 > 38
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Changeling Outcast (207), Damaged: P0 BlueFarm, Amount: 1]
+LIFE: Life: P3 Sisay 38 > 34
+LIFE: Life: P0 BlueFarm 26 > 22
+LIFE: Life: P1 Kinnan 38 > 34
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Mothdust Changeling (259), Damaged: P0 BlueFarm, Amount: 1]
+PHASE: P2 Yuriko's Main phase, postcombat
+MANA: Island (246) - {T}: Add {U}.
+MANA: Mox Amber (260) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+STACK_ADD: P2 Yuriko cast Thassa's Oracle
+STACK_RESOLVE: Thassa's Oracle - Creature 1 / 3
+STACK_ADD: P2 Yuriko triggered Thassa's Oracle
+MANA: Underground Sea (295) - {T}: Add {B}.
+STACK_ADD: P2 Yuriko cast Demonic Consultation
+STACK_ADD: P1 Kinnan cast Pact of Negation targeting [Choose a card name. Exile the top six cards of your library, then reveal cards from the top of your library until you reveal a card with the chosen name. Put that card into your hand and exile all other cards revealed this way.  ]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Pact of Negation (169) - Counter Demonic Consultation (217). At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game.
+STACK_RESOLVE: When Thassa's Oracle enters, look at the top X cards of your library, where X is your devotion to blue. Put up to one of them on top of your library and the rest on the bottom of your library in a random order. If X is greater than or equal to the number of cards in your library, you win the game. [Zone Changer: Thassa's Oracle (292)]
+LAND: P2 Yuriko picked {U}
+LAND: P2 Yuriko picked {U}
+LAND: P2 Yuriko picked {U}
+MANA: Command Tower (210) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Sol Ring (284) - {T}: Add {C}{C}.
+STACK_ADD: P2 Yuriko cast Rhystic Study
+STACK_RESOLVE: Rhystic Study
+TURN: Turn 6 (P3 Sisay)
+PHASE: P3 Sisay's Upkeep step
+STACK_ADD: P3 Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (403) - P3 Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+PHASE: P3 Sisay's Main phase, precombat
+LAND: Delighted Halfling (325) picked {W}
+LAND: Delighted Halfling (325) picked {W}
+LAND: Delighted Halfling (325) picked {W}
+MANA: Delighted Halfling (325) - {T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+STACK_ADD: P3 Sisay cast Kutzil, Malamet Exemplar
+STACK_ADD: P2 Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Kutzil, Malamet Exemplar (351), Activator: P3 Sisay, SpellAbility: Kutzil, Malamet Exemplar - Creature 3 / 3]
+STACK_RESOLVE: Kutzil, Malamet Exemplar - Creature 3 / 3
+MANA: Temple Garden (385) - {T}: Add {W}.
+STACK_ADD: P3 Sisay cast Tataru Taru
+STACK_ADD: P2 Yuriko triggered Rhystic Study
+MANA: Sol Ring (379) - {T}: Add {C}{C}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Tataru Taru (384), Activator: P3 Sisay, SpellAbility: Tataru Taru - Creature 0 / 3]
+STACK_RESOLVE: Tataru Taru - Creature 0 / 3
+STACK_ADD: P3 Sisay triggered Tataru Taru
+STACK_RESOLVE: When Tataru Taru enters, you draw a card and target opponent may draw a card. (Targeting: [[P0 BlueFarm]]) [Zone Changer: Tataru Taru (384)]
+STACK_ADD: P3 Sisay triggered Tataru Taru
+STACK_RESOLVE: Scions' Secretary — Whenever an opponent draws a card, if it isn't that player's turn, create a tapped Treasure token. This ability triggers only once each turn. [Player: P0 BlueFarm]
+TURN: Turn 7 (P0 BlueFarm)
+PHASE: P0 BlueFarm's Main phase, precombat
+LAND: P0 BlueFarm played Underground Sea (89)
+LAND: Mox Diamond (56) picked {B}
+LAND: Mox Diamond (56) picked {B}
+LAND: Mox Diamond (56) picked {B}
+MANA: Mox Diamond (56) - {T}: Add one mana of any color.
+STACK_ADD: P0 BlueFarm cast Mana Vault
+STACK_ADD: P2 Yuriko triggered Rhystic Study
+MANA: Badlands (6) - {T}: Add {B}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Mana Vault (49), Activator: P0 BlueFarm, SpellAbility: Mana Vault]
+STACK_RESOLVE: Mana Vault
+LAND: P0 BlueFarm picked {U}
+LAND: P0 BlueFarm picked {U}
+LAND: P0 BlueFarm picked {U}
+MANA: Command Tower (17) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Underground Sea (89) - {T}: Add {U}.
+MANA: Mana Vault (49) - {T}: Add {C}{C}{C}.
+MANA: Mana Vault (49) - {T}: Add {C}{C}{C}.
+MANA: Underground Sea (89) - {T}: Add {U}.
+LAND: P0 BlueFarm picked {R}
+LAND: P0 BlueFarm picked {R}
+LAND: P0 BlueFarm picked {R}
+MANA: Command Tower (17) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P0 BlueFarm cast Kraum, Ludevic's Opus
+STACK_ADD: P2 Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Kraum, Ludevic's Opus (99), Activator: P0 BlueFarm, SpellAbility: Kraum, Ludevic's Opus - Creature 4 / 4]
+STACK_ADD: P3 Sisay triggered Tataru Taru
+STACK_RESOLVE: Scions' Secretary — Whenever an opponent draws a card, if it isn't that player's turn, create a tapped Treasure token. This ability triggers only once each turn. [Player: P2 Yuriko]
+STACK_RESOLVE: Kraum, Ludevic's Opus - Creature 4 / 4
+TURN: Turn 7 (P1 Kinnan)
+PHASE: P1 Kinnan's Upkeep step
+STACK_ADD: P1 Kinnan triggered Pact of Negation
+STACK_RESOLVE: At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game. [Phase: P1 Kinnan]
+TURN: Turn 7 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+LIFE: Life: P2 Yuriko 37 > 36
+ZONE_CHANGE: Prismatic Vista (268) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Yuriko activated Prismatic Vista
+STACK_RESOLVE: Prismatic Vista (268) - P2 Yuriko searches their library for a basic land card, puts it onto the battlefield, then shuffles.
+PHASE: P2 Yuriko's Declare Attackers Step
+COMBAT: P2 Yuriko assigned Changeling Outcast (207) and Mothdust Changeling (259) to attack P0 BlueFarm.
+PHASE: P2 Yuriko's Declare Blockers Step
+COMBAT: P0 BlueFarm didn't block Changeling Outcast (207). / P0 BlueFarm assigned Kraum, Ludevic's Opus (99) to block Mothdust Changeling (259).
+PHASE: P2 Yuriko's Combat Damage Step
+DAMAGE: Changeling Outcast (207) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Mothdust Changeling (259) deals 1 damage to Kraum, Ludevic's Opus (99).
+DAMAGE: Kraum, Ludevic's Opus (99) deals 4 damage to Mothdust Changeling (259).
+LIFE: Life: P0 BlueFarm 22 > 21
+ZONE_CHANGE: Mothdust Changeling (259) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: P3 Sisay 34 > 31
+LIFE: Life: P0 BlueFarm 21 > 18
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Changeling Outcast (207), Damaged: P0 BlueFarm, Amount: 1]
+PHASE: P2 Yuriko's Main phase, postcombat
+MANA: Island (246) - {T}: Add {U}.
+MANA: Mox Amber (260) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+MANA: Sol Ring (284) - {T}: Add {C}{C}.
+STACK_ADD: P2 Yuriko cast Sink into Stupor targeting [Captain Sisay (403)]
+EFFECT_REPLACED: If a commander would be put into its owner's hand or library from anywhere, its owner may put it into the command zone instead.
+STACK_RESOLVE: Sink into Stupor (279) - Return Captain Sisay (403) to its owner's hand.
+MANA: Snow-Covered Island (281) - {T}: Add {U}.
+MANA: Fell Mire (227) - {T}: Add {B}.
+MANA: Agadeem, the Undercrypt (203) - {T}: Add {B}.
+STACK_ADD: P2 Yuriko cast Wonder
+STACK_ADD: P0 BlueFarm triggered Kraum, Ludevic's Opus
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Wonder (300), Activator: P2 Yuriko, SpellAbility: Wonder - Creature 2 / 2]
+STACK_ADD: P3 Sisay triggered Tataru Taru
+STACK_RESOLVE: Scions' Secretary — Whenever an opponent draws a card, if it isn't that player's turn, create a tapped Treasure token. This ability triggers only once each turn. [Player: P0 BlueFarm]
+STACK_RESOLVE: Wonder - Creature 2 / 2
+TURN: Turn 7 (P3 Sisay)
+PHASE: P3 Sisay's Main phase, precombat
+MANA: Temple Garden (385) - {T}: Add {G}.
+STACK_ADD: P3 Sisay cast Avacyn's Pilgrim
+STACK_ADD: P2 Yuriko triggered Rhystic Study
+MANA: Sol Ring (379) - {T}: Add {C}{C}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Avacyn's Pilgrim (309), Activator: P3 Sisay, SpellAbility: Avacyn's Pilgrim - Creature 1 / 1]
+STACK_RESOLVE: Avacyn's Pilgrim - Creature 1 / 1
+LAND: Delighted Halfling (325) picked {W}
+LAND: Delighted Halfling (325) picked {W}
+MANA: Delighted Halfling (325) - {T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered.
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+STACK_ADD: P3 Sisay cast Captain Sisay
+STACK_ADD: P0 BlueFarm triggered Kraum, Ludevic's Opus
+STACK_ADD: P2 Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Captain Sisay (403), Activator: P3 Sisay, SpellAbility: Captain Sisay - Creature 2 / 2]
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Captain Sisay (403), Activator: P3 Sisay, SpellAbility: Captain Sisay - Creature 2 / 2]
+STACK_ADD: P3 Sisay triggered Tataru Taru
+STACK_RESOLVE: Scions' Secretary — Whenever an opponent draws a card, if it isn't that player's turn, create a tapped Treasure token. This ability triggers only once each turn. [Player: P0 BlueFarm]
+STACK_RESOLVE: Captain Sisay - Creature 2 / 2
+TURN: Turn 8 (P0 BlueFarm)
+PHASE: P0 BlueFarm's Upkeep step
+STACK_ADD: P0 BlueFarm triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P0 BlueFarm]
+PHASE: P0 BlueFarm's Draw step
+STACK_ADD: P0 BlueFarm triggered Mana Vault
+DAMAGE: Mana Vault (49) deals 1 non-combat damage to P0 BlueFarm.
+LIFE: Life: P0 BlueFarm 18 > 17
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: P0 BlueFarm]
+PHASE: P0 BlueFarm's Main phase, precombat
+LAND: P0 BlueFarm played Bloodstained Mire (9)
+LIFE: Life: P0 BlueFarm 17 > 16
+ZONE_CHANGE: Bloodstained Mire (9) was put into Graveyard from Battlefield.
+STACK_ADD: P0 BlueFarm activated Bloodstained Mire
+STACK_RESOLVE: Bloodstained Mire (9) - P0 BlueFarm searches their library for a Swamp or Mountain card, puts it onto the battlefield, then shuffles.
+STACK_ADD: P0 BlueFarm cast Rograkh, Son of Rohgahh
+STACK_ADD: P2 Yuriko triggered Rhystic Study
+MANA: Badlands (6) - {T}: Add {B}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Rograkh, Son of Rohgahh (72), Activator: P0 BlueFarm, SpellAbility: Rograkh, Son of Rohgahh - Creature 0 / 1]
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+MANA: Scrubland (75) - {T}: Add {W}.
+MANA: Underground Sea (89) - {T}: Add {B}.
+LAND: Mox Diamond (56) picked {W}
+LAND: Mox Diamond (56) picked {W}
+MANA: Mox Diamond (56) - {T}: Add one mana of any color.
+STACK_ADD: P0 BlueFarm cast Tymna the Weaver
+STACK_ADD: P2 Yuriko triggered Rhystic Study
+LAND: P0 BlueFarm picked {W}
+LAND: P0 BlueFarm picked {W}
+MANA: Command Tower (17) - {T}: Add one mana of any color in your commander's color identity.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Tymna the Weaver (101), Activator: P0 BlueFarm, SpellAbility: Tymna the Weaver - Creature 2 / 2]
+STACK_RESOLVE: Tymna the Weaver - Creature 2 / 2
+PHASE: P0 BlueFarm's Main phase, postcombat
+STACK_ADD: P0 BlueFarm triggered Tymna the Weaver
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: P0 BlueFarm]
+TURN: Turn 8 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+LIFE: Life: P2 Yuriko 36 > 34
+DISCARD: P2 Yuriko discards Street Wraith (287).
+STACK_ADD: P2 Yuriko activated Street Wraith
+STACK_RESOLVE: Street Wraith (287) - P2 Yuriko draws a card.
+PHASE: P2 Yuriko's Declare Attackers Step
+COMBAT: P2 Yuriko assigned Changeling Outcast (207) to attack P0 BlueFarm.
+PHASE: P2 Yuriko's Declare Blockers Step
+COMBAT: P0 BlueFarm didn't block Changeling Outcast (207).
+PHASE: P2 Yuriko's Combat Damage Step
+DAMAGE: Changeling Outcast (207) deals 1 combat damage to P0 BlueFarm.
+LIFE: Life: P0 BlueFarm 16 > 15
+STACK_ADD: P2 Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: P3 Sisay 31 > 24
+LIFE: Life: P0 BlueFarm 15 > 8
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Changeling Outcast (207), Damaged: P0 BlueFarm, Amount: 1]
+PHASE: P2 Yuriko's Main phase, postcombat
+STACK_ADD: P2 Yuriko cast Submerge targeting [Captain Sisay (403)]
+ZONE_CHANGE: Treasure Token (415) was put into Graveyard from Battlefield.
+LAND: Treasure Token (415) picked {W}
+LAND: Treasure Token (415) picked {W}
+MANA: Treasure Token (415) - {T}, Sacrifice this token: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (417) was put into Graveyard from Battlefield.
+LAND: Treasure Token (417) picked {W}
+LAND: Treasure Token (417) picked {W}
+MANA: Treasure Token (417) - {T}, Sacrifice this token: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (419) was put into Graveyard from Battlefield.
+LAND: Treasure Token (419) picked {W}
+LAND: Treasure Token (419) picked {W}
+MANA: Treasure Token (419) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: P3 Sisay cast Aven Interrupter
+STACK_ADD: P2 Yuriko triggered Rhystic Study
+MANA: Island (246) - {T}: Add {U}.
+MANA: Mox Amber (260) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+MANA: Sol Ring (284) - {T}: Add {C}{C}.
+STACK_ADD: P2 Yuriko cast Mindbreak Trap targeting [Aven Interrupter - Creature 2 / 2]
+STACK_ADD: P0 BlueFarm triggered Kraum, Ludevic's Opus
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Mindbreak Trap (253), Activator: P2 Yuriko, SpellAbility: Exile any number of target spells.]
+STACK_ADD: P3 Sisay triggered Tataru Taru
+STACK_RESOLVE: Scions' Secretary — Whenever an opponent draws a card, if it isn't that player's turn, create a tapped Treasure token. This ability triggers only once each turn. [Player: P0 BlueFarm]
+STACK_RESOLVE: Mindbreak Trap (253) - Exile any number of target spells. (Targeting: Aven Interrupter (310))
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Aven Interrupter (310), Activator: P3 Sisay, SpellAbility: Aven Interrupter - Creature 2 / 2]
+EFFECT_REPLACED: If a commander would be put into its owner's hand or library from anywhere, its owner may put it into the command zone instead.
+STACK_RESOLVE: Submerge (288) - Put Captain Sisay (403) on top of its owner's library.
+MANA: Snow-Covered Island (281) - {T}: Add {U}.
+MANA: Fell Mire (227) - {T}: Add {B}.
+STACK_ADD: P2 Yuriko cast Fblthp, Impossibly Lost
+STACK_RESOLVE: Fblthp, Impossibly Lost - Creature 1 / 1
+TURN: Turn 8 (P3 Sisay)
+PHASE: P3 Sisay's Main phase, postcombat
+MANA: Avacyn's Pilgrim (309) - {T}: Add {W}.
+ZONE_CHANGE: Treasure Token (422) was put into Graveyard from Battlefield.
+LAND: Treasure Token (422) picked {W}
+LAND: Treasure Token (422) picked {W}
+MANA: Treasure Token (422) - {T}, Sacrifice this token: Add one mana of any color.
+MANA: Sol Ring (379) - {T}: Add {C}{C}.
+STACK_ADD: P3 Sisay cast White Plume Adventurer
+STACK_ADD: P2 Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: White Plume Adventurer (395), Activator: P3 Sisay, SpellAbility: White Plume Adventurer - Creature 3 / 3]
+STACK_RESOLVE: White Plume Adventurer - Creature 3 / 3
+STACK_ADD: P3 Sisay triggered White Plume Adventurer
+STACK_RESOLVE: When White Plume Adventurer enters, you take the initiative. [Zone Changer: White Plume Adventurer (395)]
+STACK_ADD: P3 Sisay triggered The Initiative
+STACK_RESOLVE: Whenever you take the initiative and at the beginning of your upkeep, venture into Undercity. (If you're in a dungeon, advance to the next room. If not, enter Undercity. You can take the initiative even if you already have it.) [Player: P3 Sisay, ]
+STACK_ADD: P3 Sisay triggered Undercity
+STACK_RESOLVE: Secret Entrance — Search your library for a basic land card, reveal it, put it into your hand, then shuffle.  (Leads to: Forge, Lost Well) [Room: Secret Entrance]
+LAND: P3 Sisay played Snow-Covered Plains (378)
+TURN: Turn 9 (P0 BlueFarm)
+PHASE: P0 BlueFarm's Upkeep step
+STACK_ADD: P0 BlueFarm triggered Mana Vault
+STACK_ADD: P3 Sisay triggered White Plume Adventurer
+STACK_RESOLVE: At the beginning of each opponent's upkeep, untap a creature you control. If you've completed a dungeon, untap all creatures you control instead. [Phase: P0 BlueFarm]
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P0 BlueFarm]
+PHASE: P0 BlueFarm's Draw step
+STACK_ADD: P0 BlueFarm triggered Mana Vault
+DAMAGE: Mana Vault (49) deals 1 non-combat damage to P0 BlueFarm.
+LIFE: Life: P0 BlueFarm 8 > 7
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: P0 BlueFarm]
+PHASE: P0 BlueFarm's Main phase, precombat
+MANA: Scrubland (75) - {T}: Add {W}.
+MANA: Badlands (6) - {T}: Add {B}.
+STACK_ADD: P0 BlueFarm cast Voice of Victory
+STACK_ADD: P2 Yuriko triggered Rhystic Study
+LIFE: Life: P2 Yuriko 34 > 33
+STACK_ADD: P2 Yuriko cast Force of Will targeting [Voice of Victory - Creature 1 / 3]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Force of Will (235) - Counter Voice of Victory (94).
+MANA: Underground Sea (89) - {T}: Add {B}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Voice of Victory (94), Activator: P0 BlueFarm, SpellAbility: Voice of Victory - Creature 1 / 3]
+LAND: Mox Diamond (56) picked {W}
+LAND: Mox Diamond (56) picked {W}
+MANA: Mox Diamond (56) - {T}: Add one mana of any color.
+LAND: P0 BlueFarm picked {U}
+LAND: P0 BlueFarm picked {U}
+MANA: Command Tower (17) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P0 BlueFarm cast Arcane Signet
+STACK_ADD: P2 Yuriko triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Arcane Signet (4), Activator: P0 BlueFarm, SpellAbility: Arcane Signet]
+STACK_ADD: P3 Sisay triggered Tataru Taru
+STACK_RESOLVE: Scions' Secretary — Whenever an opponent draws a card, if it isn't that player's turn, create a tapped Treasure token. This ability triggers only once each turn. [Player: P2 Yuriko]
+STACK_RESOLVE: Arcane Signet
+PHASE: P0 BlueFarm's Main phase, postcombat
+STACK_ADD: P0 BlueFarm triggered Tymna the Weaver
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: P0 BlueFarm]
+PHASE: P0 BlueFarm's End step
+STACK_ADD: P3 Sisay cast Chord of Calling
+STACK_ADD: P2 Yuriko triggered Rhystic Study
+MANA: Temple Garden (385) - {T}: Add {G}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Chord of Calling (320), Activator: P3 Sisay, SpellAbility: Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle.]
+STACK_RESOLVE: Chord of Calling (320) - Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle. (X=4)
+MANA: Gaea's Cradle (341) - {T}: Add {G} for each creature you control.
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [White Plume Adventurer (395)]
+ZONE_CHANGE: White Plume Adventurer (395) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile White Plume Adventurer (395). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered White Plume Adventurer
+STACK_RESOLVE: When White Plume Adventurer enters, you take the initiative. [Zone Changer: White Plume Adventurer (395)]
+STACK_ADD: P3 Sisay triggered The Initiative
+STACK_RESOLVE: Whenever you take the initiative and at the beginning of your upkeep, venture into Undercity. (If you're in a dungeon, advance to the next room. If not, enter Undercity. You can take the initiative even if you already have it.) [Player: P3 Sisay, ]
+STACK_ADD: P3 Sisay triggered Undercity targeting [Linvala, Keeper of Silence (354)]
+STACK_RESOLVE: Forge — Put two +1/+1 counters on target creature.  (Leads to: Trap!, Arena) (Targeting: [[Linvala, Keeper of Silence (354)]]) [Room: Forge]
+STACK_ADD: P3 Sisay activated Emiel the Blessed targeting [White Plume Adventurer (395)]
+ZONE_CHANGE: White Plume Adventurer (395) was put into Exile from Battlefield.
+STACK_RESOLVE: Emiel the Blessed (331) - Exile White Plume Adventurer (395). P3 Sisay puts from their all onto the battlefield.
+STACK_ADD: P3 Sisay triggered Emiel the Blessed
+STACK_ADD: P3 Sisay triggered White Plume Adventurer
+STACK_RESOLVE: When White Plume Adventurer enters, you take the initiative. [Zone Changer: White Plume Adventurer (395)]
+STACK_ADD: P3 Sisay triggered The Initiative
+STACK_RESOLVE: Whenever you take the initiative and at the beginning of your upkeep, venture into Undercity. (If you're in a dungeon, advance to the next room. If not, enter Undercity. You can take the initiative even if you already have it.) [Player: P3 Sisay, ]
+STACK_ADD: P3 Sisay triggered Undercity targeting [P0 BlueFarm]
+LIFE: Life: P0 BlueFarm 7 > 2
+STACK_RESOLVE: Trap! — Target player loses 5 life.  (Leads to: Archive) (Targeting: [[P0 BlueFarm]]) [Room: Trap!]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: White Plume Adventurer (395)]
+STACK_RESOLVE: Whenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. [Zone Changer: White Plume Adventurer (395)]
+TURN: Turn 9 (P2 Yuriko)
+PHASE: P2 Yuriko's Upkeep step
+STACK_ADD: P3 Sisay triggered White Plume Adventurer
+STACK_RESOLVE: At the beginning of each opponent's upkeep, untap a creature you control. If you've completed a dungeon, untap all creatures you control instead. [Phase: P2 Yuriko]
+PHASE: P2 Yuriko's Main phase, precombat
+MANA: Fell Mire (227) - {T}: Add {B}.
+MANA: Agadeem, the Undercrypt (203) - {T}: Add {B}.
+MANA: Underground Sea (295) - {T}: Add {B}.
+STACK_ADD: P2 Yuriko cast Doomsday
+LIFE: Life: P2 Yuriko 33 > 16
+STACK_RESOLVE: Doomsday (221) - P2 Yuriko puts five cards from their graveyard or their library into their library. Look at the top 5 cards of P2 Yuriko's library. Then put them back in any order. P2 Yuriko loses 8 life.
+PHASE: P2 Yuriko's Declare Attackers Step
+COMBAT: P2 Yuriko assigned Changeling Outcast (207), Fourth Bridge Prowler (236), Thassa's Oracle (292), Wonder (300) and Fblthp, Impossibly Lost (226) to attack P0 BlueFarm.
+PHASE: P2 Yuriko's Declare Blockers Step
+COMBAT: P0 BlueFarm didn't block Changeling Outcast (207). / P0 BlueFarm didn't block Fourth Bridge Prowler (236). / P0 BlueFarm assigned Tymna the Weaver (101) to block Thassa's Oracle (292). / P0 BlueFarm assigned Kraum, Ludevic's Opus (99) to block Wonder (300). / P0 BlueFarm assigned Rograkh, Son of Rohgahh (72) to block Fblthp, Impossibly Lost (226).
+MANA: Island (246) - {T}: Add {U}.
+LAND: P2 Yuriko picked {B}
+LAND: P2 Yuriko picked {B}
+MANA: Command Tower (210) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P2 Yuriko activated Silver-Fur Master
+STACK_RESOLVE: Silver-Fur Master (278) - P2 Yuriko puts Silver-Fur Master (278) from their hand onto the battlefield tapped and attacking.
+PHASE: P2 Yuriko's Combat Damage Step
+DAMAGE: Changeling Outcast (207) deals 2 combat damage to P0 BlueFarm.
+DAMAGE: Thassa's Oracle (292) deals 1 damage to Tymna the Weaver (101).
+DAMAGE: Wonder (300) deals 2 damage to Kraum, Ludevic's Opus (99).
+DAMAGE: Fblthp, Impossibly Lost (226) deals 1 damage to Rograkh, Son of Rohgahh (72).
+DAMAGE: Silver-Fur Master (278) deals 2 combat damage to P0 BlueFarm.
+DAMAGE: Kraum, Ludevic's Opus (99) deals 4 damage to Wonder (300).
+DAMAGE: Tymna the Weaver (101) deals 2 damage to Thassa's Oracle (292).
+LIFE: Life: P0 BlueFarm 2 > 4
+LIFE: Life: P0 BlueFarm 4 > 0
+ZONE_CHANGE: Wonder (300) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Yuriko triggered Fblthp, Impossibly Lost
+STACK_ADD: P2 Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_ADD: P2 Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: P3 Sisay 24 > 9
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Changeling Outcast (207), Damaged: P0 BlueFarm, Amount: 2]
+LIFE: Life: P3 Sisay 9 > -2
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Silver-Fur Master (278), Damaged: P0 BlueFarm, Amount: 2]
+PLAYER_CONTROL: P0 BlueFarm has restored control over themself
+PLAYER_CONTROL: P1 Kinnan has restored control over themself
+PLAYER_CONTROL: P2 Yuriko has restored control over themself
+PLAYER_CONTROL: P3 Sisay has restored control over themself
+GAME_OUTCOME: Match Duration 29m : 32s
+GAME_OUTCOME: P0 BlueFarm has lost because life total reached 0
+GAME_OUTCOME: P1 Kinnan has lost due to effect of spell 'Pact of Negation'
+GAME_OUTCOME: P2 Yuriko has won because all opponents have lost
+GAME_OUTCOME: P3 Sisay has lost because life total reached 0
+MATCH_RESULTS: P0 BlueFarm: 0 P1 Kinnan: 0 P2 Yuriko: 1 P3 Sisay: 0

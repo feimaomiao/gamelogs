@@ -1,0 +1,724 @@
+MULLIGAN: P0 BlueFarm has mulliganed down to 7 cards.
+MULLIGAN: P1 RogSi has mulliganed down to 7 cards.
+MULLIGAN: P2 RogThras has mulliganed down to 7 cards.
+MULLIGAN: P3 Kinnan has mulliganed down to 7 cards.
+MULLIGAN: P1 RogSi has mulliganed down to 6 cards.
+MULLIGAN: P2 RogThras has mulliganed down to 6 cards.
+MULLIGAN: P2 RogThras has mulliganed down to 5 cards.
+MULLIGAN: P0 BlueFarm has kept a hand of 7 cards
+MULLIGAN: P1 RogSi has kept a hand of 6 cards
+MULLIGAN: P2 RogThras has kept a hand of 5 cards
+MULLIGAN: P3 Kinnan has kept a hand of 7 cards
+TURN: Turn 1 (P0 BlueFarm)
+PHASE: P0 BlueFarm's Main phase, precombat
+LAND: P0 BlueFarm played Underground Sea (89)
+TURN: Turn 1 (P1 RogSi)
+PHASE: P1 RogSi's Main phase, precombat
+LAND: P1 RogSi played Bloodstained Mire (111)
+STACK_ADD: P1 RogSi cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+LIFE: Life: P1 RogSi 40 > 39
+ZONE_CHANGE: Bloodstained Mire (111) was put into Graveyard from Battlefield.
+STACK_ADD: P1 RogSi activated Bloodstained Mire
+STACK_RESOLVE: Bloodstained Mire (111) - P1 RogSi searches their library for a Swamp or Mountain card, puts it onto the battlefield, then shuffles.
+TURN: Turn 1 (P2 RogThras)
+PHASE: P2 RogThras' Main phase, precombat
+LAND: P2 RogThras played Wooded Foothills (300)
+LIFE: Life: P2 RogThras 40 > 39
+ZONE_CHANGE: Wooded Foothills (300) was put into Graveyard from Battlefield.
+STACK_ADD: P2 RogThras activated Wooded Foothills
+STACK_RESOLVE: Wooded Foothills (300) - P2 RogThras searches their library for a Mountain or Forest card, puts it onto the battlefield, then shuffles.
+STACK_ADD: P2 RogThras cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 1 (P3 Kinnan)
+PHASE: P3 Kinnan's Main phase, precombat
+EFFECT_REPLACED: As Breeding Pool enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: P3 Kinnan played Breeding Pool (314)
+STACK_ADD: P3 Kinnan cast Chrome Mox
+STACK_RESOLVE: Chrome Mox
+STACK_ADD: P3 Kinnan triggered Chrome Mox
+STACK_RESOLVE: Imprint — When Chrome Mox enters, you may exile a nonartifact, nonland card from your hand. [Zone Changer: Chrome Mox (318)]
+TURN: Turn 2 (P0 BlueFarm)
+PHASE: P0 BlueFarm's Main phase, precombat
+LAND: P0 BlueFarm played Ancient Tomb (3)
+MANA: Underground Sea (89) - {T}: Add {U}.
+DAMAGE: Ancient Tomb (3) deals 2 non-combat damage to P0 BlueFarm.
+LIFE: Life: P0 BlueFarm 40 > 38
+MANA: Ancient Tomb (3) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+STACK_ADD: P0 BlueFarm cast Rhystic Study
+MANA: Badlands (107) - {T}: Add {R}.
+STACK_ADD: P1 RogSi cast Pyroblast
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Pyroblast (171) - Counter target spell if it's blue. (Targeting: Rhystic Study (70))
+TURN: Turn 2 (P1 RogSi)
+PHASE: P1 RogSi's Main phase, precombat
+LAND: P1 RogSi played City of Brass (117)
+MANA: Badlands (107) - {T}: Add {R}.
+LAND: City of Brass (117) picked {U}
+LAND: City of Brass (117) picked {U}
+LAND: City of Brass (117) picked {U}
+MANA: City of Brass (117) - {T}: Add one mana of any color.
+STACK_ADD: P1 RogSi cast Geist of Saint Thalia
+STACK_ADD: P1 RogSi triggered City of Brass
+DAMAGE: City of Brass (117) deals 1 non-combat damage to P1 RogSi.
+LIFE: Life: P1 RogSi 39 > 38
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (117)]
+STACK_RESOLVE: Geist of Saint Thalia - Creature 1 / 2
+TURN: Turn 2 (P2 RogThras)
+PHASE: P2 RogThras' Main phase, precombat
+LAND: P2 RogThras played Volcanic Island (298)
+MANA: Tropical Island (292) - {T}: Add {G}.
+MANA: Volcanic Island (298) - {T}: Add {R}.
+STACK_ADD: P2 RogThras cast Badgermole Cub
+STACK_RESOLVE: Badgermole Cub - Creature 2 / 2
+STACK_ADD: P2 RogThras triggered Badgermole Cub targeting [Volcanic Island (298)]
+STACK_RESOLVE: When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Volcanic Island (298)]]) [Zone Changer: Badgermole Cub (204)]
+TURN: Turn 2 (P3 Kinnan)
+PHASE: P3 Kinnan's Main phase, precombat
+LAND: P3 Kinnan played Command Tower (324)
+LAND: P3 Kinnan picked {U}
+LAND: P3 Kinnan picked {U}
+LAND: P3 Kinnan picked {U}
+MANA: Command Tower (324) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Breeding Pool (314) - {T}: Add {U}.
+MANA: Breeding Pool (314) - {T}: Add {G}.
+LAND: P3 Kinnan picked {U}
+LAND: P3 Kinnan picked {U}
+LAND: P3 Kinnan picked {U}
+MANA: Command Tower (324) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P3 Kinnan cast Kinnan, Bonder Prodigy
+STACK_ADD: P1 RogSi cast Disrupting Shoal targeting [Kinnan, Bonder Prodigy - Creature 2 / 2]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Disrupting Shoal (129) - Counter Kinnan, Bonder Prodigy (403). (X=2)
+TURN: Turn 3 (P0 BlueFarm)
+PHASE: P0 BlueFarm's Main phase, precombat
+LAND: P0 BlueFarm played Spire of Industry (82)
+TURN: Turn 3 (P1 RogSi)
+PHASE: P1 RogSi's Declare Attackers Step
+COMBAT: P1 RogSi assigned Geist of Saint Thalia (141) to attack P0 BlueFarm.
+PHASE: P1 RogSi's Declare Blockers Step
+COMBAT: P0 BlueFarm didn't block Geist of Saint Thalia (141).
+PHASE: P1 RogSi's Combat Damage Step
+DAMAGE: Geist of Saint Thalia (141) deals 1 combat damage to P0 BlueFarm.
+LIFE: Life: P0 BlueFarm 38 > 37
+PHASE: P1 RogSi's Main phase, postcombat
+LAND: City of Brass (117) picked {U}
+LAND: City of Brass (117) picked {U}
+LAND: City of Brass (117) picked {U}
+MANA: City of Brass (117) - {T}: Add one mana of any color.
+STACK_ADD: P1 RogSi cast Borne Upon a Wind
+STACK_ADD: P1 RogSi triggered City of Brass
+DAMAGE: City of Brass (117) deals 1 non-combat damage to P1 RogSi.
+LIFE: Life: P1 RogSi 38 > 37
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (117)]
+STACK_RESOLVE: Borne Upon a Wind (112) - You may cast spells this turn as though they had flash. P1 RogSi draws a card.
+LAND: P1 RogSi played Verdant Catacombs (193)
+LIFE: Life: P1 RogSi 37 > 36
+ZONE_CHANGE: Verdant Catacombs (193) was put into Graveyard from Battlefield.
+STACK_ADD: P1 RogSi activated Verdant Catacombs
+STACK_RESOLVE: Verdant Catacombs (193) - P1 RogSi searches their library for a Swamp or Forest card, puts it onto the battlefield, then shuffles.
+TURN: Turn 3 (P2 RogThras)
+PHASE: P2 RogThras' Main phase, precombat
+LAND: P2 RogThras played Flooded Strand (235)
+LIFE: Life: P2 RogThras 39 > 38
+ZONE_CHANGE: Flooded Strand (235) was put into Graveyard from Battlefield.
+STACK_ADD: P2 RogThras activated Flooded Strand
+STACK_RESOLVE: Flooded Strand (235) - P2 RogThras searches their library for a Plains or Island card, puts it onto the battlefield, then shuffles.
+MANA: Volcanic Island (298) - {T}: Add {U}.
+MANA: Island (246) - {T}: Add {U}.
+STACK_ADD: P2 RogThras cast Formidable Speaker
+STACK_RESOLVE: Formidable Speaker - Creature 2 / 4
+STACK_ADD: P2 RogThras triggered Formidable Speaker
+DISCARD: P2 RogThras discards Carnivorous Cultivator (212).
+STACK_RESOLVE: When this creature enters, you may discard a card. If you do, search your library for a creature card, reveal it, put it into your hand, then shuffle. [Zone Changer: Formidable Speaker (239)]
+TURN: Turn 3 (P3 Kinnan)
+PHASE: P3 Kinnan's Main phase, precombat
+LAND: P3 Kinnan played Misty Rainforest (364)
+LIFE: Life: P3 Kinnan 40 > 39
+ZONE_CHANGE: Misty Rainforest (364) was put into Graveyard from Battlefield.
+STACK_ADD: P3 Kinnan activated Misty Rainforest
+STACK_RESOLVE: Misty Rainforest (364) - P3 Kinnan searches their library for a Forest or Island card, puts it onto the battlefield, then shuffles.
+MANA: Breeding Pool (314) - {T}: Add {G}.
+MANA: Tropical Island (393) - {T}: Add {U}.
+LAND: P3 Kinnan picked {U}
+LAND: P3 Kinnan picked {U}
+LAND: P3 Kinnan picked {U}
+MANA: Command Tower (324) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Chrome Mox (318) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: P3 Kinnan cast Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+PHASE: P3 Kinnan's End step
+MANA: Underground Sea (89) - {T}: Add {B}.
+STACK_ADD: P0 BlueFarm cast Vampiric Tutor
+LIFE: Life: P0 BlueFarm 37 > 35
+STACK_RESOLVE: Vampiric Tutor (92) - P0 BlueFarm searches their library for a card, reveals it, puts it, then shuffles. P0 BlueFarm loses 2 life.
+TURN: Turn 4 (P0 BlueFarm)
+PHASE: P0 BlueFarm's Main phase, precombat
+DAMAGE: Ancient Tomb (3) deals 2 non-combat damage to P0 BlueFarm.
+LIFE: Life: P0 BlueFarm 35 > 33
+MANA: Ancient Tomb (3) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+STACK_ADD: P0 BlueFarm cast Sol Ring
+STACK_RESOLVE: Sol Ring
+MANA: Sol Ring (81) - {T}: Add {C}{C}.
+MANA: Underground Sea (89) - {T}: Add {U}.
+LIFE: Life: P0 BlueFarm 33 > 32
+LAND: Spire of Industry (82) picked {R}
+LAND: Spire of Industry (82) picked {R}
+LAND: Spire of Industry (82) picked {R}
+MANA: Spire of Industry (82) - {T}, Pay 1 life: Add one mana of any color. Activate only if you control an artifact.
+STACK_ADD: P0 BlueFarm cast Kraum, Ludevic's Opus
+STACK_RESOLVE: Kraum, Ludevic's Opus - Creature 4 / 4
+PHASE: P0 BlueFarm's Declare Attackers Step
+COMBAT: P0 BlueFarm assigned Kraum, Ludevic's Opus (99) to attack P3 Kinnan.
+PHASE: P0 BlueFarm's Declare Blockers Step
+COMBAT: P3 Kinnan didn't block Kraum, Ludevic's Opus (99).
+PHASE: P0 BlueFarm's Combat Damage Step
+DAMAGE: Kraum, Ludevic's Opus (99) deals 4 combat damage to P3 Kinnan.
+LIFE: Life: P3 Kinnan 39 > 35
+TURN: Turn 4 (P1 RogSi)
+PHASE: P1 RogSi's Main phase, precombat
+MANA: Badlands (107) - {T}: Add {B}.
+STACK_ADD: P1 RogSi cast Fellwar Stone
+STACK_RESOLVE: Fellwar Stone
+MANA: Fellwar Stone (131) - {T}: Add one mana of any color that a land an opponent controls could produce.
+MANA: Underground Sea (189) - {T}: Add {B}.
+LAND: City of Brass (117) picked {U}
+LAND: City of Brass (117) picked {U}
+LAND: City of Brass (117) picked {U}
+MANA: City of Brass (117) - {T}: Add one mana of any color.
+STACK_ADD: P1 RogSi cast Silas Renn, Seeker Adept
+STACK_ADD: P1 RogSi triggered City of Brass
+STACK_ADD: P0 BlueFarm triggered Kraum, Ludevic's Opus
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Silas Renn, Seeker Adept (200), Activator: P1 RogSi, SpellAbility: Silas Renn, Seeker Adept - Creature 2 / 2]
+DAMAGE: City of Brass (117) deals 1 non-combat damage to P1 RogSi.
+LIFE: Life: P1 RogSi 36 > 35
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (117)]
+STACK_RESOLVE: Silas Renn, Seeker Adept - Creature 2 / 2
+PHASE: P1 RogSi's Declare Attackers Step
+COMBAT: P1 RogSi assigned Geist of Saint Thalia (141) to attack P0 BlueFarm.
+PHASE: P1 RogSi's Declare Blockers Step
+COMBAT: P0 BlueFarm didn't block Geist of Saint Thalia (141).
+PHASE: P1 RogSi's Combat Damage Step
+DAMAGE: Geist of Saint Thalia (141) deals 1 combat damage to P0 BlueFarm.
+LIFE: Life: P0 BlueFarm 32 > 31
+TURN: Turn 4 (P2 RogThras)
+PHASE: P2 RogThras' Main phase, precombat
+MANA: Tropical Island (292) - {T}: Add {G}.
+MANA: Island (246) - {T}: Add {U}.
+MANA: Volcanic Island (298) - {T}: Add {R}.
+STACK_ADD: P2 RogThras cast Sowing Mycospawn
+STACK_ADD: P2 RogThras triggered Sowing Mycospawn
+STACK_RESOLVE: When you cast this spell, search your library for a land card, put it onto the battlefield, then shuffle. [Card: Sowing Mycospawn (281), Activator: P2 RogThras, SpellAbility: Sowing Mycospawn - Creature 3 / 3]
+STACK_RESOLVE: Sowing Mycospawn - Creature 3 / 3
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras activated Formidable Speaker targeting [Volcanic Island (298)]
+STACK_RESOLVE: Formidable Speaker (239) - Untap Volcanic Island (298).
+MANA: Volcanic Island (298) - {T}: Add {U}.
+STACK_ADD: P2 RogThras cast Thrasios, Triton Hero
+STACK_ADD: P0 BlueFarm triggered Kraum, Ludevic's Opus
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Thrasios, Triton Hero (303), Activator: P2 RogThras, SpellAbility: Thrasios, Triton Hero - Creature 1 / 3]
+STACK_RESOLVE: Thrasios, Triton Hero - Creature 1 / 3
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+TURN: Turn 4 (P3 Kinnan)
+PHASE: P3 Kinnan's Main phase, precombat
+EFFECT_REPLACED: Rejuvenating Springs enters tapped unless you have two or more opponents.
+LAND: P3 Kinnan played Rejuvenating Springs (377)
+MANA: Tropical Island (393) - {T}: Add {U}.
+LAND: P3 Kinnan picked {U}
+LAND: P3 Kinnan picked {U}
+LAND: P3 Kinnan picked {U}
+MANA: Command Tower (324) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P3 Kinnan cast Volatile Stormdrake
+STACK_RESOLVE: Volatile Stormdrake - Creature 3 / 2
+STACK_ADD: P3 Kinnan triggered Volatile Stormdrake targeting [Thrasios, Triton Hero (303)]
+STACK_RESOLVE: When Volatile Stormdrake enters, exchange control of Volatile Stormdrake and target creature an opponent controls. If you do, you get {E}{E}{E}{E}, then sacrifice that creature unless you pay an amount of {E} equal to its mana value. (Targeting: [[Thrasios, Triton Hero (303)]]) [Zone Changer: Volatile Stormdrake (396)]
+MANA: Chrome Mox (318) - {T}: Add one mana of any of the exiled card's colors.
+LAND: P3 Kinnan picked {U}
+LAND: P3 Kinnan picked {U}
+LAND: P3 Kinnan picked {U}
+MANA: Rejuvenating Springs (377) - {T}: Add {G} or {U}.
+MANA: Breeding Pool (314) - {T}: Add {G}.
+STACK_ADD: P3 Kinnan activated Thrasios, Triton Hero
+STACK_RESOLVE: P3 Kinnan scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P3 Kinnan scries 1. P3 Kinnan reveals the top card of their library. P3 Kinnan draws a card.
+TURN: Turn 5 (P0 BlueFarm)
+PHASE: P0 BlueFarm's Main phase, precombat
+LAND: P0 BlueFarm played Flooded Strand (31)
+LIFE: Life: P0 BlueFarm 31 > 30
+ZONE_CHANGE: Flooded Strand (31) was put into Graveyard from Battlefield.
+STACK_ADD: P0 BlueFarm activated Flooded Strand
+STACK_RESOLVE: Flooded Strand (31) - P0 BlueFarm searches their library for a Plains or Island card, puts it onto the battlefield, then shuffles.
+MANA: Underground Sea (89) - {T}: Add {B}.
+MANA: Tundra (88) - {T}: Add {W}.
+MANA: Sol Ring (81) - {T}: Add {C}{C}.
+STACK_ADD: P0 BlueFarm cast Tymna the Weaver
+STACK_RESOLVE: Tymna the Weaver - Creature 2 / 2
+LIFE: Life: P0 BlueFarm 30 > 29
+LAND: Spire of Industry (82) picked {U}
+LAND: Spire of Industry (82) picked {U}
+LAND: Spire of Industry (82) picked {U}
+MANA: Spire of Industry (82) - {T}, Pay 1 life: Add one mana of any color. Activate only if you control an artifact.
+STACK_ADD: P0 BlueFarm cast Borne Upon a Wind
+STACK_RESOLVE: Borne Upon a Wind (10) - You may cast spells this turn as though they had flash. P0 BlueFarm draws a card.
+PHASE: P0 BlueFarm's Declare Attackers Step
+COMBAT: P0 BlueFarm assigned Kraum, Ludevic's Opus (99) to attack P3 Kinnan.
+PHASE: P0 BlueFarm's Declare Blockers Step
+COMBAT: P3 Kinnan didn't block Kraum, Ludevic's Opus (99).
+PHASE: P0 BlueFarm's Combat Damage Step
+DAMAGE: Kraum, Ludevic's Opus (99) deals 4 combat damage to P3 Kinnan.
+LIFE: Life: P3 Kinnan 35 > 31
+PHASE: P0 BlueFarm's Main phase, postcombat
+STACK_ADD: P0 BlueFarm triggered Tymna the Weaver
+LIFE: Life: P0 BlueFarm 29 > 28
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: P0 BlueFarm]
+DAMAGE: Ancient Tomb (3) deals 2 non-combat damage to P0 BlueFarm.
+LIFE: Life: P0 BlueFarm 28 > 26
+MANA: Ancient Tomb (3) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+STACK_ADD: P0 BlueFarm cast Mana Vault
+STACK_RESOLVE: Mana Vault
+TURN: Turn 5 (P1 RogSi)
+PHASE: P1 RogSi's Main phase, precombat
+MANA: Underground Sea (189) - {T}: Add {B}.
+STACK_ADD: P1 RogSi cast Imperial Seal
+LIFE: Life: P1 RogSi 35 > 33
+STACK_RESOLVE: Imperial Seal (146) - P1 RogSi searches their library for a card, reveals it, puts it, then shuffles. P1 RogSi loses 2 life.
+TURN: Turn 5 (P2 RogThras)
+PHASE: P2 RogThras' Main phase, precombat
+LAND: P2 RogThras played Verdant Catacombs (296)
+LIFE: Life: P2 RogThras 38 > 37
+ZONE_CHANGE: Verdant Catacombs (296) was put into Graveyard from Battlefield.
+STACK_ADD: P2 RogThras activated Verdant Catacombs
+STACK_RESOLVE: Verdant Catacombs (296) - P2 RogThras searches their library for a Swamp or Forest card, puts it onto the battlefield, then shuffles.
+MANA: Tropical Island (292) - {T}: Add {G}.
+MANA: Volcanic Island (298) - {T}: Add {R}.
+STACK_ADD: P2 RogThras cast Enduring Vitality
+STACK_RESOLVE: Enduring Vitality - Creature 3 / 3
+MANA: Island (246) - {T}: Add {U}.
+STACK_ADD: P2 RogThras cast Chain of Vapor targeting [Thrasios, Triton Hero (303)]
+STACK_ADD: P0 BlueFarm triggered Kraum, Ludevic's Opus
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Chain of Vapor (214), Activator: P2 RogThras, SpellAbility: Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may copy this spell and may choose a new target for that copy. ]
+ZONE_CHANGE: Tropical Island (393) was put into Graveyard from Battlefield.
+STACK_ADD: P3 Kinnan cast Chain of Vapor targeting [Volatile Stormdrake (396)]
+STACK_RESOLVE: Chain of Vapor (214) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may copy this spell and may choose a new target for that copy. (Targeting: Thrasios, Triton Hero (303))
+LAND: Volatile Stormdrake (396) picked {U}
+LAND: Volatile Stormdrake (396) picked {U}
+LAND: Volatile Stormdrake (396) picked {U}
+MANA: Volatile Stormdrake (396) - {T}: Add one mana of any color.
+STACK_RESOLVE: Chain of Vapor (407) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may copy this spell and may choose a new target for that copy. (Targeting: Volatile Stormdrake (396))
+STACK_ADD: P2 RogThras cast Thrasios, Triton Hero
+STACK_RESOLVE: Thrasios, Triton Hero - Creature 1 / 3
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras activated Formidable Speaker targeting [Gaea's Cradle (240)]
+STACK_RESOLVE: Formidable Speaker (239) - Untap Gaea's Cradle (240).
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+LAND: Rograkh, Son of Rohgahh (301) picked {U}
+LAND: Rograkh, Son of Rohgahh (301) picked {U}
+LAND: Rograkh, Son of Rohgahh (301) picked {U}
+MANA: Rograkh, Son of Rohgahh (301) - {T}: Add one mana of any color.
+STACK_ADD: P2 RogThras cast Cloud of Faeries
+STACK_RESOLVE: Cloud of Faeries - Creature 1 / 1
+STACK_ADD: P2 RogThras triggered Cloud of Faeries
+STACK_RESOLVE: When Cloud of Faeries enters, untap up to two lands. [Zone Changer: Cloud of Faeries (218)]
+STACK_ADD: P2 RogThras cast Wild Growth targeting [Gaea's Cradle (240)]
+STACK_RESOLVE: Wild Growth (299) - Attach Wild Growth (299) to Gaea's Cradle (240).
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+DISCARD: P2 RogThras discards Step Through (285).
+STACK_ADD: P2 RogThras activated Step Through
+STACK_RESOLVE: Step Through (285) - P2 RogThras searches their library for a Wizard card, reveals it, puts it into their hand, then shuffles.
+MANA: Volcanic Island (298) - {T}: Add {U}.
+STACK_ADD: P2 RogThras cast Oboro Breezecaller
+STACK_ADD: P0 BlueFarm cast Pact of Negation targeting [Oboro Breezecaller - Creature 1 / 1]
+STACK_ADD: P2 RogThras cast Pact of Negation targeting [Counter target spell. At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game. ]
+STACK_ADD: P0 BlueFarm cast Fierce Guardianship targeting [Counter target spell. At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game. ]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Fierce Guardianship (28) - Counter Pact of Negation (267).
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Pact of Negation (63) - Counter Oboro Breezecaller (265). At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game.
+STACK_ADD: P2 RogThras cast Candelabra of Tawnos
+STACK_RESOLVE: Candelabra of Tawnos
+LAND: Badgermole Cub (204) picked {U}
+LAND: Badgermole Cub (204) picked {U}
+LAND: Badgermole Cub (204) picked {U}
+MANA: Badgermole Cub (204) - {T}: Add one mana of any color.
+STACK_ADD: P2 RogThras activated Candelabra of Tawnos targeting [Gaea's Cradle (240), Volcanic Island (298)]
+STACK_RESOLVE: Candelabra of Tawnos (211) - Untap Gaea's Cradle (240) and Volcanic Island (298). (X=2)
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+MANA: Volcanic Island (298) - {T}: Add {R}.
+STACK_ADD: P2 RogThras cast Samut, Hazoret's Champion
+STACK_RESOLVE: Samut, Hazoret's Champion - Creature 2 / 2
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+LAND: Cloud of Faeries (218) picked {G}
+LAND: Cloud of Faeries (218) picked {G}
+LAND: Cloud of Faeries (218) picked {G}
+MANA: Cloud of Faeries (218) - {T}: Add one mana of any color.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+LAND: Samut, Hazoret's Champion (273) picked {G}
+LAND: Samut, Hazoret's Champion (273) picked {G}
+LAND: Samut, Hazoret's Champion (273) picked {G}
+MANA: Samut, Hazoret's Champion (273) - {T}: Add one mana of any color.
+MANA: Dryad Arbor (224) - {T}: Add {G}.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+LAND: Sowing Mycospawn (281) picked {U}
+LAND: Sowing Mycospawn (281) picked {U}
+LAND: Sowing Mycospawn (281) picked {U}
+MANA: Sowing Mycospawn (281) - {T}: Add one mana of any color.
+STACK_ADD: P2 RogThras cast Training Grounds
+STACK_RESOLVE: Training Grounds
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+LAND: Enduring Vitality (228) picked {G}
+LAND: Enduring Vitality (228) picked {G}
+LAND: Enduring Vitality (228) picked {G}
+MANA: Enduring Vitality (228) - {T}: Add one mana of any color.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+TURN: Turn 5 (P3 Kinnan)
+PHASE: P3 Kinnan's Main phase, precombat
+LAND: P3 Kinnan played Tarnished Citadel (392)
+LAND: P3 Kinnan picked {G}
+LAND: P3 Kinnan picked {G}
+LAND: P3 Kinnan picked {G}
+MANA: Command Tower (324) - {T}: Add one mana of any color in your commander's color identity.
+LAND: P3 Kinnan picked {G}
+LAND: P3 Kinnan picked {G}
+LAND: P3 Kinnan picked {G}
+MANA: Rejuvenating Springs (377) - {T}: Add {G} or {U}.
+MANA: Breeding Pool (314) - {T}: Add {G}.
+STACK_ADD: P3 Kinnan cast Archdruid's Charm
+LAND: Thrasios, Triton Hero (303) picked {U}
+LAND: Thrasios, Triton Hero (303) picked {U}
+LAND: Thrasios, Triton Hero (303) picked {U}
+MANA: Thrasios, Triton Hero (303) - {T}: Add one mana of any color.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+DAMAGE: Kinnan, Bonder Prodigy (403) deals 3 damage to Thrasios, Triton Hero (303).
+STACK_RESOLVE: Archdruid's Charm (306) - Put a +1/+1 counter on Kinnan, Bonder Prodigy (403). Then Kinnan, Bonder Prodigy (403) deals damage equal to its power to Thrasios, Triton Hero (303).
+ZONE_CHANGE: Thrasios, Triton Hero (303) was put into Graveyard from Battlefield.
+MANA: Chrome Mox (318) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: P3 Kinnan cast Volatile Stormdrake
+STACK_ADD: P0 BlueFarm triggered Kraum, Ludevic's Opus
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Volatile Stormdrake (396), Activator: P3 Kinnan, SpellAbility: Volatile Stormdrake - Creature 3 / 2]
+STACK_RESOLVE: Volatile Stormdrake - Creature 3 / 2
+STACK_ADD: P3 Kinnan triggered Volatile Stormdrake targeting [Enduring Vitality (228)]
+STACK_RESOLVE: When Volatile Stormdrake enters, exchange control of Volatile Stormdrake and target creature an opponent controls. If you do, you get {E}{E}{E}{E}, then sacrifice that creature unless you pay an amount of {E} equal to its mana value. (Targeting: [[Enduring Vitality (228)]]) [Zone Changer: Volatile Stormdrake (396)]
+LAND: Kinnan, Bonder Prodigy (403) picked {U}
+LAND: Kinnan, Bonder Prodigy (403) picked {U}
+LAND: Kinnan, Bonder Prodigy (403) picked {U}
+MANA: Kinnan, Bonder Prodigy (403) - {T}: Add one mana of any color.
+STACK_ADD: P3 Kinnan cast Into the Flood Maw targeting [Volatile Stormdrake (396)] []
+STACK_RESOLVE: Into the Flood Maw (351) - Return Volatile Stormdrake (396) to its owner's hand.
+MANA: Tarnished Citadel (392) - {T}: Add {C}.
+STACK_ADD: P3 Kinnan cast Volatile Stormdrake
+STACK_RESOLVE: Volatile Stormdrake - Creature 3 / 2
+STACK_ADD: P3 Kinnan triggered Volatile Stormdrake targeting [Badgermole Cub (204)]
+STACK_RESOLVE: When Volatile Stormdrake enters, exchange control of Volatile Stormdrake and target creature an opponent controls. If you do, you get {E}{E}{E}{E}, then sacrifice that creature unless you pay an amount of {E} equal to its mana value. (Targeting: [[Badgermole Cub (204)]]) [Zone Changer: Volatile Stormdrake (396)]
+TURN: Turn 6 (P0 BlueFarm)
+PHASE: P0 BlueFarm's Upkeep step
+STACK_ADD: P0 BlueFarm triggered Pact of Negation
+STACK_ADD: P0 BlueFarm triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P0 BlueFarm]
+MANA: Underground Sea (89) - {T}: Add {U}.
+MANA: Tundra (88) - {T}: Add {U}.
+MANA: Mana Vault (49) - {T}: Add {C}{C}{C}.
+STACK_RESOLVE: At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game. [Phase: P0 BlueFarm]
+PHASE: P0 BlueFarm's Draw step
+STACK_ADD: P0 BlueFarm triggered Mana Vault
+DAMAGE: Mana Vault (49) deals 1 non-combat damage to P0 BlueFarm.
+LIFE: Life: P0 BlueFarm 26 > 25
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: P0 BlueFarm]
+PHASE: P0 BlueFarm's Declare Attackers Step
+COMBAT: P0 BlueFarm assigned Kraum, Ludevic's Opus (99) to attack P2 RogThras. / P0 BlueFarm assigned Tymna the Weaver (101) to attack P3 Kinnan.
+PHASE: P0 BlueFarm's Declare Blockers Step
+COMBAT: P2 RogThras assigned Volatile Stormdrake (396) to block Kraum, Ludevic's Opus (99).
+COMBAT: P3 Kinnan didn't block Tymna the Weaver (101).
+PHASE: P0 BlueFarm's Combat Damage Step
+DAMAGE: Kraum, Ludevic's Opus (99) deals 4 damage to Volatile Stormdrake (396).
+DAMAGE: Tymna the Weaver (101) deals 2 combat damage to P3 Kinnan.
+LIFE: Life: P0 BlueFarm 25 > 27
+DAMAGE: Volatile Stormdrake (396) deals 3 damage to Kraum, Ludevic's Opus (99).
+LIFE: Life: P3 Kinnan 31 > 29
+ZONE_CHANGE: Volatile Stormdrake (396) was put into Graveyard from Battlefield.
+PHASE: P0 BlueFarm's Main phase, postcombat
+STACK_ADD: P0 BlueFarm triggered Tymna the Weaver
+LIFE: Life: P0 BlueFarm 27 > 26
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: P0 BlueFarm]
+LAND: P0 BlueFarm played Command Tower (17)
+LAND: P0 BlueFarm picked {R}
+LAND: P0 BlueFarm picked {R}
+LAND: P0 BlueFarm picked {R}
+MANA: Command Tower (17) - {T}: Add one mana of any color in your commander's color identity.
+DAMAGE: Ancient Tomb (3) deals 2 non-combat damage to P0 BlueFarm.
+LIFE: Life: P0 BlueFarm 26 > 24
+MANA: Ancient Tomb (3) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+STACK_ADD: P0 BlueFarm cast Hexing Squelcher
+STACK_RESOLVE: Hexing Squelcher - Creature 2 / 2
+LIFE: Life: P0 BlueFarm 24 > 23
+LAND: Spire of Industry (82) picked {B}
+LAND: Spire of Industry (82) picked {B}
+LAND: Spire of Industry (82) picked {B}
+MANA: Spire of Industry (82) - {T}, Pay 1 life: Add one mana of any color. Activate only if you control an artifact.
+STACK_ADD: P0 BlueFarm cast Wishclaw Talisman
+EFFECT_REPLACED: Wishclaw Talisman enters with three wish counters on it.
+STACK_RESOLVE: Wishclaw Talisman
+TURN: Turn 6 (P1 RogSi)
+PHASE: P1 RogSi's Main phase, precombat
+MANA: Badlands (107) - {T}: Add {B}.
+STACK_ADD: P1 RogSi cast Demonic Consultation
+LIFE: Life: P2 RogThras 37 > 36
+STACK_ADD: P2 RogThras cast Force of Will targeting [Choose a card name. Exile the top six cards of your library, then reveal cards from the top of your library until you reveal a card with the chosen name. Put that card into your hand and exile all other cards revealed this way.  ]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Force of Will (237) - Counter Demonic Consultation (126).
+PHASE: P1 RogSi's Declare Attackers Step
+COMBAT: P1 RogSi assigned Geist of Saint Thalia (141) to attack P0 BlueFarm.
+PHASE: P1 RogSi's Declare Blockers Step
+COMBAT: P0 BlueFarm didn't block Geist of Saint Thalia (141).
+PHASE: P1 RogSi's Combat Damage Step
+DAMAGE: Geist of Saint Thalia (141) deals 1 combat damage to P0 BlueFarm.
+LIFE: Life: P0 BlueFarm 23 > 22
+TURN: Turn 6 (P2 RogThras)
+PHASE: P2 RogThras' Main phase, precombat
+MANA: Island (246) - {T}: Add {U}.
+MANA: Dryad Arbor (224) - {T}: Add {G}.
+STACK_ADD: P2 RogThras cast Biomancer's Familiar
+STACK_RESOLVE: Biomancer's Familiar - Creature 2 / 2
+MANA: Volcanic Island (298) - {T}: Add {U}.
+MANA: Tropical Island (292) - {T}: Add {G}.
+STACK_ADD: P2 RogThras cast Kinnan, Bonder Prodigy
+STACK_ADD: P0 BlueFarm triggered Kraum, Ludevic's Opus
+STACK_RESOLVE: Whenever an opponent casts their second spell each turn, draw a card. [Card: Kinnan, Bonder Prodigy (247), Activator: P2 RogThras, SpellAbility: Kinnan, Bonder Prodigy - Creature 2 / 2]
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras cast Llanowar Elves
+STACK_RESOLVE: Llanowar Elves - Creature 1 / 1
+STACK_ADD: P2 RogThras activated Candelabra of Tawnos targeting [Gaea's Cradle (240), Island (246), Tropical Island (292)]
+STACK_RESOLVE: Candelabra of Tawnos (211) - Untap Gaea's Cradle (240), Island (246) and Tropical Island (292). (X=3)
+MANA: Island (246) - {T}: Add {U}.
+STACK_ADD: P2 RogThras cast Thrasios, Triton Hero
+STACK_RESOLVE: Thrasios, Triton Hero - Creature 1 / 3
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras activated Formidable Speaker targeting [Gaea's Cradle (240)]
+STACK_RESOLVE: Formidable Speaker (239) - Untap Gaea's Cradle (240).
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+STACK_ADD: P2 RogThras cast Magus of the Candelabra
+STACK_RESOLVE: Magus of the Candelabra - Creature 1 / 2
+STACK_ADD: P2 RogThras activated Magus of the Candelabra targeting [Gaea's Cradle (240), Island (246), Volcanic Island (298), Dryad Arbor (224), Forest (238)]
+STACK_RESOLVE: Magus of the Candelabra (252) - Untap Gaea's Cradle (240), Island (246), Volcanic Island (298), Dryad Arbor (224) and Forest (238). (X=5)
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+STACK_ADD: P2 RogThras cast Summoner's Pact
+STACK_RESOLVE: Summoner's Pact (286) - P2 RogThras searches their library for a green creature card you own, reveals it, puts it into their hand, then shuffles. At the beginning of your next upkeep, pay {2}{G}{G}. If you don't, you lose the game.
+STACK_ADD: P2 RogThras cast The Unbeatable Squirrel Girl
+STACK_RESOLVE: The Unbeatable Squirrel Girl - Creature 4 / 4
+STACK_ADD: P2 RogThras triggered The Unbeatable Squirrel Girl
+STACK_RESOLVE: Do You Like Squirrels? — Whenever The Unbeatable Squirrel Girl enters or attacks, create a 1/1 green Squirrel creature token. [Zone Changer: The Unbeatable Squirrel Girl (290)]
+STACK_ADD: P2 RogThras activated The Unbeatable Squirrel Girl
+STACK_RESOLVE: The Unbeatable Squirrel Girl (290) - P2 RogThras creates four 1/1 green Squirrel creature tokens.
+STACK_ADD: P2 RogThras activated The Unbeatable Squirrel Girl
+STACK_RESOLVE: The Unbeatable Squirrel Girl (290) - P2 RogThras creates eight 1/1 green Squirrel creature tokens.
+STACK_ADD: P2 RogThras activated The Unbeatable Squirrel Girl
+STACK_RESOLVE: The Unbeatable Squirrel Girl (290) - P2 RogThras creates sixteen 1/1 green Squirrel creature tokens.
+STACK_ADD: P2 RogThras activated The Unbeatable Squirrel Girl
+STACK_RESOLVE: The Unbeatable Squirrel Girl (290) - P2 RogThras creates thirty two 1/1 green Squirrel creature tokens.
+STACK_ADD: P2 RogThras activated The Unbeatable Squirrel Girl
+STACK_RESOLVE: The Unbeatable Squirrel Girl (290) - P2 RogThras creates sixty four 1/1 green Squirrel creature tokens.
+PHASE: P2 RogThras' Declare Attackers Step
+COMBAT: P2 RogThras assigned The Unbeatable Squirrel Girl (290), Sowing Mycospawn (281), Squirrel Token (439), Squirrel Token (440), Squirrel Token (441), Squirrel Token (442), Squirrel Token (443), Squirrel Token (445), Squirrel Token (446), Squirrel Token (447), Squirrel Token (448), Squirrel Token (449), Squirrel Token (450), Squirrel Token (451), Squirrel Token (452), Squirrel Token (453), Squirrel Token (454), Squirrel Token (455), Squirrel Token (456), Squirrel Token (457), Squirrel Token (458), Squirrel Token (459), Squirrel Token (460), Squirrel Token (461) and Squirrel Token (462) to attack P3 Kinnan. / P2 RogThras assigned Squirrel Token (409), Squirrel Token (411), Squirrel Token (412), Squirrel Token (414), Squirrel Token (415), Squirrel Token (416), Squirrel Token (417), Squirrel Token (419), Squirrel Token (420), Squirrel Token (421), Squirrel Token (422), Squirrel Token (423), Squirrel Token (424), Squirrel Token (425), Squirrel Token (426), Squirrel Token (428), Squirrel Token (429), Squirrel Token (430), Squirrel Token (431), Squirrel Token (432), Squirrel Token (433), Squirrel Token (434), Squirrel Token (435), Squirrel Token (436), Squirrel Token (437) and Squirrel Token (438) to attack P0 BlueFarm. / P2 RogThras assigned Squirrel Token (463), Squirrel Token (464), Squirrel Token (465), Squirrel Token (466), Squirrel Token (467), Squirrel Token (468), Squirrel Token (469), Squirrel Token (470), Squirrel Token (471), Squirrel Token (472), Squirrel Token (473), Squirrel Token (474), Squirrel Token (475) and Squirrel Token (476) to attack P1 RogSi.
+STACK_ADD: P2 RogThras triggered The Unbeatable Squirrel Girl
+STACK_RESOLVE: Do You Like Squirrels? — Whenever The Unbeatable Squirrel Girl enters or attacks, create a 1/1 green Squirrel creature token. [Attacker: The Unbeatable Squirrel Girl (290)]
+PHASE: P2 RogThras' Declare Blockers Step
+COMBAT: P3 Kinnan didn't block The Unbeatable Squirrel Girl (290). / P3 Kinnan didn't block Sowing Mycospawn (281). / P3 Kinnan didn't block Squirrel Token (439). / P3 Kinnan didn't block Squirrel Token (440). / P3 Kinnan didn't block Squirrel Token (441). / P3 Kinnan didn't block Squirrel Token (442). / P3 Kinnan didn't block Squirrel Token (443). / P3 Kinnan didn't block Squirrel Token (445). / P3 Kinnan didn't block Squirrel Token (446). / P3 Kinnan didn't block Squirrel Token (447). / P3 Kinnan didn't block Squirrel Token (448). / P3 Kinnan didn't block Squirrel Token (449). / P3 Kinnan didn't block Squirrel Token (450). / P3 Kinnan didn't block Squirrel Token (451). / P3 Kinnan didn't block Squirrel Token (452). / P3 Kinnan didn't block Squirrel Token (453). / P3 Kinnan didn't block Squirrel Token (454). / P3 Kinnan didn't block Squirrel Token (455). / P3 Kinnan didn't block Squirrel Token (456). / P3 Kinnan didn't block Squirrel Token (457). / P3 Kinnan didn't block Squirrel Token (458). / P3 Kinnan didn't block Squirrel Token (459). / P3 Kinnan didn't block Squirrel Token (460). / P3 Kinnan didn't block Squirrel Token (461). / P3 Kinnan didn't block Squirrel Token (462).
+COMBAT: P0 BlueFarm assigned Hexing Squelcher (39) to block Squirrel Token (409). / P0 BlueFarm didn't block Squirrel Token (411). / P0 BlueFarm didn't block Squirrel Token (412). / P0 BlueFarm didn't block Squirrel Token (414). / P0 BlueFarm didn't block Squirrel Token (415). / P0 BlueFarm didn't block Squirrel Token (416). / P0 BlueFarm didn't block Squirrel Token (417). / P0 BlueFarm didn't block Squirrel Token (419). / P0 BlueFarm didn't block Squirrel Token (420). / P0 BlueFarm didn't block Squirrel Token (421). / P0 BlueFarm didn't block Squirrel Token (422). / P0 BlueFarm didn't block Squirrel Token (423). / P0 BlueFarm didn't block Squirrel Token (424). / P0 BlueFarm didn't block Squirrel Token (425). / P0 BlueFarm didn't block Squirrel Token (426). / P0 BlueFarm didn't block Squirrel Token (428). / P0 BlueFarm didn't block Squirrel Token (429). / P0 BlueFarm didn't block Squirrel Token (430). / P0 BlueFarm didn't block Squirrel Token (431). / P0 BlueFarm didn't block Squirrel Token (432). / P0 BlueFarm didn't block Squirrel Token (433). / P0 BlueFarm didn't block Squirrel Token (434). / P0 BlueFarm didn't block Squirrel Token (435). / P0 BlueFarm didn't block Squirrel Token (436). / P0 BlueFarm didn't block Squirrel Token (437). / P0 BlueFarm didn't block Squirrel Token (438).
+COMBAT: P1 RogSi assigned Silas Renn, Seeker Adept (200) to block Squirrel Token (463). / P1 RogSi didn't block Squirrel Token (464). / P1 RogSi didn't block Squirrel Token (465). / P1 RogSi didn't block Squirrel Token (466). / P1 RogSi didn't block Squirrel Token (467). / P1 RogSi didn't block Squirrel Token (468). / P1 RogSi didn't block Squirrel Token (469). / P1 RogSi didn't block Squirrel Token (470). / P1 RogSi didn't block Squirrel Token (471). / P1 RogSi didn't block Squirrel Token (472). / P1 RogSi didn't block Squirrel Token (473). / P1 RogSi didn't block Squirrel Token (474). / P1 RogSi didn't block Squirrel Token (475). / P1 RogSi didn't block Squirrel Token (476).
+PHASE: P2 RogThras' Combat Damage Step
+DAMAGE: Squirrel Token (409) deals 1 damage to Hexing Squelcher (39).
+DAMAGE: Squirrel Token (411) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (412) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (414) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (415) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (416) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (417) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (419) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (420) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (421) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (422) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (423) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (424) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (425) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (426) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (428) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (429) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (430) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (431) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (432) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (433) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (434) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (435) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (436) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (437) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: Squirrel Token (438) deals 1 combat damage to P0 BlueFarm.
+DAMAGE: The Unbeatable Squirrel Girl (290) deals 4 combat damage to P3 Kinnan.
+DAMAGE: Sowing Mycospawn (281) deals 3 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (439) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (440) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (441) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (442) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (443) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (445) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (446) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (447) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (448) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (449) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (450) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (451) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (452) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (453) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (454) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (455) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (456) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (457) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (458) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (459) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (460) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (461) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (462) deals 1 combat damage to P3 Kinnan.
+DAMAGE: Squirrel Token (463) deals 1 damage to Silas Renn, Seeker Adept (200).
+DAMAGE: Squirrel Token (464) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (465) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (466) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (467) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (468) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (469) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (470) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (471) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (472) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (473) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (474) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (475) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (476) deals 1 combat damage to P1 RogSi.
+DAMAGE: Hexing Squelcher (39) deals 2 damage to Squirrel Token (409).
+DAMAGE: Silas Renn, Seeker Adept (200) deals 2 damage (Deathtouch) to Squirrel Token (463).
+LIFE: Life: P0 BlueFarm 22 > -3
+LIFE: Life: P1 RogSi 33 > 20
+LIFE: Life: P3 Kinnan 29 > -1
+ZONE_CHANGE: Squirrel Token (409) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Squirrel Token (463) was put into Graveyard from Battlefield.
+PHASE: P2 RogThras' Main phase, postcombat
+LAND: Squirrel Token (478) picked {G}
+MANA: Squirrel Token (478) - {T}: Add one mana of any color.
+STACK_ADD: P2 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P2 RogThras triggered Eternal Witness targeting [Force of Will (237)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Force of Will (237)]]) [Zone Changer: Eternal Witness (229)]
+TURN: Turn 7 (P1 RogSi)
+TURN: Turn 7 (P2 RogThras)
+PHASE: P2 RogThras' Upkeep step
+STACK_ADD: P2 RogThras triggered Summoner's Pact
+MANA: Forest (238) - {T}: Add {G}.
+MANA: Dryad Arbor (224) - {T}: Add {G}.
+MANA: Emergence Zone (227) - {T}: Add {C}.
+MANA: Llanowar Elves (249) - {T}: Add {G}.
+STACK_RESOLVE: At the beginning of your next upkeep, pay {2}{G}{G}. If you don't, you lose the game. [Phase: P2 RogThras]
+PHASE: P2 RogThras' Declare Attackers Step
+COMBAT: P2 RogThras assigned The Unbeatable Squirrel Girl (290), Sowing Mycospawn (281), Squirrel Token (411), Squirrel Token (412), Squirrel Token (414), Squirrel Token (415), Squirrel Token (416), Squirrel Token (417), Squirrel Token (419), Squirrel Token (420), Squirrel Token (421), Squirrel Token (422), Squirrel Token (423), Squirrel Token (424), Squirrel Token (425), Squirrel Token (426), Squirrel Token (428), Squirrel Token (429), Squirrel Token (430), Squirrel Token (431), Squirrel Token (432), Squirrel Token (433), Squirrel Token (434), Squirrel Token (435), Squirrel Token (436), Squirrel Token (437), Squirrel Token (438), Squirrel Token (439), Squirrel Token (440), Squirrel Token (441), Squirrel Token (442), Squirrel Token (443), Squirrel Token (445), Squirrel Token (446), Squirrel Token (447), Squirrel Token (448), Squirrel Token (449), Squirrel Token (450), Squirrel Token (451), Squirrel Token (452), Squirrel Token (453), Squirrel Token (454), Squirrel Token (455) and Squirrel Token (456) to attack P1 RogSi.
+STACK_ADD: P2 RogThras triggered The Unbeatable Squirrel Girl
+STACK_RESOLVE: Do You Like Squirrels? — Whenever The Unbeatable Squirrel Girl enters or attacks, create a 1/1 green Squirrel creature token. [Attacker: The Unbeatable Squirrel Girl (290)]
+PHASE: P2 RogThras' Declare Blockers Step
+COMBAT: P1 RogSi didn't block The Unbeatable Squirrel Girl (290). / P1 RogSi didn't block Sowing Mycospawn (281). / P1 RogSi didn't block Squirrel Token (411). / P1 RogSi didn't block Squirrel Token (412). / P1 RogSi didn't block Squirrel Token (414). / P1 RogSi didn't block Squirrel Token (415). / P1 RogSi didn't block Squirrel Token (416). / P1 RogSi didn't block Squirrel Token (417). / P1 RogSi didn't block Squirrel Token (419). / P1 RogSi didn't block Squirrel Token (420). / P1 RogSi didn't block Squirrel Token (421). / P1 RogSi didn't block Squirrel Token (422). / P1 RogSi didn't block Squirrel Token (423). / P1 RogSi didn't block Squirrel Token (424). / P1 RogSi didn't block Squirrel Token (425). / P1 RogSi didn't block Squirrel Token (426). / P1 RogSi didn't block Squirrel Token (428). / P1 RogSi didn't block Squirrel Token (429). / P1 RogSi didn't block Squirrel Token (430). / P1 RogSi didn't block Squirrel Token (431). / P1 RogSi didn't block Squirrel Token (432). / P1 RogSi didn't block Squirrel Token (433). / P1 RogSi didn't block Squirrel Token (434). / P1 RogSi didn't block Squirrel Token (435). / P1 RogSi didn't block Squirrel Token (436). / P1 RogSi didn't block Squirrel Token (437). / P1 RogSi didn't block Squirrel Token (438). / P1 RogSi didn't block Squirrel Token (439). / P1 RogSi didn't block Squirrel Token (440). / P1 RogSi didn't block Squirrel Token (441). / P1 RogSi didn't block Squirrel Token (442). / P1 RogSi didn't block Squirrel Token (443). / P1 RogSi didn't block Squirrel Token (445). / P1 RogSi didn't block Squirrel Token (446). / P1 RogSi didn't block Squirrel Token (447). / P1 RogSi didn't block Squirrel Token (448). / P1 RogSi didn't block Squirrel Token (449). / P1 RogSi didn't block Squirrel Token (450). / P1 RogSi didn't block Squirrel Token (451). / P1 RogSi didn't block Squirrel Token (452). / P1 RogSi didn't block Squirrel Token (453). / P1 RogSi didn't block Squirrel Token (454). / P1 RogSi didn't block Squirrel Token (455). / P1 RogSi didn't block Squirrel Token (456).
+PHASE: P2 RogThras' Combat Damage Step
+DAMAGE: The Unbeatable Squirrel Girl (290) deals 4 combat damage to P1 RogSi.
+DAMAGE: Sowing Mycospawn (281) deals 3 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (411) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (412) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (414) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (415) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (416) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (417) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (419) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (420) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (421) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (422) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (423) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (424) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (425) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (426) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (428) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (429) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (430) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (431) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (432) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (433) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (434) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (435) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (436) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (437) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (438) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (439) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (440) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (441) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (442) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (443) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (445) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (446) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (447) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (448) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (449) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (450) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (451) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (452) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (453) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (454) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (455) deals 1 combat damage to P1 RogSi.
+DAMAGE: Squirrel Token (456) deals 1 combat damage to P1 RogSi.
+LIFE: Life: P1 RogSi 20 > -29
+PLAYER_CONTROL: P0 BlueFarm has restored control over themself
+PLAYER_CONTROL: P1 RogSi has restored control over themself
+PLAYER_CONTROL: P2 RogThras has restored control over themself
+PLAYER_CONTROL: P3 Kinnan has restored control over themself
+GAME_OUTCOME: Match Duration 37m : 07s
+GAME_OUTCOME: P0 BlueFarm has lost because life total reached 0
+GAME_OUTCOME: P1 RogSi has lost because life total reached 0
+GAME_OUTCOME: P2 RogThras has won because all opponents have lost
+GAME_OUTCOME: P3 Kinnan has lost because life total reached 0
+MATCH_RESULTS: P0 BlueFarm: 0 P1 RogSi: 0 P2 RogThras: 1 P3 Kinnan: 0

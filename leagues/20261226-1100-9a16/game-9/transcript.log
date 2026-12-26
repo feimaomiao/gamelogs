@@ -1,0 +1,817 @@
+[   3.6] P0 HAND: Deafening Silence; Angel's Grace; Ragavan, Nimble Pilferer; Plains; Cavern of Souls; Swords to Plowshares; Spirit of the Labyrinth
+[  32.5] P0 REASON: Mulliganing opening 7 (Plains, Cavern of Souls, Ragavan, Deafening Silence, Spirit of the Labyrinth, Angel's Grace, Swords to Plowshares). Plan on turns 1-3 would be awkward: Cavern cannot cast both Ragavan and Winota, no fast mana, and no hard lock piece (Cursed Totem, Rest in Peace, or true Rule of Law) that stops RogThras or Tayam. (1) No Winota or dominant lock turn on the horizon. (2) Angel's Grace/Swords/Deafening Silence slow some lines, but Deafening Silence misses Oracle+Consult and creature combos. First mulligan is free.
+[  32.5] P0: P0 Winota, you are going first! / Do you want to keep your hand? -> cancel [Mulligan]
+[  32.7] P1 HAND: Wooded Foothills; Polluted Delta; Verdant Catacombs; Nature's Rhythm; Boseiju, Who Endures; Brain Freeze; Relic of Legends
+[  36.9] P1 REASON: Keep: 4 lands (3 fetches, Boseiju), Relic, Nature's Rhythm finds a creature (Spellseeker/Breezecaller etc). Plan: T2-3 Relic, T4 Rhythm X=2+. Key piece: Rhythm creature turn 4. No counter; weak vs Winota but Boseiju answers Totem/Moon-ish stuff. Keep as the free mull isn't clearly better.
+[  37.1] P1: P0 Winota is going first. / P1 RogThras, you are going 2nd. / Do you want to keep your hand? -> ok [Keep]
+[  37.1] P2 HAND: Street Wraith; Demonic Consultation; Harrier Strix; Temporal Trespass; Moon-Circuit Hacker; Splinter, Hamato Yoshi; Snow-Covered Island
+[  39.5] P2 REASON: Mulligan decision: hand has one land (Snow-Covered Island) and spells needing black (Consultation, Splinter, Wraith). Plan if kept: none reliable; needs two more lands to cast Strix/Hacker/Splinter. No win plan in the next turns, and 1-landers are a mulligan. Winota is a stax deck, not turbo, so no need to keep greedy. Expect to win turn 5-7 with Yuriko at best. Nothing stops a faster opponent here. Taking the free mulligan.
+[  39.6] P2: P0 Winota is going first. / P2 Yuriko, you are going 3rd. / Do you want to keep your hand? -> cancel [Mulligan]
+[  39.8] P3 HAND: Polluted Delta; Wall of Roots; Sol Ring; Leyline of Abundance; Scroll of Fate; Windswept Heath; Recruiter of the Guard
+[  55.3] P3 REASON: Mulligan decision, 7 cards. Hand: Polluted Delta, Windswept Heath, Wall of Roots, Sol Ring, Leyline of Abundance (free, starts on battlefield), Scroll of Fate, Recruiter of the Guard. Plan: T1 Delta fetches Bayou (B and G), cast Sol Ring. T2 Heath fetches Plains, cast Wall of Roots, which taps for GG with Leyline, then Recruiter for a creature. T3 Tayam ({1}{W}{B}{G}) from Plains, Bayou, Wall and Sol Ring, then activate his ability with Wall and the Scroll manifest. Win around turn 5-6 with Devoted Druid or the Feeder loop. Nothing in hand stops a faster opponent before turn 3, and that is the risk. Still a keep: fast mana, a colour-complete start and a free Leyline doubling Wall.
+[  55.4] P3: P0 Winota is going first. / P3 Tayam, you are going 4th. / Do you want to keep your hand? -> ok [Keep]
+[  55.5] P0 HAND: Blade Historian; Mox Amber; Phyrexian Walker; Arid Mesa; Mountain; Deafening Silence; Needleverge Pathway
+[  60.2] P0 REASON: Mulliganing free second 7 (Arid Mesa, Mountain, Needleverge Pathway, Mox Amber, Phyrexian Walker, Deafening Silence, Blade Historian). Plan: turn 1 Walker + Deafening Silence, then nothing impactful until turn 4 Winota (with Mox Amber offline until Winota lands and Blade Historian stuck in hand instead of library). (1) No dominant lock piece; Winota on turn 4 with only one non-Human is far too slow. (2) Only Deafening Silence, which misses creature combos and Oracle+Consult. Mulligan to 6.
+[  60.2] P0: P0 Winota, you are going first! / Do you want to keep your hand? -> cancel [Mulligan]
+[  60.4] P0 HAND: Red Elemental Blast; Hushbringer; Bloodstained Mire; Arid Mesa; Blood Moon; Wheel of Fortune; Hope of Ghirapur
+[  66.7] P0: Return 1 card(s) to the bottom of your library -> #96 [Wheel of Fortune]
+[  66.8] P2 HAND: Shizo, Death's Storehouse; Flusterstorm; Sea Gate Restoration; Sol Ring; Mystic Remora; Street Wraith; Submerge
+[  75.6] P2 REASON: Second hand: one land (Shizo, black only), Sol Ring, and only blue spells (Flusterstorm, Remora, Submerge, Sea Gate Restoration) plus Street Wraith. No blue source in hand, so nothing is castable blue until I draw an Island-type, about 44% by my third draw. Not a real plan by turn 3. Mulligan to six, as the hand does nothing until a blue source arrives. Stopping faster opponents: nothing in hand.
+[  75.8] P2: P0 Winota is going first. / P2 Yuriko, you are going 3rd. / Do you want to keep your hand? -> cancel [Mulligan]
+[  75.9] P2 HAND: Submerge; Verdant Catacombs; Dismember; Grafdigger's Cage; Tainted Pact; City of Brass; Thassa's Oracle
+[  80.5] P2 REASON: Keeping six after bottoming Submerge (its free cast needs an Island I may not have). Hand: Verdant Catacombs, City of Brass, Grafdigger's Cage, Dismember, Tainted Pact, Thassa's Oracle. Plan: turn 1 Cage (1 mana, stops Winota's creature-from-library trigger and Rog/Thras Breach/Kinnan), then fetch a Swamp with Catacombs for Dismember and Pact. Oracle needs a second blue source. Win line: Oracle plus Tainted Pact with an empty library, around turn 5-7, once I have UU. Stopping faster opponents: Cage, Dismember, and Pact as a card-draw answer.
+[  80.6] P2: Return 1 card(s) to the bottom of your library -> #288 [Submerge]
+[  80.7] P0 HAND: Red Elemental Blast; Hushbringer; Bloodstained Mire; Arid Mesa; Blood Moon; Hope of Ghirapur
+[  85.8] P0 REASON: Keeping 6: Bloodstained Mire, Arid Mesa, Hope of Ghirapur, Hushbringer, Blood Moon, Red Elemental Blast (bottomed Wheel of Fortune). Plan: T1 play Arid Mesa -> Plains -> Hope of Ghirapur (or Bloodstained Mire -> Mountain -> Hope of Ghirapur, holding REB up? Actually T1 Hope of Ghirapur blocks flyers and gives a non-Human). Better: T1 Mire -> Mountain -> Hope of Ghirapur, or wait to fetch Plains on T2 with Arid Mesa -> Hushbringer (leaving Mountain open for REB on Yuriko/Thrasios/Remora!). T3 draw land -> Blood Moon, shutting down Cradle, duals, Urza's Saga, Shifting Woodland across all three decks while our basic Plains + Mountain stay safe. (1) Dominant pieces: Hushbringer on turn 2 (stops Spellseeker, Speaker, Witness, Oracle, Young Wolf undying, plus flying blocker) and Blood Moon on turn 3 (if we hit a 3rd land). (2) Stops faster opponents: Red Elemental Blast (answers blue spells/permanents like Remora, Rhystic, Thrasios, Yuriko, bounce spells), Hushbringer (stops Oracle & ETB tutors), Hope of Ghirapur (can block or sacrifice to Silence noncreature spells). Going first on 6, this is strong and cohesive.
+[  85.8] P0: P0 Winota, you are going first! / Do you want to keep your hand? -> ok [Keep]
+[  85.9] P2 HAND: Verdant Catacombs; Dismember; Grafdigger's Cage; Tainted Pact; City of Brass; Thassa's Oracle
+[  87.0] P2: P0 Winota is going first. / P2 Yuriko, you are going 3rd. / Do you want to keep your hand? -> ok [Keep]
+[  88.1] P3: Choose cards to activate from opening hand and their order [Activate first] -> 0 [Leyline of Abundance #356 (Hand)]
+[  88.3] P0 HAND: Red Elemental Blast; Hushbringer; Bloodstained Mire; Arid Mesa; Blood Moon; Hope of Ghirapur; Spectator Seating
+[  96.6] P0 REASON: Turn 1: Mana available: 1 land drop (Spectator Seating, Arid Mesa, or Bloodstained Mire). Cannot win this turn. Chosen line: play Spectator Seating (untapped, saves 1 life vs fetching now and keeps both fetches in play for basic Plains and Mountain before Blood Moon) and cast Hope of Ghirapur. This deploys a flying non-Human early to block Yuriko's flyers and trigger Winota later, curving into T2 Hushbringer (fetching Plains) and T3 Blood Moon (fetching Mountain). Note that P3 Tayam opened with Leyline of Abundance, making T3 Blood Moon (cutting off Gaea's Cradle and duals) and T2 Hushbringer (blanking Young Wolf/ETB tutors) very strong.
+[  96.6] P0 -> #88.0 [Play land Spectator Seating] #39.0 [Hope of Ghirapur] ok
+[  96.9] P0 HAND: Red Elemental Blast; Hushbringer; Bloodstained Mire; Arid Mesa; Blood Moon
+[ 100.6] P0 -> nextturn
+[ 101.1] P1 HAND: Wooded Foothills; Polluted Delta; Verdant Catacombs; Nature's Rhythm; Boseiju, Who Endures; Brain Freeze; Relic of Legends; Step Through
+[ 104.3] P1 -> #200.0 [Cast Rograkh, Son of Rohgahh [from Command]]
+[ 106.1] P1 -> #168.0 [Play land Polluted Delta]
+[ 106.1] P1 HAND: Wooded Foothills; Verdant Catacombs; Nature's Rhythm; Boseiju, Who Endures; Brain Freeze; Relic of Legends; Step Through
+[ 107.9] P1 -> #168.0 [Activate Polluted Delta]
+[ 109.4] P1: Pay 1 life? -> ok [Yes]
+[ 111.0] P1: Select a card from your library -> 2 [Tropical Island #191]
+[ 113.2] P1 -> nextturn
+[ 113.8] P2 HAND: Verdant Catacombs; Dismember; Grafdigger's Cage; Tainted Pact; City of Brass; Thassa's Oracle; Changeling Outcast
+[ 119.1] P2 REASON: Turn 1 (my first turn, seat 3). Mana: none yet. Plan: play Verdant Catacombs, sacrifice it for a Swamp (1 life), then Grafdigger's Cage with that Swamp. Cage shuts off Winota's Human trigger from the library, and Rog/Thras Breach and Chord. Winota (P0) has Hope of Ghirapur out. Tutors the table may do are not my concern yet. Later: City of Brass for blue, then Changeling Outcast. Win line: Oracle with Pact, needs UU. Stopping faster opponents: Cage now, Dismember later.
+[ 119.3] P2 -> #297.0 [Play land Verdant Catacombs]
+[ 119.3] P2 HAND: Dismember; Grafdigger's Cage; Tainted Pact; City of Brass; Thassa's Oracle; Changeling Outcast
+[ 120.4] P2 -> #297.0 [Activate Verdant Catacombs] ok
+[ 122.2] P2: Select a card from your library -> 2 [Underground Sea #295]
+[ 129.1] P2 REASON: Turn 1: fetched Underground Sea with Catacombs (untapped, U and B). Cast Changeling Outcast (B) instead of Grafdigger's Cage. Outcast is a changeling, so it is a Ninja and can't be blocked. Plan for turn 2: play City of Brass, attack with Outcast, then commander-ninjutsu Yuriko for UB from Sea and City, which triggers a reveal and drains. Cage comes on turn 3 or later if Winota is coming. Win line: Oracle with Pact or Consultation later. Stopping faster opponents: nothing this turn besides Cage that I can afford.
+[ 129.3] P2 -> #207.0 [Cast Changeling Outcast] #295.m1 [Underground Sea] ok
+[ 129.4] P2 HAND: Dismember; Grafdigger's Cage; Tainted Pact; City of Brass; Thassa's Oracle
+[ 131.0] P2 -> nextturn
+[ 131.5] P3 HAND: Polluted Delta; Wall of Roots; Sol Ring; Scroll of Fate; Windswept Heath; Recruiter of the Guard; Breena, the Demagogue
+[ 133.6] P3 -> #373.0 [Play land Polluted Delta]
+[ 133.6] P3 HAND: Wall of Roots; Sol Ring; Scroll of Fate; Windswept Heath; Recruiter of the Guard; Breena, the Demagogue
+[ 134.6] P3 -> #373.0 [Activate Polluted Delta]
+[ 135.6] P3: Pay 1 life? -> ok [Yes]
+[ 137.0] P3: Select a card from your library -> 0 [Bayou #313]
+[ 139.4] P3 -> #385.0 [Cast Sol Ring] #313.m0 [Bayou]
+[ 139.6] P3 HAND: Wall of Roots; Scroll of Fate; Windswept Heath; Recruiter of the Guard; Breena, the Demagogue
+[ 141.0] P3 -> yield
+[ 145.7] P0 -> pass
+[ 145.8] P0 HAND: Red Elemental Blast; Hushbringer; Bloodstained Mire; Arid Mesa; Blood Moon; Plains
+[ 152.5] P0 REASON: Turn 2: Mana available: Spectator Seating (R/W) + land drop (Plains, Arid Mesa, or Bloodstained Mire). Cannot win this turn. Chosen line: play basic Plains (protects our white mana from our own T3 Blood Moon without paying fetch life) and cast Hushbringer (shuts down ETB/death triggers: Spellseeker, Formidable Speaker, Eternal Witness, Oracle, Young Wolf undying, Manglehorn, Solitude, Ranger-Captain). Then attack P2 Yuriko or P1 RogThras with Hope of Ghirapur for 1 free damage since Changeling Outcast cannot be blocked anyway and we want to keep Hope of Ghirapur alive as a future Winota trigger (and possible block later). Note: Fierce Guardianship cannot counter Hushbringer. Holding Bloodstained Mire to fetch basic Mountain before T3 Blood Moon.
+[ 152.5] P0 -> #65.0 [Play land Plains] #40.0 [Hushbringer] ok
+[ 152.7] P0 HAND: Red Elemental Blast; Bloodstained Mire; Arid Mesa; Blood Moon
+[ 156.3] P0 -> pass
+[ 160.3] P0: Select creatures to attack P1 RogThras or select player/card you wish to attack. -> #39 [Hope of Ghirapur] ok
+[ 164.3] P0 -> nextturn
+[ 166.7] P1 -> pass
+[ 166.9] P1 HAND: Wooded Foothills; Verdant Catacombs; Nature's Rhythm; Boseiju, Who Endures; Brain Freeze; Relic of Legends; Step Through; Six
+[ 169.4] P1 -> #199.0 [Play land Wooded Foothills]
+[ 169.4] P1 HAND: Verdant Catacombs; Nature's Rhythm; Boseiju, Who Endures; Brain Freeze; Relic of Legends; Step Through; Six
+[ 171.0] P1 -> #199.0 [Activate Wooded Foothills] ok
+[ 173.9] P1: Select a card from your library -> 2 [Forest #137]
+[ 175.7] P1 -> #202.0 [Cast Thrasios, Triton Hero [from Command]]
+[ 177.2] P1: Thrasios, Triton Hero - Creature 1 / 3 / Pay Mana Cost: {U}{G} -> ok [pay automatically using [Tropical Island#191, Forest#137]]
+[ 178.8] P1 -> nextturn
+[ 186.4] P2 REASON: Turn 2 (my second turn). Mana: Underground Sea (U or B), plus City of Brass to play now (any color, 1 damage to me when tapped). Total 2 mana: enough for {U}{B} commander ninjutsu. Hope of Ghirapur is tapped and Hushbringer is summoning sick, but Hushbringer can still block. Changeling Outcast cannot be blocked. Line: play City, attack with Outcast, then after no blocks ninjutsu Yuriko for UB, returning Outcast. Yuriko's trigger is on combat damage, so Hushbringer does not stop it. Win line: Oracle with Pact or Consultation later. Winota on board needs Cage (1 mana) soon. Stopping faster opponents: nothing this turn, Dismember is held. Say nothing to the table.
+[ 186.6] P2 -> pass
+[ 186.7] P2 HAND: Dismember; Grafdigger's Cage; Tainted Pact; City of Brass; Thassa's Oracle; Scalding Tarn
+[ 190.8] P2 -> #273.0 [Play land Scalding Tarn]
+[ 190.9] P2 HAND: Dismember; Grafdigger's Cage; Tainted Pact; City of Brass; Thassa's Oracle
+[ 192.1] P2 -> #273.0 [Activate Scalding Tarn] ok
+[ 194.1] P2: Select a card from your library -> 0 [Island #246]
+[ 196.3] P2 -> pass
+[ 198.9] P2: Select creatures to attack P3 Tayam or select player/card you wish to attack. -> p1 [RogThras] #207 [Changeling Outcast] ok
+[ 200.6] P2 -> #302.0 [Activate Yuriko, the Tiger's Shadow [from Command]] #295.m1 [Underground Sea] #246.m0 [Island] #207 [Changeling Outcast] ok
+[ 201.3] P3 HAND: Wall of Roots; Scroll of Fate; Windswept Heath; Recruiter of the Guard; Breena, the Demagogue; Young Wolf
+[ 220.4] P3 -> #399.0 [Play land Windswept Heath]
+[ 220.5] P3 HAND: Wall of Roots; Scroll of Fate; Recruiter of the Guard; Breena, the Demagogue; Young Wolf
+[ 221.6] P3 -> #399.0 [Activate Windswept Heath] ok
+[ 221.7] P2 !! An opponent acted, so the rest of your sequence was dropped: ok
+[ 221.7] P2 HAND: Dismember; Grafdigger's Cage; Tainted Pact; City of Brass; Thassa's Oracle; Changeling Outcast; Force of Despair
+[ 227.7] P2 REASON: Turn 2: ninjutsued Yuriko from the command zone for UB (Sea B, Island U) after Outcast was unblocked. Yuriko's trigger revealed Force of Despair (3 drain: Tayam and Winota lost life, RogThras took combat damage 4). Now in hand: Force of Despair, free on the opponent's turn by exiling a black card. It destroys creatures that entered this turn, which hits Winota's Humans and fresh combo creatures. Tapped out now. Winota plan: Cage next turn. Say nothing.
+[ 227.8] P2 -> pass
+[ 230.7] P3: Select a card from your library -> 4 [Plains #372]
+[ 232.6] P3 -> #396.0 [Cast Wall of Roots] #385.m0 [Sol Ring] #313.m1 [Bayou]
+[ 239.4] P2 -> pass
+[ 239.5] P3 HAND: Scroll of Fate; Recruiter of the Guard; Breena, the Demagogue; Young Wolf
+[ 250.3] P3 -> #380.0 [Cast Scroll of Fate] #372.m0 [Plains] #396.m0 [Wall of Roots]
+[ 251.8] P3: Scroll of Fate / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[ 252.9] P2 -> pass
+[ 253.0] P3 HAND: Recruiter of the Guard; Breena, the Demagogue; Young Wolf
+[ 256.9] P3 -> #380.0 [Activate Scroll of Fate]
+[ 259.8] P2 -> pass
+[ 260.9] P3: Scroll of Fate (380) /  - {T}: Manifest a card from your hand. (Put that card onto the battlefield face down as a 2/2 creature. Turn it face up any time for its… -> #319 [Breena, the Demagogue] ok
+[ 260.9] P3 HAND: Recruiter of the Guard; Young Wolf
+[ 262.8] P3 -> yield
+[ 268.5] P2 -> #233.1 [Cast Force of Despair]
+[ 268.6] P2 HAND: Dismember; Grafdigger's Cage; Tainted Pact; City of Brass; Thassa's Oracle; Changeling Outcast
+[ 270.0] P2: Force of Despair (233) /  - Destroy all creatures that entered this turn. (If it's not your turn, you may exile a black card from your hand rather than pay this… -> #207 [Changeling Outcast] ok
+[ 274.8] P0 -> pass
+[ 275.0] P0 HAND: Red Elemental Blast; Bloodstained Mire; Arid Mesa; Blood Moon; Port Razer
+[ 283.2] P0 REASON: Turn 3: Mana available: Spectator Seating (R/W), Plains (W), land drop (Bloodstained Mire or Arid Mesa). Cannot win this turn. Chosen line: play Bloodstained Mire, fetch basic Mountain, and cast Blood Moon while all three opponents are completely tapped out. Blood Moon cuts off Gaea's Cradle, Tropical Island, Underground Sea, Bayou, Urza's Saga, Centaur Garden, Shifting Woodland, and all future fetchlands across the table, while leaving us with basic Plains + basic Mountain + Spectator Seating (now Mountain) and setting up T4 Winota with Arid Mesa (as a Mountain). Note: P1 RogThras only has Forest (no Island), P2 Yuriko only has Island (no Swamp), P3 Tayam only has Plains (no Forest/Swamp). Expect possible free interaction (Force of Will / Fierce Guardianship from P1 RogThras or P2 Yuriko). Will stay silent while casting Blood Moon.
+[ 283.3] P0 -> #14.0 [Play land Bloodstained Mire]
+[ 283.3] P0 HAND: Red Elemental Blast; Arid Mesa; Blood Moon; Port Razer
+[ 291.1] P0 -> #14.0 [Activate Bloodstained Mire]
+[ 295.0] P0: Pay 1 life? -> ok [Yes]
+[ 299.2] P0: Select a card from your library -> 0 [Mountain #53]
+[ 303.1] P0 -> #13.0 [Cast Blood Moon] ok
+[ 303.3] P0 HAND: Red Elemental Blast; Arid Mesa; Port Razer
+[ 314.8] P0 -> pass
+[ 319.6] P0: Select creatures to attack P1 RogThras or select player/card you wish to attack. -> #39 [Hope of Ghirapur] #40 [Hushbringer] ok
+[ 324.7] P0 -> nextturn
+[ 328.7] P1 -> pass
+[ 328.8] P1 HAND: Verdant Catacombs; Nature's Rhythm; Boseiju, Who Endures; Brain Freeze; Relic of Legends; Step Through; Six; Mindbreak Trap
+[ 337.2] P1 -> #107.1 [Activate Boseiju, Who Endures]
+[ 338.8] P1: Boseiju, Who Endures (107) - Channel — {1}{G}, Discard Boseiju, Who Endures: Destroy target artifact, enchantment, or nonbasic land an opponent controls. That p… -> #13 [Blood Moon]
+[ 340.4] P1: Boseiju, Who Endures (107) - Channel — {1}{G}, Discard Boseiju, Who Endures: Destroy target artifact, enchantment, or nonbasic land an opponent controls. That p… -> ok [pay automatically using [Forest#137]]
+[ 346.3] P0: Search your library? -> ok [Yes]
+[ 350.2] P0: Select a card from your library -> 7 [Plateau #71]
+[ 350.3] P1 HAND: Verdant Catacombs; Nature's Rhythm; Brain Freeze; Relic of Legends; Step Through; Six; Mindbreak Trap
+[ 360.5] P1 -> #195.0 [Play land Verdant Catacombs]
+[ 360.6] P1 HAND: Nature's Rhythm; Brain Freeze; Relic of Legends; Step Through; Six; Mindbreak Trap
+[ 363.3] P1 -> #195.0 [Activate Verdant Catacombs] ok
+[ 365.8] P1: Select a card from your library -> 1 [Dryad Arbor #123]
+[ 368.0] P1 -> nextturn
+[ 368.4] P2 !! An opponent acted, so the rest of your sequence was dropped: ok
+[ 368.4] P2 HAND: Dismember; Grafdigger's Cage; Tainted Pact; City of Brass; Thassa's Oracle
+[ 391.7] P2 REASON: Turn 3 (my third turn) start. Changes: Winota cast nothing yet, but Blood Moon got killed by Boseiju. Tayam's Wall of Roots and Breena (manifest) died to my Force of Despair at their end step, exiling Changeling Outcast. Board: Hushbringer (blanks Oracle's ETB, so no Oracle yet), Hope tapped, Rograkh, Thrasios, Dryad Arbor untapped. Mana: Sea, Island, City = 3. Plan: play City, Grafdigger's Cage with Island (stops Winota's Human trigger, Tayam's creature recursion, Breena from graveyard), attack with Yuriko, then hold Sea and City for Dismember on their turn (or Pact at end step). Win line: Oracle once Hushbringer is gone, with Pact. Stopping faster opponents: Cage now, Dismember held for Winota or Tayam when they come in.
+[ 391.8] P2 -> pass
+[ 392.0] P2 HAND: Dismember; Grafdigger's Cage; Tainted Pact; City of Brass; Thassa's Oracle; Watery Grave
+[ 398.5] P2 -> #298.0 [Play land Watery Grave]
+[ 399.6] P2: Do you want to pay 2 life? -> cancel [No]
+[ 399.7] P2 HAND: Dismember; Grafdigger's Cage; Tainted Pact; City of Brass; Thassa's Oracle
+[ 401.3] P2 -> #238.0 [Cast Grafdigger's Cage] #246.m0 [Island] ok
+[ 401.5] P2 HAND: Dismember; Tainted Pact; City of Brass; Thassa's Oracle
+[ 403.1] P2 -> pass
+[ 404.9] P2: Select creatures to attack P3 Tayam or select player/card you wish to attack. -> p1 [RogThras] #302 [Yuriko, the Tiger's Shadow] ok
+[ 408.6] P1: Select creatures to block Yuriko, the Tiger's Shadow (302) or select another attacker to declare blockers for. -> #302 [Yuriko, the Tiger's Shadow] #202 [Thrasios, Triton Hero] ok
+[ 411.1] P2 -> pass
+[ 413.2] P2 -> yield
+[ 420.6] P3 -> pass
+[ 420.7] P3 HAND: Recruiter of the Guard; Young Wolf; Elves of Deep Shadow
+[ 429.9] P3 -> #337.0 [Cast Elves of Deep Shadow] #313.m1 [Bayou]
+[ 431.3] P2 -> yield
+[ 431.3] P3 HAND: Recruiter of the Guard; Young Wolf
+[ 434.3] P3 REASON: Turn 3 (my third turn). Mana: Sol Ring CC, Bayou, Plains W, plus Elves (summoning sick). Force of Despair killed Wall and my manifest, so Tayam is not castable without a second G/B source. Cast Elves with Bayou G. Holding Recruiter (Hushbringer blanks its ETB, so keep it as a later tutor) and Scroll unused, since manifesting would spend a card I need. Next turn: Sol CC, Bayou, Plains and Elves give 5 mana for Tayam, with Scroll manifest after him for a vigilance counter. Winning is not possible this turn. Opponents: Winota has Hushbringer and Hope, RogThras has Thrasios and Rograkh, Yuriko has Grafdigger's Cage. Cage stops my creature recursion. Say nothing to the table.
+[ 434.5] P3 -> yield
+[ 440.2] P0 -> pass
+[ 440.4] P0 HAND: Red Elemental Blast; Arid Mesa; Port Razer; Phyrexian Walker
+[ 451.7] P0 REASON: Turn 4: Mana available: Spectator Seating (R/W), Plains (W), Mountain (R), Plateau (R/W), plus Arid Mesa land drop (5 total). Cannot win this turn; P2 Yuriko's Grafdigger's Cage currently shuts down Winota triggers (and P3 Tayam's graveyard, plus P1 RogThras's creature tutors/Breach). Chosen line: play Arid Mesa -> fetch basic Mountain (supports Port Razer's 3RR next turn too), cast Phyrexian Walker (0/3 blocker + non-Human trigger for later), cast Winota (4/4 body that is unlikely to be countered while Cage is out, and ready to explode if P3/P1 removes Cage), leaving 1 red mana open for Red Elemental Blast. Keep Hope of Ghirapur and Hushbringer attacking P1 or P2 (wait: attack P1 or P2 with flyers; leave Phyrexian Walker back to block).
+[ 451.7] P0 -> #8.0 [Play land Arid Mesa]
+[ 451.7] P0 HAND: Red Elemental Blast; Port Razer; Phyrexian Walker
+[ 455.6] P0 -> #8.0 [Activate Arid Mesa] ok
+[ 457.6] P2 -> yield
+[ 458.9] P3 -> yield
+[ 464.2] P0: Select a card from your library -> 0 [Mountain #54]
+[ 468.5] P0 -> #64.0 [Cast Phyrexian Walker] ok
+[ 469.6] P2 -> yield
+[ 470.7] P3 -> yield
+[ 470.7] P0 HAND: Red Elemental Blast; Port Razer
+[ 473.4] P0 -> #100.0 [Cast Winota, Joiner of Forces [from Command]] #65.m0 [Plains] #53.m0 [Mountain] #88.m0 [Spectator Seating] r #71.m0 [Plateau]
+[ 475.7] P2 -> yield
+[ 478.0] P3 -> yield
+[ 483.0] P0 -> pass
+[ 490.7] P0: Select creatures to attack P1 RogThras or select player/card you wish to attack. -> #39 [Hope of Ghirapur] #40 [Hushbringer] ok
+[ 495.4] P0: Select order for simultaneous abilities [first in your list = Resolve first] -> ok
+[ 498.8] P0 -> resolve
+[ 500.4] P2 -> yield
+[ 501.5] P3 -> yield
+[ 506.5] P0: Choose card(s) to put into battlefield -> 0 [Thalia, Heretic Cathar #93]
+[ 510.2] P0: Winota, Joiner of Forces (100) /  -    / Choose which defender to attack with Thalia, Heretic Cathar -> p1 [RogThras]
+[ 514.7] P0 -> pass
+[ 518.6] P0 -> nextturn
+[ 522.7] P1 -> pass
+[ 522.9] P1 HAND: Nature's Rhythm; Brain Freeze; Relic of Legends; Step Through; Six; Mindbreak Trap; Flare of Duplication
+[ 528.4] P1 -> #177.0 [Cast Six] ok
+[ 530.7] P2 -> yield
+[ 532.8] P3 -> yield
+[ 532.8] P1 HAND: Nature's Rhythm; Brain Freeze; Relic of Legends; Step Through; Mindbreak Trap; Flare of Duplication
+[ 534.7] P1 -> nextturn
+[ 547.9] P2 REASON: Turn 4 (my fourth turn), upkeep. Mana available: Sea (U/B), Island (U), Watery Grave (U/B), plus City of Brass in hand, so 4 this turn. Board: Cage stopped Winota's trigger (Thalia Heretic Cathar was revealed but could not enter) and stopped Six's retrace. Winota 4/4 is on board now, Hushbringer blanks Oracle's ETB, Six 2/4 reach blocks Yuriko, Rograkh and Thrasios sit untapped. Yuriko cannot attack into Winota or Six profitably. Plan: play City, Tainted Pact for cards (2 mana), keep Dismember up (1 mana plus 4 life, or 2 mana plus 2 life). Dismember targets: Tayam once he is cast, or Thrasios if they start drawing with it. Win line: ninjas from library (Infiltrator, Prowler, Thousand-Faced Shadow) plus Yuriko triggers, or Consultation plus Oracle later once Hushbringer is gone. Stopping: nothing is racing me yet; they have Thrasios mana ramp and Tayam to cast.
+[ 548.0] P2 -> pass
+[ 548.2] P2 HAND: Dismember; Tainted Pact; City of Brass; Thassa's Oracle; Mox Amber
+[ 551.2] P2 -> #260.0 [Cast Mox Amber] #209.0 [City of Brass] #290.0 [Tainted Pact] #295.m1 [Underground Sea] #246.m0 [Island] ok
+[ 551.3] P2 !! '#209.0' is not an available action now. Dropped the rest of your sequence: #290.0 #295.m1 #246.m0 ok
+[ 551.3] P2 HAND: Dismember; Tainted Pact; City of Brass; Thassa's Oracle
+[ 552.6] P2 -> pass
+[ 553.7] P3 -> yield
+[ 555.0] P2 -> #209.0 [Play land City of Brass] ok
+[ 555.1] P2 HAND: Dismember; Tainted Pact; Thassa's Oracle
+[ 559.5] P2 -> pass
+[ 560.6] P2: Select creatures to attack P3 Tayam or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 562.0] P2 -> pass
+[ 563.0] P2 -> pass
+[ 564.3] P3 -> pass
+[ 564.4] P3 HAND: Recruiter of the Guard; Young Wolf; Icatian Moneychanger
+[ 576.4] P3 REASON: Turn 4 (my fourth turn). Mana: Sol Ring CC, Bayou (G or B), Plains W, Elves B, no land drop. Cannot win this turn. Line: cast Tayam ({1}{W}{B}{G}) with Plains, Elves, Bayou and Sol, then Scroll manifests Recruiter with a vigilance counter from Tayam. Next turn Moneychanger for W gives 4 counters, which pay Tayam's ability: mill 3 and return a permanent with MV 3 or less. Grafdigger's Cage stops creature returns, so lands and Heath/Delta are the targets. Opponents: Winota is at 4 power and has Hushbringer and Hope. RogThras has Six and Thrasios, and Yuriko has Cage and Mox Amber. No counter in hand. Losing to a Winota attack is the risk. Say nothing.
+[ 576.6] P3 -> #403.0 [Cast Tayam, Luminous Enigma [from Command]] #372.m0 [Plains] #337.m0 [Elves of Deep Shadow] #313.m1 [Bayou] #385.m0 [Sol Ring] ok
+[ 582.0] P2 -> pass
+[ 586.2] P3 -> #402.0 [Cast Young Wolf] ok
+[ 588.9] P2 -> #219.0 [Cast Dismember]
+[ 589.0] P2 HAND: Tainted Pact; Thassa's Oracle
+[ 590.3] P2: Dismember (219) - Target creature gets -5/-5 until end of turn. / Select target creature -> #403 [Tayam, Luminous Enigma] #246.m0 [Island] #295.m1 [Underground Sea] #298.m1 [Watery Grave] ok
+[ 590.4] P3 HAND: Recruiter of the Guard; Icatian Moneychanger
+[ 597.8] P3 -> #380.0 [Activate Scroll of Fate]
+[ 599.2] P2 -> pass
+[ 600.9] P3: Scroll of Fate (380) /  - {T}: Manifest a card from your hand. (Put that card onto the battlefield face down as a 2/2 creature. Turn it face up any time for its… -> #377 [Recruiter of the Guard] ok
+[ 602.1] P2 -> pass
+[ 604.8] P2 REASON: Killed Tayam with Dismember in response to Young Wolf, while Tayam was on the battlefield and the opponent had only floating mana and no counters. He is in the command zone now with tax 2, so recasting costs 6 mana. Holding Mox Amber (B) and City (1) for Tainted Pact at their end step. Their board: Winota 4/4, Hope, Hushbringer, Walker, Six, Rograkh, Thrasios, Arbor, Elves, Young Wolf, a Scroll manifest. Thrasios is the RogThras win engine, Cage stops their Breach and Cradle-free creature loops. Say nothing.
+[ 604.9] P2 -> pass
+[ 605.0] P3 HAND: Icatian Moneychanger
+[ 607.1] P3 -> yield
+[ 609.2] P2 -> #290.0 [Cast Tainted Pact] #260.m0 [Mox Amber] b #209.m0 [City of Brass] ok
+[ 609.3] P2 !! This decision needs numbers, not 'ok'.
+[ 609.3] P2 HAND: Thassa's Oracle
+[ 610.6] P2: Select Mana to Produce -> 2 [BLACK]
+[ 612.1] P2: Do you want to move Mental Misstep from exile to hand? -> ok [Yes]
+[ 616.6] P0 -> pass
+[ 616.8] P0 HAND: Red Elemental Blast; Port Razer; Thalia, Heretic Cathar
+[ 621.9] P0 REASON: Turn 5: Mana available: Spectator Seating (R/W), Plains (W), Mountain x2 (R), Plateau (R/W) = 5 mana. Cannot win this turn (Grafdigger's Cage stops Winota triggers). Chosen line: cast Thalia, Heretic Cathar (3/2 first strike, makes opponents' nonbasic lands and creatures enter tapped) using Plains + Spectator Seating + Plateau, keeping Mountain untapped for Red Elemental Blast. Attack P2 Yuriko with flyers (Hope of Ghirapur and Hushbringer — safe from P1's Six which has Reach) and Winota (4/4, Yuriko 1/3 cannot kill her). Leave Phyrexian Walker back to block. Note: P2 Yuriko just tutored the top card with Tainted Pact (1 card exiled), so holding REB is critical.
+[ 621.9] P0 -> #93.0 [Cast Thalia, Heretic Cathar] #65.m0 [Plains] #88.m0 [Spectator Seating] r #71.m0 [Plateau]
+[ 622.2] P0 HAND: Red Elemental Blast; Port Razer
+[ 625.9] P0 -> pass
+[ 630.5] P0: Select creatures to attack P1 RogThras or select player/card you wish to attack. -> p2 [Yuriko] #39 [Hope of Ghirapur] #40 [Hushbringer] #100 [Winota, Joiner of Forces] ok
+[ 634.1] P0 -> resolve
+[ 638.2] P0: Choose card(s) to put into battlefield -> none
+[ 638.3] P2 HAND: Thassa's Oracle; Mental Misstep
+[ 641.8] P2: Select creatures to block Winota, Joiner of Forces (100) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[ 643.5] P0 -> pass
+[ 649.8] P0 -> nextturn
+[ 653.6] P1 -> pass
+[ 653.8] P1 HAND: Nature's Rhythm; Brain Freeze; Relic of Legends; Step Through; Mindbreak Trap; Flare of Duplication; Formidable Speaker
+[ 658.7] P1 -> #170.0 [Cast Relic of Legends] ok
+[ 659.0] P1 HAND: Nature's Rhythm; Brain Freeze; Step Through; Mindbreak Trap; Flare of Duplication; Formidable Speaker
+[ 660.9] P1 -> #202.0 [Thrasios, Triton Hero]
+[ 663.2] P1: Thrasios, Triton Hero (202) - {4}: Scry 1, then reveal the top card of your library. If it's a land card, put it onto the battlefield tapped. Otherwise, draw a … -> #170.m0 [Relic of Legends] #170.m1 [Relic of Legends] #170.m1 [Relic of Legends] #170.m1 [Relic of Legends]
+[ 663.2] P1 !! This decision needs numbers, not '#170.m1'. Dropped the rest of your sequence: #170.m1 #170.m1
+[ 664.7] P1: Select Mana to Produce -> g
+[ 666.4] P1: Thrasios, Triton Hero (202) - {4}: Scry 1, then reveal the top card of your library. If it's a land card, put it onto the battlefield tapped. Otherwise, draw a … -> #170 [Relic of Legends]
+[ 668.4] P1: Relic of Legends (170) /  - Tap an untapped legendary creature you control: Add one mana of any color. / Select a(n) untapped legendary creature to tap (1 left) -> #200 [Rograkh, Son of Rohgahh] g #170 [Relic of Legends] #202 [Thrasios, Triton Hero] g #170 [Relic of Legends] #177 [Six] g
+[ 671.3] P1: Magus of the Candelabra (151) / Put Magus of the Candelabra on the top or bottom of your library? -> cancel [Bottom]
+[ 671.4] P1 HAND: Nature's Rhythm; Brain Freeze; Step Through; Mindbreak Trap; Flare of Duplication; Formidable Speaker; Chord of Calling
+[ 673.9] P1 -> nextturn
+[ 674.5] P2 HAND: Thassa's Oracle; Mental Misstep; Irma, Part-Time Mutant
+[ 700.3] P2 REASON: Turn 5 (my fifth turn). I'm at 31 after Winota, Hope and Hushbringer hit me for 6 (I did not block; Yuriko would have died to Winota). Winota's trigger is blank under Cage. Pact found Mental Misstep. Drew Irma. Opponent board: Winota, Thalia (3/2 first strike, makes my creatures enter tapped), Hope, Hushbringer, Six, Thrasios, Rograkh, Relic, and Walker, Young Wolf, Tayam manifest untapped. Their tapped attackers can't block this turn. Thalia means anything I cast this turn stays tapped through their next turn, so I cannot block with Irma or Oracle next turn. Plan: Irma now for 3 (Island U, Sea, Grave), copy Yuriko at combat as a ninja-type body. Hold City and Mox Amber for Misstep (2 life or U). Don't attack Yuriko into Thalia and Walker. Stabilizing needs Crippling Fear or Snuff Out, both in library. Oracle not yet: Hushbringer blanks its ETB.
+[ 700.4] P2 -> #245.0 [Cast Irma, Part-Time Mutant] #246.m0 [Island] #295.m0 [Underground Sea] #298.m0 [Watery Grave] ok
+[ 700.7] P2 HAND: Thassa's Oracle; Mental Misstep
+[ 702.0] P2 -> pass
+[ 704.1] P2: Irma, Part-Time Mutant (245) - Irma, Part-Time Mutant (245): At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you… -> #302 [Yuriko, the Tiger's Shadow] ok
+[ 704.3] P2 !! You have declared no attackers, and an ok inside a sequence may have been meant for another prompt. To attack with nothing, answer none.
+[ 705.5] P2: Select creatures to attack P3 Tayam or select player/card you wish to attack. -> none
+[ 707.2] P2 -> pass
+[ 710.2] P3 -> pass
+[ 710.4] P3 HAND: Icatian Moneychanger; Wooded Foothills
+[ 729.0] P3 REASON: Turn 5 (my fifth turn). Mana: Sol CC, Bayou, Plains W, Elves B+G with Leyline, and Wooded Foothills fetching a basic Forest, 7 total. Tayam is back in the command zone with tax 2, so recasting him costs 6, and he enters tapped under Thalia. Line: play Foothills, fetch Forest, recast Tayam. Moneychanger (W) waits for next turn: it gives 4 counters with Tayam out, which pay his ability. Skip the Scroll, because its only fodder is Moneychanger. Cannot win this turn. Winota's board (Thalia, Winota 4/4, Hope, Hushbringer) is the danger. Yuriko took Winota's attack. Say nothing.
+[ 729.1] P3 -> #400.0 [Play land Wooded Foothills]
+[ 729.2] P3 HAND: Icatian Moneychanger
+[ 731.9] P3 -> #403.0 [Cast Tayam, Luminous Enigma [from Command]] #372.m0 [Plains] #337.m0 [Elves of Deep Shadow] #313.m1 [Bayou] #385.m0 [Sol Ring] ok
+[ 735.7] P3 -> yield
+[ 740.7] P0 -> pass
+[ 740.9] P0 HAND: Red Elemental Blast; Port Razer; Mana Confluence
+[ 747.6] P0 REASON: Turn 6: Mana available: 5 lands + Mana Confluence land drop = 6 mana. Cannot win this turn (Grafdigger's Cage stops Winota triggers). Chosen line: play Mana Confluence and cast Port Razer (3RR) using the 5 existing lands, leaving Mana Confluence untapped for Red Elemental Blast (saves 1 life if REB isn't cast). Notice P1 RogThras is completely tapped out (including Six!), so attack P1 RogThras with Winota (4/4), Thalia (3/2 first strike), Hope of Ghirapur (1/1 flyer), and Hushbringer (1/2 flyer lifelink) for 9 unblocked damage (28 -> 19) and +1 life, while keeping Phyrexian Walker (0/3) back to block. This also enables sacrificing Hope of Ghirapur against P1 if desired.
+[ 747.6] P0 -> #50.0 [Play land Mana Confluence] #72.0 [Port Razer] #53.m0 [Mountain] #54.m0 [Mountain] #65.m0 [Plains] #71.m0 [Plateau] #88.m0 [Spectator Seating] r
+[ 749.3] P3 -> yield
+[ 749.4] P0 HAND: Red Elemental Blast
+[ 753.1] P0 -> pass
+[ 757.3] P0: Select creatures to attack P1 RogThras or select player/card you wish to attack. -> #39 [Hope of Ghirapur] #40 [Hushbringer] #100 [Winota, Joiner of Forces] #93 [Thalia, Heretic Cathar] ok
+[ 764.0] P0 -> resolve
+[ 765.3] P3 -> yield
+[ 769.2] P0: Choose card(s) to put into battlefield -> none
+[ 773.0] P0: Choose card(s) to put into battlefield -> none
+[ 781.5] P0 -> pass
+[ 790.5] P0 REASON: Deciding whether to sacrifice Hope of Ghirapur targeting P1 RogThras. P1 has 7 cards in hand and 7+ mana available next turn (including Relic of Legends, Tropical Island, Forest, Dryad Arbor, and Six in play) plus Chord of Calling known in hand. Sacrificing Hope of Ghirapur shuts off P1's noncreature spells (Chain of Vapor, Crop Rotation, Earthcraft, Training Grounds, Underworld Breach, Rhystic Study, counterspells) for P1's entire turn 6 while we keep Hushbringer, Thalia, Winota, Port Razer, Phyrexian Walker, and REB open. This protects our dominant board position into our Turn 7 Port Razer swing. Staying silent.
+[ 790.6] P0 -> #39.0 [Activate Hope of Ghirapur] p1 [RogThras]
+[ 801.8] P0: Sacrifice Hope of Ghirapur? -> ok [Yes]
+[ 803.6] P3 -> yield
+[ 805.3] P0 -> nextturn
+[ 819.2] P1 -> pass
+[ 819.4] P1 HAND: Nature's Rhythm; Brain Freeze; Step Through; Mindbreak Trap; Flare of Duplication; Formidable Speaker; Chord of Calling; Veil of Summer
+[ 822.5] P1 -> #202.0 [Activate Thrasios, Triton Hero]
+[ 824.1] P1: Thrasios, Triton Hero (202) - {4}: Scry 1, then reveal the top card of your library. If it's a land card, put it onto the battlefield tapped. Otherwise, draw a … -> ok [pay automatically using [Forest#137, Tropical Island#191, Dryad Arbor#123, Relic…]
+[ 825.5] P3 -> yield
+[ 828.9] P1: Sowing Mycospawn (180) / Put Sowing Mycospawn on the top or bottom of your library? -> ok [Top]
+[ 829.0] P1 HAND: Nature's Rhythm; Brain Freeze; Step Through; Mindbreak Trap; Flare of Duplication; Formidable Speaker; Chord of Calling; Veil of Summer; Sowing Mycospawn
+[ 833.1] TALK P1 RogThras opens a conversation (P1's turn 6, Main phase, precombat).
+[ 833.1] TALK P1 RogThras: "Winota has Port Razer plus Thalia and a wide board. Next turn she swings with an extra combat and finds more Humans. Whoever holds removal or a bounce spell, her board is the thing to hit, not mine."
+[ 846.2] TALK P0 Winota: "Grafdigger's Cage stops Winota from putting any Humans into play. Meanwhile RogThras has nine cards in hand, including Chord of Calling and Sowing Mycospawn, plus Relic of Legends and Thrasios. RogThras is the one threatening to win the moment Cage leaves play."
+[ 848.1] TALK The conversation ends (nobody has more to say). P1 now has to decide.
+[ 850.4] P1 -> nextturn
+[ 858.7] P0 -> nextturn
+[ 861.2] P1: Cleanup Phase / Select 2 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #133 [Flare of Duplication] #108 [Brain Freeze]
+[ 861.4] P2 HAND: Thassa's Oracle; Mental Misstep; Mausoleum Wanderer
+[ 879.8] P2 REASON: Turn 6 (my sixth turn). I'm at 31, Winota at 39, RogThras at 19 with 7 cards, Tayam recast at 33. Their board is wide: Port Razer 4/4 (extra combat on player damage), Winota, Thalia (my creatures enter tapped, so anything I cast now cannot block their next turn), Six, Walker, Tayam 3/3, Young Wolf, manifest 2/2, Thrasios, Rograkh, Elves. Blockers I have untapped: Yuriko 1/3 and Irma copy 2/4. Their ninjutsu-free board gives no unblocked attack, so no attack this turn. Drew Mausoleum Wanderer. Casting it for U as an instant-speed counter (sacrifice, counter instant or sorcery unless pay X=1), to hold up against RogThras's Chord of Calling, Brain Freeze or Breach-type spells. Keeping Sea, Grave, City, and Amber open for Misstep. Oracle waits for Hushbringer to leave, and I need Snuff Out, Crippling Fear or Contagion to stop the swarm.
+[ 880.0] P2 -> #251.0 [Cast Mausoleum Wanderer] #246.m0 [Island] ok
+[ 881.8] P3 -> yield
+[ 881.8] P2 HAND: Thassa's Oracle; Mental Misstep
+[ 883.9] P2 -> pass
+[ 886.3] P2: Irma, Part-Time Mutant (245) - Irma, Part-Time Mutant (245): At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you… -> #302 [Yuriko, the Tiger's Shadow] ok
+[ 887.4] P3 -> yield
+[ 887.5] P2 !! You have declared no attackers, and an ok inside a sequence may have been meant for another prompt. To attack with nothing, answer none.
+[ 891.0] P2: Select creatures to attack P3 Tayam or select player/card you wish to attack. -> none
+[ 892.1] P2 -> pass
+[ 910.1] P3 -> pass
+[ 910.3] P3 HAND: Icatian Moneychanger; Bartolomé del Presidio
+[ 916.6] P3 -> #400.0 [Activate Wooded Foothills]
+[ 917.6] P3: Pay 1 life? -> ok [Yes]
+[ 919.1] P3: Select a card from your library -> 1 [Forest #345]
+[ 920.6] P3 -> #353.0 [Cast Icatian Moneychanger] #372.m0 [Plains]
+[ 924.1] P2 -> #252.0 [Cast Mental Misstep] #295.m0 [Underground Sea] ok
+[ 924.2] P2 !! '#295.m0' is not a valid answer here. Dropped the rest of your sequence: ok
+[ 924.2] P2 HAND: Thassa's Oracle
+[ 925.2] P2: Select target spell with mana value 1 -> ok
+[ 926.2] P2: Mental Misstep (252) - Counter Icatian Moneychanger (353). / Pay Mana Cost: {U/P} / (Click on your life total to pay life for phyrexian mana.) -> #298.m0 [Watery Grave]
+[ 926.3] P1 HAND: Nature's Rhythm; Step Through; Mindbreak Trap; Formidable Speaker; Chord of Calling; Veil of Summer; Sowing Mycospawn
+[ 926.3] P3 HAND: Bartolomé del Presidio
+[ 937.4] P3 -> #380.0 [Activate Scroll of Fate]
+[ 938.6] P2 -> pass
+[ 938.6] P3 HAND: empty
+[ 940.1] P3: Select order for replacement effects -> 0,1 [Thalia, Heretic Cathar (93) - Creatures and nonbasic lands your opponents contro…; Tayam, Luminous Enigma (403) - Each other creature you control enters with an ad…]
+[ 941.6] P2 -> pass
+[ 943.5] P3 -> yield
+[ 949.7] P0 -> pass
+[ 949.9] P0 HAND: Red Elemental Blast; High Noon
+[ 960.5] P0 REASON: Turn 7: Mana available: 6 untapped lands (Spectator Seating, Plains, Mountain x2, Plateau, Mana Confluence). Cannot win this turn (Grafdigger's Cage stops Winota triggers). Chosen line: cast High Noon (1W) so no player can cast more than one spell each turn (blocks Oracle+Consult, Breach, Snap loops, and protects us from double-spelling by P1 RogThras with 7 cards in hand). Keep 4 mana open including red for Red Elemental Blast on opponents' turns (remembering High Noon prevents casting REB on our own turn after High Noon). Then attack carefully in combat (do NOT send Hushbringer alone into P1's Six which has Reach, and do NOT send Port Razer into P2's 3/5 Irma).
+[ 960.5] P0 -> #38.0 [Cast High Noon] #65.m0 [Plains] #88.m0 [Spectator Seating] r
+[ 960.7] P0 HAND: Red Elemental Blast
+[ 966.4] P0 -> pass
+[ 974.4] P0: Select creatures to attack P1 RogThras or select player/card you wish to attack. -> p1 [RogThras] #100 [Winota, Joiner of Forces] #72 [Port Razer] p2 [Yuriko] #40 [Hushbringer] ok
+[ 979.9] P0 -> resolve
+[ 984.3] P0: Choose card(s) to put into battlefield -> none
+[ 993.1] P1: Select creatures to block Winota, Joiner of Forces (100) or select another attacker to declare blockers for. -> #72 [Port Razer] #200 [Rograkh, Son of Rohgahh] ok
+[ 998.2] P0 -> pass
+[1000.5] P1: Rograkh, Son of Rohgahh: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked,… -> ok [Yes]
+[1005.2] P0 -> nextturn
+[1016.3] P1 -> pass
+[1016.5] P1 HAND: Nature's Rhythm; Step Through; Mindbreak Trap; Formidable Speaker; Chord of Calling; Veil of Summer; Sowing Mycospawn; Louisoix's Sacrifice
+[1018.8] P1 -> #184.0 [Step Through]
+[1019.0] P1 HAND: Nature's Rhythm; Mindbreak Trap; Formidable Speaker; Chord of Calling; Veil of Summer; Sowing Mycospawn; Louisoix's Sacrifice
+[1022.7] P1: Step Through (184) - Return two target creatures to their owners' hands. / Select target creature / (2 more can be targeted) -> #100 [Winota, Joiner of Forces] #72 [Port Razer] ok
+[1022.8] P1 !! 'ok' is not available now.
+[1024.6] P1: Step Through (184) - Return Winota, Joiner of Forces (100) and Port Razer (72) to their owner's hand. / Pay Mana Cost: {3}{U}{U} -> #191.m0 [Tropical Island] #137 [Forest] #123 [Dryad Arbor] #170.m0 [Relic of Legends] u #170.m1 [Relic of Legends] #202 [Thrasios, Triton Hero] u
+[1024.7] P1 !! '#170.m1' is not a usable mana source. Use one of the listed codes, such as #12 or #12.m1. Dropped the rest of your sequence: #202 u
+[1027.3] P1: Step Through (184) - Return Winota, Joiner of Forces (100) and Port Razer (72) to their owner's hand. / Pay Mana Cost: {1} -> #170 [Relic of Legends] #202 [Thrasios, Triton Hero] u
+[1031.3] P2 -> pass
+[1036.9] P0: Apply replacement effect of Commander Effect? / If a commander would be put into its owner's hand or library from anywhere, its owner may put it into the comman… -> cancel [No]
+[1038.8] P1 -> nextturn
+[1039.4] P2 HAND: Thassa's Oracle; Flusterstorm
+[1046.1] P2 REASON: Turn 7 (my seventh turn). Step Through bounced Winota and Port Razer (I let it resolve, since bouncing Winota helps me). RogThras is at 15 with 7 cards and Rograkh in command zone (tax 2). High Noon is out, so each player casts one spell per turn. My hand: Thassa's Oracle (blanked by Hushbringer) and Flusterstorm. No land this turn. Their untapped blockers: Thalia, Walker, Six, Tayam, Elves, two manifests, Young Wolf. No profitable attack. Plan: Irma copies Yuriko again, hold Flusterstorm and Wanderer for their spells (Chord, Brain Freeze, Breach-like). Say nothing.
+[1046.2] P2 -> pass
+[1047.4] P2: Irma, Part-Time Mutant (245) - Irma, Part-Time Mutant (245): At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you… -> #302 [Yuriko, the Tiger's Shadow] ok
+[1047.6] P2 !! You have declared no attackers, and an ok inside a sequence may have been meant for another prompt. To attack with nothing, answer none.
+[1053.3] P2: Select creatures to attack P3 Tayam or select player/card you wish to attack. -> p1 [RogThras] #245 [Irma, Part-Time Mutant] ok
+[1057.9] P1: Select creatures to block Irma, Part-Time Mutant (245) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[1058.3] P2 HAND: Thassa's Oracle; Flusterstorm; Polluted Delta; Force of Will
+[1063.3] P2 -> #267.0 [Play land Polluted Delta]
+[1063.4] P2 HAND: Thassa's Oracle; Flusterstorm; Force of Will
+[1066.2] P2 -> yield
+[1095.5] P3 -> pass
+[1095.7] P3 HAND: Chord of Calling
+[1110.9] P3 -> pass
+[1112.2] P3: Select creatures to attack P0 Winota or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1115.3] P3 REASON: Turn 7 (my seventh turn). RogThras is at 6 life after Winota's and Irma's attacks, and Winota is bounced to hand. Cannot win this turn. Grafdigger's Cage stops creature cards from entering from libraries and graveyards, so Chord of Calling is dead in hand. Plan: keep all mana open (Sol CC, Bayou, Plains, Forest, Elves) and hold no attacks, since their blockers are untapped. On their turn, answer any removal on Tayam by using Scroll to manifest Chord (a counter), then pay {3} for his ability with three counters (manifest, Bartolomé, Chord). Otherwise do the same at their end step. Opponent kill threats: Winota back on turn 8 with High Noon, Irma copying Yuriko, Thalia making my creatures enter tapped. Say nothing to the table.
+[1115.5] P3 -> pass
+[1117.2] P3 -> pass
+[1117.3] P0 HAND: Red Elemental Blast; Winota, Joiner of Forces; Port Razer
+[1123.0] P0 -> pass
+[1123.2] P0 HAND: Red Elemental Blast; Winota, Joiner of Forces; Port Razer; Eiganjo, Seat of the Empire
+[1133.7] P0 REASON: Turn 8: Mana available: 6 untapped lands (Spectator Seating, Plains, Mountain x2, Plateau, Mana Confluence) + Eiganjo in hand (holding Eiganjo to channel for 1W/W instead of playing as land 7). Cannot win this turn (Grafdigger's Cage stops Winota triggers). Note: High Noon limits us to 1 spell per turn, and P2 Yuriko has Force of Will (known from flip) and 1/1 Mausoleum Wanderer. Chosen line: cast Winota from hand (4 mana, no tax), keeping Mountain and Mana Confluence open for Red Elemental Blast on opponents' turns (e.g., to destroy Irma on P2's turn or counter a blue spell from P1 RogThras, with extra mana to pay Mausoleum Wanderer). Remember NOT to use nextturn while holding REB!
+[1133.7] P0 -> #100.0 [Cast Winota, Joiner of Forces] #65.m0 [Plains] #53.m0 [Mountain] #88.m0 [Spectator Seating] r #71.m0 [Plateau]
+[1136.9] P2 -> pass
+[1138.4] P3 -> pass
+[1138.5] P0 HAND: Red Elemental Blast; Port Razer; Eiganjo, Seat of the Empire
+[1143.2] P0 -> pass
+[1149.4] P0: Select creatures to attack P1 RogThras or select player/card you wish to attack. -> p2 [Yuriko] #40 [Hushbringer] ok
+[1154.7] P0 -> resolve
+[1156.2] P3 -> pass
+[1157.7] P2: Select creatures to block Hushbringer (40) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[1161.3] P0 -> yield
+[1163.5] P3 -> #380.0 [Activate Scroll of Fate]
+[1163.6] P3 HAND: empty
+[1165.7] P3 -> #403.0 [Activate Tayam, Luminous Enigma]
+[1166.7] P3: Tayam, Luminous Enigma (403) - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3 or… -> ok [pay automatically using [Sol Ring#385, Forest#345]]
+[1168.0] P3: Tayam, Luminous Enigma (403) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #377 [Recruiter of the Guard] #312 [Bartolomé del Presidio] #324 [Chord of Calling]
+[1173.9] P3: Select a card from your graveyard -> 2 [Collector's Cage #326 (Graveyard)]
+[1175.4] P3 -> pass
+[1183.2] P3: Choose card(s) to put into exile -> 0 [Eidolon of Rhetoric #336]
+[1187.6] P3 -> pass
+[1213.9] P1 -> pass
+[1214.1] P1 HAND: Nature's Rhythm; Mindbreak Trap; Formidable Speaker; Chord of Calling; Veil of Summer; Sowing Mycospawn; Louisoix's Sacrifice; Flooded Strand
+[1223.3] P1 -> #134.0 [Play land Flooded Strand]
+[1223.4] P1 HAND: Nature's Rhythm; Mindbreak Trap; Formidable Speaker; Chord of Calling; Veil of Summer; Sowing Mycospawn; Louisoix's Sacrifice
+[1225.6] P1 -> #202.0 [Activate Thrasios, Triton Hero]
+[1227.2] P1: Thrasios, Triton Hero (202) - {4}: Scry 1, then reveal the top card of your library. If it's a land card, put it onto the battlefield tapped. Otherwise, draw a … -> ok [pay automatically using [Forest#137, Tropical Island#191, Dryad Arbor#123, Relic…]
+[1229.3] P3 -> yield
+[1233.9] P0 -> resolve
+[1243.9] P1: Talon Gates of Madara (188) / Put Talon Gates of Madara on the top or bottom of your library? -> cancel [Bottom]
+[1244.0] P1 HAND: Nature's Rhythm; Mindbreak Trap; Formidable Speaker; Chord of Calling; Veil of Summer; Sowing Mycospawn; Louisoix's Sacrifice; Summoner's Pact
+[1246.5] P1 -> nextturn
+[1255.3] P0 -> yield
+[1257.1] P1: Cleanup Phase / Select 1 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #185 [Summoner's Pact]
+[1277.0] P2 REASON: Turn 8 upkeep (my eighth turn). RogThras is at 6 life. My Irma copy hit them for 4 last turn and the Yuriko trigger drained for 5 (Force of Will revealed). Tayam milled Archon of Emeria and Collector's Cage. Winota recast with High Noon. Their untapped blockers: Thrasios, Six (reach), Walker, Thalia, Winota, Tayam, manifests, Young Wolf, Elves. Lethal-looking attacks are blocked by numbers, and Yuriko would die to Thalia or Winota. So no attack this turn unless the draw changes it. Mana: Sea, Island, Grave, City, Amber, and Polluted Delta (untapped). Hold FoW (hard cost 5 or pitch Flusterstorm/Oracle) for a real threat like Chord, Breach, or Summoner's Pact. Thrasios is the real danger, and Cage does not stop it.
+[1277.2] P2 -> pass
+[1277.4] P2 HAND: Thassa's Oracle; Flusterstorm; Force of Will; Brainstorm
+[1280.9] P2 -> #206.0 [Cast Brainstorm] #246.m0 [Island] ok
+[1282.3] P3 -> yield
+[1290.9] P0 REASON: P2 Yuriko cast Brainstorm in precombat main phase with Irma (4/6 copying Yuriko) and Yuriko (1/3) ready to attack — clearly setting up massive Yuriko flips (Shadow of Mortality / Enter the Infinite / Temporal Trespass) on top of her library. Because of High Noon, P2 cannot cast her known Force of Will to protect Brainstorm! I am countering Brainstorm with Red Elemental Blast (holding Mana Confluence open to pay Mausoleum Wanderer's {1} tax if P2 sacrifices it). Staying silent.
+[1290.9] P0 -> #78.0 [Cast Red Elemental Blast] 0 s194 [[P2] Brainstorm (206) - P2 Yuriko draws three cards, then puts two cards from th…] #54.m0 [Mountain]
+[1291.1] P1 HAND: Nature's Rhythm; Mindbreak Trap; Formidable Speaker; Chord of Calling; Veil of Summer; Sowing Mycospawn; Louisoix's Sacrifice
+[1291.1] P2 HAND: Thassa's Oracle; Flusterstorm; Force of Will
+[1295.6] P2 -> pass
+[1297.1] P3 -> yield
+[1298.6] P2 -> pass
+[1299.8] P2: Irma, Part-Time Mutant (245) - Irma, Part-Time Mutant (245): At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you… -> #302 [Yuriko, the Tiger's Shadow] ok
+[1300.9] P3 -> yield
+[1307.1] P2: Select creatures to attack P3 Tayam or select player/card you wish to attack. -> none
+[1308.8] P2 -> pass
+[1310.5] P2 -> yield
+[1312.0] P3 -> pass
+[1312.2] P3 HAND: Arid Mesa
+[1328.5] P3 -> #307.0 [Play land Arid Mesa]
+[1328.5] P3 HAND: empty
+[1330.7] P3 -> #326.0 [Activate Collector's Cage]
+[1331.8] P3: Collector's Cage (326) - {1}, {T}: Put a +1/+1 counter on target creature you control. Then if you control three or more creatures with different powers, you ma… -> #403 [Tayam, Luminous Enigma]
+[1333.2] P3: Collector's Cage (326) - {1}, {T}: Put a +1/+1 counter on target creature you control. Then if you control three or more creatures with different powers, you ma… -> #345.m0 [Forest]
+[1335.3] P2 -> pass
+[1336.3] P3: Do you want to play Eidolon of Rhetoric? -> ok [Yes]
+[1338.4] P2 -> pass
+[1342.6] P3 -> pass
+[1344.0] P3: Select creatures to attack P0 Winota or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1346.6] P3 -> pass
+[1353.3] P3 -> yield
+[1355.5] P2 -> yield
+[1355.6] P0 HAND: Port Razer; Eiganjo, Seat of the Empire
+[1361.3] P0 -> pass
+[1361.4] P0 HAND: Port Razer; Eiganjo, Seat of the Empire; Grand Abolisher
+[1370.4] P0 REASON: Turn 9: Mana available: 6 untapped lands + Eiganjo in hand (holding to channel). Cannot win this turn (Grafdigger's Cage stops Winota triggers). Chosen line: cast Grand Abolisher (WW) using Plains and Plateau, keeping 4 mana open (and High Noon available for 5 damage later; P3's Eidolon of Rhetoric provides backup Rule of Law). If P2 Yuriko spends Force of Will on Grand Abolisher, she goes down 2 cards; if it resolves, we shut down opponents' instant-speed interaction on our turns going forward. Attack P2 Yuriko with Hushbringer (1/2 flyer vs 1/1 Mausoleum Wanderer). Keep Winota, Thalia, and Phyrexian Walker back to block (and keep Winota safe from P1's 2/4 Six).
+[1370.4] P0 -> #37.0 [Cast Grand Abolisher] #65.m0 [Plains] #71.m0 [Plateau]
+[1378.6] P2 -> pass
+[1380.1] P3 -> yield
+[1380.2] P0 HAND: Port Razer; Eiganjo, Seat of the Empire
+[1390.2] P0 -> pass
+[1396.8] P0: Select creatures to attack P1 RogThras or select player/card you wish to attack. -> p1 [RogThras] #40 [Hushbringer] #93 [Thalia, Heretic Cathar] #100 [Winota, Joiner of Forces] ok
+[1408.5] P0 -> resolve
+[1411.3] P2 -> pass
+[1412.9] P3 -> yield
+[1417.6] P0: Choose card(s) to put into battlefield -> none
+[1428.0] P1: Select creatures to block Hushbringer (40) or select another attacker to declare blockers for. -> #93 [Thalia, Heretic Cathar] #177 [Six] #100 [Winota, Joiner of Forces] #202 [Thrasios, Triton Hero] ok
+[1443.5] P0 REASON: P1 RogThras blocked Winota with Thrasios (dies) and Thalia with Six (2/4, trades with 3/2 first strike). Hushbringer is unblocked (deals 1 -> P1 drops to 5 life). Choosing Line B over channeling Eiganjo on Six: in postcombat main phase I will play Eiganjo as my 5th untapped land and activate High Noon ({4}{R}, sacrifice) for 5 lethal damage to P1 RogThras under Grand Abolisher protection (100% uncounterable elimination of the 7-card RogThras player!). P3's Eidolon of Rhetoric keeps Rule of Law active afterward.
+[1443.5] P0 -> pass
+[1445.6] P1: Thrasios, Triton Hero: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked, i… -> ok [Yes]
+[1450.2] P0 -> #27.0 [Play land Eiganjo, Seat of the Empire]
+[1450.3] P0 HAND: Port Razer
+[1454.8] P0 -> #38.0 [Activate High Noon] p1 [RogThras]
+[1461.4] P0: High Noon (38) - {4}{R}, Sacrifice High Noon: It deals 5 damage to any target. / Pay Mana Cost: {4}{R} -> ok [pay automatically using [Mountain#53, Eiganjo, Seat of the Empire#27, Mountain#5…]
+[1470.0] P0: Sacrifice High Noon? -> ok [Yes]
+[1472.4] P2 -> pass
+[1474.3] P3 -> yield
+[1476.1] P2 -> yield
+[1481.5] P2 -> pass
+[1481.6] P2 HAND: Thassa's Oracle; Flusterstorm; Force of Will; Command Tower
+[1491.7] P2 -> #210.0 [Play land Command Tower] ok
+[1491.8] P2 HAND: Thassa's Oracle; Flusterstorm; Force of Will
+[1493.4] P2 -> pass
+[1494.9] P2: Irma, Part-Time Mutant (245) - Irma, Part-Time Mutant (245): At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you… -> #302 [Yuriko, the Tiger's Shadow] ok
+[1497.0] P3 -> yield
+[1500.4] P2: Select creatures to attack P3 Tayam or select player/card you wish to attack. -> p3 [Tayam] #251 [Mausoleum Wanderer] ok
+[1501.6] P2 -> pass
+[1503.2] P2 -> yield
+[1507.7] P3 -> pass
+[1507.9] P3 HAND: Cavern of Souls
+[1520.6] P3 -> #380.0 [Activate Scroll of Fate]
+[1522.6] P2 -> yield
+[1522.7] P3 HAND: empty
+[1525.0] P3 -> #326.0 [Activate Collector's Cage] #312 [Bartolomé del Presidio] #345.m0 [Forest]
+[1526.1] P2 -> yield
+[1527.4] P3 -> #307.0 [Activate Arid Mesa] ok
+[1528.5] P2 -> yield
+[1530.3] P3: Select a card from your library -> 1 [Savannah #379]
+[1534.4] P3 -> #403.0 [Activate Tayam, Luminous Enigma] #385.m0 [Sol Ring] #379.m0 [Savannah] ok
+[1534.4] P3 !! 'ok' is not available now.
+[1535.7] P3: Tayam, Luminous Enigma (403) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #336 [Eidolon of Rhetoric] #322 [Cavern of Souls] #312 [Bartolomé del Presidio]
+[1537.6] P2 -> yield
+[1541.7] P3: Select a card from your graveyard -> 5 [Gavony Township #348 (Graveyard)]
+[1545.8] P3 -> #348.0 [Activate Gavony Township]
+[1547.6] P3: Gavony Township (348) - {2}{G}{W}, {T}: Put a +1/+1 counter on each creature you control. / Pay Mana Cost: {2}{W}{G} -> ok [pay automatically using [Plains#372, Bayou#313, Elves of Deep Shadow#337]]
+[1548.7] P2 -> yield
+[1555.7] P3 -> yield
+[1556.2] P0 HAND: Port Razer; Gamble
+[1569.5] P0 REASON: Turn 10: Mana available: 7 untapped lands. Cannot win this turn (Grafdigger's Cage stops Winota triggers, and P3 Tayam's Eidolon of Rhetoric keeps Rule of Law active). P3 Tayam just exploded with Gavony Township (8 creatures, 24 power, growing every turn) and P2 Yuriko has a 6/8 Irma copying Yuriko + 3 cards (incl. Force of Will). Casting Port Razer (4/4) does not break either board. Chosen line: cast Gamble ({R}) under Grand Abolisher (uncounterable) for Wheel of Fortune (50/50 discard vs Port Razer). If we keep Wheel of Fortune, next turn we cast an uncounterable Wheel of Fortune to refill to 7 cards while stripping P2's Force of Will. Then attack P2 Yuriko with Hushbringer (Mausoleum Wanderer is tapped).
+[1569.5] P0 -> #32.0 [Cast Gamble] #53.m0 [Mountain]
+[1571.8] P2 -> yield
+[1571.8] P0 HAND: Port Razer
+[1576.6] P0: Select a card from your library -> 76 [Wheel of Fortune]
+[1576.8] P0 HAND: Wheel of Fortune
+[1582.0] P0: Select creatures to attack P2 Yuriko or select player/card you wish to attack. -> p2 [Yuriko] #40 [Hushbringer] ok
+[1583.6] P2 -> yield
+[1588.4] P0: Choose card(s) to put into battlefield -> none
+[1591.5] P2 -> pass
+[1591.6] P2 HAND: Thassa's Oracle; Flusterstorm; Force of Will; Contagion
+[1602.9] P2 -> #212.0 [Cast Contagion]
+[1603.2] P2 HAND: Thassa's Oracle; Flusterstorm; Force of Will
+[1605.0] P2: Contagion (212) - Distribute two -2/-1 counters among one or two target creatures. / Select target creature to distribute counters to / (2 more can be targeted) -> #37 [Grand Abolisher]
+[1606.1] P2: Contagion (212) - Distribute two -2/-1 counters among one or two target creatures. / Select target creature to distribute counters to / Targeted:  / Grand Aboli… -> ok
+[1608.0] P2: Contagion (212) - P2 Yuriko distributes two -2/-1 counters among Grand Abolisher (37) (2 counters). / Pay Mana Cost: {3}{B}{B} -> #295.m1 [Underground Sea] #298.m1 [Watery Grave] #210.m0 [Command Tower] #209.m0 [City of Brass] #246 [Island]
+[1608.1] P2 !! This decision needs numbers, not '#246'.
+[1610.1] P2: Select Mana to Produce -> 2 [BLACK]
+[1611.7] P2: Contagion (212) - P2 Yuriko distributes two -2/-1 counters among Grand Abolisher (37) (2 counters). / Pay Mana Cost: {1} -> ok [pay automatically using [Island#246]]
+[1613.6] P2 -> pass
+[1619.2] P0 -> resolve
+[1620.4] P2 -> pass
+[1622.3] P2 -> #267.0 [Activate Polluted Delta] ok
+[1623.8] P2: Select a card from your library -> 2 [Swamp #289]
+[1626.5] P2 -> pass
+[1627.6] P2: Irma, Part-Time Mutant (245) - Irma, Part-Time Mutant (245): At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you… -> #302 [Yuriko, the Tiger's Shadow] ok
+[1627.8] P2 !! You have declared no attackers, and an ok inside a sequence may have been meant for another prompt. To attack with nothing, answer none.
+[1630.6] P2: Select creatures to attack P3 Tayam or select player/card you wish to attack. -> #251 [Mausoleum Wanderer] p3 [Tayam] ok
+[1633.1] P3 -> pass
+[1633.2] P3 HAND: Overgrown Tomb
+[1654.3] P3 -> #369.0 [Play land Overgrown Tomb]
+[1655.5] P3: Do you want to pay 2 life? -> cancel [No]
+[1655.5] P3 HAND: empty
+[1657.4] P3 -> #348.0 [Activate Gavony Township] #345.m0 [Forest] #372.m0 [Plains] #385.m0 [Sol Ring]
+[1660.8] P3 -> #403.0 [Activate Tayam, Luminous Enigma] #313.m0 [Bayou] #379.m0 [Savannah] #337.m0 [Elves of Deep Shadow]
+[1662.7] P3: Tayam, Luminous Enigma (403) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #312 [Bartolomé del Presidio] #324 [Chord of Calling] #322 [Cavern of Souls]
+[1666.3] P3: Select a card from your graveyard -> 4 [Cryptolith Rite #329 (Graveyard)]
+[1678.9] P3 -> #326.0 [Activate Collector's Cage] #403 [Tayam, Luminous Enigma] ok
+[1682.5] P3 -> pass
+[1683.8] P3: Select creatures to attack P0 Winota or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1685.2] P3 -> pass
+[1686.3] P3 -> pass
+[1686.4] P0 HAND: Wheel of Fortune; Eidolon of Rhetoric
+[1695.7] P0 REASON: Turn 11: Mana available: 7 untapped lands. Cannot win this turn. P3 Tayam has a massive growing board (7/7 Tayam, 3/6 Eidolon, 4/4, five 3/3s, Gavony Township, Cryptolith Rite, Leyline of Abundance) and P2 Yuriko has a 7/9 Irma copying Yuriko + Force of Will. Our only other card is a redundant Eidolon of Rhetoric, so doing nothing loses quickly to Gavony beats/Yuriko flips. Chosen line: cast Wheel of Fortune (2R) to draw 7 fresh cards looking for Linvala, Swords to Plowshares, Magus of the Moon, Cursed Totem, Enlightened Tutor, etc. (knowing the risk of giving P3 Tayam 7 cards to dig for Boseiju, and the chance P2 spends Force of Will on it). Keep Hushbringer attacking P2 (Mausoleum Wanderer is tapped) after combat decision.
+[1695.7] P0 -> #96.0 [Cast Wheel of Fortune] #53.m0 [Mountain] #54.m0 [Mountain] #88.m0 [Spectator Seating] r
+[1710.0] P2 REASON: Winota cast Wheel of Fortune on their turn 11. Wheel makes me discard Oracle, Flusterstorm and Force of Will and draw 7, but it also gives Tayam 7 new cards for his combo engine, and Winota 7. Tayam's engine (Gavony Township, Collector's Cage, Cryptolith Rite) is running, and his hand would be the bigger danger. My three cards would all be discarded anyway, so spending them costs me nothing. Casting Force of Will now, pitching Thassa's Oracle (Hushbringer makes it nearly dead). Flusterstorm stays in hand as backup. Eidolon limits each player to one spell per turn; this is my only spell this turn cycle.
+[1710.2] P2 -> #235.1 [Cast Force of Will]
+[1710.5] P2 HAND: Thassa's Oracle; Flusterstorm
+[1712.5] P2: Select target spell -> ok
+[1713.7] P2: Pay 1 life? -> ok [Yes]
+[1714.8] P2: Force of Will (235) /  - Counter target spell. (You may pay 1 life and exile a blue card from your hand rather than pay this spell's mana cost.)  / Exile 1 card… -> #292 [Thassa's Oracle] ok
+[1714.9] P0 HAND: Eidolon of Rhetoric
+[1721.3] P3 -> pass
+[1727.0] P0: Select creatures to attack P2 Yuriko or select player/card you wish to attack. -> p2 [Yuriko] #40 [Hushbringer] ok
+[1728.9] P3 -> pass
+[1735.9] P0: Choose card(s) to put into battlefield -> none
+[1744.1] P3 -> #356.0 [Activate Leyline of Abundance]
+[1745.9] P3: Leyline of Abundance (356) - {6}{G}{G}: Put a +1/+1 counter on each creature you control. / Pay Mana Cost: {6}{G}{G} -> ok [pay automatically using [#322, #324, #312, Young Wolf#402]]
+[1748.8] P3 -> #403.0 [Activate Tayam, Luminous Enigma]
+[1750.6] P3: Tayam, Luminous Enigma (403) - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3 or… -> ok [pay automatically using [#377, Eidolon of Rhetoric#336]]
+[1752.7] P3: Tayam, Luminous Enigma (403) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #312 [Bartolomé del Presidio] #324 [Chord of Calling] #322 [Cavern of Souls]
+[1758.6] P3: Select a card from your graveyard -> 10 [Survival of the Fittest #387 (Graveyard)]
+[1762.4] P3 -> #403.0 [Tayam, Luminous Enigma]
+[1763.5] P3: Tayam, Luminous Enigma (403) - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3 or… -> #403.m0 [Tayam, Luminous Enigma] ok
+[1763.5] P3 !! This decision needs numbers, not 'ok'.
+[1764.6] P3: Select Mana to Produce -> g
+[1765.8] P3: Tayam, Luminous Enigma (403) - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3 or… -> ok [pay automatically with your floating mana]
+[1768.8] P3: Tayam, Luminous Enigma (403) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #377 [Recruiter of the Guard] #402 [Young Wolf] #337 [Elves of Deep Shadow]
+[1771.0] P3: Select a card from your graveyard -> 16 [Yavimaya, Cradle of Growth #401 (Graveyard)]
+[1772.7] P3 -> pass
+[1772.8] P2 HAND: Flusterstorm; Boggart Trawler
+[1791.4] P2 REASON: Turn 11 (my turn). Wheel of Fortune countered with Force of Will (pitched Oracle). I drew Boggart Trawler and I'm at 24. Their board is huge: Tayam 8/8, Eidolon 4/7, Winota 4/4, a 4/4 and four 3/3s, Elves, Walker and Hushbringer; their attack next turn could be around 30 power against my blockers Irma 7/9, Yuriko, Wanderer and Trawler. Tayam's graveyard is his engine (Wall of Roots, Icatian, Faeburrow Elder, Ranger-Captain and more). Trawler's creature ETB exiles a target player's graveyard, so I cast it as a creature with Swamp, City and Tower, aiming at Tayam. That also gives a 3/1 blocker. Eidolon means one spell each turn, so Flusterstorm waits for their turn, with Sea, Island, Grave and Amber left open. Win line: I need Crippling Fear (naming Human kills most of their board), Cursed Totem (turns off Tayam's ability), or Doomsday. Stopping: nothing faster than Tayam's board exists.
+[1791.6] P2 -> #205.0 [Cast Boggart Trawler] #289.m0 [Swamp] #209.m0 [City of Brass] #210.m0 [Command Tower] ok
+[1791.9] P2 !! This decision needs numbers, not '#210.m0'. Dropped the rest of your sequence: ok
+[1791.9] P2 HAND: Flusterstorm
+[1794.1] P2: Select Mana to Produce -> 1 [BLUE]
+[1795.4] P2: Boggart Trawler - Creature 3 / 1 / Pay Mana Cost: {1} -> #210.m0 [Command Tower]
+[1798.0] P3 -> pass
+[1799.1] P3 -> yield
+[1804.1] P2 -> pass
+[1805.4] P2: Irma, Part-Time Mutant (245) - Irma, Part-Time Mutant (245): At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you… -> #302 [Yuriko, the Tiger's Shadow] ok
+[1806.9] P3 -> yield
+[1807.0] P2 !! You have declared no attackers, and an ok inside a sequence may have been meant for another prompt. To attack with nothing, answer none.
+[1808.1] P2: Select creatures to attack P3 Tayam or select player/card you wish to attack. -> none
+[1820.3] P3 -> pass
+[1820.4] P3 HAND: Boseiju, Who Endures
+[1830.1] P3 -> #318.1 [Activate Boseiju, Who Endures]
+[1831.7] P3: Boseiju, Who Endures (318) - Channel — {1}{G}, Discard Boseiju, Who Endures: Destroy target artifact, enchantment, or nonbasic land an opponent controls. That p… -> #238 [Grafdigger's Cage]
+[1832.8] P3: Boseiju, Who Endures (318) - Channel — {1}{G}, Discard Boseiju, Who Endures: Destroy target artifact, enchantment, or nonbasic land an opponent controls. That p… -> ok [pay automatically using [Forest#345]]
+[1835.4] P2: Search your library? -> ok [Yes]
+[1836.8] P2: Select a card from your library -> 0 [Snow-Covered Island #281]
+[1836.9] P3 HAND: empty
+[1855.0] P3 -> #348.0 [Activate Gavony Township] #401.m0 [Yavimaya, Cradle of Growth] #372.m0 [Plains] #313.m0 [Bayou] #369.m0 [Overgrown Tomb]
+[1857.0] P3 -> #403.0 [Activate Tayam, Luminous Enigma] #379.m0 [Savannah] #385.m0 [Sol Ring] ok
+[1857.1] P3 !! 'ok' is not available now.
+[1858.6] P3: Tayam, Luminous Enigma (403) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #337 [Elves of Deep Shadow] #377 [Recruiter of the Guard] #402 [Young Wolf]
+[1865.7] P3: Select a card from your graveyard -> 9 [Incubation Druid #354 (Graveyard)]
+[1868.4] P3 -> pass
+[1870.0] P3: Select creatures to attack P0 Winota or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1872.1] P3 -> pass
+[1873.7] P3 -> pass
+[1873.9] P0 HAND: Eidolon of Rhetoric; Soulless Jailer
+[1884.2] P0 REASON: Turn 12: Mana available: 7 untapped lands. P3 Tayam just Boseiju'd P2's Grafdigger's Cage, unlocking Winota! AND we topdecked Soulless Jailer ({2}, 0/4 artifact creature), which shuts down P3 Tayam's entire graveyard (Incubation Druid/Patrol Signaler/Carrion Feeder/Faeburrow/Ooze loops) WITHOUT stopping Winota from putting Humans into play from our library! Chosen line: cast Soulless Jailer immediately (leaves 5 mana open), then attack with Hushbringer (at P2 Yuriko) and Phyrexian Walker (at P2 Yuriko — triggers Winota twice!) to dig for Humans (ideally Linvala, Keeper of Silence to shut off Tayam/Incubation Druid/Elves/Mausoleum Wanderer permanently, or a damage/lock piece). Remember P2 has only 1 card left and already spent Force of Will.
+[1884.2] P0 -> #87.0 [Cast Soulless Jailer] #53.m0 [Mountain] #54.m0 [Mountain]
+[1887.5] P3 -> pass
+[1887.6] P0 HAND: Eidolon of Rhetoric
+[1893.3] P0: Select creatures to attack P2 Yuriko or select player/card you wish to attack. -> p2 [Yuriko] #40 [Hushbringer] #64 [Phyrexian Walker] ok
+[1895.0] P3 -> pass
+[1900.6] P0: Choose card(s) to put into battlefield -> 0 [Magus of the Moon #49] p2 [Yuriko]
+[1902.3] P3 -> pass
+[1911.8] P0: Choose card(s) to put into battlefield -> 0 [Boromir, Warden of the Tower #15] p2 [Yuriko]
+[1919.4] P2: Select creatures to block Hushbringer (40) or select another attacker to declare blockers for. -> #205 [Boggart Trawler] #64 [Phyrexian Walker] #302 [Yuriko, the Tiger's Shadow] #49 [Magus of the Moon] #245 [Irma, Part-Time Mutant] #15 [Boromir, Warden of the Tower] ok
+[1919.4] P2 !! Boggart Trawler #205 was not accepted. It cannot block the attacker you are on (can block only #64, #49, #15).
+[1920.9] P2: Select creatures to block Hushbringer (40) or select another attacker to declare blockers for. -> #64 [Phyrexian Walker] #205 [Boggart Trawler] #49 [Magus of the Moon] #302 [Yuriko, the Tiger's Shadow] #15 [Boromir, Warden of the Tower] #245 [Irma, Part-Time Mutant] ok
+[1927.5] P0 -> yield
+[1930.4] P3 -> pass
+[1930.6] P2 HAND: Flusterstorm; Faerie Seer
+[1941.4] P2 REASON: Turn 12 (my turn), I'm at 22. Mistake: Hushbringer blanked Boggart Trawler's ETB (I forgot it). Boseiju channeled my Grafdigger's Cage, so Winota's Human triggers are back, and Winota's Boromir and Magus of the Moon came in. Magus turns my nonbasic lands into Mountains: Underground Sea, Watery Grave, City of Brass and Command Tower now make only red, so my blue and black come from Island, Snow-Covered Island, Swamp and Mox Amber. Blocking this turn: Trawler killed Phyrexian Walker, Irma soaked Boromir. Now their army is about 45 power: Tayam 9/9, Eidolon 5/8, several 4/4s, Winota, Wolf, Elves, Magus, Boromir, Jailer, Hushbringer, Druid. I'm realistically losing unless I draw Crippling Fear, Cursed Totem or Snuff Out. Casting Faerie Seer as a flying blocker (Hushbringer blanks its scry). Holding Flusterstorm for their turn with Island and Snow-Covered Island.
+[1941.6] P2 -> #225.0 [Cast Faerie Seer] #246.m0 [Island] ok
+[1943.4] P3 -> pass
+[1949.8] P0 -> resolve
+[1949.9] P2 HAND: Flusterstorm
+[1952.1] P2 -> pass
+[1953.4] P2: Irma, Part-Time Mutant (245) - Irma, Part-Time Mutant (245): At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you… -> #302 [Yuriko, the Tiger's Shadow] ok
+[1954.5] P3 -> pass
+[1960.4] P0 -> yield
+[1960.5] P2 !! You have declared no attackers, and an ok inside a sequence may have been meant for another prompt. To attack with nothing, answer none.
+[1961.6] P2: Select creatures to attack P3 Tayam or select player/card you wish to attack. -> none
+[1978.0] P3 -> #354.0 [Activate Incubation Druid]
+[1980.0] P3: Incubation Druid (354) - {3}{G}{G}: Adapt 3 / Pay Mana Cost: {3}{G}{G} -> ok [pay automatically using [Young Wolf#402, #322, #324]]
+[1986.6] P0 -> resolve
+[1990.4] P3 -> #356.0 [Activate Leyline of Abundance] #377.m0 [Recruiter of the Guard] #312.m0 [Bartolomé del Presidio] #336.m0 [Eidolon of Rhetoric]
+[1992.3] P3: Select Mana to Produce -> g
+[1995.6] P3: Leyline of Abundance (356) - {6}{G}{G}: Put a +1/+1 counter on each creature you control. / Pay Mana Cost: {5} -> ok [pay automatically using [Tayam, Luminous Enigma#403]]
+[2000.3] P0 -> resolve
+[2003.7] P3 -> #326.0 [Activate Collector's Cage]
+[2004.9] P3: Collector's Cage (326) - {1}, {T}: Put a +1/+1 counter on target creature you control. Then if you control three or more creatures with different powers, you ma… -> #354 [Incubation Druid]
+[2005.9] P3: Collector's Cage (326) - {1}, {T}: Put a +1/+1 counter on target creature you control. Then if you control three or more creatures with different powers, you ma… -> ok [pay automatically with your floating mana]
+[2011.4] P0 -> resolve
+[2014.7] P3 REASON: Turn 12 end step (Yuriko's). Used all creatures for mana here, because they untap in my untap step, which is after the next opponent's turn only if I tap at the last opponent's end step. Earlier at Winota's end step I tapped creatures and they stayed tapped through Yuriko's turn, which was a mistake, since they could not block. Now: Incubation Druid adapted, Leyline pumped the team, Cage counter. RogThras is out (High Noon killed him). Boseiju destroyed Grafdigger's Cage, so creature returns work again, but Soulless Jailer (Winota, 0/4 artifact creature) now stops permanent cards returning from graveyards, including Tayam's returns. Jailer must die or be blocked through. Opponents: Winota 39 (wide board with Boromir, Magus, Hushbringer, Jailer), Yuriko 22 (Irma 9/11, Trawler, Wanderer, Seer). Me 22. Say nothing.
+[2014.8] P3 -> pass
+[2020.0] P0 -> yield
+[2023.9] P3 -> pass
+[2024.1] P3 HAND: Rishkar, Peema Renegade
+[2039.5] P3 -> #378.0 [Cast Rishkar, Peema Renegade] #345.m0 [Forest] #372.m0 [Plains] #385.m0 [Sol Ring]
+[2047.6] P0 -> resolve
+[2047.7] P3 HAND: empty
+[2052.6] P3 -> pass
+[2054.7] P3: Select creatures to attack P0 Winota or select player/card you wish to attack. -> ok [finish declaring attackers]
+[2056.0] P3 -> pass
+[2057.1] P3 -> pass
+[2062.9] P0 -> yield
+[2067.8] P0 -> pass
+[2068.0] P0 HAND: Eidolon of Rhetoric; Marsh Flats
+[2081.4] P0 REASON: Turn 13: Mana available: 7 untapped lands + Marsh Flats (becomes Mountain under Magus). Cannot win this turn. P3 Tayam has 51 power on board (10/10 Tayam, 6/9 Eidolon, 5/7 Incubation Druid, four 5/5s, two 4/4s, 2/2 Rishkar) so keeping Boromir + Soulless Jailer + blockers alive is essential (Boromir's sacrifice lets us survive a full swing). Chosen line: play Marsh Flats, cast Eidolon of Rhetoric (1/4 extra blocker + redundant Rule of Law), then attack P2 Yuriko with Hushbringer alone to trigger Winota (do NOT attack with Soulless Jailer since losing it unlocks P3's graveyard, and do NOT attack with Boromir into 9/11 Irma).
+[2081.4] P0 -> #52.0 [Play land Marsh Flats] #26.0 [Eidolon of Rhetoric] #65.m0 [Plains] #53.m0 [Mountain] #54.m0 [Mountain]
+[2083.5] P3 -> pass
+[2083.6] P0 HAND: empty
+[2086.8] P0 -> pass
+[2092.0] P0: Select creatures to attack P2 Yuriko or select player/card you wish to attack. -> p2 [Yuriko] #40 [Hushbringer] ok
+[2096.4] P0 -> resolve
+[2097.8] P3 -> pass
+[2100.9] P2: Select creatures to block Hushbringer (40) or select another attacker to declare blockers for. -> #40 [Hushbringer] #251 [Mausoleum Wanderer] #225 [Faerie Seer] ok
+[2105.9] P0 -> pass
+[2110.5] P0: Hushbringer #40 (Battlefield) deals 1 combat damage among Mausoleum Wanderer #251 (Battlefield, P2 Yuriko), Faerie Seer #225 (Battlefield, P2 Yuriko). -> 0 [lethal damage to each in this order, the rest to the last one]
+[2115.3] P0 -> yield
+[2116.9] P3 -> pass
+[2117.1] P2 HAND: Flusterstorm; Silver-Fur Master
+[2123.2] P2 -> #278.0 [Cast Silver-Fur Master] #246.m0 [Island] #289.m0 [Swamp] ok
+[2124.8] P3 -> pass
+[2129.7] P0 -> resolve
+[2129.8] P2 !! This prompt is an optional choice and you have chosen nothing, so ok would decline it. Pick a card, or answer none to decline.
+[2129.8] P2 HAND: Flusterstorm
+[2132.7] P2: Irma, Part-Time Mutant (245) - Irma, Part-Time Mutant (245): At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you… -> #302 [Yuriko, the Tiger's Shadow] ok
+[2134.1] P3 -> pass
+[2138.4] P0 -> yield
+[2138.5] P2 !! You have declared no attackers, and an ok inside a sequence may have been meant for another prompt. To attack with nothing, answer none.
+[2143.7] P2: Select creatures to attack P3 Tayam or select player/card you wish to attack. -> p3 [Tayam] #245 [Irma, Part-Time Mutant] ok
+[2148.9] P3 -> pass
+[2150.4] P3: Select creatures to block Irma, Part-Time Mutant (245) or select another attacker to declare blockers for. -> #245 [Irma, Part-Time Mutant] #377 [Recruiter of the Guard] #312 [Bartolomé del Presidio] #324 [Chord of Calling] ok
+[2152.5] P2: Irma, Part-Time Mutant #245 (Battlefield) deals 11 combat damage among  #377 (Battlefield, P3 Tayam),  #312 (Battlefield, P3 Tayam),  #324 (Battlefield, P3 Taya… -> 0 [lethal damage to each in this order, the rest to the last one]
+[2162.1] P3 -> #348.0 [Gavony Township]
+[2162.1] P3 !! '#348.0' is not an available action now.
+[2166.1] P3 -> #356.0 [Activate Leyline of Abundance] #403.m1 [Tayam, Luminous Enigma] #324.m0 [Chord of Calling] #336.m0 [Eidolon of Rhetoric] #322.m0 [Cavern of Souls]
+[2166.2] P3 !! This decision needs numbers, not '#322.m0'.
+[2168.1] P3: Select Mana to Produce -> 4 [GREEN]
+[2170.2] P3: Leyline of Abundance (356) - {6}{G}{G}: Put a +1/+1 counter on each creature you control. / Pay Mana Cost: {5} -> ok [pay automatically using [Bayou#313, Savannah#379]]
+[2176.4] P0 -> resolve
+[2180.6] P3 -> #326.0 [Activate Collector's Cage] #403 [Tayam, Luminous Enigma] #337.m1 [Elves of Deep Shadow]
+[2182.4] P3: Select Mana to Produce -> 4 [GREEN]
+[2187.2] P0 -> resolve
+[2189.1] P3 -> pass
+[2193.7] P0 -> yield
+[2208.5] P3 -> pass
+[2208.6] P3 HAND: Ethersworn Canonist
+[2231.0] P3 REASON: Turn 13 main phase. Hand is only Ethersworn Canonist (2/2 body). Casting it for board presence; Tayam's vigilance counters are too few for its ability right now, so no Tayam activation. Keeping creatures untapped as blockers for Winota's turn.
+[2231.9] P3 -> #341.0 [Cast Ethersworn Canonist]
+[2233.5] P3: Ethersworn Canonist - Creature 2 / 2 / Pay Mana Cost: {1}{W} -> ok [pay automatically using [Plains#372, Sol Ring#385]]
+[2239.1] P0 -> resolve
+[2239.2] P3 HAND: empty
+[2242.0] P3 -> pass
+[2244.5] P3: Select creatures to attack P0 Winota or select player/card you wish to attack. -> p2 [Yuriko] #403 [Tayam, Luminous Enigma] #354 [Incubation Druid] #378 [Rishkar, Peema Renegade] ok
+[2251.8] P2: Select creatures to block Tayam, Luminous Enigma (403) or select another attacker to declare blockers for. -> #403 [Tayam, Luminous Enigma] #225 [Faerie Seer] #378 [Rishkar, Peema Renegade] #205 [Boggart Trawler] ok
+[2252.9] P3 -> pass
+[2254.6] P3 -> yield
+[2259.8] P0 -> yield
+[2264.4] P0 -> pass
+[2264.6] P0 HAND: Jeska's Will
+[2275.7] P0 REASON: Turn 14: Mana available: 8 lands (1 white: Plains; 7 red). Holding Jeska's Will because both Eidolon of Rhetoric stop us from casting the exiled cards (and P2 has 1 card, P3 has 0). Cannot win this turn without a Winota flip. Chosen line: attack P2 Yuriko with Soulless Jailer (0/4, triggers Winota), Winota (4/4), and Boromir (3/3 vigilance) — keeping Magus of the Moon and Eidolon of Rhetoric back. Because P2 has only 2/4 Yuriko + 2/2 Silver-Fur Master, if P2 double-blocks Soulless Jailer to unlock P3's graveyard we can sacrifice Boromir to give all our creatures indestructible. Otherwise we get a free Winota flip and pressure P2 (at 16 life).
+[2275.7] P0 -> pass
+[2281.8] P0: Select creatures to attack P2 Yuriko or select player/card you wish to attack. -> p2 [Yuriko] #87 [Soulless Jailer] #100 [Winota, Joiner of Forces] #15 [Boromir, Warden of the Tower] ok
+[2289.7] P0 -> resolve
+[2291.5] P3 -> yield
+[2299.5] P0: Choose card(s) to put into battlefield -> 0 [Recruiter of the Guard #77] p2 [Yuriko]
+[2300.7] P3 -> yield
+[2305.5] P0: Use triggered ability of Recruiter of the Guard (77)? / Triggered by: Recruiter of the Guard (77) -> ok [Yes]
+[2312.0] P0: Select a card from your library -> 11 [Loyal Apprentice #48]
+[2317.4] P2: Select creatures to block Soulless Jailer (87) or select another attacker to declare blockers for. -> #15 [Boromir, Warden of the Tower] #302 [Yuriko, the Tiger's Shadow] #77 [Recruiter of the Guard] #278 [Silver-Fur Master] ok
+[2317.5] P0 HAND: Jeska's Will; Loyal Apprentice
+[2322.6] P0 -> pass
+[2327.7] P0 -> #48.0 [Cast Loyal Apprentice] #53.m0 [Mountain] #54.m0 [Mountain]
+[2329.1] P3 -> yield
+[2329.1] P0 HAND: Jeska's Will
+[2334.0] P0 -> yield
+[2334.4] P2 HAND: Flusterstorm; Crippling Fear
+[2348.5] P2 -> #213.0 [Cast Crippling Fear]
+[2350.9] P2: Crippling Fear (213) - P2 Yuriko chooses a creature type. / Pay Mana Cost: {2}{B}{B} -> #260.m0 [Mox Amber] 2 #289.m0 [Swamp] #246 [Island] #281 [Snow-Covered Island]
+[2351.0] P2 !! '2' is not a valid answer here. Dropped the rest of your sequence: #289.m0 #246 #281
+[2351.0] P2 HAND: Flusterstorm
+[2352.2] P2: Mox Amber (260) / Select Mana to Produce -> cancel [Black]
+[2354.5] P2: Crippling Fear (213) - P2 Yuriko chooses a creature type. / Pay Mana Cost: {2}{B} -> #289.m0 [Swamp] #246 [Island] #281 [Snow-Covered Island]
+[2356.8] P3 -> yield
+[2365.7] P0 REASON: P2 Yuriko cast Crippling Fear, which will wipe Magus of the Moon (plus Boromir, Recruiter, Loyal Apprentice), unlocking P3 Tayam's Gavony Township and full mana base with 50+ power on board. Boromir's indestructible does not save creatures from -3/-3. Asking P2 to take back Crippling Fear because killing Magus of the Moon hands the game directly to P3 Tayam.
+[2365.8] TALK P0 Winota opens a conversation (P2's turn 14, Main phase, precombat, Crippling Fear on the stack).
+[2365.8] TALK P0 Winota: "If Crippling Fear kills Magus of the Moon, Tayam immediately gets Gavony Township and all their colors back with over fifty power on board and kills us both. It only kills my small blockers and does almost nothing to Tayam. Can you take that back?"
+[2365.8] TALK P0 ASKS P2 TO TAKE BACK Crippling Fear. Only P2 decides.
+[2374.9] TALK P2 Yuriko: "No takeback. Crippling Fear stays. I'm facing a board that kills me next turn, and it removes five of your attackers, including Boromir and Magus."
+[2374.9] TALK P2 REFUSES P0's request that P2 take back Crippling Fear.
+[2374.9] TALK NO DEAL: P0's request that P2 take back Crippling Fear fails, because P2 did not agree. The game goes on.
+[2380.7] TALK The conversation ends (nobody has more to say). P0 now has to decide.
+[2386.0] P0 -> #15.0 [Activate Boromir, Warden of the Tower] ok
+[2387.3] P3 -> yield
+[2393.3] P0: Boromir, Warden of the Tower (15) / Choose your Ring-bearer -> #87 [Soulless Jailer]
+[2396.6] P2: Choose a creature type -> =Spirit
+[2402.7] P2: Yuriko, the Tiger's Shadow: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were check… -> ok [Yes]
+[2409.3] P0 -> #52.0 [Activate Marsh Flats] ok
+[2412.3] P3 -> yield
+[2420.0] P0: Select a card from your library -> 0 [Plains #66]
+[2425.3] P3 -> pass
+[2425.5] P3 HAND: Mana Confluence
+[2427.3] P3 REASON: Turn 14. Magus of the Moon died in Crippling Fear, so my lands have their colors back. Yuriko (12 life) has no creatures on board. Plan: attack Yuriko with everything; Tayam alone is 12 power. Playing Mana Confluence first.
+[2428.2] P3 -> #358.0 [Play land Mana Confluence]
+[2428.3] P3 HAND: empty
+[2429.5] P3 -> pass
+[2431.6] P3: Select creatures to attack P0 Winota or select player/card you wish to attack. -> p2 [Yuriko] #403 [Tayam, Luminous Enigma] #337 [Elves of Deep Shadow] #402 [Young Wolf] #324 [Chord of Calling] #322 [Cavern of Souls] #354 [Incubation Druid] ok
+[2432.8] P3 -> pass
+[2434.4] P3 -> yield
+[2434.6] P0 HAND: Jeska's Will; Cavern of Souls
+[2442.3] P0 REASON: Turn 15: Heads-up vs P3 Tayam (22 life, 0 cards in hand). Mana available: 8 untapped lands + Cavern of Souls. Holding Jeska's Will because both Eidolon of Rhetoric stop us from casting the exiled cards (and P3 has 0 cards). Chosen line: play Cavern of Souls naming Human, then attack P3 Tayam with Soulless Jailer alone (it is our Ring-bearer with 0 power, so neither 7/10 Eidolon nor 6/8 Incubation Druid can block it — completely free Winota trigger every turn!). Keep Winota and Eidolon back to block.
+[2442.3] P0 -> #16.0 [Play land Cavern of Souls]
+[2447.2] P0: Choose a creature type -> =Human
+[2447.3] P0 HAND: Jeska's Will
+[2451.9] P0 -> pass
+[2456.8] P0: Select creatures to attack P3 Tayam or select player/card you wish to attack. -> p3 [Tayam] #87 [Soulless Jailer] ok
+[2459.0] P3 -> yield
+[2463.6] P0: Choose card(s) to put into battlefield -> 0 [Glowrider #35] p3 [Tayam]
+[2465.2] P3: Select creatures to block Glowrider (35) or select another attacker to declare blockers for. -> #336 [Eidolon of Rhetoric] ok
+[2465.4] P0 !! 'p3' is not an available action now.
+[2470.4] P0 -> yield
+[2474.0] P3 -> pass
+[2474.2] P3 HAND: Enduring Vitality
+[2489.3] P3 REASON: Turn 15, my main phase. Drew Enduring Vitality. Plan: Collector's Cage (+1 counter, 3+ powers so free play of hideaway card), cast Vitality, attack Winota with everything, then pump with Gavony Township after blockers are declared so the extra power lands on unblocked attackers. Winota is at 39 and is my only opponent now.
+[2490.3] P3 -> #326.0 [Activate Collector's Cage]
+[2491.6] P3: Collector's Cage (326) - {1}, {T}: Put a +1/+1 counter on target creature you control. Then if you control three or more creatures with different powers, you ma… -> #337 [Elves of Deep Shadow]
+[2492.6] P3: Collector's Cage (326) - {1}, {T}: Put a +1/+1 counter on target creature you control. Then if you control three or more creatures with different powers, you ma… -> ok [pay automatically using [Sol Ring#385]]
+[2494.1] P3 -> #340.0 [Cast Enduring Vitality]
+[2495.6] P3: Enduring Vitality - Creature 3 / 3 / Pay Mana Cost: {1}{G}{G} -> ok [pay automatically using [Forest#345, Yavimaya, Cradle of Growth#401]]
+[2495.8] P3 HAND: empty
+[2497.2] P3 -> pass
+[2499.9] P3: Select creatures to attack P0 Winota or select player/card you wish to attack. -> p0 [Winota] #403 [Tayam, Luminous Enigma] #337 [Elves of Deep Shadow] #402 [Young Wolf] #324 [Chord of Calling] #336 [Eidolon of Rhetoric] #322 [Cavern of Souls] #354 [Incubation Druid] ok
+[2506.4] P0: Select creatures to block Tayam, Luminous Enigma (403) or select another attacker to declare blockers for. -> #403 [Tayam, Luminous Enigma] #26 [Eidolon of Rhetoric] #336 [Eidolon of Rhetoric] #100 [Winota, Joiner of Forces] ok
+[2517.8] P3 -> #348.0 [Activate Gavony Township]
+[2519.1] P3: Gavony Township (348) - {2}{G}{W}, {T}: Put a +1/+1 counter on each creature you control. / Pay Mana Cost: {2}{W}{G} -> ok [pay automatically using [Plains#372, Savannah#379, Bayou#313, Overgrown Tomb#369…]
+[2520.3] P3 -> pass
+[2525.5] P0: Winota, Joiner of Forces: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked… -> ok [Yes]
+[2528.4] P3 -> yield
+[2528.6] P0 HAND: Jeska's Will; Phyrexian Revoker
+[2536.1] P0 REASON: Turn 16: Heads-up at 5 life vs P3 Tayam (22 life, 0 cards, 8 creatures with 57+ power). Mana available: 9 lands. Under P3's Eidolon of Rhetoric we can only cast 1 spell. Chosen line: cast Winota (6 mana with tax, avoiding Mana Confluence) and attack with unblockable Ring-bearer Soulless Jailer for a Winota trigger, playing to our last out (e.g. a Human body/lock). Cannot win this turn.
+[2536.2] P0 -> #100.0 [Cast Winota, Joiner of Forces [from Command]] #65.m0 [Plains] #66.m0 [Plains] #53.m0 [Mountain] #54.m0 [Mountain] #27.m0 [Eiganjo, Seat of the Empire] #71.m0 [Plateau]
+[2537.5] P3 -> yield
+[2541.9] P0: Select creatures to attack P3 Tayam or select player/card you wish to attack. -> #87 [Soulless Jailer] ok
+[2543.0] P3 -> yield
+[2547.5] P0: Choose card(s) to put into battlefield -> 0 [Angrath's Marauders #4]
+[2549.4] P3: Select creatures to block Angrath's Marauders (4) or select another attacker to declare blockers for. -> #354 [Incubation Druid] ok
+[2552.8] P3 REASON: Turn 16 upkeep. Winota at 5 life. Its untapped blockers are Glowrider and Winota only (Jailer and Marauders attacked, so they are tapped). I have 8 attackers, so attacking everything at Winota is lethal.
+[2553.8] P3 -> pass
+[2554.0] P3 HAND: Bloom Tender
+[2555.1] P3 -> pass
+[2556.2] P3: Select creatures to attack P0 Winota or select player/card you wish to attack. -> p0 [Winota] #403 [Tayam, Luminous Enigma] #337 [Elves of Deep Shadow] #402 [Young Wolf] #324 [Chord of Calling] #336 [Eidolon of Rhetoric] #322 [Cavern of Souls] #354 [Incubation Druid] #340 [Enduring Vitality] ok
+[2561.1] P0: Select creatures to block Tayam, Luminous Enigma (403) or select another attacker to declare blockers for. -> #403 [Tayam, Luminous Enigma] #100 [Winota, Joiner of Forces] #336 [Eidolon of Rhetoric] #35 [Glowrider] ok
+[2562.5] P3 -> pass
+[2562.7] GAME OVER Winner: P3 Tayam Turn 16.
+P0 Winota has lost because life total reached 0
+P1 RogThras has lost because life total reached 0
+P2 Yuriko has lost because life total reached 0
+P3 Tayam has won because all opponents have lost
+OUTCOME P0 Winota: loss
+OUTCOME P1 RogThras: loss
+OUTCOME P2 Yuriko: loss
+OUTCOME P3 Tayam: win
+
+P0 Winota: decisions 147, tokens executed 251, timeouts 0
+P1 RogThras: decisions 59, tokens executed 85, timeouts 0
+P2 Yuriko: decisions 151, tokens executed 221, timeouts 0
+P3 Tayam: decisions 211, tokens executed 307, timeouts 0
+

@@ -1,0 +1,14 @@
+Winner: P0 Yuriko Turn 6.
+P0 Yuriko has won because all opponents have lost
+P1 Tayam has lost because life total reached 0
+P2 RogThras has lost because life total reached 0
+P3 Yuriko has lost because life total reached 0
+OUTCOME P0 Yuriko: win
+OUTCOME P1 Tayam: loss
+OUTCOME P2 RogThras: loss
+OUTCOME P3 Yuriko: loss
+
+P0 Yuriko: decisions 143, tokens executed 176, timeouts 0
+P1 Tayam: decisions 29, tokens executed 45, timeouts 0
+P2 RogThras: decisions 69, tokens executed 73, timeouts 0
+P3 Yuriko: decisions 109, tokens executed 129, timeouts 0

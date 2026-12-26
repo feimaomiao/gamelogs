@@ -1,0 +1,893 @@
+MULLIGAN: P0 Sisay has mulliganed down to 7 cards.
+MULLIGAN: P3 BlueFarm has mulliganed down to 7 cards.
+MULLIGAN: P0 Sisay has kept a hand of 7 cards
+MULLIGAN: P1 Sisay has kept a hand of 7 cards
+MULLIGAN: P2 Winota has kept a hand of 7 cards
+MULLIGAN: P3 BlueFarm has kept a hand of 7 cards
+TURN: Turn 1 (P0 Sisay)
+PHASE: P0 Sisay's Main phase, precombat
+EFFECT_REPLACED: As Cavern of Souls enters, choose a creature type.
+LAND: P0 Sisay played Cavern of Souls (16)
+TURN: Turn 1 (P1 Sisay)
+PHASE: P1 Sisay's Main phase, precombat
+LAND: P1 Sisay played Yavimaya, Cradle of Growth (199)
+MANA: Yavimaya, Cradle of Growth (199) - {T}: Add {G}.
+STACK_ADD: P1 Sisay cast Fyndhorn Elves
+STACK_RESOLVE: Fyndhorn Elves - Creature 1 / 1
+TURN: Turn 1 (P2 Winota)
+PHASE: P2 Winota's Main phase, precombat
+LAND: P2 Winota played Plains (271)
+STACK_ADD: P2 Winota cast Phyrexian Walker
+STACK_RESOLVE: Phyrexian Walker - Creature 0 / 3
+STACK_ADD: P2 Winota cast Lotus Petal
+STACK_RESOLVE: Lotus Petal
+TURN: Turn 1 (P3 BlueFarm)
+PHASE: P3 BlueFarm's Main phase, precombat
+STACK_ADD: P3 BlueFarm cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+PHASE: P3 BlueFarm's End step
+MANA: Plains (271) - {T}: Add {W}.
+STACK_ADD: P2 Winota cast Enlightened Tutor
+STACK_RESOLVE: Enlightened Tutor (230) - P2 Winota searches their library for an artifact or enchantment card, reveals it, puts it, then shuffles.
+TURN: Turn 2 (P0 Sisay)
+PHASE: P0 Sisay's Main phase, precombat
+LAND: P0 Sisay played Eiganjo, Seat of the Empire (23)
+MANA: Eiganjo, Seat of the Empire (23) - {T}: Add {W}.
+LAND: Cavern of Souls (16) picked {W}
+LAND: Cavern of Souls (16) picked {W}
+LAND: Cavern of Souls (16) picked {W}
+MANA: Cavern of Souls (16) - {T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.
+STACK_ADD: P0 Sisay cast Jennifer Walters
+STACK_RESOLVE: Jennifer Walters - Creature 2 / 3
+TURN: Turn 2 (P1 Sisay)
+PHASE: P1 Sisay's Main phase, precombat
+MANA: Yavimaya, Cradle of Growth (199) - {T}: Add {G}.
+MANA: Fyndhorn Elves (138) - {T}: Add {G}.
+STACK_ADD: P1 Sisay cast Green Sun's Zenith
+STACK_RESOLVE: Green Sun's Zenith (144) - Search your library for a green creature card with mana value X or less, put it onto the battlefield, then shuffle. Shuffle into its owner's library. (X=1)
+TURN: Turn 2 (P2 Winota)
+PHASE: P2 Winota's Main phase, precombat
+LAND: P2 Winota played Ancient Tomb (204)
+DAMAGE: Ancient Tomb (204) deals 2 non-combat damage to P2 Winota.
+LIFE: Life: P2 Winota 40 > 38
+MANA: Ancient Tomb (204) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+STACK_ADD: P2 Winota cast Cursed Totem
+STACK_RESOLVE: Cursed Totem
+TURN: Turn 2 (P3 BlueFarm)
+PHASE: P3 BlueFarm's Cleanup step
+DISCARD: P3 BlueFarm discards Flare of Duplication (333).
+TURN: Turn 3 (P0 Sisay)
+PHASE: P0 Sisay's Main phase, precombat
+LAND: P0 Sisay played Ancient Tomb (2)
+MANA: Ancient Tomb (2) - {T}: Add {G}.
+MANA: Eiganjo, Seat of the Empire (23) - {T}: Add {G}.
+MANA: Cavern of Souls (16) - {T}: Add {C}.
+STACK_ADD: P0 Sisay cast Selvala, Heart of the Wilds
+STACK_RESOLVE: Selvala, Heart of the Wilds - Creature 2 / 3
+TURN: Turn 3 (P1 Sisay)
+PHASE: P1 Sisay's Main phase, precombat
+MANA: Yavimaya, Cradle of Growth (199) - {T}: Add {G}.
+STACK_ADD: P1 Sisay cast Magus of the Candelabra
+STACK_RESOLVE: Magus of the Candelabra - Creature 1 / 2
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Magus of the Candelabra (156)]
+TURN: Turn 3 (P2 Winota)
+PHASE: P2 Winota's Main phase, precombat
+LAND: P2 Winota played Command Tower (223)
+DAMAGE: Ancient Tomb (204) deals 2 non-combat damage to P2 Winota.
+LIFE: Life: P2 Winota 38 > 36
+MANA: Ancient Tomb (204) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+LAND: P2 Winota picked {W}
+LAND: P2 Winota picked {W}
+LAND: P2 Winota picked {W}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Plains (271) - {T}: Add {W}.
+LAND: P2 Winota picked {R}
+LAND: P2 Winota picked {R}
+LAND: P2 Winota picked {R}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Plains (271) - {T}: Add {W}.
+STACK_ADD: P2 Winota cast Winota, Joiner of Forces
+STACK_RESOLVE: Winota, Joiner of Forces - Creature 4 / 4
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Winota, Joiner of Forces (302)]
+PHASE: P2 Winota's Declare Attackers Step
+COMBAT: P2 Winota assigned Phyrexian Walker (266) to attack P3 BlueFarm.
+STACK_ADD: P2 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Phyrexian Walker (266)]
+STACK_ADD: P2 Winota triggered Ranger-Captain of Eos
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Ranger-Captain of Eos (278)]
+STACK_RESOLVE: When Ranger-Captain of Eos enters, you may search your library for a creature card with mana value 1 or less, reveal that card, reveal it, put it into your hand, then shuffle. [Zone Changer: Ranger-Captain of Eos (278)]
+PHASE: P2 Winota's Declare Blockers Step
+COMBAT: P3 BlueFarm didn't block Phyrexian Walker (266). / P3 BlueFarm didn't block Ranger-Captain of Eos (278).
+PHASE: P2 Winota's Combat Damage Step
+DAMAGE: Ranger-Captain of Eos (278) deals 3 combat damage to P3 BlueFarm.
+LIFE: Life: P3 BlueFarm 40 > 37
+PHASE: P2 Winota's Main phase, postcombat
+ZONE_CHANGE: Lotus Petal (249) was put into Graveyard from Battlefield.
+LAND: Lotus Petal (249) picked {W}
+LAND: Lotus Petal (249) picked {W}
+LAND: Lotus Petal (249) picked {W}
+MANA: Lotus Petal (249) - {T}, Sacrifice Lotus Petal: Add one mana of any color.
+STACK_ADD: P2 Winota cast Esper Sentinel
+STACK_RESOLVE: Esper Sentinel - Creature 1 / 1
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Esper Sentinel (231)]
+TURN: Turn 3 (P3 BlueFarm)
+PHASE: P3 BlueFarm's Cleanup step
+DISCARD: P3 BlueFarm discards Fellwar Stone (330).
+TURN: Turn 4 (P0 Sisay)
+PHASE: P0 Sisay's Main phase, precombat
+MANA: Eiganjo, Seat of the Empire (23) - {T}: Add {G}.
+DAMAGE: Ancient Tomb (2) deals 2 non-combat damage to P0 Sisay.
+LIFE: Life: P0 Sisay 40 > 38
+MANA: Ancient Tomb (2) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+STACK_ADD: P0 Sisay cast Bridgeworks Battle targeting [Jennifer Walters (46)] [Winota, Joiner of Forces (302)]
+STACK_ADD: P2 Winota triggered Esper Sentinel
+MANA: Cavern of Souls (16) - {T}: Add {C}.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Bridgeworks Battle (13), Activator: P0 Sisay, SpellAbility: Target creature you control gets +2/+2 until end of turn. Then it fights up to one target creature you don't control. ]
+DAMAGE: Jennifer Walters (46) deals 4 damage to Winota, Joiner of Forces (302).
+DAMAGE: Winota, Joiner of Forces (302) deals 4 damage to Jennifer Walters (46).
+STACK_RESOLVE: Bridgeworks Battle (13) - Jennifer Walters (46) gets +2/+2 until end of turn. Jennifer Walters (46) fights Winota, Joiner of Forces (302).
+ZONE_CHANGE: Winota, Joiner of Forces (302) was put into Graveyard from Battlefield.
+TURN: Turn 4 (P1 Sisay)
+PHASE: P1 Sisay's Main phase, precombat
+LAND: P1 Sisay played Nykthos, Shrine to Nyx (164)
+MANA: Yavimaya, Cradle of Growth (199) - {T}: Add {G}.
+MANA: Nykthos, Shrine to Nyx (164) - {T}: Add {C}.
+DISCARD: P1 Sisay discards Boseiju, Who Endures (112).
+STACK_ADD: P1 Sisay activated Boseiju, Who Endures targeting [Cursed Totem (224)]
+ZONE_CHANGE: Cursed Totem (224) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Boseiju, Who Endures (112) - Destroy Cursed Totem (224). P2 Winota may search their library for a land card, put it onto the battlefield, then shuffle.
+MANA: Fyndhorn Elves (138) - {T}: Add {G}.
+MANA: Delighted Halfling (123) - {T}: Add {C}.
+STACK_ADD: P1 Sisay cast Sylvan Library
+STACK_ADD: P2 Winota triggered Esper Sentinel
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Sylvan Library (180), Activator: P1 Sisay, SpellAbility: Sylvan Library]
+STACK_RESOLVE: Sylvan Library
+TURN: Turn 4 (P2 Winota)
+PHASE: P2 Winota's Main phase, precombat
+DAMAGE: Ancient Tomb (204) deals 2 non-combat damage to P2 Winota.
+LIFE: Life: P2 Winota 36 > 34
+MANA: Ancient Tomb (204) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+MANA: Plains (271) - {T}: Add {W}.
+STACK_ADD: P2 Winota cast Archon of Emeria
+STACK_RESOLVE: Archon of Emeria - Creature 2 / 3
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Archon of Emeria (209)]
+PHASE: P2 Winota's Declare Attackers Step
+COMBAT: P2 Winota assigned Ranger-Captain of Eos (278) to attack P3 BlueFarm.
+PHASE: P2 Winota's Declare Blockers Step
+COMBAT: P3 BlueFarm didn't block Ranger-Captain of Eos (278).
+PHASE: P2 Winota's Combat Damage Step
+DAMAGE: Ranger-Captain of Eos (278) deals 3 combat damage to P3 BlueFarm.
+LIFE: Life: P3 BlueFarm 37 > 34
+TURN: Turn 4 (P3 BlueFarm)
+PHASE: P3 BlueFarm's Cleanup step
+DISCARD: P3 BlueFarm discards Grand Abolisher (341).
+TURN: Turn 5 (P0 Sisay)
+PHASE: P0 Sisay's Main phase, precombat
+MANA: Ancient Tomb (2) - {T}: Add {G}.
+LAND: P0 Sisay picked {W}{W}
+LAND: P0 Sisay picked {W}{W}
+LAND: P0 Sisay picked {W}{W}
+MANA: Selvala, Heart of the Wilds (70) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control.
+MANA: Eiganjo, Seat of the Empire (23) - {T}: Add {G}.
+MANA: Cavern of Souls (16) - {T}: Add {C}.
+STACK_ADD: P0 Sisay cast Linvala, Keeper of Silence
+STACK_RESOLVE: Linvala, Keeper of Silence - Creature 3 / 4
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Linvala, Keeper of Silence (51)]
+TURN: Turn 5 (P1 Sisay)
+PHASE: P1 Sisay's Draw step
+STACK_ADD: P1 Sisay triggered Sylvan Library
+LIFE: Life: P1 Sisay 40 > 36
+STACK_RESOLVE: At the beginning of your draw step, you may draw two additional cards. If you do, choose two cards in your hand drawn this turn. For each of those cards, pay 4 life or put the card on top of your library. [Phase: P1 Sisay]
+PHASE: P1 Sisay's Main phase, precombat
+EFFECT_REPLACED: Nonbasic lands your opponents control enter tapped.
+LAND: P1 Sisay played Wooded Foothills (196)
+MANA: Yavimaya, Cradle of Growth (199) - {T}: Add {G}.
+STACK_ADD: P1 Sisay cast Worldly Tutor
+STACK_ADD: P2 Winota triggered Esper Sentinel
+MANA: Nykthos, Shrine to Nyx (164) - {T}: Add {C}.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Worldly Tutor (197), Activator: P1 Sisay, SpellAbility: Search your library for a creature card, reveal it, then shuffle and put the card on top.]
+STACK_RESOLVE: Worldly Tutor (197) - P1 Sisay searches their library for a creature card, reveals it, puts it, then shuffles.
+TURN: Turn 5 (P2 Winota)
+PHASE: P2 Winota's Main phase, precombat
+DAMAGE: Ancient Tomb (204) deals 2 non-combat damage to P2 Winota.
+LIFE: Life: P2 Winota 34 > 32
+MANA: Ancient Tomb (204) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+MANA: Plateau (273) - {T}: Add {R}.
+STACK_ADD: P2 Winota cast Professional Face-Breaker
+STACK_RESOLVE: Professional Face-Breaker - Creature 2 / 3
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Professional Face-Breaker (275)]
+PHASE: P2 Winota's Declare Attackers Step
+COMBAT: P2 Winota assigned Ranger-Captain of Eos (278) to attack P3 BlueFarm. / P2 Winota assigned Archon of Emeria (209) to attack P1 Sisay.
+PHASE: P2 Winota's Declare Blockers Step
+COMBAT: P3 BlueFarm didn't block Ranger-Captain of Eos (278).
+COMBAT: P1 Sisay didn't block Archon of Emeria (209).
+PHASE: P2 Winota's Combat Damage Step
+DAMAGE: Archon of Emeria (209) deals 2 combat damage to P1 Sisay.
+DAMAGE: Ranger-Captain of Eos (278) deals 3 combat damage to P3 BlueFarm.
+LIFE: Life: P1 Sisay 36 > 34
+LIFE: Life: P3 BlueFarm 34 > 31
+STACK_ADD: P2 Winota triggered Professional Face-Breaker
+STACK_ADD: P2 Winota triggered Professional Face-Breaker
+STACK_RESOLVE: Whenever one or more creatures you control deal combat damage to a player, create a Treasure token. [Damaged: P1 Sisay, Amount: 2]
+STACK_RESOLVE: Whenever one or more creatures you control deal combat damage to a player, create a Treasure token. [Damaged: P3 BlueFarm, Amount: 3]
+TURN: Turn 5 (P3 BlueFarm)
+PHASE: P3 BlueFarm's Cleanup step
+DISCARD: P3 BlueFarm discards Beseech the Mirror (310).
+TURN: Turn 6 (P0 Sisay)
+PHASE: P0 Sisay's Main phase, precombat
+MANA: Ancient Tomb (2) - {T}: Add {G}.
+LAND: P0 Sisay picked {G}{G}{W}
+LAND: P0 Sisay picked {G}{G}{W}
+LAND: P0 Sisay picked {G}{G}{W}
+MANA: Selvala, Heart of the Wilds (70) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control.
+MANA: Cavern of Souls (16) - {T}: Add {C}.
+STACK_ADD: P0 Sisay cast Captain Sisay
+STACK_RESOLVE: Captain Sisay - Creature 2 / 2
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Captain Sisay (100)]
+PHASE: P0 Sisay's Declare Attackers Step
+COMBAT: P0 Sisay assigned Linvala, Keeper of Silence (51) to attack P1 Sisay.
+PHASE: P0 Sisay's Declare Blockers Step
+COMBAT: P1 Sisay didn't block Linvala, Keeper of Silence (51).
+PHASE: P0 Sisay's Combat Damage Step
+DAMAGE: Linvala, Keeper of Silence (51) deals 3 combat damage to P1 Sisay.
+LIFE: Life: P1 Sisay 34 > 31
+TURN: Turn 6 (P1 Sisay)
+PHASE: P1 Sisay's Draw step
+STACK_ADD: P1 Sisay triggered Sylvan Library
+LIFE: Life: P1 Sisay 31 > 27
+STACK_RESOLVE: At the beginning of your draw step, you may draw two additional cards. If you do, choose two cards in your hand drawn this turn. For each of those cards, pay 4 life or put the card on top of your library. [Phase: P1 Sisay]
+PHASE: P1 Sisay's Main phase, precombat
+EFFECT_REPLACED: Nonbasic lands your opponents control enter tapped.
+LAND: P1 Sisay played Brushland (115)
+PHASE: P1 Sisay's End step
+MANA: Plains (271) - {T}: Add {W}.
+LAND: P2 Winota picked {W}
+LAND: P2 Winota picked {W}
+LAND: P2 Winota picked {W}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+ZONE_CHANGE: Treasure Token (407) was put into Graveyard from Battlefield.
+LAND: Treasure Token (407) picked {W}
+LAND: Treasure Token (407) picked {W}
+LAND: Treasure Token (407) picked {W}
+MANA: Treasure Token (407) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: P2 Winota cast Aven Mindcensor
+STACK_RESOLVE: Aven Mindcensor - Creature 2 / 1
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Aven Mindcensor (212)]
+TURN: Turn 6 (P2 Winota)
+PHASE: P2 Winota's Main phase, precombat
+LAND: P2 Winota picked {R}
+LAND: P2 Winota picked {R}
+LAND: P2 Winota picked {R}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Plains (271) - {T}: Add {W}.
+DAMAGE: Ancient Tomb (204) deals 2 non-combat damage to P2 Winota.
+LIFE: Life: P2 Winota 32 > 30
+MANA: Ancient Tomb (204) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+MANA: Plateau (273) - {T}: Add {G}.
+ZONE_CHANGE: Treasure Token (409) was put into Graveyard from Battlefield.
+LAND: Treasure Token (409) picked {W}
+LAND: Treasure Token (409) picked {W}
+LAND: Treasure Token (409) picked {W}
+MANA: Treasure Token (409) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: P2 Winota cast Winota, Joiner of Forces
+STACK_RESOLVE: Winota, Joiner of Forces - Creature 4 / 4
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Winota, Joiner of Forces (302)]
+PHASE: P2 Winota's Declare Attackers Step
+COMBAT: P2 Winota assigned Phyrexian Walker (266), Ranger-Captain of Eos (278) and Professional Face-Breaker (275) to attack P3 BlueFarm. / P2 Winota assigned Aven Mindcensor (212) to attack P0 Sisay. / P2 Winota assigned Archon of Emeria (209) to attack P1 Sisay.
+STACK_ADD: P2 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P2 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P2 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Aven Mindcensor (212)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Archon of Emeria (209)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Phyrexian Walker (266)]
+STACK_ADD: P2 Winota triggered Imperial Recruiter
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Imperial Recruiter (243)]
+STACK_RESOLVE: When Imperial Recruiter enters, search your library for a creature card with power 2 or less, reveal it, put it into your hand, then shuffle. [Zone Changer: Imperial Recruiter (243)]
+STACK_ADD: P1 Sisay cast Solitude
+STACK_RESOLVE: Solitude (Evoked)
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P1 Sisay triggered Solitude
+STACK_ADD: P1 Sisay triggered Solitude targeting [Winota, Joiner of Forces (302)]
+ZONE_CHANGE: Winota, Joiner of Forces (302) was put into Exile from Battlefield.
+LIFE: Life: P2 Winota 30 > 34
+STACK_RESOLVE: When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. (Targeting: [[Winota, Joiner of Forces (302)]]) [Zone Changer: Solitude (178)]
+ZONE_CHANGE: Solitude (178) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Evoke (You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters.) [Zone Changer: Solitude (178)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Solitude (178)]
+PHASE: P2 Winota's Declare Blockers Step
+COMBAT: P3 BlueFarm didn't block Phyrexian Walker (266). / P3 BlueFarm didn't block Ranger-Captain of Eos (278). / P3 BlueFarm didn't block Professional Face-Breaker (275). / P3 BlueFarm didn't block Imperial Recruiter (243).
+COMBAT: P0 Sisay didn't block Aven Mindcensor (212).
+COMBAT: P1 Sisay didn't block Archon of Emeria (209).
+PHASE: P2 Winota's Combat Damage Step
+DAMAGE: Aven Mindcensor (212) deals 2 combat damage to P0 Sisay.
+DAMAGE: Archon of Emeria (209) deals 2 combat damage to P1 Sisay.
+DAMAGE: Ranger-Captain of Eos (278) deals 3 combat damage to P3 BlueFarm.
+DAMAGE: Professional Face-Breaker (275) deals 2 combat damage to P3 BlueFarm.
+DAMAGE: Imperial Recruiter (243) deals 1 combat damage to P3 BlueFarm.
+LIFE: Life: P0 Sisay 38 > 36
+LIFE: Life: P1 Sisay 27 > 25
+LIFE: Life: P3 BlueFarm 31 > 25
+STACK_ADD: P2 Winota triggered Professional Face-Breaker
+STACK_ADD: P2 Winota triggered Professional Face-Breaker
+STACK_ADD: P2 Winota triggered Professional Face-Breaker
+STACK_RESOLVE: Whenever one or more creatures you control deal combat damage to a player, create a Treasure token. [Damaged: P0 Sisay, Amount: 2]
+STACK_RESOLVE: Whenever one or more creatures you control deal combat damage to a player, create a Treasure token. [Damaged: P1 Sisay, Amount: 2]
+STACK_RESOLVE: Whenever one or more creatures you control deal combat damage to a player, create a Treasure token. [Damaged: P3 BlueFarm, Amount: 6]
+TURN: Turn 6 (P3 BlueFarm)
+PHASE: P3 BlueFarm's Cleanup step
+DISCARD: P3 BlueFarm discards Diabolic Intent (326).
+TURN: Turn 7 (P0 Sisay)
+PHASE: P0 Sisay's Main phase, precombat
+MANA: Eiganjo, Seat of the Empire (23) - {T}: Add {W}.
+STACK_ADD: P0 Sisay cast Path to Exile targeting [Aven Mindcensor (212)]
+STACK_ADD: P2 Winota triggered Esper Sentinel
+MANA: Cavern of Souls (16) - {T}: Add {C}.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Path to Exile (64), Activator: P0 Sisay, SpellAbility: Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle. ]
+ZONE_CHANGE: Aven Mindcensor (212) was put into Exile from Battlefield.
+STACK_RESOLVE: Path to Exile (64) - Exile Aven Mindcensor (212). P2 Winota may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle their library.
+STACK_ADD: P0 Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (100) - P0 Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+PHASE: P0 Sisay's Declare Attackers Step
+COMBAT: P0 Sisay assigned Linvala, Keeper of Silence (51) and Jennifer Walters (46) to attack P1 Sisay.
+PHASE: P0 Sisay's Declare Blockers Step
+COMBAT: P1 Sisay didn't block Linvala, Keeper of Silence (51). / P1 Sisay assigned Fyndhorn Elves (138), Delighted Halfling (123) and Magus of the Candelabra (156) to block Jennifer Walters (46).
+PHASE: P0 Sisay's Combat Damage Step
+DAMAGE: Linvala, Keeper of Silence (51) deals 3 combat damage to P1 Sisay.
+DAMAGE: Jennifer Walters (46) deals 1 damage to Fyndhorn Elves (138).
+DAMAGE: Jennifer Walters (46) deals 1 damage to Delighted Halfling (123).
+DAMAGE: Fyndhorn Elves (138) deals 1 damage to Jennifer Walters (46).
+DAMAGE: Delighted Halfling (123) deals 1 damage to Jennifer Walters (46).
+DAMAGE: Magus of the Candelabra (156) deals 1 damage to Jennifer Walters (46).
+LIFE: Life: P1 Sisay 25 > 22
+ZONE_CHANGE: Jennifer Walters (46) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Fyndhorn Elves (138) was put into Graveyard from Battlefield.
+TURN: Turn 7 (P1 Sisay)
+PHASE: P1 Sisay's Draw step
+STACK_ADD: P1 Sisay triggered Sylvan Library
+STACK_RESOLVE: At the beginning of your draw step, you may draw two additional cards. If you do, choose two cards in your hand drawn this turn. For each of those cards, pay 4 life or put the card on top of your library. [Phase: P1 Sisay]
+PHASE: P1 Sisay's Main phase, precombat
+LAND: P1 Sisay picked {W}
+LAND: P1 Sisay picked {W}
+LAND: P1 Sisay picked {W}
+DAMAGE: Brushland (115) deals 1 non-combat damage to P1 Sisay.
+LIFE: Life: P1 Sisay 22 > 21
+MANA: Brushland (115) - {T}: Add {G} or {W}. Brushland deals 1 damage to you.
+STACK_ADD: P1 Sisay cast Path to Exile targeting [Linvala, Keeper of Silence (51)]
+STACK_ADD: P2 Winota triggered Esper Sentinel
+ZONE_CHANGE: Treasure Token (418) was put into Graveyard from Battlefield.
+LAND: Treasure Token (418) picked {R}
+LAND: Treasure Token (418) picked {R}
+LAND: Treasure Token (418) picked {R}
+MANA: Treasure Token (418) - {T}, Sacrifice this token: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (416) was put into Graveyard from Battlefield.
+LAND: Treasure Token (416) picked {W}
+LAND: Treasure Token (416) picked {W}
+LAND: Treasure Token (416) picked {W}
+MANA: Treasure Token (416) - {T}, Sacrifice this token: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (414) was put into Graveyard from Battlefield.
+LAND: Treasure Token (414) picked {W}
+LAND: Treasure Token (414) picked {W}
+LAND: Treasure Token (414) picked {W}
+MANA: Treasure Token (414) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: P2 Winota cast Deflecting Swat targeting [Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle. ]
+MANA: Ancient Tomb (2) - {T}: Add {G}.
+STACK_ADD: P0 Sisay cast Legolas's Quick Reflexes targeting [Linvala, Keeper of Silence (51)]
+STACK_ADD: P2 Winota triggered Esper Sentinel
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Legolas's Quick Reflexes (49), Activator: P0 Sisay, SpellAbility: Untap target creature. Until end of turn, it gains hexproof, reach, and "Whenever this creature becomes tapped, it deals damage equal to its power to up to one target creature." ]
+STACK_RESOLVE: Legolas's Quick Reflexes (49) - Untap Linvala, Keeper of Silence (51).
+STACK_RESOLVE: Deflecting Swat (226) - You may choose new targets for target spell or ability.
+MANA: Nykthos, Shrine to Nyx (164) - {T}: Add {C}.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Path to Exile (165), Activator: P1 Sisay, SpellAbility: Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle. ]
+ZONE_CHANGE: Magus of the Candelabra (156) was put into Exile from Battlefield.
+STACK_RESOLVE: Path to Exile (165) - Exile Magus of the Candelabra (156). P1 Sisay may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle their library.
+TURN: Turn 7 (P2 Winota)
+PHASE: P2 Winota's Main phase, precombat
+LAND: P2 Winota played Arid Mesa (210)
+LIFE: Life: P2 Winota 34 > 33
+ZONE_CHANGE: Arid Mesa (210) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Winota activated Arid Mesa
+STACK_RESOLVE: Arid Mesa (210) - P2 Winota searches their library for a Mountain or Plains card, puts it onto the battlefield, then shuffles.
+DAMAGE: Ancient Tomb (204) deals 2 non-combat damage to P2 Winota.
+LIFE: Life: P2 Winota 33 > 31
+MANA: Ancient Tomb (204) - {T}: Add {C}{C}. Ancient Tomb deals 2 damage to you.
+MANA: Plateau (273) - {T}: Add {R}.
+STACK_ADD: P2 Winota cast Magus of the Moon
+LIFE: Life: P1 Sisay 21 > 20
+ZONE_CHANGE: Wooded Foothills (196) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Sisay activated Wooded Foothills
+STACK_RESOLVE: Wooded Foothills (196) - P1 Sisay searches their library for a Mountain or Forest card, puts it onto the battlefield, then shuffles.
+MANA: Yavimaya, Cradle of Growth (199) - {T}: Add {G}.
+ZONE_CHANGE: Nykthos, Shrine to Nyx (164) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Sisay cast Crop Rotation
+STACK_ADD: P2 Winota triggered Esper Sentinel
+MANA: Forest (136) - {T}: Add {G}.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Crop Rotation (121), Activator: P1 Sisay, SpellAbility: As an additional cost to cast this spell, sacrifice a land. / Search your library for a land card, put that card onto the battlefield, then shuffle.]
+STACK_RESOLVE: Crop Rotation (121) - P1 Sisay searches their library for a land card, puts it onto the battlefield, then shuffles.
+STACK_RESOLVE: Magus of the Moon - Creature 2 / 2
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Magus of the Moon (251)]
+PHASE: P2 Winota's Declare Attackers Step
+COMBAT: P2 Winota assigned Professional Face-Breaker (275) and Ranger-Captain of Eos (278) to attack P3 BlueFarm. / P2 Winota assigned Archon of Emeria (209) to attack P1 Sisay.
+PHASE: P2 Winota's Declare Blockers Step
+COMBAT: P3 BlueFarm didn't block Professional Face-Breaker (275). / P3 BlueFarm didn't block Ranger-Captain of Eos (278).
+COMBAT: P1 Sisay didn't block Archon of Emeria (209).
+PHASE: P2 Winota's Combat Damage Step
+DAMAGE: Archon of Emeria (209) deals 2 combat damage to P1 Sisay.
+DAMAGE: Professional Face-Breaker (275) deals 2 combat damage to P3 BlueFarm.
+DAMAGE: Ranger-Captain of Eos (278) deals 3 combat damage to P3 BlueFarm.
+LIFE: Life: P1 Sisay 20 > 18
+LIFE: Life: P3 BlueFarm 25 > 20
+STACK_ADD: P2 Winota triggered Professional Face-Breaker
+STACK_ADD: P2 Winota triggered Professional Face-Breaker
+STACK_RESOLVE: Whenever one or more creatures you control deal combat damage to a player, create a Treasure token. [Damaged: P1 Sisay, Amount: 2]
+STACK_RESOLVE: Whenever one or more creatures you control deal combat damage to a player, create a Treasure token. [Damaged: P3 BlueFarm, Amount: 5]
+TURN: Turn 7 (P3 BlueFarm)
+PHASE: P3 BlueFarm's Main phase, precombat
+EFFECT_REPLACED: Nonbasic lands your opponents control enter tapped.
+LAND: P3 BlueFarm played Command Tower (320)
+TURN: Turn 8 (P0 Sisay)
+PHASE: P0 Sisay's Main phase, precombat
+STACK_ADD: P0 Sisay activated Captain Sisay
+STACK_RESOLVE: Captain Sisay (100) - P0 Sisay searches their library for a Legendary card, reveals it, puts it into their hand, then shuffles.
+EFFECT_REPLACED: Nonbasic lands your opponents control enter tapped.
+LAND: P0 Sisay played Yavimaya, Cradle of Growth (98)
+STACK_ADD: P0 Sisay cast Chrome Mox
+STACK_ADD: P2 Winota triggered Esper Sentinel
+MANA: Plains (271) - {T}: Add {W}.
+MANA: Plains (267) - {T}: Add {W}.
+MANA: Plains (268) - {T}: Add {W}.
+STACK_ADD: P2 Winota cast Aven Interrupter
+STACK_RESOLVE: Aven Interrupter - Creature 2 / 2
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_ADD: P2 Winota triggered Aven Interrupter targeting [Chrome Mox]
+STACK_RESOLVE: P2 Winota has plotted Chrome Mox (18)
+STACK_RESOLVE: When Aven Interrupter enters, exile target spell. It becomes plotted. (Its owner may cast it as a sorcery on a later turn without paying its mana cost.) (Targeting: [[Chrome Mox]]) [Zone Changer: Aven Interrupter (211)]
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Aven Interrupter (211)]
+MANA: Cavern of Souls (16) - {T}: Add {R}.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Chrome Mox (18), Activator: P0 Sisay, SpellAbility: Chrome Mox]
+PHASE: P0 Sisay's Declare Attackers Step
+COMBAT: P0 Sisay assigned Linvala, Keeper of Silence (51) to attack P1 Sisay.
+PHASE: P0 Sisay's Declare Blockers Step
+COMBAT: P1 Sisay didn't block Linvala, Keeper of Silence (51).
+PHASE: P0 Sisay's Combat Damage Step
+DAMAGE: Linvala, Keeper of Silence (51) deals 3 combat damage to P1 Sisay.
+LIFE: Life: P1 Sisay 18 > 15
+TURN: Turn 8 (P1 Sisay)
+PHASE: P1 Sisay's Draw step
+STACK_ADD: P1 Sisay triggered Sylvan Library
+STACK_RESOLVE: At the beginning of your draw step, you may draw two additional cards. If you do, choose two cards in your hand drawn this turn. For each of those cards, pay 4 life or put the card on top of your library. [Phase: P1 Sisay]
+PHASE: P1 Sisay's Main phase, precombat
+MANA: Plains (166) - {T}: Add {W}.
+MANA: Snow-Covered Plains (176) - {T}: Add {W}.
+MANA: Yavimaya, Cradle of Growth (199) - {T}: Add {R}.
+MANA: Brushland (115) - {T}: Add {R}.
+STACK_ADD: P1 Sisay cast Linvala, Keeper of Silence
+STACK_RESOLVE: Linvala, Keeper of Silence - Creature 3 / 4
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Linvala, Keeper of Silence (152)]
+TURN: Turn 8 (P2 Winota)
+PHASE: P2 Winota's Main phase, precombat
+MANA: Plains (271) - {T}: Add {W}.
+MANA: Ancient Tomb (204) - {T}: Add {R}.
+MANA: Command Tower (223) - {T}: Add {R}.
+MANA: Plains (267) - {T}: Add {W}.
+MANA: Plateau (273) - {T}: Add {R}.
+MANA: Plains (268) - {T}: Add {W}.
+ZONE_CHANGE: Treasure Token (423) was put into Graveyard from Battlefield.
+LAND: Treasure Token (423) picked {W}
+LAND: Treasure Token (423) picked {W}
+LAND: Treasure Token (423) picked {W}
+MANA: Treasure Token (423) - {T}, Sacrifice this token: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (421) was put into Graveyard from Battlefield.
+LAND: Treasure Token (421) picked {W}
+LAND: Treasure Token (421) picked {W}
+LAND: Treasure Token (421) picked {W}
+MANA: Treasure Token (421) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: P2 Winota cast Winota, Joiner of Forces
+LIFE: Life: P3 BlueFarm 20 > 19
+STACK_ADD: P3 BlueFarm cast Force of Will targeting [Winota, Joiner of Forces - Creature 4 / 4]
+STACK_ADD: P2 Winota triggered Esper Sentinel
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Force of Will (337), Activator: P3 BlueFarm, SpellAbility: Counter target spell. (You may pay 1 life and exile a blue card from your hand rather than pay this spell's mana cost.) ]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Force of Will (337) - Counter Winota, Joiner of Forces (302).
+LAND: P2 Winota played Bloodstained Mire (216)
+PHASE: P2 Winota's Declare Attackers Step
+COMBAT: P2 Winota assigned Archon of Emeria (209), Professional Face-Breaker (275) and Ranger-Captain of Eos (278) to attack P3 BlueFarm. / P2 Winota assigned Aven Interrupter (211) to attack P0 Sisay.
+PHASE: P2 Winota's Declare Blockers Step
+COMBAT: P3 BlueFarm didn't block Archon of Emeria (209). / P3 BlueFarm didn't block Professional Face-Breaker (275). / P3 BlueFarm assigned Rograkh, Son of Rohgahh (375) to block Ranger-Captain of Eos (278).
+COMBAT: P0 Sisay didn't block Aven Interrupter (211).
+PHASE: P2 Winota's Combat Damage Step
+DAMAGE: Aven Interrupter (211) deals 2 combat damage to P0 Sisay.
+DAMAGE: Archon of Emeria (209) deals 2 combat damage to P3 BlueFarm.
+DAMAGE: Professional Face-Breaker (275) deals 2 combat damage to P3 BlueFarm.
+DAMAGE: Ranger-Captain of Eos (278) deals 3 damage to Rograkh, Son of Rohgahh (375).
+LIFE: Life: P0 Sisay 36 > 34
+LIFE: Life: P3 BlueFarm 19 > 15
+ZONE_CHANGE: Rograkh, Son of Rohgahh (375) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Winota triggered Professional Face-Breaker
+STACK_ADD: P2 Winota triggered Professional Face-Breaker
+STACK_RESOLVE: Whenever one or more creatures you control deal combat damage to a player, create a Treasure token. [Damaged: P0 Sisay, Amount: 2]
+STACK_RESOLVE: Whenever one or more creatures you control deal combat damage to a player, create a Treasure token. [Damaged: P3 BlueFarm, Amount: 4]
+TURN: Turn 8 (P3 BlueFarm)
+PHASE: P3 BlueFarm's Main phase, precombat
+MANA: Command Tower (320) - {T}: Add {R}.
+MANA: Simian Spirit Guide (381) - Exile Simian Spirit Guide from your hand: Add {R}.
+STACK_ADD: P3 BlueFarm cast Arcane Signet
+STACK_ADD: P2 Winota triggered Esper Sentinel
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Arcane Signet (307), Activator: P3 BlueFarm, SpellAbility: Arcane Signet]
+STACK_RESOLVE: Arcane Signet
+TURN: Turn 9 (P0 Sisay)
+PHASE: P0 Sisay's Main phase, precombat
+MANA: Cavern of Souls (16) - {T}: Add {R}.
+MANA: Eiganjo, Seat of the Empire (23) - {T}: Add {R}.
+STACK_ADD: P0 Sisay cast Chrome Mox
+STACK_ADD: P2 Winota triggered Esper Sentinel
+MANA: Ancient Tomb (2) - {T}: Add {R}.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Chrome Mox (18), Activator: P0 Sisay, SpellAbility: Chrome Mox (without paying its mana cost)]
+STACK_RESOLVE: Chrome Mox (Plotted)
+STACK_ADD: P0 Sisay triggered Chrome Mox
+STACK_RESOLVE: Imprint — When Chrome Mox enters, you may exile a nonartifact, nonland card from your hand. [Zone Changer: Chrome Mox (18)]
+TURN: Turn 9 (P1 Sisay)
+PHASE: P1 Sisay's Draw step
+STACK_ADD: P1 Sisay triggered Sylvan Library
+STACK_RESOLVE: At the beginning of your draw step, you may draw two additional cards. If you do, choose two cards in your hand drawn this turn. For each of those cards, pay 4 life or put the card on top of your library. [Phase: P1 Sisay]
+PHASE: P1 Sisay's Main phase, precombat
+MANA: Yavimaya, Cradle of Growth (199) - {T}: Add {R}.
+MANA: Brushland (115) - {T}: Add {R}.
+MANA: Plains (166) - {T}: Add {W}.
+MANA: Snow-Covered Plains (176) - {T}: Add {W}.
+STACK_ADD: P1 Sisay cast The One Ring
+STACK_ADD: P2 Winota triggered Esper Sentinel
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: The One Ring (185), Activator: P1 Sisay, SpellAbility: The One Ring]
+STACK_RESOLVE: The One Ring
+STACK_ADD: P1 Sisay triggered The One Ring
+STACK_RESOLVE: When The One Ring enters, if you cast it, you gain protection from everything until your next turn. [Zone Changer: The One Ring (185)]
+STACK_ADD: P1 Sisay activated The One Ring
+STACK_RESOLVE: The One Ring (185) - P1 Sisay puts a burden counter on The One Ring (185). P1 Sisay draws a card for each burden counter on The One Ring.
+TURN: Turn 9 (P2 Winota)
+PHASE: P2 Winota's Main phase, precombat
+LAND: P2 Winota played Spectator Seating (290)
+MANA: Plains (271) - {T}: Add {W}.
+MANA: Ancient Tomb (204) - {T}: Add {R}.
+MANA: Command Tower (223) - {T}: Add {R}.
+MANA: Plateau (273) - {T}: Add {R}.
+MANA: Bloodstained Mire (216) - {T}: Add {R}.
+MANA: Plains (267) - {T}: Add {W}.
+MANA: Spectator Seating (290) - {T}: Add {R}.
+MANA: Plains (268) - {T}: Add {W}.
+ZONE_CHANGE: Treasure Token (427) was put into Graveyard from Battlefield.
+LAND: Treasure Token (427) picked {W}
+LAND: Treasure Token (427) picked {W}
+LAND: Treasure Token (427) picked {W}
+MANA: Treasure Token (427) - {T}, Sacrifice this token: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (425) was put into Graveyard from Battlefield.
+LAND: Treasure Token (425) picked {W}
+LAND: Treasure Token (425) picked {W}
+LAND: Treasure Token (425) picked {W}
+MANA: Treasure Token (425) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: P2 Winota cast Winota, Joiner of Forces
+STACK_RESOLVE: Winota, Joiner of Forces - Creature 4 / 4
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Winota, Joiner of Forces (302)]
+PHASE: P2 Winota's Declare Attackers Step
+COMBAT: P2 Winota assigned Phyrexian Walker (266), Ranger-Captain of Eos (278), Esper Sentinel (231), Archon of Emeria (209), Professional Face-Breaker (275), Imperial Recruiter (243), Magus of the Moon (251) and Aven Interrupter (211) to attack P3 BlueFarm.
+STACK_ADD: P2 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P2 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P2 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Phyrexian Walker (266)]
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Thalia, Heretic Cathar (295)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Archon of Emeria (209)]
+STACK_ADD: P2 Winota triggered Recruiter of the Guard
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Recruiter of the Guard (279)]
+STACK_RESOLVE: When Recruiter of the Guard enters, you may search your library for a creature card with toughness 2 or less, reveal it, put it into your hand, then shuffle. [Zone Changer: Recruiter of the Guard (279)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Aven Interrupter (211)]
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Grand Abolisher (239)]
+PHASE: P2 Winota's Declare Blockers Step
+COMBAT: P3 BlueFarm didn't block Phyrexian Walker (266). / P3 BlueFarm didn't block Ranger-Captain of Eos (278). / P3 BlueFarm didn't block Esper Sentinel (231). / P3 BlueFarm didn't block Archon of Emeria (209). / P3 BlueFarm didn't block Professional Face-Breaker (275). / P3 BlueFarm didn't block Imperial Recruiter (243). / P3 BlueFarm didn't block Magus of the Moon (251). / P3 BlueFarm didn't block Aven Interrupter (211). / P3 BlueFarm didn't block Thalia, Heretic Cathar (295). / P3 BlueFarm didn't block Recruiter of the Guard (279). / P3 BlueFarm didn't block Grand Abolisher (239).
+PHASE: P2 Winota's First Strike Damage Step
+DAMAGE: Thalia, Heretic Cathar (295) deals 3 combat damage to P3 BlueFarm.
+LIFE: Life: P3 BlueFarm 15 > 12
+STACK_ADD: P2 Winota triggered Professional Face-Breaker
+STACK_RESOLVE: Whenever one or more creatures you control deal combat damage to a player, create a Treasure token. [Damaged: P3 BlueFarm, Amount: 3]
+PHASE: P2 Winota's Combat Damage Step
+DAMAGE: Ranger-Captain of Eos (278) deals 3 combat damage to P3 BlueFarm.
+DAMAGE: Esper Sentinel (231) deals 1 combat damage to P3 BlueFarm.
+DAMAGE: Archon of Emeria (209) deals 2 combat damage to P3 BlueFarm.
+DAMAGE: Professional Face-Breaker (275) deals 2 combat damage to P3 BlueFarm.
+DAMAGE: Imperial Recruiter (243) deals 1 combat damage to P3 BlueFarm.
+DAMAGE: Magus of the Moon (251) deals 2 combat damage to P3 BlueFarm.
+DAMAGE: Aven Interrupter (211) deals 2 combat damage to P3 BlueFarm.
+DAMAGE: Recruiter of the Guard (279) deals 1 combat damage to P3 BlueFarm.
+DAMAGE: Grand Abolisher (239) deals 2 combat damage to P3 BlueFarm.
+LIFE: Life: P3 BlueFarm 12 > -4
+STACK_ADD: P2 Winota triggered Professional Face-Breaker
+STACK_RESOLVE: Whenever one or more creatures you control deal combat damage to a player, create a Treasure token. [Damaged: P3 BlueFarm, Amount: 16]
+PHASE: P2 Winota's Cleanup step
+DISCARD: P2 Winota discards Pyroblast (276).
+DISCARD: P2 Winota discards Mox Diamond (259).
+DISCARD: P2 Winota discards Eidolon of Rhetoric (228).
+TURN: Turn 10 (P0 Sisay)
+PHASE: P0 Sisay's Main phase, precombat
+MANA: Chrome Mox (18) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Cavern of Souls (16) - {T}: Add {R}.
+STACK_ADD: P0 Sisay cast Sylvan Library
+STACK_ADD: P2 Winota triggered Esper Sentinel
+MANA: Eiganjo, Seat of the Empire (23) - {T}: Add {R}.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Sylvan Library (79), Activator: P0 Sisay, SpellAbility: Sylvan Library]
+STACK_RESOLVE: Sylvan Library
+TURN: Turn 10 (P1 Sisay)
+PHASE: P1 Sisay's Upkeep step
+STACK_ADD: P1 Sisay triggered The One Ring
+LIFE: Life: P1 Sisay 15 > 14
+STACK_RESOLVE: At the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring. [Phase: P1 Sisay]
+STACK_ADD: P1 Sisay activated The One Ring
+STACK_RESOLVE: The One Ring (185) - P1 Sisay puts a burden counter on The One Ring (185). P1 Sisay draws a card for each burden counter on The One Ring.
+PHASE: P1 Sisay's Draw step
+STACK_ADD: P1 Sisay triggered Sylvan Library
+STACK_RESOLVE: At the beginning of your draw step, you may draw two additional cards. If you do, choose two cards in your hand drawn this turn. For each of those cards, pay 4 life or put the card on top of your library. [Phase: P1 Sisay]
+PHASE: P1 Sisay's Main phase, precombat
+EFFECT_REPLACED: Nonbasic lands your opponents control enter tapped.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+LAND: P1 Sisay played Bountiful Promenade (113)
+MANA: Plains (166) - {T}: Add {W}.
+MANA: Snow-Covered Plains (176) - {T}: Add {W}.
+MANA: Yavimaya, Cradle of Growth (199) - {T}: Add {R}.
+MANA: Brushland (115) - {T}: Add {R}.
+STACK_ADD: P1 Sisay cast Emiel the Blessed
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Emiel the Blessed - Creature 4 / 4
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Emiel the Blessed (129)]
+TURN: Turn 10 (P2 Winota)
+PHASE: P2 Winota's Main phase, precombat
+MANA: Ancient Tomb (204) - {T}: Add {R}.
+MANA: Command Tower (223) - {T}: Add {R}.
+STACK_ADD: P2 Winota cast Phyrexian Revoker
+STACK_RESOLVE: P2 Winota names Captain Sisay (Phyrexian Revoker (265)).
+EFFECT_REPLACED: As Phyrexian Revoker enters, choose a nonland card name.
+STACK_RESOLVE: Phyrexian Revoker - Creature 2 / 1
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Phyrexian Revoker (265)]
+PHASE: P2 Winota's Declare Attackers Step
+COMBAT: P2 Winota assigned Phyrexian Walker (266), Archon of Emeria (209), Aven Interrupter (211), Thalia, Heretic Cathar (295), Ranger-Captain of Eos (278), Professional Face-Breaker (275), Imperial Recruiter (243) and Recruiter of the Guard (279) to attack P0 Sisay.
+STACK_ADD: P2 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P2 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P2 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Phyrexian Walker (266)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Archon of Emeria (209)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Aven Interrupter (211)]
+PHASE: P2 Winota's Declare Blockers Step
+COMBAT: P0 Sisay didn't block Phyrexian Walker (266). / P0 Sisay assigned Linvala, Keeper of Silence (51) to block Archon of Emeria (209). / P0 Sisay didn't block Aven Interrupter (211). / P0 Sisay didn't block Thalia, Heretic Cathar (295). / P0 Sisay didn't block Ranger-Captain of Eos (278). / P0 Sisay didn't block Professional Face-Breaker (275). / P0 Sisay assigned Selvala, Heart of the Wilds (70) to block Imperial Recruiter (243). / P0 Sisay assigned Captain Sisay (100) to block Recruiter of the Guard (279).
+PHASE: P2 Winota's First Strike Damage Step
+DAMAGE: Thalia, Heretic Cathar (295) deals 3 combat damage to P0 Sisay.
+LIFE: Life: P0 Sisay 34 > 31
+STACK_ADD: P2 Winota triggered Professional Face-Breaker
+STACK_RESOLVE: Whenever one or more creatures you control deal combat damage to a player, create a Treasure token. [Damaged: P0 Sisay, Amount: 3]
+PHASE: P2 Winota's Combat Damage Step
+DAMAGE: Archon of Emeria (209) deals 2 damage to Linvala, Keeper of Silence (51).
+DAMAGE: Aven Interrupter (211) deals 2 combat damage to P0 Sisay.
+DAMAGE: Ranger-Captain of Eos (278) deals 3 combat damage to P0 Sisay.
+DAMAGE: Professional Face-Breaker (275) deals 2 combat damage to P0 Sisay.
+DAMAGE: Imperial Recruiter (243) deals 1 damage to Selvala, Heart of the Wilds (70).
+DAMAGE: Recruiter of the Guard (279) deals 1 damage to Captain Sisay (100).
+DAMAGE: Linvala, Keeper of Silence (51) deals 3 damage to Archon of Emeria (209).
+DAMAGE: Selvala, Heart of the Wilds (70) deals 2 damage to Imperial Recruiter (243).
+DAMAGE: Captain Sisay (100) deals 2 damage to Recruiter of the Guard (279).
+LIFE: Life: P0 Sisay 31 > 24
+ZONE_CHANGE: Archon of Emeria (209) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Imperial Recruiter (243) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Recruiter of the Guard (279) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Winota triggered Professional Face-Breaker
+STACK_RESOLVE: Whenever one or more creatures you control deal combat damage to a player, create a Treasure token. [Damaged: P0 Sisay, Amount: 7]
+PHASE: P2 Winota's Main phase, postcombat
+MANA: Plateau (273) - {T}: Add {R}.
+MANA: Bloodstained Mire (216) - {T}: Add {R}.
+MANA: Plains (271) - {T}: Add {W}.
+STACK_ADD: P2 Winota cast Jeska's Will
+STACK_RESOLVE: Jeska's Will (245) - Add {R} for each card in target opponent's hand. (Targeting: P0 Sisay) Exile the top three cards of your library. You may play them this turn.
+LAND: P2 Winota played Plains (270)
+MANA: Plains (270) - {T}: Add {W}.
+STACK_ADD: P2 Winota cast Witch Enchanter
+STACK_RESOLVE: Witch Enchanter - Creature 2 / 2
+STACK_ADD: P2 Winota triggered Witch Enchanter targeting [Sylvan Library (180)]
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Witch Enchanter (300)]
+ZONE_CHANGE: Sylvan Library (180) was put into Graveyard from Battlefield.
+STACK_RESOLVE: When Witch Enchanter enters, destroy target artifact or enchantment an opponent controls. (Targeting: [[Sylvan Library (180)]]) [Zone Changer: Witch Enchanter (300)]
+STACK_ADD: P2 Winota cast Combat Celebrant
+STACK_RESOLVE: Combat Celebrant - Creature 4 / 1
+STACK_ADD: P0 Sisay triggered Selvala, Heart of the Wilds
+STACK_RESOLVE: Whenever another creature enters, its controller may draw a card if its power is greater than each other creature's power. [Zone Changer: Combat Celebrant (222)]
+MANA: Spectator Seating (290) - {T}: Add {R}.
+MANA: Plains (267) - {T}: Add {W}.
+STACK_ADD: P2 Winota cast Hushbringer
+STACK_RESOLVE: Hushbringer - Creature 1 / 2
+MANA: Plains (268) - {T}: Add {W}.
+STACK_ADD: P2 Winota cast Swords to Plowshares targeting [Emiel the Blessed (129)]
+ZONE_CHANGE: Emiel the Blessed (129) was put into Exile from Battlefield.
+LIFE: Life: P1 Sisay 14 > 18
+STACK_RESOLVE: Swords to Plowshares (292) - Exile Emiel the Blessed (129). P1 Sisay gains life equal to its power.
+ZONE_CHANGE: Treasure Token (437) was put into Graveyard from Battlefield.
+LAND: Treasure Token (437) picked {W}
+LAND: Treasure Token (437) picked {W}
+MANA: Treasure Token (437) - {T}, Sacrifice this token: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (435) was put into Graveyard from Battlefield.
+LAND: Treasure Token (435) picked {W}
+LAND: Treasure Token (435) picked {W}
+MANA: Treasure Token (435) - {T}, Sacrifice this token: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (432) was put into Graveyard from Battlefield.
+LAND: Treasure Token (432) picked {W}
+LAND: Treasure Token (432) picked {W}
+MANA: Treasure Token (432) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: P2 Winota cast Glowrider
+STACK_RESOLVE: Glowrider - Creature 2 / 1
+TURN: Turn 11 (P0 Sisay)
+PHASE: P0 Sisay's Draw step
+STACK_ADD: P0 Sisay triggered Sylvan Library
+LIFE: Life: P0 Sisay 24 > 20
+STACK_RESOLVE: At the beginning of your draw step, you may draw two additional cards. If you do, choose two cards in your hand drawn this turn. For each of those cards, pay 4 life or put the card on top of your library. [Phase: P0 Sisay]
+PHASE: P0 Sisay's Main phase, precombat
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+LAND: P0 Sisay played Brushland (14)
+MANA: Cavern of Souls (16) - {T}: Add {R}.
+MANA: Eiganjo, Seat of the Empire (23) - {T}: Add {R}.
+MANA: Ancient Tomb (2) - {T}: Add {R}.
+MANA: Yavimaya, Cradle of Growth (98) - {T}: Add {R}.
+MANA: Chrome Mox (18) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: P0 Sisay cast The One Ring
+STACK_ADD: P2 Winota triggered Esper Sentinel
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: The One Ring (84), Activator: P0 Sisay, SpellAbility: The One Ring]
+STACK_RESOLVE: The One Ring
+STACK_ADD: P0 Sisay triggered The One Ring
+STACK_RESOLVE: When The One Ring enters, if you cast it, you gain protection from everything until your next turn. [Zone Changer: The One Ring (84)]
+STACK_ADD: P0 Sisay activated The One Ring
+STACK_RESOLVE: The One Ring (84) - P0 Sisay puts a burden counter on The One Ring (84). P0 Sisay draws a card for each burden counter on The One Ring.
+TURN: Turn 11 (P1 Sisay)
+PHASE: P1 Sisay's Upkeep step
+STACK_ADD: P1 Sisay triggered The One Ring
+LIFE: Life: P1 Sisay 18 > 16
+STACK_RESOLVE: At the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring. [Phase: P1 Sisay]
+STACK_ADD: P1 Sisay activated The One Ring
+STACK_RESOLVE: The One Ring (185) - P1 Sisay puts a burden counter on The One Ring (185). P1 Sisay draws a card for each burden counter on The One Ring.
+PHASE: P1 Sisay's Cleanup step
+DISCARD: P1 Sisay discards Utopia Sprawl (188).
+TURN: Turn 11 (P2 Winota)
+PHASE: P2 Winota's Main phase, precombat
+STACK_ADD: P2 Winota cast Ornithopter
+STACK_RESOLVE: Ornithopter - Creature 0 / 2
+MANA: Plains (271) - {T}: Add {W}.
+MANA: Plains (267) - {T}: Add {W}.
+MANA: Plains (268) - {T}: Add {W}.
+MANA: Ancient Tomb (204) - {T}: Add {R}.
+STACK_ADD: P2 Winota cast Blade Historian
+STACK_RESOLVE: Blade Historian - Creature 2 / 3
+PHASE: P2 Winota's Declare Attackers Step
+COMBAT: P2 Winota assigned Phyrexian Walker (266), Aven Interrupter (211), Hushbringer (242), Ranger-Captain of Eos (278), Professional Face-Breaker (275), Thalia, Heretic Cathar (295), Witch Enchanter (300), Glowrider (237), Esper Sentinel (231), Combat Celebrant (222) and Winota, Joiner of Forces (302) to attack P1 Sisay.
+STACK_ADD: P2 Winota triggered Combat Celebrant
+STACK_ADD: P2 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P2 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P2 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Phyrexian Walker (266)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Aven Interrupter (211)]
+EFFECT_REPLACED: As Sanctum Prelate enters, choose a number.
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Hushbringer (242)]
+STACK_RESOLVE: When you do, untap all other creatures you control and after this phase, there is an additional combat phase.
+PHASE: P2 Winota's Declare Blockers Step
+COMBAT: P1 Sisay didn't block Phyrexian Walker (266). / P1 Sisay didn't block Aven Interrupter (211). / P1 Sisay didn't block Hushbringer (242). / P1 Sisay didn't block Ranger-Captain of Eos (278). / P1 Sisay didn't block Professional Face-Breaker (275). / P1 Sisay didn't block Thalia, Heretic Cathar (295). / P1 Sisay didn't block Witch Enchanter (300). / P1 Sisay didn't block Glowrider (237). / P1 Sisay didn't block Esper Sentinel (231). / P1 Sisay didn't block Combat Celebrant (222). / P1 Sisay assigned Linvala, Keeper of Silence (152) to block Winota, Joiner of Forces (302). / P1 Sisay didn't block Boromir, Warden of the Tower (217). / P1 Sisay assigned Delighted Halfling (123) to block Angrath's Marauders (206). / P1 Sisay didn't block Sanctum Prelate (284).
+PHASE: P2 Winota's First Strike Damage Step
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+DAMAGE: Aven Interrupter (211) deals 4 combat damage to P1 Sisay.
+DAMAGE: Hushbringer (242) deals 2 combat damage to P1 Sisay.
+LIFE: Life: P2 Winota 31 > 33
+DAMAGE: Ranger-Captain of Eos (278) deals 6 combat damage to P1 Sisay.
+DAMAGE: Professional Face-Breaker (275) deals 4 combat damage to P1 Sisay.
+DAMAGE: Thalia, Heretic Cathar (295) deals 6 combat damage to P1 Sisay.
+DAMAGE: Witch Enchanter (300) deals 4 combat damage to P1 Sisay.
+DAMAGE: Glowrider (237) deals 4 combat damage to P1 Sisay.
+DAMAGE: Esper Sentinel (231) deals 2 combat damage to P1 Sisay.
+DAMAGE: Combat Celebrant (222) deals 8 combat damage to P1 Sisay.
+DAMAGE: Winota, Joiner of Forces (302) deals 8 damage to Linvala, Keeper of Silence (152).
+DAMAGE: Boromir, Warden of the Tower (217) deals 6 combat damage to P1 Sisay.
+DAMAGE: Angrath's Marauders (206) deals 8 damage to Delighted Halfling (123).
+DAMAGE: Sanctum Prelate (284) deals 4 combat damage to P1 Sisay.
+LIFE: Life: P1 Sisay 16 > -34
+STACK_ADD: P2 Winota triggered Professional Face-Breaker
+STACK_RESOLVE: Whenever one or more creatures you control deal combat damage to a player, create a Treasure token. [Damaged: P1 Sisay, Amount: 50]
+TURN: Turn 12 (P0 Sisay)
+PHASE: P0 Sisay's Upkeep step
+STACK_ADD: P0 Sisay triggered The One Ring
+LIFE: Life: P0 Sisay 20 > 19
+STACK_RESOLVE: At the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring. [Phase: P0 Sisay]
+PHASE: P0 Sisay's Draw step
+STACK_ADD: P0 Sisay triggered Sylvan Library
+STACK_RESOLVE: At the beginning of your draw step, you may draw two additional cards. If you do, choose two cards in your hand drawn this turn. For each of those cards, pay 4 life or put the card on top of your library. [Phase: P0 Sisay]
+PHASE: P0 Sisay's Cleanup step
+DISCARD: P0 Sisay discards Seedborn Muse (69).
+TURN: Turn 12 (P2 Winota)
+PHASE: P2 Winota's Declare Attackers Step
+COMBAT: P2 Winota assigned Phyrexian Walker (266), Ranger-Captain of Eos (278), Esper Sentinel (231), Professional Face-Breaker (275), Magus of the Moon (251), Aven Interrupter (211), Winota, Joiner of Forces (302), Thalia, Heretic Cathar (295), Grand Abolisher (239), Phyrexian Revoker (265), Witch Enchanter (300), Hushbringer (242), Glowrider (237), Ornithopter (264), Blade Historian (214), Boromir, Warden of the Tower (217), Angrath's Marauders (206) and Sanctum Prelate (284) to attack P0 Sisay.
+STACK_ADD: P2 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P2 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P2 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P2 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P2 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Phyrexian Walker (266)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Aven Interrupter (211)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Phyrexian Revoker (265)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Hushbringer (242)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Ornithopter (264)]
+PHASE: P2 Winota's Declare Blockers Step
+COMBAT: P0 Sisay didn't block Phyrexian Walker (266). / P0 Sisay assigned Selvala, Heart of the Wilds (70) and Captain Sisay (100) to block Ranger-Captain of Eos (278). / P0 Sisay didn't block Esper Sentinel (231). / P0 Sisay didn't block Professional Face-Breaker (275). / P0 Sisay didn't block Magus of the Moon (251). / P0 Sisay didn't block Aven Interrupter (211). / P0 Sisay assigned Linvala, Keeper of Silence (51) to block Winota, Joiner of Forces (302). / P0 Sisay didn't block Thalia, Heretic Cathar (295). / P0 Sisay didn't block Grand Abolisher (239). / P0 Sisay didn't block Phyrexian Revoker (265). / P0 Sisay didn't block Witch Enchanter (300). / P0 Sisay didn't block Hushbringer (242). / P0 Sisay didn't block Glowrider (237). / P0 Sisay didn't block Ornithopter (264). / P0 Sisay didn't block Blade Historian (214). / P0 Sisay didn't block Boromir, Warden of the Tower (217). / P0 Sisay didn't block Angrath's Marauders (206). / P0 Sisay didn't block Sanctum Prelate (284). / P0 Sisay didn't block Loyal Apprentice (250).
+PHASE: P2 Winota's First Strike Damage Step
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+DAMAGE: Ranger-Captain of Eos (278) deals 6 damage to Selvala, Heart of the Wilds (70).
+DAMAGE: Esper Sentinel (231) deals 2 combat damage to P0 Sisay.
+DAMAGE: Professional Face-Breaker (275) deals 4 combat damage to P0 Sisay.
+DAMAGE: Magus of the Moon (251) deals 4 combat damage to P0 Sisay.
+DAMAGE: Aven Interrupter (211) deals 4 combat damage to P0 Sisay.
+DAMAGE: Winota, Joiner of Forces (302) deals 8 damage to Linvala, Keeper of Silence (51).
+DAMAGE: Thalia, Heretic Cathar (295) deals 6 combat damage to P0 Sisay.
+DAMAGE: Grand Abolisher (239) deals 4 combat damage to P0 Sisay.
+DAMAGE: Phyrexian Revoker (265) deals 4 combat damage to P0 Sisay.
+DAMAGE: Witch Enchanter (300) deals 4 combat damage to P0 Sisay.
+DAMAGE: Hushbringer (242) deals 2 combat damage to P0 Sisay.
+LIFE: Life: P2 Winota 33 > 35
+DAMAGE: Glowrider (237) deals 4 combat damage to P0 Sisay.
+DAMAGE: Blade Historian (214) deals 4 combat damage to P0 Sisay.
+DAMAGE: Boromir, Warden of the Tower (217) deals 6 combat damage to P0 Sisay.
+DAMAGE: Angrath's Marauders (206) deals 8 combat damage to P0 Sisay.
+DAMAGE: Sanctum Prelate (284) deals 4 combat damage to P0 Sisay.
+DAMAGE: Loyal Apprentice (250) deals 4 combat damage to P0 Sisay.
+LIFE: Life: P0 Sisay 19 > -45
+PLAYER_CONTROL: P0 Sisay has restored control over themself
+PLAYER_CONTROL: P1 Sisay has restored control over themself
+PLAYER_CONTROL: P2 Winota has restored control over themself
+PLAYER_CONTROL: P3 BlueFarm has restored control over themself
+GAME_OUTCOME: Match Duration 43m : 53s
+GAME_OUTCOME: P0 Sisay has lost because life total reached 0
+GAME_OUTCOME: P1 Sisay has lost because life total reached 0
+GAME_OUTCOME: P2 Winota has won because all opponents have lost
+GAME_OUTCOME: P3 BlueFarm has lost because life total reached 0
+MATCH_RESULTS: P0 Sisay: 0 P1 Sisay: 0 P2 Winota: 1 P3 BlueFarm: 0

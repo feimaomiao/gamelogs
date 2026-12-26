@@ -1,0 +1,202 @@
+[   3.5] P0 HAND: Mystic Remora; Ad Nauseam; Watery Grave; Demonic Consultation; Mox Amber; Dark Ritual; Scalding Tarn
+[  23.8] P0 REASON: Keep, plan (category A, turn 2 Ad Nauseam without protection). T1: Watery Grave tapped (no life), Rograkh for 0 (makes Mox Amber red). T2: Scalding Tarn for Island (1 life), Dark Ritual paid with Grave, giving BBB; Ad Nauseam for 3BB paid with BBB + Island + Amber (red). Win turn: 2 or 3 with Ad Nauseam if the table does not counter it, then Consultation naming Oracle or Necro, or Breach. Nothing in my opening hand stops a faster opponent; the risk is a counter on T2 Ad Nauseam, so I will look for Remora or Consultation as backup. Opponents' mulligans are unknown.
+[  23.9] P0: P0 RogSi, you are going first! / Do you want to keep your hand? -> ok [Keep]
+[  23.9] P1 HAND: Demonic Consultation; Watery Grave; Sol Ring; Marsh Flats; Thassa's Oracle; Dark Ritual; Otawara, Soaring City
+[  50.5] P1 REASON: Keep. Hand: Otawara, Watery Grave, Marsh Flats, Sol Ring, Dark Ritual, Thassa's Oracle, Demonic Consultation. Plan: T1 Otawara, cast Sol Ring with its U. T2 Watery Grave (pay 2 life) and cast Oracle with Otawara plus Grave for UU, or hold. Turn 3 is the realistic win: Marsh Flats fetches Swamp for B, so Oracle (UU) plus Consultation (B) in response to the Oracle trigger, naming a card not in my deck, exiles the library and wins. Sol Ring and Dark Ritual add mana. The path is clear by my turn 3. Risk: no counterspell in hand, and RogSi goes first with turbo. Stopping: nothing in hand stops a faster opponent, so I accept the risk. A seven-card hand with a win path is better than a mulligan.
+[  50.7] P1: P0 RogSi is going first. / P1 Yuriko, you are going 2nd. / Do you want to keep your hand? -> ok [Keep]
+[  50.7] P2 HAND: Candelabra of Tawnos; Pia, Aether Ascetic; Misty Rainforest; Underworld Breach; Gaea's Cradle; Veil of Summer; Lion's Eye Diamond
+[  56.4] P2 REASON: Mulligan (7 cards): Hand is Candelabra, Pia Aether Ascetic, Misty Rainforest, Underworld Breach, Gaea's Cradle, Veil of Summer, Lion's Eye Diamond. Only one mana-producing land (Misty Rainforest) plus Cradle with just Rograkh, so turns 1-3 produce only 2 mana without drawing another land and cannot even cast Pia on turn 2. No dominant engine or win turn named (Breach + LED lacks Brain Freeze/tutor), and nothing stops RogSi from winning before turn 3. Free mulligan.
+[  56.4] P2: P0 RogSi is going first. / P2 RogThras, you are going 3rd. / Do you want to keep your hand? -> cancel [Mulligan]
+[  56.6] P3 HAND: Mox Opal; Sevinne's Reclamation; Lotus Petal; Snapback; Last Chance; Mental Misstep; Samut, Tyrant of Naktamun
+[  59.8] P3 REASON: Mulligan plan: hand has zero lands. Mox Opal (metalcraft, effectively dead), Lotus Petal, Snapback, Last Chance (RR), Mental Misstep, Samut (1U), Sevinne's Reclamation (needs white, I have no white source). Turn 1 has no land drop and no mana beyond one Petal, so I cannot cast anything on turn 1-3 without drawing lands. No win by turn 3 and no key piece in hand. Mulligan is free, so I mulligan. Nothing stops a fast opponent (RogSi) before then.
+[  59.9] P3: P0 RogSi is going first. / P3 BlueFarm, you are going 4th. / Do you want to keep your hand? -> cancel [Mulligan]
+[  60.1] P2 HAND: Talon Gates of Madara; Mox Diamond; Louisoix's Sacrifice; Sowing Mycospawn; Minamo, School at Water's Edge; Fierce Guardianship; Relic of Legends
+[  67.2] P2 REASON: Keep (7 cards, free mulligan): Talon Gates of Madara, Mox Diamond, Louisoix's Sacrifice, Sowing Mycospawn, Minamo, Fierce Guardianship, Relic of Legends. Plan: T1 play Minamo, Mox Diamond (discarding Talon Gates), and Rograkh, holding up free Fierce Guardianship and {U} Louisoix's Sacrifice (sacrificing Rograkh). T2 cast Relic of Legends (with any land drop) or Thrasios (if we miss land). T3 cast Sowing Mycospawn to fetch Gaea's Cradle (with Minamo to untap it). Key dominant piece: Sowing Mycospawn fetching Cradle by turn 3-4 alongside Minamo and Relic of Legends. What stops a faster opponent: Fierce Guardianship (free with Rograkh from T1) and Louisoix's Sacrifice ({U} + sac Rograkh, hits abilities/noncreature spells).
+[  67.2] P2: P0 RogSi is going first. / P2 RogThras, you are going 3rd. / Do you want to keep your hand? -> ok [Keep]
+[  67.2] P3 HAND: Tainted Pact; Bloodstained Mire; Snapback; Mox Opal; Silence; Vampiric Tutor; Sevinne's Reclamation
+[  80.1] P3 REASON: Second seven: one land (Bloodstained Mire, which fetches a dual), Mox Opal (dead without three artifacts), Vampiric Tutor, Tainted Pact, Snapback, Silence and Sevinne's Reclamation (both white, no white source). Plan if kept: turn 1 Mire for a dual, Vampiric Tutor a land to the top, turn 2 two lands, turn 3 needs a third land from one draw at about 50 percent. The hand does nothing on its own and nothing stops RogSi before turn 3. Mulligan to six: I will take a hand with real mana.
+[  80.3] P3: P0 RogSi is going first. / P3 BlueFarm, you are going 4th. / Do you want to keep your hand? -> cancel [Mulligan]
+[  80.4] P3 HAND: Enlightened Tutor; Deflecting Swat; Culling the Weak; Mental Misstep; Spire of Industry; Gemstone Caverns; Intuition
+[  89.6] P3 REASON: Mulligan decision: this seven has Spire of Industry and Gemstone Caverns as lands. Gemstone Caverns can start on the battlefield with a luck counter (I am not the starting player and it is in the opening hand), making any colour. Plan: Caverns on turn 1 as any colour, Enlightened Tutor for Sol Ring or Mana Vault on top, Intuition or Misstep when I have the mana. I bottom Culling the Weak, because it needs a creature to sacrifice and I have none in play. Nothing stops RogSi before turn 3 except Mental Misstep on a one-drop.
+[  89.8] P3: Return 1 card(s) to the bottom of your library -> #321 [Culling the Weak] ok
+[  89.9] P3 HAND: Enlightened Tutor; Deflecting Swat; Mental Misstep; Spire of Industry; Gemstone Caverns; Intuition
+[  94.6] P3 REASON: Keep six: Enlightened Tutor, Deflecting Swat, Mental Misstep, Spire of Industry, Gemstone Caverns (luck counter from opening hand, any colour, exile one card), Intuition. Plan: turn 1 Caverns with luck counter, exiling a dead card, then Enlightened Tutor (W from Caverns) for Sol Ring or Mana Vault on top, then draw it. Turn 2-3 needs another land to cast Intuition for Breach/Diamond; I need to draw lands. Key piece is a third land by turn 2-3 and Sol Ring. I do not expect a win before turn 5-6 from this hand. Nothing stops a turn-3 RogSi win except Mental Misstep on a one-mana spell, so I accept that risk: five cards is worse.
+[  94.8] P3: P0 RogSi is going first. / P3 BlueFarm, you are going 4th. / Do you want to keep your hand? -> ok [Keep]
+[  96.0] P3: Choose cards to activate from opening hand and their order [Activate first] -> 0 [Gemstone Caverns #339 (Hand)]
+[  96.0] P3 HAND: Enlightened Tutor; Deflecting Swat; Mental Misstep; Spire of Industry; Intuition
+[  98.0] P3: Gemstone Caverns (339) /  - If you do, exile a card from your hand. / Select a card from your hand -> #323 [Deflecting Swat] ok
+[  98.2] P0 HAND: Mystic Remora; Ad Nauseam; Watery Grave; Demonic Consultation; Mox Amber; Dark Ritual; Scalding Tarn; Rhystic Study
+[ 104.6] P0 -> #95.0 [Play land Watery Grave]
+[ 105.5] P0: Do you want to pay 2 life? -> cancel [No]
+[ 105.6] P0 HAND: Mystic Remora; Ad Nauseam; Demonic Consultation; Mox Amber; Dark Ritual; Scalding Tarn; Rhystic Study
+[ 106.7] P0 -> #101.0 [Cast Rograkh, Son of Rohgahh [from Command]] ok #58.0 [Mox Amber] ok
+[ 107.1] P3 !! An opponent acted, so the rest of your sequence was dropped: ok
+[ 107.1] P3 HAND: Enlightened Tutor; Mental Misstep; Spire of Industry; Intuition
+[ 108.7] P3 -> pass
+[ 110.1] P3 -> pass
+[ 110.1] P0 HAND: Mystic Remora; Ad Nauseam; Demonic Consultation; Dark Ritual; Scalding Tarn; Rhystic Study
+[ 111.7] P0 -> nextturn
+[ 117.3] P3 -> #327.0 [Cast Enlightened Tutor]
+[ 118.3] P3: Enlightened Tutor (327) - P3 BlueFarm searches their library for an artifact or enchantment card, reveals it, puts it, then shuffles. / Pay Mana Cost: {W} -> #339.m0 [Gemstone Caverns] w
+[ 118.4] P3 HAND: Mental Misstep; Spire of Industry; Intuition
+[ 122.4] P3: Select a card from your library -> 16 [Sol Ring #384]
+[ 122.6] P1 HAND: Demonic Consultation; Watery Grave; Sol Ring; Marsh Flats; Thassa's Oracle; Dark Ritual; Otawara, Soaring City; Splinter, Hamato Yoshi
+[ 127.6] P1 -> #165.0 [Play land Otawara, Soaring City] #183.0 [Sol Ring] ok
+[ 135.2] P3 -> #354.0 [Mental Misstep]
+[ 135.2] P3 HAND: Spire of Industry; Intuition
+[ 136.1] P3: Select target spell with mana value 1 -> ok
+[ 137.3] P3: Mental Misstep (354) - Counter Sol Ring (183). / Pay Mana Cost: {U/P} / (Click on your life total to pay life for phyrexian mana.) -> life
+[ 137.4] P1 HAND: Demonic Consultation; Watery Grave; Marsh Flats; Thassa's Oracle; Dark Ritual; Splinter, Hamato Yoshi
+[ 146.9] P2 REASON: P3 spent Mental Misstep on P1's Sol Ring after tutoring Sol Ring to top with Enlightened Tutor (leaving P3 with 2 cards in hand). Happy to see them trade resources; no need to talk.
+[ 155.8] P1 -> nextturn
+[ 156.3] P2 HAND: Talon Gates of Madara; Mox Diamond; Louisoix's Sacrifice; Sowing Mycospawn; Minamo, School at Water's Edge; Fierce Guardianship; Relic of Legends; Flooded Strand
+[ 167.4] P2 REASON: T1 RogThras: Mana available with Flooded Strand + Mox Diamond (discarding Talon Gates) is 2 (any color + Island/Forest). Cannot win this turn. Line: cast Rograkh first (turning on free Fierce Guardianship), play Flooded Strand, cast Mox Diamond discarding Talon Gates of Madara. Hold up {U} Louisoix's Sacrifice (via Mox Diamond + sac Rograkh) and free Fierce Guardianship against P0 RogSi's turn 2. On T2, Minamo + Tropical Island + Mox Diamond casts Relic of Legends, which taps itself and Rograkh for {G}{U} to cast Thrasios the same turn.
+[ 167.4] P2 -> #301.0 [Cast Rograkh, Son of Rohgahh [from Command]]
+[ 171.9] P2 -> #235.0 [Play land Flooded Strand]
+[ 171.9] P2 HAND: Talon Gates of Madara; Mox Diamond; Louisoix's Sacrifice; Sowing Mycospawn; Minamo, School at Water's Edge; Fierce Guardianship; Relic of Legends
+[ 175.9] P2 -> #262.0 [Cast Mox Diamond]
+[ 176.0] P2 HAND: Talon Gates of Madara; Louisoix's Sacrifice; Sowing Mycospawn; Minamo, School at Water's Edge; Fierce Guardianship; Relic of Legends
+[ 179.6] P2: Mox Diamond (262) /  -     / Discard 1 card(s) -> #289 [Talon Gates of Madara] ok
+[ 179.7] P2 HAND: Louisoix's Sacrifice; Sowing Mycospawn; Minamo, School at Water's Edge; Fierce Guardianship; Relic of Legends
+[ 183.6] P2 -> yield
+[ 184.1] P3 HAND: Spire of Industry; Intuition; Sol Ring
+[ 195.5] P3 -> #385.0 [Play land Spire of Industry] #384.0 [Sol Ring] #385.m0 [Spire of Industry]
+[ 197.3] P2 -> resolve
+[ 197.3] P3 HAND: Intuition
+[ 201.2] P3 REASON: Turn 1 (my first turn). Mana: Sol Ring on board, Spire (any colour with an artifact, 1 life), Gemstone Caverns (any colour). Countered Yuriko's Sol Ring with Mental Misstep (paid 2 life), because Sol Ring on turn 1 is the fastest acceleration in the pod. Opponents now: RogSi Rograkh, Mox Amber, Watery Grave; RogThras Rograkh, Mox Diamond, Flooded Strand; Yuriko Otawara. Plan: hold Caverns and Sol Ring, cast Intuition at the end of an opponent's turn (instant) when they may be tapped out, for Breach or the Diamond. Next turn: Tymna (1WB) with Spire paying B for 1 life and Caverns W. Nothing stops RogSi's turn-2 Ad Nauseam now, but I cannot. Table talk: none.
+[ 201.4] P3 -> pass
+[ 202.7] P3 -> pass
+[ 204.2] P3 -> pass
+[ 208.9] P2 -> #235.0 [Activate Flooded Strand]
+[ 212.3] P2: Pay 1 life? -> ok [Yes]
+[ 213.4] P3 -> pass
+[ 216.7] P2: Select a card from your library -> 2 [Tropical Island #292]
+[ 217.8] P3 -> pass
+[ 224.5] P0 -> pass
+[ 224.6] P0 HAND: Mystic Remora; Ad Nauseam; Demonic Consultation; Dark Ritual; Scalding Tarn; Rhystic Study; Snapback
+[ 226.2] P0 -> #76.0 [Play land Scalding Tarn]
+[ 226.2] P0 HAND: Mystic Remora; Ad Nauseam; Demonic Consultation; Dark Ritual; Rhystic Study; Snapback
+[ 227.5] P0 -> #76.0 [Activate Scalding Tarn]
+[ 228.4] P0: Pay 1 life? -> ok [Yes]
+[ 234.7] P2 -> resolve
+[ 235.6] P3 -> pass
+[ 237.4] P0: Select a card from your library -> 2 [Underground Sea #88]
+[ 249.3] P0 -> #21.0 [Cast Dark Ritual] #95.m1 [Watery Grave]
+[ 253.7] P2 REASON: P0 RogSi cast Dark Ritual on T2 (going up to BBB floating + Underground Sea + Mox Amber red). Letting Dark Ritual resolve per standard rule: wait for the payoff (Ad Nauseam/Necropotence). We hold both Fierce Guardianship (free) and Louisoix's Sacrifice ({U} + sac Rograkh) to fight the payoff. Silence is better so we don't telegraph our answers.
+[ 253.8] P2 -> resolve
+[ 256.1] P3 -> pass
+[ 256.1] P0 HAND: Mystic Remora; Ad Nauseam; Demonic Consultation; Rhystic Study; Snapback
+[ 258.4] P0 -> #1.0 [Cast Ad Nauseam]
+[ 259.4] P0: Ad Nauseam (1) - Reveal the top card of your library and put that card into your hand. You lose life equal to its mana value. You may repeat this process any nu… -> ok [pay automatically using [Mox Amber#58, Underground Sea#88]]
+[ 265.9] P2 REASON: P0 RogSi cast T2 Ad Nauseam tapped out with 4 cards in hand and Rograkh in play. P1 Yuriko already passed priority without answering, and P3 BlueFarm only has 1 card in hand, so we cannot leave it to P3. Answering with free Fierce Guardianship (not Louisoix's Sacrifice) keeps Rograkh in play so both our backup Louisoix's Sacrifice ({U} + sac Rograkh) and our T2 Relic of Legends line stay online. P0 may hold free protection (Fierce Guardianship, Deflecting Swat, Force of Will, Pact, Flare), which we can fight with Louisoix's Sacrifice if needed. Staying silent for now.
+[ 265.9] P2 -> #232.1 [Cast Fierce Guardianship] s18 [[P0] Ad Nauseam (1) - Reveal the top card of your library and put that card into…]
+[ 266.0] P0 HAND: Mystic Remora; Demonic Consultation; Rhystic Study; Snapback
+[ 273.8] P3 -> pass
+[ 275.6] TALK P0 RogSi opens a conversation (P0's turn 2, Main phase, precombat, Fierce Guardianship on the stack).
+[ 275.6] TALK P0 RogSi: "P2, we need this to draw into something that stops Yuriko's deck? Honestly, Fierce Guardianship on my Ad Nauseam costs you nothing. Can you take that back?"
+[ 275.6] TALK P0 ASKS P2 TO TAKE BACK Fierce Guardianship. Only P2 decides.
+[ 275.7] P2 HAND: Louisoix's Sacrifice; Sowing Mycospawn; Minamo, School at Water's Edge; Relic of Legends
+[ 277.6] P2 REASON: Refusing P0's takeback request on Fierce Guardianship: letting RogSi resolve Ad Nauseam on turn 2 with 4 cards in hand is an immediate loss, not a way to stop Yuriko.
+[ 277.6] TALK P2 RogThras: "Definitely not letting a turn 2 Ad Nauseam resolve."
+[ 277.6] TALK P2 REFUSES P0's request that P2 take back Fierce Guardianship.
+[ 277.6] TALK NO DEAL: P0's request that P2 take back Fierce Guardianship fails, because P2 did not agree. The game goes on.
+[ 279.4] TALK The conversation ends (nobody has more to say). P0 now has to decide.
+[ 281.3] P0 -> pass
+[ 284.7] P2 -> resolve
+[ 285.8] P3 -> pass
+[ 288.3] P0 REASON: Turn 2: Dark Ritual and Ad Nauseam with all my mana. RogThras answered with a free Fierce Guardianship (Rograkh as commander), which I could not stop, and refused a takeback. I have no mana left and nothing to cast, so I pass. Opponents' open mana: RogThras has Tropical Island and Mox Diamond, Yuriko has none, BlueFarm has none. Next turn I hold Rhystic Study (3 mana) and Remora, and Consultation to find Oracle or Necropotence. Opponents may have free counters (FoW, FoN, Daze, Pact). I'll say nothing at the table.
+[ 288.5] P0 -> yield
+[ 291.0] P3 -> #345.0 [Cast Intuition]
+[ 291.1] P3 HAND: empty
+[ 292.8] P3: Intuition (345) - Target opponent chooses one. Put that card into your hand and the rest into your graveyard. Then shuffle.   / Select target opponent -> p2 [RogThras]
+[ 293.7] P3: Intuition (345) - P3 BlueFarm searches their library for three cards reveals them. P2 RogThras chooses one. P3 BlueFarm puts that card into their hand and the r… -> ok [pay automatically using [Gemstone Caverns#339, Sol Ring#384]]
+[ 295.1] P0 -> yield
+[ 306.4] P2 REASON: P3 BlueFarm cast Intuition at the end of P0's T2 with 0 cards in hand (2 cards in graveyard: Enlightened Tutor, Mental Misstep). P1 Yuriko already passed priority, so I am the last player who can stop it. Letting Intuition resolve sets up Underworld Breach + LED + Sevinne's Reclamation with Enlightened Tutor already in the graveyard for P3's turn 2. Using Louisoix's Sacrifice ({U} + sac Rograkh) counters Intuition and leaves P3 empty-handed. Worth delaying our Relic of Legends + Thrasios curve to stop a turn 2 win attempt. Staying silent.
+[ 306.4] P2 -> #251.0 [Cast Louisoix's Sacrifice] s22 [[P3] Intuition (345) - P3 BlueFarm searches their library for three cards reveal…]
+[ 306.5] P2 !! This decision needs numbers, not 's22'.
+[ 313.6] P2: Choose an ability of Louisoix's Sacrifice (251) -> 0 [Louisoix's Sacrifice: Counter target activated ability, triggered ability, or no…]
+[ 313.7] P2 HAND: Sowing Mycospawn; Minamo, School at Water's Edge; Relic of Legends
+[ 317.3] P2: Select target activated ability, triggered ability, or noncreature spell -> ok
+[ 320.8] P2: Louisoix's Sacrifice (251) - Counter Intuition (345). / Pay Mana Cost: {U} -> ok [pay automatically using [Tropical Island#292]]
+[ 324.5] P2: Louisoix's Sacrifice (251) /  - Counter target activated ability, triggered ability, or noncreature spell. (Additional cost: Sacrifice a legendary creature) / S… -> #301 [Rograkh, Son of Rohgahh]
+[ 328.4] P2: Rograkh, Son of Rohgahh: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked,… -> ok [Yes]
+[ 331.2] P0 -> pass
+[ 332.2] P0 -> yield
+[ 332.4] P1 HAND: Demonic Consultation; Watery Grave; Marsh Flats; Thassa's Oracle; Dark Ritual; Splinter, Hamato Yoshi; Flare of Denial
+[ 339.1] P1 -> #197.0 [Play land Watery Grave]
+[ 340.2] P1: Do you want to pay 2 life? -> cancel [No]
+[ 340.2] P1 HAND: Demonic Consultation; Marsh Flats; Thassa's Oracle; Dark Ritual; Splinter, Hamato Yoshi; Flare of Denial
+[ 341.7] P1 -> yield
+[ 343.6] P0 -> yield
+[ 343.8] P2 HAND: Sowing Mycospawn; Minamo, School at Water's Edge; Relic of Legends; Enduring Vitality
+[ 353.7] P2 REASON: T2 RogThras: After playing Minamo, mana available is 3 (Minamo {U}, Tropical {G}/{U}, Mox Diamond any). Cannot win this turn. Hand: Sowing Mycospawn, Minamo, Relic of Legends, Enduring Vitality. Line: Play Minamo and cast Enduring Vitality ({1}{G}{G}). Enduring Vitality gives us a 3/3 vigilance blocker against Yuriko, survives removal as an enchantment, and provides both the 4th mana and +1 creature count on T3 so Sowing Mycospawn fetches Gaea's Cradle tapping for {G}{G} immediately (letting us follow up with Thrasios or Relic of Legends).
+[ 353.7] P2 -> #257.0 [Play land Minamo, School at Water's Edge]
+[ 353.8] P2 HAND: Sowing Mycospawn; Relic of Legends; Enduring Vitality
+[ 358.1] P2 -> #228.0 [Cast Enduring Vitality] ok
+[ 360.1] P0 -> pass
+[ 360.2] P2 HAND: Sowing Mycospawn; Relic of Legends
+[ 381.0] P2 -> nextturn
+[ 383.2] P0 -> yield
+[ 383.4] P3 HAND: Lion's Eye Diamond
+[ 401.3] P3 -> #348.0 [Cast Lion's Eye Diamond]
+[ 402.9] P0 -> yield
+[ 403.0] P3 HAND: empty
+[ 405.9] P3 -> #348.m0 [Lion's Eye Diamond]
+[ 407.0] P3: Do you want to discard your hand? -> ok [Yes]
+[ 408.6] P3: Select Mana to Produce -> u
+[ 411.2] P3 -> #402.0 [Cast Kraum, Ludevic's Opus [from Command]]
+[ 412.7] P3: Kraum, Ludevic's Opus - Creature 4 / 4 / Pay Mana Cost: {3}{U}{R} -> ok [pay automatically using [Gemstone Caverns#339, Sol Ring#384]]
+[ 415.2] P0 -> pass
+[ 416.9] P3 -> pass
+[ 420.0] P3: Select creatures to attack P0 RogSi or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 421.6] P0 -> yield
+[ 429.5] P0 -> pass
+[ 429.6] P0 HAND: Mystic Remora; Demonic Consultation; Rhystic Study; Snapback; Mnemonic Betrayal
+[ 434.0] P0 -> #74.0 [Cast Rhystic Study] ok
+[ 434.1] P0 HAND: Mystic Remora; Demonic Consultation; Snapback; Mnemonic Betrayal
+[ 437.0] P0 REASON: Turn 3 (my third turn). Mana: 3 (Watery Grave B/U, Underground Sea B/U, Mox Amber R). No land drop, no win this turn. Line: Rhystic Study now, which is card advantage against RogThras (2 cards) and Yuriko (6 cards). I skipped a second spell so that Kraum does not draw BlueFarm a card. Opponents' open mana: Yuriko has Otawara (U), BlueFarm has Spire (any color with Sol Ring), RogThras is tapped out. Risk: a free Force of Will or Force of Negation from Yuriko. I'll say nothing. Kraum (4/4 flying haste) is their threat; I'm at 39.
+[ 437.2] P0 -> yield
+[ 468.5] P1 REASON: Turn 3 (my third turn). Mana by colour: Otawara U, Watery Grave U or B, and Marsh Flats fetching Swamp for B, so 3 mana: UUB. Window: RogSi's Watery Grave, Underground Sea and Mox Amber are all tapped (they cast Rhystic Study). RogThras's Tropical Island, Minamo and Mox Diamond are tapped. BlueFarm has no cards in hand; its Gemstone Caverns is tapped and only Spire of Industry is open. Their remaining mana is free spells only: Force of Will, Daze, Force of Negation, Pact of Negation. RogSi holds 4 cards and RogThras 2. Line: Flats fetch Swamp, cast Oracle with Otawara and Grave. The Rhystic Study tax goes unpaid, so RogSi draws one. In response to Oracle's trigger, cast Demonic Consultation with the Swamp, naming a card not in any deck. The Kraum and Study draws resolve first. Consultation then empties my library, and Oracle's trigger wins. Why now: the next turn they untap and I cannot force through blue counters. Flare of Denial is no help without 3 spare mana. What is left: BlueFarm has 0 cards, Enduring Vitality is summoning sick, and Kraum has no haste on my turn. Talk: I say nothing unless someone threatens to stop it.
+[ 468.7] P1 -> pass
+[ 468.9] P1 HAND: Demonic Consultation; Marsh Flats; Thassa's Oracle; Dark Ritual; Splinter, Hamato Yoshi; Flare of Denial; Kaito, Bane of Nightmares
+[ 471.0] P1 -> #149.0 [Play land Marsh Flats]
+[ 471.0] P1 HAND: Demonic Consultation; Thassa's Oracle; Dark Ritual; Splinter, Hamato Yoshi; Flare of Denial; Kaito, Bane of Nightmares
+[ 472.2] P1 -> #149.0 [Activate Marsh Flats]
+[ 473.1] P1: Pay 1 life? -> ok [Yes]
+[ 474.2] P0 -> yield
+[ 475.6] P1: Select a card from your library -> 1 [Swamp #188]
+[ 478.8] P1 -> #191.0 [Cast Thassa's Oracle] #165.m0 [Otawara, Soaring City] #197.m0 [Watery Grave]
+[ 478.9] P1 HAND: Demonic Consultation; Dark Ritual; Splinter, Hamato Yoshi; Flare of Denial; Kaito, Bane of Nightmares
+[ 481.1] P1 -> pass
+[ 483.7] P0 -> pass
+[ 485.1] P1: Rhystic Study (74) / Rhystic Study (74) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[ 486.2] P0: Do you want to draw a  card? -> ok [Yes]
+[ 487.9] P1 -> pass
+[ 488.0] P0 HAND: Mystic Remora; Demonic Consultation; Snapback; Mnemonic Betrayal; Yawgmoth's Will
+[ 489.2] P0 -> yield
+[ 491.4] P1 -> #116.0 [Cast Demonic Consultation] #188.m0 [Swamp]
+[ 491.5] P1 HAND: Dark Ritual; Splinter, Hamato Yoshi; Flare of Denial; Kaito, Bane of Nightmares
+[ 497.6] P1 -> pass
+[ 500.0] P0 -> pass
+[ 501.0] P1: Rhystic Study (74) / Rhystic Study (74) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[ 502.1] P0: Do you want to draw a  card? -> ok [Yes]
+[ 503.2] P1 -> pass
+[ 503.3] P0 HAND: Mystic Remora; Demonic Consultation; Snapback; Mnemonic Betrayal; Yawgmoth's Will; Culling the Weak
+[ 504.4] P0 -> yield
+[ 505.4] P1 -> pass
+[ 512.5] P1: Choose a card name -> =Black Lotus
+[ 513.1] GAME OVER Winner: P1 Yuriko Turn 3.
+P0 RogSi has lost because an opponent has won by spell 'Thassa's Oracle'
+P1 Yuriko has won due to effect of 'Thassa's Oracle'
+P2 RogThras has lost because an opponent has won by spell 'Thassa's Oracle'
+P3 BlueFarm has lost because an opponent has won by spell 'Thassa's Oracle'
+OUTCOME P0 RogSi: loss
+OUTCOME P1 Yuriko: win
+OUTCOME P2 RogThras: loss
+OUTCOME P3 BlueFarm: loss
+
+P0 RogSi: decisions 34, tokens executed 39, timeouts 0
+P1 Yuriko: decisions 21, tokens executed 26, timeouts 0
+P2 RogThras: decisions 24, tokens executed 27, timeouts 0
+P3 BlueFarm: decisions 35, tokens executed 37, timeouts 0
+

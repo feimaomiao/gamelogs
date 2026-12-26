@@ -1,0 +1,209 @@
+[   3.7] P0 HAND: Scrubland; Sylvan Safekeeper; Windswept Heath; Urza's Saga; Faeburrow Elder; Avacyn's Pilgrim; Breena, the Demagogue
+[  28.9] P0 REASON: Keep: T1 Heath->Savannah, Pilgrim. T2 Scrubland, Faeburrow Elder. T3 Saga + Tayam with spare mana, Breena/Safekeeper. Key piece Tayam on T3, engine from T4. Nothing in hand stops RogSi turbo; relying on others / first-seat tempo. Hand has good mana and colors, so keep.
+[  29.3] P0: P0 Tayam, you are going first! / Do you want to keep your hand? -> ok [Keep]
+[  29.3] P1 HAND: Boseiju, Who Endures; Wooded Foothills; Quirion Ranger; Cryptolith Rite; Rishkar, Peema Renegade; Sylvan Safekeeper; Aven Interrupter
+[  37.0] P1 REASON: Keep. Hand: Boseiju, Wooded Foothills, Quirion Ranger, Cryptolith Rite, Rishkar, Sylvan Safekeeper, Aven Interrupter. Plan: T1 Foothills; T2 crack it for Forest, cast Ranger or Safekeeper with Boseiju and Forest; T3 need a third land for Rishkar (counters go on Ranger/Safekeeper, which then tap for G). Wins via Tayam with a mana board and Wall/Rishkar, around turn 5-6 if the draws come. Needs a third land by turn 3. Threats: RogSi fast turn 2-3 with Ad Nauseam/Necropotence; Sisay tutors and Silence. Nothing in hand stops a turn-2 RogSi win; Interrupter needs WW and I have no white source yet, so keep is at risk. Still a reasonable keep: two lands, green, cheap creatures, and Rishkar.
+[  37.9] P1: P0 Tayam is going first. / P1 Tayam, you are going 2nd. / Do you want to keep your hand? -> ok [Keep]
+[  37.9] P2 HAND: The Queen of Dale; Gaea's Cradle; Ranger-Captain of Eos; Wild Growth; Temple Garden; Gemstone Caverns; Magus of the Candelabra
+[  52.0] P2 REASON: Plan for this hand: keep. Opening hand: Temple Garden, Gemstone Caverns, Gaea's Cradle, Magus of the Candelabra, Wild Growth, Ranger-Captain, Queen of Dale. Plan: begin with Gemstone Caverns on battlefield (exile The Queen of Dale, the weakest card). Turn 1: Temple Garden untapped (2 life), Magus with Garden's G, Wild Growth on Garden paid with Caverns. Turn 2: Gaea's Cradle (one creature, Magus, gives G) plus Garden (2 mana with Growth) plus Caverns gives exactly {2}{G}{W} for Captain Sisay on turn 2. Sisay then taps for a legendary card from turn 3 on (Ashaya, Emiel, Karn, Gandalf, The One Ring). Win line: Magus plus Cradle plus Sisay/Ashaya infinite mana, or Emiel plus Toph. Turn 1 cards: opponents are Tayam and RogSi, all with 4-mana turn 3 at earliest, so a turn-2 Sisay is fast. Risk: RogSi turn-2 Ad Nauseam in a fast race; Ranger-Captain can answer by sacrifice on a ritual turn. Nothing else in hand stops a faster opponent, but the hand is fast enough.
+[  52.1] P2: P0 Tayam is going first. / P2 Sisay, you are going 3rd. / Do you want to keep your hand? -> ok [Keep]
+[  52.2] P3 HAND: Mystic Remora; Flash Photography; Ancient Tomb; Grim Monolith; Wishclaw Talisman; Opposition Agent; Diabolic Intent
+[  55.3] P3 REASON: Hand: Mystic Remora, Flash Photography, Ancient Tomb, Grim Monolith, Wishclaw Talisman, Opposition Agent, Diabolic Intent. One land (Tomb), no blue or black source, no Ad Nauseam, Necropotence, Oracle or Breach. Plan if kept: Tomb and Monolith give colorless only, so nothing castable until I draw a Swamp or Island, and no win before turn 5 or later. Win line: none in hand. Opponents: two Tayam decks and Sisay, all of which can win around turns 5 to 6 and hold Silence effects. Nothing in hand stops a faster opponent. This is a C hand, so I mulligan with my free mulligan.
+[  55.4] P3: P0 Tayam is going first. / P3 RogSi, you are going 4th. / Do you want to keep your hand? -> cancel [Mulligan]
+[  55.6] P3 HAND: Grinding Station; Mystical Tutor; Wishclaw Talisman; Geist of Saint Thalia; Cabal Ritual; Culling the Weak; Gamble
+[  57.7] P3 REASON: Second hand: Grinding Station, Mystical Tutor, Wishclaw Talisman, Geist of Saint Thalia, Cabal Ritual, Culling the Weak, Gamble. Zero lands, so no mana and no way to cast anything. Mulligan. This is my second mulligan and it is not free, so I go to six. There is no keepable seven-card option.
+[  57.8] P3: P0 Tayam is going first. / P3 RogSi, you are going 4th. / Do you want to keep your hand? -> cancel [Mulligan]
+[  58.0] P3 HAND: Borne Upon a Wind; Mental Misstep; Vampiric Tutor; An Offer You Can't Refuse; Culling the Weak; Hexing Squelcher; Commandeer
+[  61.1] P3: Return 1 card(s) to the bottom of your library -> #322 [Commandeer]
+[  61.1] P3 HAND: Borne Upon a Wind; Mental Misstep; Vampiric Tutor; An Offer You Can't Refuse; Culling the Weak; Hexing Squelcher
+[  66.1] P3 REASON: Third hand, six cards: Borne Upon a Wind, Mental Misstep, Vampiric Tutor, An Offer You Can't Refuse, Culling the Weak, Hexing Squelcher. Zero lands. Plan if kept: draw a land by my first two draws (about 46%) and only then cast anything. Win line: none in hand; Rograkh and Silas are in the command zone but need mana. Key piece would be a land. Opponents win around turns 5 to 6 with Tayam or Sisay, so I am far behind if I stall. Keeping a zero-land six is worse than a random five with about two or three lands, so I mulligan to five.
+[  66.2] P3: P0 Tayam is going first. / P3 RogSi, you are going 4th. / Do you want to keep your hand? -> cancel [Mulligan]
+[  66.3] P3 HAND: Birgi, God of Storytelling; Underground Sea; Volcanic Island; Borne Upon a Wind; Mana Confluence; Mox Amber; Fellwar Stone
+[  79.9] P3 REASON: Seven drawn for the five-card hand, bottom two. Keeping Underground Sea, Volcanic Island, Mana Confluence (three lands, all colors for Silas and Birgi), Birgi (a 3-mana threat and mana engine that gives R per spell), and Borne Upon a Wind (cantrip and flash enabler). Bottoming Mox Amber and Fellwar Stone, which only add mana with a legend in play and need spells to spend it on. Plan: turn 1 Rograkh for {0}. Turn 2 with lands. Turn 3 Birgi, or Silas Renn if I can use Rograkh as a creature. Win line: draw Ad Nauseam or Necropotence with the mana I have; key piece is a land plus Borne to dig, around turn 4 to 5. Opponents may win by turns 5 to 6, so I must find a payoff quickly. Nothing in hand stops a faster opponent.
+[  80.1] P3: Return 2 card(s) to the bottom of your library -> #361 [Mox Amber] #333 [Fellwar Stone]
+[  80.1] P3 HAND: Birgi, God of Storytelling; Underground Sea; Volcanic Island; Borne Upon a Wind; Mana Confluence
+[  81.2] P3: P0 Tayam is going first. / P3 RogSi, you are going 4th. / Do you want to keep your hand? -> ok [Keep]
+[  82.8] P2: Choose cards to activate from opening hand and their order [Activate first] -> 0 [Gemstone Caverns #242 (Hand)]
+[  82.8] P2 HAND: The Queen of Dale; Gaea's Cradle; Ranger-Captain of Eos; Wild Growth; Temple Garden; Magus of the Candelabra
+[  83.8] P2: Gemstone Caverns (242) /  - If you do, exile a card from your hand. / Select a card from your hand -> #287 [The Queen of Dale]
+[  84.0] P0 HAND: Scrubland; Sylvan Safekeeper; Windswept Heath; Urza's Saga; Faeburrow Elder; Avacyn's Pilgrim; Breena, the Demagogue; Patrol Signaler
+[  87.5] P0 -> #96.0 [Play land Windswept Heath]
+[  87.6] P0 HAND: Scrubland; Sylvan Safekeeper; Urza's Saga; Faeburrow Elder; Avacyn's Pilgrim; Breena, the Demagogue; Patrol Signaler
+[  90.3] P0 -> #96.0 [Activate Windswept Heath]
+[  93.0] P0: Pay 1 life? -> ok [Yes]
+[  96.2] P0: Select a card from your library -> 6 [Savannah #76]
+[  98.7] P0 -> #5.0 [Cast Avacyn's Pilgrim] ok
+[  99.0] P0 HAND: Scrubland; Sylvan Safekeeper; Urza's Saga; Faeburrow Elder; Breena, the Demagogue; Patrol Signaler
+[ 101.5] P0 -> nextturn
+[ 102.1] P1 HAND: Boseiju, Who Endures; Wooded Foothills; Quirion Ranger; Cryptolith Rite; Rishkar, Peema Renegade; Sylvan Safekeeper; Aven Interrupter; Plains
+[ 107.4] P1 -> #116.0 [Play land Boseiju, Who Endures] #173.0 [Quirion Ranger] ok
+[ 107.6] P1 HAND: Wooded Foothills; Cryptolith Rite; Rishkar, Peema Renegade; Sylvan Safekeeper; Aven Interrupter; Plains
+[ 109.6] P1 -> yield
+[ 110.2] P2 HAND: Gaea's Cradle; Ranger-Captain of Eos; Wild Growth; Temple Garden; Magus of the Candelabra; Windswept Heath
+[ 116.6] P2 -> #240.0 [Play land Gaea's Cradle]
+[ 116.6] P2 HAND: Ranger-Captain of Eos; Wild Growth; Temple Garden; Magus of the Candelabra; Windswept Heath
+[ 121.8] P2 -> #257.0 [Cast Magus of the Candelabra] #242.m0 [Gemstone Caverns]
+[ 122.0] P2 HAND: Ranger-Captain of Eos; Wild Growth; Temple Garden; Windswept Heath
+[ 123.2] P2 -> #295.0 [Cast Wild Growth] #240.m0 [Gaea's Cradle]
+[ 123.2] P2 !! '#240.m0' is not a valid answer here.
+[ 123.2] P2 HAND: Ranger-Captain of Eos; Temple Garden; Windswept Heath
+[ 124.4] P2: Wild Growth (295) - Wild Growth / Select target land -> #240 [Gaea's Cradle]
+[ 125.3] P2: Wild Growth (295) - Attach Wild Growth (295) to Gaea's Cradle (240). / Pay Mana Cost: {G} -> ok [pay automatically using [Gaea's Cradle#240]]
+[ 128.5] P2 REASON: Turn 1 (mine, seat 3). Mistake: I chose Gaea's Cradle as my land drop when I meant Temple Garden, so Garden is still in hand. Mana this turn: Gemstone Caverns (any color) and Cradle (0 creatures before Magus). Cast Magus with Caverns, Wild Growth on Cradle paid by Cradle with Magus on board. Board: Magus, Cradle with Growth (makes 2 G per creature). Next turn: play Temple Garden (2 life untapped), then Cradle gives 2 G, Caverns 1, Garden 1 = 4 mana for Captain Sisay on turn 2. I have Heath and Ranger-Captain in hand. Opponents: P0 Tayam with Pilgrim and Savannah, P1 Tayam with Quirion Ranger and Boseiju. Neither has a turn-2 win yet, and RogSi has 5 cards after mulligans. I say nothing to the table.
+[ 128.6] P2 -> nextturn
+[ 129.3] P3 HAND: Birgi, God of Storytelling; Underground Sea; Volcanic Island; Borne Upon a Wind; Mana Confluence; Opposition Agent
+[ 133.5] P3 REASON: Turn 1 (my first turn, seat 4). Mana: none yet, I play one land. Hand: Birgi, Underground Sea, Volcanic Island, Borne Upon a Wind, Mana Confluence, Opposition Agent (drawn). Can I win this turn: no. Line: play Underground Sea, cast Rograkh for {0} from command. Opposition Agent is my key answer: Sisay searches every turn, and Agent (flash, {2}{B}) takes the card she finds. Opponents: P2 Sisay has Magus, Cradle and Wild Growth on turn 1, the fastest start. P0 and P1 Tayam have Pilgrim and Quirion Ranger. I plan to hold Agent for Sisay's first tutor on turn 2 or 3.
+[ 133.7] P3 -> #391.0 [Play land Underground Sea] #404.0 [Rograkh, Son of Rohgahh] ok
+[ 133.9] P3 HAND: Birgi, God of Storytelling; Volcanic Island; Borne Upon a Wind; Mana Confluence; Opposition Agent
+[ 135.3] P3 -> yield
+[ 135.9] P0 HAND: Scrubland; Sylvan Safekeeper; Urza's Saga; Faeburrow Elder; Breena, the Demagogue; Patrol Signaler; Carrion Feeder
+[ 142.9] P0 REASON: T2: mana G/W Savannah, W/B Scrubland, W Pilgrim = 3. Cannot win. Line: Scrubland, Faeburrow Elder. Next turn Tayam + more. Sisay looks explosive (Cradle+Wild Growth+Magus).
+[ 143.4] P0 -> #78.0 [Play land Scrubland] #40.0 [Faeburrow Elder] ok
+[ 145.0] P3 -> yield
+[ 145.1] P0 HAND: Sylvan Safekeeper; Urza's Saga; Breena, the Demagogue; Patrol Signaler; Carrion Feeder
+[ 147.6] P0 -> nextturn
+[ 148.1] P1 HAND: Wooded Foothills; Cryptolith Rite; Rishkar, Peema Renegade; Sylvan Safekeeper; Aven Interrupter; Plains; Deafening Silence
+[ 154.4] P1 -> #170.0 [Play land Plains] #128.0 [Deafening Silence] ok
+[ 155.8] P3 -> yield
+[ 155.8] P1 HAND: Wooded Foothills; Cryptolith Rite; Rishkar, Peema Renegade; Sylvan Safekeeper; Aven Interrupter
+[ 157.4] P1 -> #186.0 [Cast Sylvan Safekeeper] ok
+[ 158.4] P3 -> yield
+[ 158.5] P1 HAND: Wooded Foothills; Cryptolith Rite; Rishkar, Peema Renegade; Aven Interrupter
+[ 159.5] P1 -> yield
+[ 166.2] P2 -> pass
+[ 166.4] P2 HAND: Ranger-Captain of Eos; Temple Garden; Windswept Heath; Jennifer Walters
+[ 174.3] P2 -> #284.0 [Play land Temple Garden]
+[ 175.3] P2: Do you want to pay 2 life? -> ok [Yes]
+[ 175.3] P2 HAND: Ranger-Captain of Eos; Windswept Heath; Jennifer Walters
+[ 176.8] P2 -> #302.0 [Cast Captain Sisay [from Command]] #284.m0 [Temple Garden] #240.m0 [Gaea's Cradle] #242.m0 [Gemstone Caverns]
+[ 179.7] P2: Select Mana to Produce -> g
+[ 181.2] P2: Captain Sisay - Creature 2 / 2 / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[ 183.8] P3 -> yield
+[ 184.9] P1 -> yield
+[ 189.6] P2 REASON: Turn 2 (mine). Mana by colour: Temple Garden paid 2 life, untapped, W. Cradle with Magus and Growth gave GG. Caverns gave one more G. Cast Captain Sisay, which resolved. Hand: Ranger-Captain, Windswept Heath, Jennifer Walters. Did not win (no win this turn). Line: Sisay now lets her tap next turn for a legendary card. Opponents: P0 Tayam with Faeburrow Elder and Pilgrim, P1 Tayam with Quirion Ranger and Sylvan Safekeeper, and Deafening Silence (one noncreature spell per turn each). RogSi has Rograkh and 5 cards. Sisay and Magus are creatures, so Deafening Silence does not limit them. No talk to the table. Next turn: Heath fetches a Plains for W, so Jennifer or Ranger-Captain.
+[ 189.7] P2 -> nextturn
+[ 191.5] P3 -> pass
+[ 191.7] P3 HAND: Birgi, God of Storytelling; Volcanic Island; Borne Upon a Wind; Mana Confluence; Opposition Agent; An Offer You Can't Refuse
+[ 199.1] P3 REASON: My turn 2 (game turn 2). Drew An Offer You Can't Refuse. Mana: Underground Sea, and I play Volcanic Island now (2 mana, U and U/R). Can I win this turn: no. Opposition Agent costs 3, so I cannot cast it before my next turn. Captain Sisay (P2) can tap to tutor on P2's turn 3, and I cannot stop that. Deafening Silence (P1) means one noncreature spell per player per turn. Plan: play Volcanic and hold Sea + Volc for An Offer You Can't Refuse on an opponent's noncreature spell (for example a Silence or a ritual) or Borne Upon a Wind at an end step. Next turn Mana Confluence gives me three mana for Opposition Agent in response to Sisay's search.
+[ 199.3] P3 -> #397.0 [Play land Volcanic Island]
+[ 199.3] P3 HAND: Birgi, God of Storytelling; Borne Upon a Wind; Mana Confluence; Opposition Agent; An Offer You Can't Refuse
+[ 201.2] P3 -> pass
+[ 202.3] P3: Select creatures to attack P0 Tayam or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 203.6] P3 -> yield
+[ 205.4] P1 -> yield
+[ 205.6] P0 HAND: Sylvan Safekeeper; Urza's Saga; Breena, the Demagogue; Patrol Signaler; Carrion Feeder; Agatha's Soul Cauldron
+[ 222.8] P0 REASON: T3: mana Savannah G/W, Scrubland W/B, Saga C, Pilgrim W, Elder W/B/G after Tayam = 7. No win. Line: Saga, Tayam, then Carrion Feeder + Patrol Signaler for counters. No answer for Sisay's likely combo; hope RogSi/others interact.
+[ 223.2] P0 -> #91.0 [Play land Urza's Saga]
+[ 224.2] P1 -> yield
+[ 231.3] P3 -> pass
+[ 231.4] P0 HAND: Sylvan Safekeeper; Breena, the Demagogue; Patrol Signaler; Carrion Feeder; Agatha's Soul Cauldron
+[ 234.3] P0 -> #100.0 [Cast Tayam, Luminous Enigma [from Command]] #76.m1 [Savannah] #78.m1 [Scrubland] #5.m0 [Avacyn's Pilgrim] #91.m0 [Urza's Saga]
+[ 235.8] P1 -> yield
+[ 237.1] P3 -> pass
+[ 240.1] P0 -> #40.m0 [Faeburrow Elder]
+[ 245.9] P0 -> #18.0 [Cast Carrion Feeder] ok #67.0 [Patrol Signaler] ok
+[ 246.9] P1 -> yield
+[ 248.1] P3 -> pass
+[ 249.5] P1 -> yield
+[ 250.5] P3 -> pass
+[ 250.5] P0 HAND: Sylvan Safekeeper; Breena, the Demagogue; Agatha's Soul Cauldron
+[ 255.1] P0 -> nextturn
+[ 256.6] P3 -> pass
+[ 258.3] P1 -> pass
+[ 258.5] P1 HAND: Wooded Foothills; Cryptolith Rite; Rishkar, Peema Renegade; Aven Interrupter; Overgrown Tomb
+[ 266.4] P1 -> #198.0 [Play land Wooded Foothills]
+[ 266.4] P1 HAND: Cryptolith Rite; Rishkar, Peema Renegade; Aven Interrupter; Overgrown Tomb
+[ 267.8] P1 -> #198.0 [Activate Wooded Foothills]
+[ 268.7] P1: Pay 1 life? -> ok [Yes]
+[ 269.7] P3 -> pass
+[ 271.9] P1: Select a card from your library -> 0 [Bayou #111]
+[ 274.5] P1 -> #176.0 [Cast Rishkar, Peema Renegade] ok
+[ 275.5] P3 -> pass
+[ 275.6] P1 HAND: Cryptolith Rite; Aven Interrupter; Overgrown Tomb
+[ 276.5] P1: Rishkar, Peema Renegade (176) - When Rishkar, Peema Renegade enters, put a +1/+1 counter on each of up to two target creatures. [Zone Changer: Rishkar, Peema Re… -> #173 [Quirion Ranger] #186 [Sylvan Safekeeper] ok
+[ 277.7] P3 -> pass
+[ 282.9] P1 -> #127.0 [Cast Cryptolith Rite] #173.m0 [Quirion Ranger] #186.m0 [Sylvan Safekeeper] ok
+[ 290.2] P3 -> #305.0 [Cast An Offer You Can't Refuse]
+[ 290.3] P3 HAND: Birgi, God of Storytelling; Borne Upon a Wind; Mana Confluence; Opposition Agent
+[ 291.4] P3: Select target noncreature spell -> s40 [Cryptolith Rite] ok
+[ 291.5] P1 HAND: Aven Interrupter; Overgrown Tomb
+[ 297.4] TALK P3 has answered P1's Cryptolith Rite with An Offer You Can't Refuse. This opens a conversation (P1's turn 3, Main phase, precombat, An Offer You Can't Refuse on the stack).
+[ 297.4] TALK P0 Tayam: "Fine by me. Note Sisay untaps next turn with Cradle, Wild Growth and Magus of the Candelabra - that's the Ashaya infinite-mana line. Save something for it."
+[ 299.2] TALK The conversation ends (nobody has more to say). The game goes on.
+[ 303.5] P0 -> nextturn
+[ 304.7] P1 -> pass
+[ 308.5] P1 -> yield
+[ 336.3] P2 REASON: Turn 3 (mine), mana: Cradle makes 3 (two creatures, Magus and Sisay, plus Wild Growth), Caverns 1 any, Temple Garden 1 (G or W), and Windswept Heath fetches a Plains as my land drop (1 life), so 6 total. Line: Sisay taps to tutor Ashaya, Soul of the Wild (legendary, 5 mana), then cast Ashaya this turn with Cradle, Caverns, Garden and Plains. Ashaya makes Magus and Sisay Forests, so next turn Magus's untap loop gives infinite mana. Win: infinite mana plus a finisher from the library (Emiel and Toph, or Gleaming Splendor). Ashaya is a creature, so Deafening Silence does not stop it. Opponents: P0 Tayam is on the board with Elder, Feeder, Signaler, Pilgrim and can loop once it has three counters and {3}. P1 Tayam has Rishkar (counters) with Ranger and Safekeeper, plus two Treasures. RogSi is on 2 lands with Rograkh and 4 cards and is slow. Threat to me: a counter on Ashaya (Force of Will and others). I have no response in hand. Say nothing for now.
+[ 336.5] P2 -> pass
+[ 336.7] P2 HAND: Ranger-Captain of Eos; Windswept Heath; Jennifer Walters; Savannah
+[ 338.6] P2 -> #270.0 [Play land Savannah] #302.0 [Captain Sisay]
+[ 340.7] P3 -> pass
+[ 342.0] P1 -> yield
+[ 342.0] P2 HAND: Ranger-Captain of Eos; Windswept Heath; Jennifer Walters
+[ 343.2] P2: Select a card from your library -> 1 [Ashaya, Soul of the Wild #207]
+[ 343.3] P2 HAND: Ranger-Captain of Eos; Windswept Heath; Jennifer Walters; Ashaya, Soul of the Wild
+[ 345.5] P2 -> #207.0 [Cast Ashaya, Soul of the Wild] #240.m0 [Gaea's Cradle]
+[ 349.3] P2: Ashaya, Soul of the Wild - Creature * / * / Pay Mana Cost: {3} -> #284.m0 [Temple Garden] #270.m0 [Savannah]
+[ 350.4] P2: Ashaya, Soul of the Wild - Creature * / * / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[ 352.2] P3 -> pass
+[ 354.3] P1 -> pass
+[ 354.4] P2 HAND: Ranger-Captain of Eos; Windswept Heath; Jennifer Walters
+[ 357.7] P2 -> #248.0 [Cast Jennifer Walters] #242.m0 [Gemstone Caverns] w #257.m0 [Magus of the Candelabra]
+[ 359.1] P3 -> pass
+[ 361.6] P1 -> pass
+[ 361.7] P2 HAND: Ranger-Captain of Eos; Windswept Heath
+[ 365.7] P2 REASON: Turn 3 (mine) done. Savannah (untapped, drawn) was my land drop, not Heath. Sisay tutored Ashaya, which resolved (nobody responded), and Ashaya is cast with Cradle, Garden and Savannah. Caverns (W) and Magus (G) cast Jennifer Walters, which resolved. Board: Magus, Sisay, Ashaya (sick), Jennifer (sick), Cradle with Growth. Next turn: Ashaya makes Magus, Sisay and Jennifer Forests, and Cradle counts all creatures. Plan: infinite mana via Magus untap on Cradle, then find a finisher (Emiel and Toph, Finale or Splendor). Hand: Ranger-Captain, Windswept Heath. Jennifer stops opponent spells on my turn. Opponents: P0 Tayam with Elder, Feeder, Signaler, and three cards, could start a loop once it has counters and {3}; P1 Tayam with Rishkar, Ranger and Safekeeper. RogSi is slow. I have no interaction on their turns. Passing with nextturn and saying nothing to the table.
+[ 365.9] P2 -> nextturn
+[ 370.2] P1 -> yield
+[ 371.7] P3 -> pass
+[ 371.8] P3 HAND: Birgi, God of Storytelling; Borne Upon a Wind; Mana Confluence; Opposition Agent; Blood Crypt
+[ 381.4] P3 REASON: My turn 3 (game turn 3). Mana: Underground Sea, Volcanic Island, plus Blood Crypt (played now, untapped for 2 life) makes three. Mana Confluence stays in hand for next turn. I can win this turn: no. Opponents: P2 Sisay has Ashaya (8/8 for now, makes their creatures Forests), Magus, Cradle and Wild Growth, so an Ashaya mana loop is coming. Jennifer Walters (P2) stops ME casting spells on P2's turn, so Opposition Agent can only be cast now on my turn. Plan: cast Opposition Agent now (a creature, so Deafening Silence does not count it) so that every search by Sisay gives me the card. I have no answer to Ashaya or the loop in hand. Next turn: Borne Upon a Wind or a land, and look for an answer to Sisay or Ashaya. Say nothing to the table for now.
+[ 381.5] P3 -> #312.0 [Play land Blood Crypt]
+[ 382.4] P3: Do you want to pay 2 life? -> ok [Yes]
+[ 382.5] P3 HAND: Birgi, God of Storytelling; Borne Upon a Wind; Mana Confluence; Opposition Agent
+[ 388.3] P3 -> #367.0 [Cast Opposition Agent] #391.m1 [Underground Sea] #397.m0 [Volcanic Island] #312.m0 [Blood Crypt] ok
+[ 390.1] P1 -> yield
+[ 390.2] P3 HAND: Birgi, God of Storytelling; Borne Upon a Wind; Mana Confluence
+[ 391.8] P3 -> pass
+[ 392.9] P3: Select creatures to attack P0 Tayam or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 405.5] P0 -> pass
+[ 405.7] P0 HAND: Sylvan Safekeeper; Breena, the Demagogue; Agatha's Soul Cauldron; Wall of Roots
+[ 456.6] P0 REASON: T4 win attempt: mana Savannah G/W, Scrubland W/B, Saga C, Pilgrim W, Elder WBG. Line: cast Agatha's Soul Cauldron (Saga+Pilgrim), keep 2 lands for Daze tax. Sac Signaler to Feeder, Cauldron exiles Signaler, +1/+1 counter on Elder -> Elder taps WBG, pays 1W to untap = +1 mana +1 Soldier w/ counter, infinite. Then Tayam mill until Bowmasters, loop Bowmasters + Feeder to ping everyone out. Why now: Sisay wins next turn (Ashaya+Magus+Jennifer), all opponents are tapped out; only RogSi free counters (Force/Fierce Guardianship/Daze) can stop Cauldron. Silence better than announcing.
+[ 457.0] P0 -> pass
+[ 458.9] P1 -> yield
+[ 465.5] P0 -> #1.0 [Cast Agatha's Soul Cauldron] #91.m0 [Urza's Saga] #5.m0 [Avacyn's Pilgrim]
+[ 466.6] P1 -> yield
+[ 466.7] P0 HAND: Sylvan Safekeeper; Breena, the Demagogue; Wall of Roots
+[ 469.6] P0 -> #18.0 [Activate Carrion Feeder]
+[ 472.1] P0: Carrion Feeder (18) /  - Sacrifice a creature: Put a +1/+1 counter on Carrion Feeder. / Select creature to sacrifice (1 left) -> #67 [Patrol Signaler]
+[ 473.4] P1 -> yield
+[ 476.8] P0 -> #1.0 [Activate Agatha's Soul Cauldron]
+[ 480.1] P0: Agatha's Soul Cauldron (1) - {T}: Exile target card from a graveyard. When a creature card is exiled this way, put a +1/+1 counter on target creature you contro… -> #67 [Patrol Signaler]
+[ 481.1] P1 -> yield
+[ 484.0] P0: Agatha's Soul Cauldron (1) - Agatha's Soul Cauldron (1): When a creature card is exiled this way, put a +1/+1 counter on target creature you control. / Select t… -> #40 [Faeburrow Elder]
+[ 487.0] P0 -> pass
+[ 488.0] P1 -> yield
+[ 491.5] P0 -> #40.m0 [Faeburrow Elder]
+[ 494.7] P0 -> #40.0 [Activate Faeburrow Elder]
+[ 497.3] P0: Faeburrow Elder (40) - {1}{W}, {Q}: Create a 1/1 white Kithkin Soldier creature token. / Pay Mana Cost: {1}{W} -> w b
+[ 498.3] P1 -> yield
+[ 511.1] P0 -> loop 700 until g:700 #40.m0 [Faeburrow Elder] #40.0 [Faeburrow Elder] w b resolve
+[ 512.4] P1 -> yield
+[ 514.2] P1 -> yield
+[ 516.7] P3: P0 Tayam demonstrates a loop and proposes a shortcut. -> agree
+[ 517.5] P1: P0 Tayam demonstrates a loop and proposes a shortcut. -> agree
+[ 517.9] P2: P0 Tayam demonstrates a loop and proposes a shortcut. -> agree
+[ 517.9] LOOP P0 proposed until g:700 max 700: #40.m0 #40.0 w b resolve | everyone agreed
+[4803.0] TALK TIME IS CALLED. P0's turn is the last one. Nobody gets another, extra turns included. If nobody has won when it ends, the game is a draw.
+[6003.0] GAME OVER Draw by time limit. Turn 4.
+Time was called and the last player's turn was not finished 20 minutes later.
+OUTCOME P0 Tayam: draw
+OUTCOME P1 Tayam: draw
+OUTCOME P2 Sisay: draw
+OUTCOME P3 RogSi: draw
+
+P0 Tayam: decisions 28, tokens executed 2212, timeouts 0
+P1 Tayam: decisions 36, tokens executed 47, timeouts 0
+P2 Sisay: decisions 25, tokens executed 34, timeouts 0
+P3 RogSi: decisions 37, tokens executed 45, timeouts 0
+

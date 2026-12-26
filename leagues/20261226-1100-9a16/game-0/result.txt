@@ -1,0 +1,14 @@
+Winner: P0 RogThras Turn 8.
+P0 RogThras has won because all opponents have lost
+P1 Winota has lost trying to draw cards from empty library
+P2 Kinnan has lost trying to draw cards from empty library
+P3 Kinnan has lost trying to draw cards from empty library
+OUTCOME P0 RogThras: win
+OUTCOME P1 Winota: loss
+OUTCOME P2 Kinnan: loss
+OUTCOME P3 Kinnan: loss
+
+P0 RogThras: decisions 140, tokens executed 1142, timeouts 0
+P1 Winota: decisions 49, tokens executed 67, timeouts 0
+P2 Kinnan: decisions 280, tokens executed 319, timeouts 0
+P3 Kinnan: decisions 59, tokens executed 77, timeouts 0

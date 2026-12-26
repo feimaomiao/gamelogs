@@ -1,0 +1,997 @@
+[   3.6] P0 HAND: Force of Will; Wingcrafter; Misty Rainforest; Orcish Bowmasters; Swamp; Scalding Tarn; Prismatic Vista
+[  15.6] P0 REASON: Keep seven. Plan: T1 Prismatic Vista for Island, Wingcrafter. T2 Swamp, attack with Wingcrafter, ninjutsu Yuriko with U+B if unblocked. Lands: Misty, Tarn, Vista fetch, Swamp. Yuriko win turns 5-7 via drain and Bowmasters/Force of Will as backup. Need: nothing stops the turn-2 ninjutsu except a blocker, and Force of Will covers a counter on a spell. Faster opponent: Tayam/Kinnan turn 3 combos are the risk; Force of Will and Bowmasters answer.
+[  15.8] P0: P0 Yuriko, you are going first! / Do you want to keep your hand? -> ok [Keep]
+[  15.8] P1 HAND: Bloom Tender; Pact of Negation; Nature's Rhythm; Misty Rainforest; Waterlogged Grove; Fyndhorn Elves; Springleaf Drum
+[  21.3] P1 REASON: Keep plan. Hand: Misty Rainforest, Waterlogged Grove (G/U), Fyndhorn Elves, Springleaf Drum, Bloom Tender, Nature's Rhythm, Pact of Negation. T1 Grove or Misty fetch plus Elves. T2 Kinnan (GU from Grove and Elves, Kinnan adds for the Elves) and Tender or Drum. T3 land drop if drawn, then mana from Kinnan doubling toward the first {5}{G}{U} activation around turn 4. Win by turn 4-5 with Kinnan activations; Nature's Rhythm can fetch a creature for X. Opponents here: Yuriko and Tayam are both turbo-adjacent, so Pact stays in hand and I will only use it with mana to pay upkeep. Nothing stops a turn-2 Yuriko or Tayam Wall of Roots turn 3 from being faster; accepted, the hand has mana and two-lands-plus-Elves is a keep under my notebook rule.
+[  21.4] P1: P0 Yuriko is going first. / P1 Kinnan, you are going 2nd. / Do you want to keep your hand? -> ok [Keep]
+[  21.4] P2 HAND: Talon Gates of Madara; Legolas's Quick Reflexes; Deafening Silence; Forest; Path to Exile; Utopia Sprawl; Avacyn's Pilgrim
+[  29.9] P2 REASON: Keep: Forest, Talon Gates, Utopia Sprawl (white), Avacyn's Pilgrim, Path, Deafening Silence, Legolas. T1 Forest+Sprawl(W). T2 Gates, Pilgrim + Deafening Silence or hold Path. T3 Sisay (5 mana), search T4 -> dominant position T4-5 via Ashaya lines. Stops faster opponents: Path for Kinnan/Yuriko, Deafening Silence vs rituals/noncreature chains. Only 2 lands is the risk.
+[  30.3] P2: P0 Yuriko is going first. / P2 Sisay, you are going 3rd. / Do you want to keep your hand? -> ok [Keep]
+[  30.4] P3 HAND: Yavimaya, Cradle of Growth; Survival of the Fittest; Cryptolith Rite; Eidolon of Rhetoric; Arid Mesa; Talon Gates of Madara; Centaur Garden
+[  36.4] P3 REASON: Mulligan: 4 lands, no mana creature, no black source, Tayam turn 5 at best; Survival has no creatures to discard. Eidolon does little vs Kinnan. Wins nothing, stops nothing in time. First mulligan is free.
+[  36.7] P3: P0 Yuriko is going first. / P3 Tayam, you are going 4th. / Do you want to keep your hand? -> cancel [Mulligan]
+[  36.9] P3 HAND: Aven Interrupter; Gemstone Caverns; Avacyn's Pilgrim; Windswept Heath; Quirion Ranger; Scroll of Fate; Marsh Flats
+[  43.8] P3 REASON: Keep 7: Gemstone Caverns pregame (exile Scroll of Fate). T1 fetch (Heath->Savannah/Bayou) + Caverns: Pilgrim + Quirion Ranger. T2 Marsh Flats -> dual, Tayam turn 2 with 4 mana (Caverns B, Pilgrim W). Key piece Tayam on turn 2, engine dominant by turn 4-5 if I find Wall/Druid. Answer vs faster opponent: Aven Interrupter (flash, exile Oracle/Ad Naus-type spell).
+[  44.1] P3: P0 Yuriko is going first. / P3 Tayam, you are going 4th. / Do you want to keep your hand? -> ok [Keep]
+[  46.8] P3: Choose cards to activate from opening hand and their order [Activate first] -> 0 [Gemstone Caverns #349 (Hand)]
+[  46.9] P3 HAND: Aven Interrupter; Avacyn's Pilgrim; Windswept Heath; Quirion Ranger; Scroll of Fate; Marsh Flats
+[  49.6] P3: Gemstone Caverns (349) /  - If you do, exile a card from your hand. / Select a card from your hand -> #380 [Scroll of Fate]
+[  49.8] P0 HAND: Force of Will; Wingcrafter; Misty Rainforest; Orcish Bowmasters; Swamp; Scalding Tarn; Prismatic Vista; Fell the Profane
+[  57.5] P0 -> #53.0 [Play land Misty Rainforest]
+[  57.5] P0 HAND: Force of Will; Wingcrafter; Orcish Bowmasters; Swamp; Scalding Tarn; Prismatic Vista; Fell the Profane
+[  58.5] P0 -> #53.0 [Activate Misty Rainforest]
+[  59.4] P0: Pay 1 life? -> ok [Yes]
+[  60.8] P0: Select a card from your library -> 2 [Underground Sea #93]
+[  62.6] P0 -> #97.0 [Cast Wingcrafter] ok
+[  64.3] P1 -> pass
+[  64.4] P0 HAND: Force of Will; Orcish Bowmasters; Swamp; Scalding Tarn; Prismatic Vista; Fell the Profane
+[  65.7] P0 -> yield
+[  66.3] P1 HAND: Bloom Tender; Pact of Negation; Nature's Rhythm; Misty Rainforest; Waterlogged Grove; Fyndhorn Elves; Springleaf Drum; Loam Dryad
+[  69.7] P1 -> #162.0 [Play land Misty Rainforest]
+[  69.7] P1 HAND: Bloom Tender; Pact of Negation; Nature's Rhythm; Waterlogged Grove; Fyndhorn Elves; Springleaf Drum; Loam Dryad
+[  71.0] P1 -> #162.0 [Activate Misty Rainforest]
+[  71.9] P1: Pay 1 life? -> ok [Yes]
+[  73.6] P1: Select a card from your library -> 1 [Forest #138]
+[  74.9] P1 -> #140.0 [Cast Fyndhorn Elves] ok
+[  75.1] P1 HAND: Bloom Tender; Pact of Negation; Nature's Rhythm; Waterlogged Grove; Springleaf Drum; Loam Dryad
+[  76.9] P1 -> yield
+[  77.5] P2 HAND: Talon Gates of Madara; Legolas's Quick Reflexes; Deafening Silence; Forest; Path to Exile; Utopia Sprawl; Avacyn's Pilgrim; Seedborn Muse
+[  85.4] P2 REASON: T1: 1 G mana. Cannot win. Forest, Avacyn's Pilgrim (so it is unsick T2). T2 Gates + Sprawl, hold Path. T3 Sisay.
+[  85.9] P2 -> #237.0 [Play land Forest] #208.0 [Avacyn's Pilgrim] ok
+[  87.0] P1 -> yield
+[  87.0] P2 HAND: Talon Gates of Madara; Legolas's Quick Reflexes; Deafening Silence; Path to Exile; Utopia Sprawl; Seedborn Muse
+[  89.4] P2 -> yield
+[  89.9] P3 HAND: Aven Interrupter; Avacyn's Pilgrim; Windswept Heath; Quirion Ranger; Marsh Flats; Plains
+[  94.2] P3 -> #399.0 [Play land Windswept Heath]
+[  94.3] P3 HAND: Aven Interrupter; Avacyn's Pilgrim; Quirion Ranger; Marsh Flats; Plains
+[  96.6] P3 -> #399.0 [Activate Windswept Heath]
+[ 100.0] P3: Pay 1 life? -> ok [Yes]
+[ 102.9] P3: Select a card from your library -> 0 [Bayou #313]
+[ 107.5] P3 -> #308.0 [Cast Avacyn's Pilgrim] #313.m1 [Bayou]
+[ 108.6] P1 -> yield
+[ 108.6] P3 HAND: Aven Interrupter; Quirion Ranger; Marsh Flats; Plains
+[ 112.3] P3 -> nextturn
+[ 119.2] P0 -> pass
+[ 119.4] P0 HAND: Force of Will; Orcish Bowmasters; Swamp; Scalding Tarn; Prismatic Vista; Fell the Profane; Sol Ring
+[ 125.2] P0 -> #87.0 [Play land Swamp]
+[ 125.2] P0 HAND: Force of Will; Orcish Bowmasters; Scalding Tarn; Prismatic Vista; Fell the Profane; Sol Ring
+[ 126.1] P0 -> pass
+[ 128.5] P0: Select creatures to attack P1 Kinnan or select player/card you wish to attack. -> #97 [Wingcrafter] ok
+[ 130.0] P1: Select creatures to block Wingcrafter (97) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[ 131.6] P0 -> #100.0 [Activate Yuriko, the Tiger's Shadow [from Command]] #93.m0 [Underground Sea] #87.m0 [Swamp]
+[ 132.7] P0: Yuriko, the Tiger's Shadow (100) /  - Commander Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield fr… -> #97 [Wingcrafter] ok
+[ 133.2] P0 !! 'ok' is not available now.
+[ 133.2] P0 HAND: Force of Will; Orcish Bowmasters; Scalding Tarn; Prismatic Vista; Fell the Profane; Sol Ring; Wingcrafter; Silver-Fur Master
+[ 148.0] P0: Cleanup Phase / Select 1 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #76 [Silver-Fur Master]
+[ 148.1] P1 HAND: Bloom Tender; Pact of Negation; Nature's Rhythm; Waterlogged Grove; Springleaf Drum; Loam Dryad; Spellskite
+[ 154.3] P1 -> #195.0 [Play land Waterlogged Grove]
+[ 154.4] P1 HAND: Bloom Tender; Pact of Negation; Nature's Rhythm; Springleaf Drum; Loam Dryad; Spellskite
+[ 156.8] P1 -> #201.0 [Cast Kinnan, Bonder Prodigy [from Command]] #138.m0 [Forest] #195.m0 [Waterlogged Grove] u
+[ 157.0] P0 HAND: Force of Will; Orcish Bowmasters; Scalding Tarn; Prismatic Vista; Fell the Profane; Sol Ring; Wingcrafter
+[ 169.8] P0 -> pass
+[ 171.8] P1 -> #140.m0 [Fyndhorn Elves] #109.0 [Bloom Tender] ok
+[ 174.9] P0 -> pass
+[ 174.9] P1 HAND: Pact of Negation; Nature's Rhythm; Springleaf Drum; Loam Dryad; Spellskite
+[ 176.7] P1 -> yield
+[ 186.2] P2 REASON: T2: Forest G, Pilgrim W, Gates C. Can't win. Kinnan with Elves+Bloom Tender threatens 9 mana and Kinnan activations on his turn 3; Path Kinnan now while he is tapped out (only free counters). Then Gates + Sprawl(W).
+[ 186.8] P2 -> #266.0 [Cast Path to Exile] #201 [Kinnan, Bonder Prodigy] #208.m0 [Avacyn's Pilgrim]
+[ 189.0] P0 -> pass
+[ 193.1] P1 -> pass
+[ 194.3] P1: Search your library? -> ok [Yes]
+[ 195.3] P1: Select a card from your library -> 0 [Island #150]
+[ 196.5] P1: Kinnan, Bonder Prodigy: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked, … -> ok [Yes]
+[ 196.5] P2 HAND: Talon Gates of Madara; Legolas's Quick Reflexes; Deafening Silence; Utopia Sprawl; Seedborn Muse
+[ 199.3] P2 -> pass
+[ 199.4] P2 HAND: Talon Gates of Madara; Legolas's Quick Reflexes; Deafening Silence; Utopia Sprawl; Seedborn Muse; Brushland
+[ 204.3] P2 -> #216.0 [Play land Brushland] #289.0 [Utopia Sprawl] #237.m0 [Forest]
+[ 204.4] P2 !! '#237.m0' is not a valid answer here.
+[ 204.4] P2 HAND: Talon Gates of Madara; Legolas's Quick Reflexes; Deafening Silence; Seedborn Muse
+[ 206.8] P2: Utopia Sprawl (289) - Utopia Sprawl / Select target Forest -> #237 [Forest]
+[ 209.1] P2: Utopia Sprawl (289) - Attach Utopia Sprawl (289) to Forest (237). / Pay Mana Cost: {G} -> #237 [Forest]
+[ 210.8] P0 -> yield
+[ 212.2] P1 -> yield
+[ 214.9] P2: Choose a color -> w
+[ 217.8] P2 -> #223.0 [Cast Deafening Silence] #216.m1 [Brushland] w
+[ 220.5] P0 -> pass
+[ 225.9] P1 -> yield
+[ 225.9] P2 HAND: Talon Gates of Madara; Legolas's Quick Reflexes; Seedborn Muse
+[ 228.8] P2 -> yield
+[ 231.8] P3 -> pass
+[ 232.0] P3 HAND: Aven Interrupter; Quirion Ranger; Marsh Flats; Plains; White Plume Adventurer
+[ 236.1] P3 REASON: T2: Plains, Bayou, Caverns(any), Pilgrim(W) = 4 mana. Cannot win. Line: Plains, cast Tayam (Plains W, Bayou B, Caverns G, Pilgrim generic). Ranger next turn with counter.
+[ 236.7] P3 -> #372.0 [Play land Plains] #403.0 [Tayam, Luminous Enigma] #372.m0 [Plains] #313.m0 [Bayou] #349.m0 [Gemstone Caverns] g #308.m0 [Avacyn's Pilgrim]
+[ 241.8] P0 REASON: Force of Will (pitch Wingcrafter, pay 1 life) on Tayam, Luminous Enigma. Tayam is the commander engine (creatures get vigilance counters, {3}+3 counters mill-and-return loop) and they have a board of mana dorks ready to feed counters. Countering sends it to command zone with tax, so it costs them about 6 mana to recast. Kinnan was exiled by Path and recast costs 4. I give up Wingcrafter as my cheap ninja enabler, which is a real cost, but Tayam resolving is the bigger danger. Table: will say nothing, since talk gives away the FoW.
+[ 242.0] P0 -> #33.1 [Cast Force of Will] ok
+[ 242.1] P0 HAND: Orcish Bowmasters; Scalding Tarn; Prismatic Vista; Fell the Profane; Sol Ring; Wingcrafter
+[ 243.6] P0: Pay 1 life? -> ok [Yes]
+[ 244.6] P0: Force of Will (33) /  - Counter target spell. (You may pay 1 life and exile a blue card from your hand rather than pay this spell's mana cost.)  / Exile 1 card(… -> #97 [Wingcrafter]
+[ 244.7] P3 HAND: Aven Interrupter; Quirion Ranger; Marsh Flats; White Plume Adventurer
+[ 248.8] P1 -> yield
+[ 251.6] P3: Tayam, Luminous Enigma: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked, … -> ok [Yes]
+[ 254.7] P3 -> nextturn
+[ 255.1] P0 HAND: Orcish Bowmasters; Scalding Tarn; Prismatic Vista; Fell the Profane; Sol Ring
+[ 264.9] P0 -> pass
+[ 265.1] P0 HAND: Orcish Bowmasters; Scalding Tarn; Prismatic Vista; Fell the Profane; Sol Ring; Lotus Petal
+[ 266.5] P0 -> #66.0 [Play land Prismatic Vista]
+[ 266.6] P0 HAND: Orcish Bowmasters; Scalding Tarn; Fell the Profane; Sol Ring; Lotus Petal
+[ 270.6] P0 -> #66.0 [Activate Prismatic Vista] ok
+[ 272.4] P0: Select a card from your library -> 0 [Island #44]
+[ 274.0] P0 -> #62.0 [Cast Orcish Bowmasters] #87.m0 [Swamp] #44.m0 [Island]
+[ 276.3] P1 -> yield
+[ 276.4] P0 HAND: Scalding Tarn; Fell the Profane; Sol Ring; Lotus Petal
+[ 277.7] P0: Orcish Bowmasters (62) - When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish … -> #109 [Bloom Tender]
+[ 279.9] P0 -> #82.0 [Cast Sol Ring] #93.m0 [Underground Sea] ok pass
+[ 282.1] P1 -> yield
+[ 282.3] P0 !! You have declared no attackers, and an ok inside a sequence may have been meant for another prompt. To attack with nothing, answer none. Dropped the rest of your sequence: pass
+[ 282.3] P0 HAND: Scalding Tarn; Fell the Profane; Lotus Petal
+[ 284.4] P0: Select creatures to attack P1 Kinnan or select player/card you wish to attack. -> #100 [Yuriko, the Tiger's Shadow] ok
+[ 286.1] P1 -> pass
+[ 286.3] P1 HAND: Pact of Negation; Nature's Rhythm; Springleaf Drum; Loam Dryad; Spellskite; Knacksaw Clique
+[ 301.7] P1 -> #201.0 [Cast Kinnan, Bonder Prodigy [from Command]] #138.m0 [Forest] #150.m0 [Island] #195.m0 [Waterlogged Grove] u #140.m0 [Fyndhorn Elves] ok
+[ 305.3] P1 REASON: Turn 3 (my 2nd turn in seat order). Mana: 3 lands (Forest G, Grove G/U, Island U) plus Elves G, no land in hand. Cannot win this turn. Line: recast Kinnan from command zone (tax 2, total 4 mana) using all mana, so Kinnan is out before Yuriko's ninjutsu clock and Sisay's blockers grow. Holding Pact (cannot pay upkeep UU safely now), Nature's Rhythm, Dryad, Drum, Spellskite, Clique. Opponents: Yuriko (Bowmasters, Army, Sol Ring) ; Sisay with Deafening Silence, Pilgrim and Sprawl; Tayam was Force of Willed. Expect Path or Snuff Out on Kinnan again. Nothing to say to the table now.
+[ 305.5] P1 -> yield
+[ 309.3] P2 -> pass
+[ 309.5] P2 HAND: Talon Gates of Madara; Legolas's Quick Reflexes; Seedborn Muse; Wild Growth
+[ 318.2] P2 REASON: T3: Forest G+W, Brushland G/W/C, Pilgrim W, Gates C = 5. Can't win. Line: Gates, Sisay with Forest+Pilgrim+Gates, keep Brushland G for Legolas's Quick Reflexes to protect Sisay (split second hexproof) from Yuriko/Kinnan removal or Stormdrake. Skip Wild Growth (Deafening Silence allows one noncreature).
+[ 318.6] P2 -> #282.0 [Play land Talon Gates of Madara]
+[ 318.6] P2 HAND: Legolas's Quick Reflexes; Seedborn Muse; Wild Growth
+[ 321.9] P2: Talon Gates of Madara (282) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (282)] / Select up t… -> ok [OK - you have chosen NOTHING, so this picks no target]
+[ 324.5] P2 -> pass
+[ 327.2] P2 -> #302.0 [Cast Captain Sisay [from Command]] #237.m0 [Forest] #208.m0 [Avacyn's Pilgrim] #282.m0 [Talon Gates of Madara]
+[ 330.9] P2: Captain Sisay - Creature 2 / 2 / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[ 343.4] P1 -> yield
+[ 347.4] P2 -> yield
+[ 350.5] P3 -> pass
+[ 350.6] P3 HAND: Aven Interrupter; Quirion Ranger; Marsh Flats; White Plume Adventurer; Incubation Druid
+[ 365.7] P3 REASON: T3: 5 mana (4 lands + Pilgrim), Tayam costs 6 -> no. Line: Flats->Scrubland, Incubation Druid (Bayou G + Scrubland), hold Plains+Pilgrim+Caverns for Aven Interrupter on Sisay's/Kinnan's key spell. Next turn 6+ mana for Tayam.
+[ 366.1] P3 -> #360.0 [Play land Marsh Flats] #360.0 [Marsh Flats]
+[ 366.2] P3 HAND: Aven Interrupter; Quirion Ranger; White Plume Adventurer; Incubation Druid
+[ 369.0] P3: Pay 1 life? -> ok [Yes]
+[ 371.9] P2 -> yield
+[ 375.1] P3: Select a card from your library -> 2 [Savannah #379]
+[ 378.5] P3 -> #354.0 [Cast Incubation Druid] #313.m1 [Bayou] #308.m0 [Avacyn's Pilgrim]
+[ 379.7] P1 -> yield
+[ 382.0] P2 -> yield
+[ 382.0] P3 HAND: Aven Interrupter; Quirion Ranger; White Plume Adventurer
+[ 386.3] P3 -> pass
+[ 389.1] P3 -> yield
+[ 389.3] P0 HAND: Scalding Tarn; Fell the Profane; Lotus Petal; Watery Grave
+[ 409.8] P0 REASON: Turn 4 (my second turn). Mana: Sea, Swamp, Island, Sol Ring = 5, one land drop left (Tarn or Watery Grave in hand). Kinnan is on the battlefield again (cast from command, tax now 2 more). Their next turn they could reach 7 mana for Kinnan's activation, which Force of Will cannot stop. Their only untapped mana right now is about 5 lands with no doubling, so they cannot respond with the activation. I cast Fell the Profane on Kinnan now, in my upkeep. Kinnan goes to command zone, so the cost to them is the recast tax (about 6). Captain Sisay is the other engine; I will handle her with Bowmasters or later removal. Table: nothing said. I attack with Yuriko alone afterwards, since Bowmasters would die to a Sisay block.
+[ 410.0] P0 -> #25.0 [Cast Fell the Profane] #93.m1 [Underground Sea] #87.m0 [Swamp] #82.m0 [Sol Ring]
+[ 410.1] P0 !! '#93.m1' is not a valid answer here. Dropped the rest of your sequence: #87.m0 #82.m0
+[ 410.1] P0 HAND: Scalding Tarn; Lotus Petal; Watery Grave
+[ 411.6] P0: Fell the Profane (25) - Destroy target creature or planeswalker. / Select target creature or planeswalker -> #201 [Kinnan, Bonder Prodigy]
+[ 412.8] P0: Fell the Profane (25) - Destroy Kinnan, Bonder Prodigy (201). / Pay Mana Cost: {2}{B}{B} -> ok [pay automatically using [Swamp#87, Underground Sea#93, Sol Ring#82]]
+[ 415.5] P1 -> pass
+[ 419.6] P2 -> yield
+[ 424.3] P3 -> yield
+[ 425.2] P1: Kinnan, Bonder Prodigy: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked, … -> ok [Yes]
+[ 425.4] P0 HAND: Scalding Tarn; Lotus Petal; Watery Grave; Wonder
+[ 428.0] P0 -> #71.0 [Play land Scalding Tarn]
+[ 428.0] P0 HAND: Lotus Petal; Watery Grave; Wonder
+[ 429.5] P0 -> #71.0 [Activate Scalding Tarn] ok
+[ 433.0] P2 -> yield
+[ 436.2] P3 -> yield
+[ 437.5] P0: Select a card from your library -> 0 [Snow-Covered Island #79]
+[ 441.7] P0 -> pass
+[ 443.3] P0: Select creatures to attack P1 Kinnan or select player/card you wish to attack. -> p2 [Sisay] #100 [Yuriko, the Tiger's Shadow] ok
+[ 447.1] P2: Select creatures to block Yuriko, the Tiger's Shadow (100) or select another attacker to declare blockers for. -> #302 [Captain Sisay] ok
+[ 458.9] P1 -> pass
+[ 459.1] P1 HAND: Pact of Negation; Nature's Rhythm; Springleaf Drum; Loam Dryad; Spellskite; Knacksaw Clique; Deadeye Navigator
+[ 461.0] P1 -> #155.0 [Cast Loam Dryad] #140.m0 [Fyndhorn Elves] ok #185.0 [Springleaf Drum] #138.m0 [Forest] ok #183.0 [Spellskite] #150.m0 [Island] #195.m0 [Waterlogged Grove] ok
+[ 465.1] P2 -> yield
+[ 468.1] P3 -> yield
+[ 470.6] P2 -> yield
+[ 473.2] P3 -> yield
+[ 475.6] P2 -> yield
+[ 478.0] P3 -> yield
+[ 478.1] P1 HAND: Pact of Negation; Nature's Rhythm; Knacksaw Clique; Deadeye Navigator
+[ 479.6] P1 -> yield
+[ 494.1] P2 REASON: T4: Forest G+W, Brushland, Pilgrim W, Gates C = 5, no land in hand. Can't win. Line: Sisay fetches Gaea's Cradle, play it (2 creatures -> +2), cast Seedborn Muse so Sisay untaps in each opponent's untap step (3 searches before my turn 5), hold Legolas G for protection.
+[ 494.5] P2 -> pass
+[ 494.7] P2 HAND: Legolas's Quick Reflexes; Seedborn Muse; Wild Growth; Llanowar Elves
+[ 500.6] P2 -> #302.0 [Activate Captain Sisay]
+[ 504.2] P3 -> yield
+[ 505.2] P1 -> yield
+[ 509.1] P2: Select a card from your library -> 6 [Gaea's Cradle]
+[ 509.2] P2 HAND: Legolas's Quick Reflexes; Seedborn Muse; Wild Growth; Llanowar Elves; Gaea's Cradle
+[ 512.3] P2 -> #240.0 [Play land Gaea's Cradle] #254.0 [Llanowar Elves] #216.m1 [Brushland] g
+[ 515.0] P3 -> yield
+[ 516.2] P1 -> yield
+[ 516.3] P2 HAND: Legolas's Quick Reflexes; Seedborn Muse; Wild Growth
+[ 519.0] P2 -> #271.0 [Cast Seedborn Muse] #240.m0 [Gaea's Cradle] #208.m0 [Avacyn's Pilgrim] #282.m0 [Talon Gates of Madara]
+[ 531.8] P3 REASON: Interrupter on Seedborn Muse: with Sisay + Cradle it would give Sisay a tutor in every player's turn — her main engine. I tap out for Tayam next turn anyway, so Interrupter would not be available on her turn 5; use it now. Plotted copy costs her {2} more while Interrupter lives. Say nothing.
+[ 532.2] P3 -> #309.0 [Cast Aven Interrupter] #372.m0 [Plains] #379.m0 [Savannah] #349.m0 [Gemstone Caverns] w
+[ 532.4] P2 HAND: Legolas's Quick Reflexes; Wild Growth
+[ 538.2] P1 -> yield
+[ 551.4] P2 REASON: Interrupter exiles Muse (plotted, I can recast it later for 2 more). Holding Legolas to protect Sisay from Yuriko/Kinnan removal or Stormdrake rather than spending it on an extra search now. Silence to table.
+[ 551.7] P2 -> pass
+[ 551.8] P3 HAND: Quirion Ranger; White Plume Adventurer
+[ 554.7] P3: Choose target spell -> ok
+[ 557.5] P2 -> pass
+[ 558.9] P1 -> yield
+[ 562.2] P2 -> yield
+[ 565.5] P3 -> pass
+[ 565.8] P3 HAND: Quirion Ranger; White Plume Adventurer; Marvin, Murderous Mimic
+[ 581.7] P3 REASON: T4: 6 mana (4 lands, Pilgrim W, Incubation Druid any). Cannot win. Cast Tayam (tax 2) with all of it; Ranger, Marvin, White Plume next turn so each gets a vigilance counter.
+[ 582.3] P3 -> #403.0 [Cast Tayam, Luminous Enigma [from Command]] #372.m0 [Plains] #313.m0 [Bayou] #379.m1 [Savannah] #349.m0 [Gemstone Caverns] g #308.m0 [Avacyn's Pilgrim] #354.m0 [Incubation Druid] g
+[ 595.4] P1 -> yield
+[ 600.3] P2 -> pass
+[ 605.9] P3 -> nextturn
+[ 625.1] P2 REASON: P3 end step: Legolas on Sisay to untap her, extra search before my untap. Fetch Linvala to lock Kinnan and Tayam creature abilities on my turn 5, along with recasting the plotted Muse.
+[ 625.5] P2 -> #251.0 [Cast Legolas's Quick Reflexes] #302 [Captain Sisay] #237.m0 [Forest]
+[ 625.8] P2 HAND: Wild Growth
+[ 630.3] P2 -> #302.0 [Activate Captain Sisay]
+[ 633.4] P2: Captain Sisay (302) - Whenever this creature becomes tapped, it deals damage equal to its power to up to one target creature. [Tapped: Captain Sisay (302)] / Se… -> #309 [Aven Interrupter]
+[ 636.9] P1 -> yield
+[ 646.8] P2: Select a card from your library -> 12 [Linvala, Keeper of Silence]
+[ 647.0] P0 HAND: Lotus Petal; Watery Grave; Wonder; Bloodstained Mire
+[ 669.5] P0 -> #96.0 [Play land Watery Grave]
+[ 670.5] P0: Do you want to pay 2 life? -> cancel [No]
+[ 670.5] P0 HAND: Lotus Petal; Wonder; Bloodstained Mire
+[ 672.8] P0 -> #98.0 [Cast Wonder] #82.m0 [Sol Ring] #79.m0 [Snow-Covered Island] #44.m0 [Island]
+[ 682.1] P1 -> yield
+[ 682.1] P0 HAND: Lotus Petal; Bloodstained Mire
+[ 686.9] P0 REASON: Turn 5 (my third turn). Mana: 6 this turn, Sol Ring plus lands; Wonder cast. No win this turn (Yuriko attacks are blocked by Tayam 3/3, Spellskite 0/4, Loam Dryad and Llanowar Elves). Line: Wonder 2/2 flyer, hold Petal and Mire. Opponents: Tayam 3/3 is on the battlefield with its ability needing counters; Sisay holds Linvala, which turns off creature abilities (Tayam, Sisay, Dryad). Their Muse is plotted in exile. Table: no talk. Next turn: Mire for a Swamp, look for removal for Tayam (Dismember, Rollick free with Yuriko), keep Yuriko attacks for when a Ninja can get through.
+[ 687.1] P0 -> pass
+[ 688.6] P0: Select creatures to attack P1 Kinnan or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 689.8] P0 -> nextturn
+[ 691.0] P1 -> pass
+[ 691.2] P1 HAND: Pact of Negation; Nature's Rhythm; Knacksaw Clique; Deadeye Navigator; Birds of Paradise
+[ 702.5] P1 -> #108.0 [Cast Birds of Paradise] #138.m0 [Forest] ok
+[ 702.7] P1 HAND: Pact of Negation; Nature's Rhythm; Knacksaw Clique; Deadeye Navigator
+[ 705.9] P1 -> #152.0 [Cast Knacksaw Clique] #150.m0 [Island] #140.m0 [Fyndhorn Elves] #195.m0 [Waterlogged Grove] g
+[ 707.8] P1: Knacksaw Clique - Creature 1 / 4 / Pay Mana Cost: {1} -> ok [pay automatically using [Springleaf Drum#185]]
+[ 708.0] P1 HAND: Pact of Negation; Nature's Rhythm; Deadeye Navigator
+[ 709.5] P1 -> yield
+[ 710.0] P2 HAND: Wild Growth; Linvala, Keeper of Silence
+[ 747.5] P2 REASON: T5: mana ~ Forest G+W, Brushland, Pilgrim W, Gates C, Elves G, Cradle (5 after casts). Can't win this turn. Line: search Ashaya; cast plotted Muse free, Linvala (locks Kinnan's Clique/mana dorks and Tayam's ability), Ashaya. Muse then untaps Sisay each opponent untap step: fetch Shang-Chi, Selvala, Emiel; next turn Selvala+Ashaya+Shang-Chi+Emiel blink loop = infinite mana, finish with Toph/Emiel or Finale.
+[ 747.9] P2 -> #302.0 [Activate Captain Sisay]
+[ 749.6] P1 -> yield
+[ 753.7] P2: Select a card from your library -> 1 [Ashaya, Soul of the Wild #207]
+[ 753.8] P2 HAND: Wild Growth; Linvala, Keeper of Silence; Ashaya, Soul of the Wild; Voyaging Satyr
+[ 778.5] P2 REASON: Drew Voyaging Satyr. Plan: Muse free, Satyr (Elves+Gates), tap Cradle for 5 -> Ashaya, Linvala with Forest G+W, Pilgrim W, Brushland. Next turn: Emiel + Shang-Chi (searched on opponents' turns via Muse) -> blink Satyr to untap Cradle/Sisay (Sisay is a land via Ashaya) = infinite mana and searches.
+[ 778.9] P2 -> #271.0 [Cast Seedborn Muse [from Exile]] ok
+[ 790.3] P1 -> yield
+[ 793.1] P2 -> #293.0 [Cast Voyaging Satyr] #254.m0 [Llanowar Elves] #282.m0 [Talon Gates of Madara]
+[ 794.3] P1 -> yield
+[ 794.4] P2 HAND: Wild Growth; Linvala, Keeper of Silence; Ashaya, Soul of the Wild
+[ 799.2] P2 -> #253.0 [Cast Linvala, Keeper of Silence] #237.m0 [Forest] #208.m0 [Avacyn's Pilgrim] #216.m0 [Brushland]
+[ 801.8] P2: Linvala, Keeper of Silence - Creature 3 / 4 / Pay Mana Cost: {W} -> ok [pay automatically with your floating mana]
+[ 805.9] P1 -> #169.0 [Cast Pact of Negation]
+[ 806.1] P1 HAND: Nature's Rhythm; Deadeye Navigator
+[ 807.2] P1: Select target spell -> ok
+[ 807.2] P2 HAND: Wild Growth; Ashaya, Soul of the Wild
+[ 816.9] P2 -> #207.0 [Cast Ashaya, Soul of the Wild] #240.m0 [Gaea's Cradle]
+[ 820.4] P1 -> yield
+[ 820.6] P2 HAND: Wild Growth
+[ 861.1] P2 -> upkeep:on
+[ 863.9] P2 -> yield
+[ 905.7] P3 -> pass
+[ 909.9] P2 -> #302.0 [Activate Captain Sisay]
+[ 914.0] TALK P3 Tayam opens a conversation (P3's turn 5, Upkeep step, Captain Sisay on the stack).
+[ 914.0] TALK P3 Tayam: "Sisay has Ashaya + Seedborn Muse + Voyaging Satyr + Cradle and tutors in every one of our turns now. That is infinite mana on her next turn. Yuriko, Kinnan: if you have removal for Ashaya or Seedborn, now is the time — I have none in hand."
+[ 918.9] TALK P1 Kinnan: "I have no answer to Ashaya in hand. My Pact just took Linvala and I owe 5 mana next upkeep. Agree that Sisay is the one to stop, and that Muse untapping her on our turns makes it worse."
+[ 921.5] TALK The conversation ends (nobody has more to say). P3 now has to decide.
+[ 924.0] P3 -> pass
+[ 925.3] P1 -> yield
+[ 929.4] P2: Select a card from your library -> 14 [Shang-Chi, Master of Kung Fu #273]
+[ 934.9] P3 -> pass
+[ 935.1] P3 HAND: Quirion Ranger; White Plume Adventurer; Marvin, Murderous Mimic; Breena, the Demagogue
+[ 948.9] P3 REASON: T5: 6 mana + Ranger trick. Cannot win. Line: adapt Incubation Druid (3 counters, taps for 3), Ranger (counter), Ranger returns tapped Savannah to untap Druid, replay Savannah, Druid WWW -> White Plume (counter). WPA untaps Druid in each opp upkeep = 3 mana for an instant-speed Tayam activation (return Aven Interrupter vs Sisay's key spell).
+[ 949.5] P3 -> #354.0 [Activate Incubation Druid] #313.m1 [Bayou] #379.m1 [Savannah] #354.m0 [Incubation Druid] g #308.m0 [Avacyn's Pilgrim] #372.m0 [Plains]
+[ 951.1] P1 -> yield
+[ 953.8] P3 -> #375.0 [Cast Quirion Ranger] #349.m0 [Gemstone Caverns] g
+[ 954.8] P1 -> yield
+[ 954.9] P3 HAND: White Plume Adventurer; Marvin, Murderous Mimic; Breena, the Demagogue
+[ 958.0] P3 -> #375.0 [Activate Quirion Ranger]
+[ 960.8] P3: Quirion Ranger (375) - Return a Forest you control to its owner's hand: Untap target creature. Activate only once each turn. / Select target creature -> #354 [Incubation Druid]
+[ 963.7] P3: Quirion Ranger (375) /  - Return a Forest you control to its owner's hand: Untap target creature. Activate only once each turn. / Return 1 Forest card(s) to Han… -> #379 [Savannah]
+[ 964.7] P1 -> yield
+[ 964.8] P3 HAND: White Plume Adventurer; Marvin, Murderous Mimic; Breena, the Demagogue; Savannah
+[ 967.5] P3 -> #379.0 [Play land Savannah] #398.0 [White Plume Adventurer] #354.m0 [Incubation Druid] w
+[ 969.7] P1 -> yield
+[ 970.9] P1 -> yield
+[ 972.0] P1 -> yield
+[ 973.1] P1 -> yield
+[ 973.1] P3 HAND: Marvin, Murderous Mimic; Breena, the Demagogue
+[ 975.7] P3: Select a card from your library -> 0 [Forest #345]
+[ 975.8] P3 HAND: Marvin, Murderous Mimic; Breena, the Demagogue; Forest
+[ 979.7] P3 -> upkeep:on
+[ 982.6] P3 -> yield
+[ 984.7] P1 -> yield
+[ 984.8] P2 HAND: Wild Growth; Shang-Chi, Master of Kung Fu
+[ 987.7] P2 -> #302.0 [Activate Captain Sisay]
+[ 993.0] P3 -> pass
+[ 994.4] P1 -> yield
+[ 997.2] P2: Select a card from your library -> 3 [Emiel the Blessed #230]
+[1015.2] P3 -> pass
+[1017.9] P3: White Plume Adventurer (398) / Select a creature to untap -> #354 [Incubation Druid]
+[1022.4] TALK P3 Tayam opens a conversation (P0's turn 6, Upkeep step).
+[1022.4] TALK P3 Tayam: "Sisay now holds Shang-Chi and Emiel (both revealed). Emiel + Shang-Chi + Satyr + Cradle is infinite mana on her turn. I can stop one spell in her turn, not two. Yuriko, any removal on Sisay/Satyr/Ashaya or a counter for her creatures would decide this."
+[1022.4] P2 HAND: Wild Growth; Shang-Chi, Master of Kung Fu; Emiel the Blessed
+[1072.9] TALK The conversation ends (nobody has more to say). P3 now has to decide.
+[1077.8] P3 -> yield
+[1078.0] P0 HAND: Lotus Petal; Bloodstained Mire; Boggart Trawler
+[1088.5] P0 -> #2.0 [Play land Bloodstained Mire]
+[1088.5] P0 HAND: Lotus Petal; Boggart Trawler
+[1091.0] P0 -> #3.0 [Cast Boggart Trawler] #87.m0 [Swamp] #44.m0 [Island] #79.m0 [Snow-Covered Island]
+[1092.5] P1 -> yield
+[1110.4] P3 REASON: Not answering Boggart Trawler with the Tayam->Interrupter line: I want to keep it for Emiel in Sisay's turn. If its trigger targets my graveyard, I respond with the activation then.
+[1110.8] P3 -> pass
+[1110.8] P0 HAND: Lotus Petal
+[1112.4] P0: Boggart Trawler (3) - When Boggart Trawler enters, exile target player's graveyard. [Zone Changer: Boggart Trawler (3)] / Select target player -> p3 [Tayam]
+[1113.4] P0 -> pass
+[1115.2] P1 -> yield
+[1127.3] P3 REASON: Letting Trawler exile my graveyard (Interrupter): returning Interrupter now has no spell to hit, and I keep my 5 counters + Druid mana for an activation in Sisay's upkeep, hoping to mill Eidolon/Archon/Canonist/Agent to stop her two-spell Emiel+Shang-Chi turn.
+[1127.7] P3 -> pass
+[1129.1] P0 -> pass
+[1130.3] P0: Select creatures to attack P1 Kinnan or select player/card you wish to attack. -> p3 [Tayam] #98 [Wonder] ok
+[1133.6] P3 -> pass
+[1134.5] P0 -> pass
+[1135.6] P0 -> pass
+[1137.2] P1 -> yield
+[1139.6] P3 -> yield
+[1141.5] P0 -> pass
+[1142.6] P1 -> yield
+[1145.1] P3 -> yield
+[1146.2] P0 -> pass
+[1147.2] P1 -> yield
+[1150.5] P3 -> yield
+[1151.5] P0: Select a card from your library -> 0 [Snow-Covered Swamp #80]
+[1151.7] P0 HAND: Lotus Petal; Snow-Covered Swamp
+[1153.9] P0 -> nextturn
+[1157.2] P1 -> pass
+[1161.4] P2 -> #302.0 [Activate Captain Sisay]
+[1171.3] P3 REASON: Activating Tayam now in Kinnan's upkeep, paid by Incubation Druid, with WPA's untap trigger still on the stack so Druid untaps again. Returned creature brings a new counter, so I can activate again in Sisay's upkeep. Looking for Eidolon/Archon/Canonist/Agent/Bowmasters to stop Sisay.
+[1171.8] P3 -> #403.0 [Activate Tayam, Luminous Enigma] #354.m0 [Incubation Druid] g
+[1174.4] P3: Tayam, Luminous Enigma (403) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #375 [Quirion Ranger]
+[1177.2] P3: Tayam, Luminous Enigma (403) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #398 [White Plume Adventurer]
+[1179.9] P3: Tayam, Luminous Enigma (403) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #354 [Incubation Druid]
+[1181.7] P1 -> pass
+[1191.6] P3: Select a card from your graveyard -> 2 [Orcish Bowmasters #368 (Graveyard)]
+[1194.7] P3: Orcish Bowmasters (368) - When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish… -> #208 [Avacyn's Pilgrim]
+[1196.5] P1 -> pass
+[1199.4] P3 -> pass
+[1200.8] P1 -> pass
+[1204.1] P3 -> pass
+[1210.4] P2: Select a card from your library -> 18 [Toph, the Blind Bandit #288]
+[1211.5] P1 -> pass
+[1215.7] P3 -> pass
+[1218.4] P3: White Plume Adventurer (398) / Select a creature to untap -> #354 [Incubation Druid]
+[1219.8] P1 -> pass
+[1225.7] P3 -> #403.0 [Activate Tayam, Luminous Enigma] #354.m0 [Incubation Druid] g
+[1229.9] P3: Tayam, Luminous Enigma (403) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #368 [Orcish Bowmasters]
+[1233.7] P3: Tayam, Luminous Enigma (403) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #413 [Orc Army Token]
+[1236.5] P3: Select type of counters to remove -> 0 [Vigilance]
+[1238.9] P3: Tayam, Luminous Enigma (403) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #354 [Incubation Druid]
+[1240.4] P1 -> pass
+[1253.2] P3 REASON: Return Elves of Deep Shadow (not Cradle) so I have 3 counters for a third activation in Sisay's upkeep, my last chance to find Eidolon/Archon/Canonist/Agent before she combos. Cradle stays in graveyard to return then if nothing better.
+[1253.5] P3: Select a card from your graveyard -> 1 [Elves of Deep Shadow #337 (Graveyard)]
+[1254.5] P1 -> pass
+[1257.6] P3 -> yield
+[1259.7] P1: Pact of Negation (169) / Pact of Negation (169) -  / Pay Mana Cost: {3}{U}{U} -> ok [pay automatically using [Island#150, Birds of Paradise#108, Forest#138, Fyndhorn…]
+[1262.9] P1 -> pass
+[1263.1] P1 HAND: Nature's Rhythm; Deadeye Navigator; Wooded Foothills
+[1271.3] P1 -> #197.0 [Play land Wooded Foothills]
+[1271.4] P1 HAND: Nature's Rhythm; Deadeye Navigator
+[1281.0] P1 -> #195.0 [Activate Waterlogged Grove]
+[1282.0] P1: Waterlogged Grove (195) - {1}, {T}, Sacrifice Waterlogged Grove: Draw a card. / Pay Mana Cost: {1} -> ok [pay automatically using [Loam Dryad#155]]
+[1283.0] P1: Sacrifice Waterlogged Grove? -> ok [Yes]
+[1286.9] P3 -> yield
+[1294.3] P3: Orcish Bowmasters (368) - When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish… -> #254 [Llanowar Elves]
+[1301.8] P0: Orcish Bowmasters (62) - When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish … -> #375 [Quirion Ranger]
+[1301.9] P1 HAND: Nature's Rhythm; Deadeye Navigator; Arcane Signet
+[1304.6] P1 -> yield
+[1327.1] P3 -> pass
+[1327.7] P2 HAND: Wild Growth; Shang-Chi, Master of Kung Fu; Emiel the Blessed; Toph, the Blind Bandit
+[1403.6] P2 REASON: T6: Can win. Mana: Forest G+W, Brushland G/W, Gates C, Muse G, Ashaya G, Cradle (N creatures), Satyr untap. Line: Sisay -> Kutzil (no opponent spells on my turn). Kutzil (Forest GW + Ashaya G), Shang-Chi (Muse + Gates), Cradle 6G, Satyr untaps Forest, Emiel (Brushland W + Sprawl W + 2G). Then loop: Emiel blinks Satyr (3), Satyr untaps Cradle (N G). Infinite mana; Satyr untaps Sisay (a land via Ashaya) for infinite searches: Toph + Ambrosia; Ambrosia blinks return Talon Gates, {4} replay Gates phases out each blocker; Toph blinks earthbend for huge haste attackers. Opponents: Yuriko 1 unknown card, Kinnan 3 cards tapped out of creatures, Tayam ability once (risk Archon/Eidolon from mill).
+[1404.0] P2 -> #302.0 [Activate Captain Sisay]
+[1406.0] P1 -> yield
+[1409.9] P2: Select a card from your library -> 7 [Jennifer Walters #248]
+[1410.0] P2 HAND: Wild Growth; Shang-Chi, Master of Kung Fu; Emiel the Blessed; Toph, the Blind Bandit; Jennifer Walters
+[1422.8] P2 -> #293.0 [Activate Voyaging Satyr] #302 [Captain Sisay]
+[1424.5] P1 -> yield
+[1427.3] P2 -> #302.0 [Activate Captain Sisay]
+[1428.4] P1 -> yield
+[1431.2] P2: Select a card from your library -> 2 [Eiganjo, Seat of the Empire #225]
+[1435.4] P3: White Plume Adventurer (398) / Select a creature to untap -> #354 [Incubation Druid]
+[1439.0] P3 -> #403.0 [Activate Tayam, Luminous Enigma] #354.m0 [Incubation Druid] g #337 [Elves of Deep Shadow] #413 [Orc Army Token] 1 #413 [Orc Army Token] 1
+[1439.1] P3 !! '1' is not a valid answer here. Dropped the rest of your sequence: #413 1
+[1441.8] P3: Tayam, Luminous Enigma (403) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #413 [Orc Army Token]
+[1442.8] P1 -> yield
+[1446.7] P3 REASON: Eidolon of Rhetoric returned in Sisay's upkeep: she can cast only one spell this turn, so not both Emiel and Shang-Chi/Toph/Jennifer. Best answer available; I will tell the table.
+[1447.0] P3: Select a card from your graveyard -> 1 [Eidolon of Rhetoric #336 (Graveyard)]
+[1447.3] P2 HAND: Wild Growth; Shang-Chi, Master of Kung Fu; Emiel the Blessed; Toph, the Blind Bandit; Jennifer Walters; Eiganjo, Seat of the Empire; Selvala, Heart of the Wilds
+[1500.1] P2 REASON: Tayam returned Eidolon of Rhetoric: one spell per turn kills the combo this turn (Sisay and Satyr already tapped). Line: Eiganjo, cast Shang-Chi as the one spell so next turn only Emiel is needed. Attack Kinnan (no untapped blockers) with Ashaya. Over opponents' turns Muse untaps Sisay: fetch Boseiju to destroy Eidolon at my upkeep when Tayam has fewer than 3 counters.
+[1500.6] P2 -> #225.0 [Play land Eiganjo, Seat of the Empire] #273.0 [Shang-Chi, Master of Kung Fu] #237.m0 [Forest] #216.m0 [Brushland]
+[1503.1] P1 -> yield
+[1503.3] P2 HAND: Wild Growth; Emiel the Blessed; Toph, the Blind Bandit; Jennifer Walters; Selvala, Heart of the Wilds
+[1507.6] P2: Select creatures to attack P3 Tayam or select player/card you wish to attack. -> p1 [Kinnan] #207 [Ashaya, Soul of the Wild] #271 [Seedborn Muse] ok
+[1536.9] P3 REASON: My T6: 10 mana (5 lands incl Forest drop, Pilgrim, Druid 3, Elves). No win. Eidolon limits me to one spell too. Line: Marvin (copies Druid adapt) -> adapt Marvin for 3 counters, then Tayam activations (Druid mana, then Cradle from graveyard for more) to dig for Opposition Agent/Archon/Canonist/combo pieces. Sisay will likely find Boseiju for Eidolon.
+[1537.2] P3 -> pass
+[1573.0] P2 -> #302.0 [Activate Captain Sisay]
+[1576.0] P3 -> pass
+[1579.4] P1 -> yield
+[1588.7] P2: Select a card from your library -> 1 [Boseiju, Who Endures #213]
+[1591.6] P3 -> pass
+[1591.6] P2 HAND: Wild Growth; Emiel the Blessed; Toph, the Blind Bandit; Jennifer Walters; Selvala, Heart of the Wilds; Boseiju, Who Endures
+[1596.3] P2 -> #293.0 [Activate Voyaging Satyr] #302 [Captain Sisay] #302.0 [Captain Sisay]
+[1596.4] P2 !! '#302.0' is not an available action now.
+[1599.2] P2 -> pass
+[1601.9] P3 -> pass
+[1603.0] P1 -> yield
+[1606.3] P3 -> pass
+[1609.4] P2 -> #302.0 [Activate Captain Sisay]
+[1612.1] P3 -> pass
+[1613.2] P1 -> yield
+[1615.6] P2: Select a card from your library -> 0 [Ambrosia Whiteheart #203]
+[1618.2] P3 -> pass
+[1618.3] P2 HAND: Wild Growth; Emiel the Blessed; Toph, the Blind Bandit; Jennifer Walters; Selvala, Heart of the Wilds; Boseiju, Who Endures; Ambrosia Whiteheart
+[1622.6] P2 -> pass
+[1622.7] P3 HAND: Marvin, Murderous Mimic; Breena, the Demagogue; Forest; Sylvan Safekeeper
+[1673.2] P3 REASON: Plan: Safekeeper (my one spell under Eidolon) to protect Eidolon from Sisay's Boseiju. Tayam activation returns Emperor of Bones; its combat trigger exiles Linvala from Sisay's graveyard; in Sisay's upkeep I adapt Emperor ({1}{B}) to put Linvala onto the battlefield under my control until her end step, shutting off Sisay/Satyr/Emiel/Shang-Chi abilities for her turn.
+[1673.7] P3 -> #345.0 [Play land Forest] #388.0 [Sylvan Safekeeper] #345.m0 [Forest]
+[1675.1] P1 -> yield
+[1698.4] P2 REASON: Sylvan Safekeeper on the stack would let Tayam shroud Eidolon. Respond now with Boseiju channel on Eidolon of Rhetoric while Safekeeper is not yet in play and Tayam has only 2 counters (cannot activate). Removing Eidolon lets me cast Jennifer, Emiel, Toph next turn. Silence to table.
+[1698.5] P2 -> #213.0 [Activate Boseiju, Who Endures] #336 [Eidolon of Rhetoric] #271.m0 [Seedborn Muse]
+[1698.6] P3 HAND: Marvin, Murderous Mimic; Breena, the Demagogue
+[1705.6] P3 -> pass
+[1707.0] P1 -> yield
+[1709.9] P3: Search your library? -> ok [Yes]
+[1713.7] P3: Select a card from your library -> 0 [Dryad Arbor #334]
+[1716.4] P3 -> pass
+[1716.5] P2 HAND: Wild Growth; Emiel the Blessed; Toph, the Blind Bandit; Jennifer Walters; Selvala, Heart of the Wilds; Ambrosia Whiteheart
+[1721.4] P2 -> pass
+[1740.1] P3 -> #361.0 [Cast Marvin, Murderous Mimic] #308.m0 [Avacyn's Pilgrim] #337.m0 [Elves of Deep Shadow]
+[1741.5] P1 -> yield
+[1745.9] P2 -> pass
+[1746.0] P3 HAND: Breena, the Demagogue
+[1748.9] P3 -> #319.0 [Cast Breena, the Demagogue] #372.m0 [Plains] #313.m0 [Bayou] #379.m0 [Savannah]
+[1750.3] P1 -> yield
+[1753.7] P2 -> pass
+[1753.8] P3 HAND: empty
+[1757.3] P3 -> #403.0 [Activate Tayam, Luminous Enigma] #354.m0 [Incubation Druid] b #388 [Sylvan Safekeeper] #334 [Dryad Arbor] #361 [Marvin, Murderous Mimic]
+[1758.7] P1 -> yield
+[1761.8] P2 -> pass
+[1765.1] P3: Select a card from your graveyard -> 2 [Emperor of Bones #339 (Graveyard)]
+[1776.9] P3 -> pass
+[1780.2] P3: Emperor of Bones (339) - At the beginning of combat on your turn, exile up to one target card from a graveyard. [Phase: P3 Tayam] / Select up to one target card… -> #253 [Linvala, Keeper of Silence] ok
+[1782.3] P1 -> yield
+[1860.7] P2 REASON: Emperor of Bones is exiling my Linvala; its adapt ({1}{B}, instant speed) would put Linvala onto their side during my turn and shut off all my creature abilities. Answer: flash Ambrosia now, return Talon Gates, replay Gates for {4} to phase out Emperor until Tayam's next untap (covers my turn). If Safekeeper shrouds it, fallback is Gandalf + flash Emiel during Kinnan's turn.
+[1861.1] P2 -> #282.m0 [Talon Gates of Madara]
+[1864.8] P2 -> #203.0 [Cast Ambrosia Whiteheart] #225.m0 [Eiganjo, Seat of the Empire]
+[1868.3] P2: Ambrosia Whiteheart - Creature 2 / 2 / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[1872.5] P3 -> pass
+[1873.7] P1 -> yield
+[1873.7] P2 HAND: Wild Growth; Emiel the Blessed; Toph, the Blind Bandit; Jennifer Walters; Selvala, Heart of the Wilds
+[1877.1] P2: Select order for simultaneous abilities [first in your list = Resolve first] -> ok
+[1879.7] P3 -> pass
+[1881.0] P1 -> yield
+[1885.0] P2: Use triggered ability of Ambrosia Whiteheart (203)? / Triggered by: Ambrosia Whiteheart (203) -> ok [Yes]
+[1887.8] P2: Ambrosia Whiteheart (203) / Select a card from your battlefield -> #282 [Talon Gates of Madara]
+[1891.1] P3 -> pass
+[1891.2] P2 HAND: Wild Growth; Emiel the Blessed; Toph, the Blind Bandit; Jennifer Walters; Selvala, Heart of the Wilds; Talon Gates of Madara
+[1895.3] P2 -> #282.0 [Activate Talon Gates of Madara] #240.m0 [Gaea's Cradle]
+[1900.9] P3 -> pass
+[1902.0] P1 -> yield
+[1902.0] P2 HAND: Wild Growth; Emiel the Blessed; Toph, the Blind Bandit; Jennifer Walters; Selvala, Heart of the Wilds
+[1904.9] P2: Select order for simultaneous abilities [first in your list = Resolve first] -> ok
+[1907.5] P2: Talon Gates of Madara (282) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (282)] / Select up t… -> #339 [Emperor of Bones]
+[1912.0] P3 REASON: Safekeeper (sac tapped Forest) gives Emperor shroud so Talon Gates fizzles; Emperor must stay to put Linvala in play during Sisay's turn.
+[1912.4] P3 -> #388.0 [Activate Sylvan Safekeeper]
+[1915.0] P3: Sylvan Safekeeper (388) - Sacrifice a land: Target creature you control gains shroud until end of turn. (It can't be the target of spells or abilities.) / Selec… -> #339 [Emperor of Bones]
+[1917.7] P3: Sylvan Safekeeper (388) /  - Sacrifice a land: Target creature you control gains shroud until end of turn. (It can't be the target of spells or abilities.) / Se… -> #345 [Forest]
+[1919.3] P1 -> yield
+[1922.6] P3 -> pass
+[1925.2] P3 -> pass
+[1927.9] P3 -> pass
+[1931.5] P3 -> pass
+[1940.6] P3: Select creatures to attack P0 Yuriko or select player/card you wish to attack. -> p0 [Yuriko] #368 [Orcish Bowmasters] ok
+[1943.6] P3 -> pass
+[1944.6] P1 -> yield
+[1944.7] P3 HAND: Ethersworn Canonist
+[1949.3] P3: Breena, the Demagogue (319) / Choose a card -> #361 [Marvin, Murderous Mimic]
+[1959.4] P0: Orcish Bowmasters (62) - When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish … -> #388 [Sylvan Safekeeper]
+[1964.4] P3 -> #388.0 [Activate Sylvan Safekeeper] #388 [Sylvan Safekeeper] #372 [Plains]
+[1965.6] P1 -> yield
+[1968.5] P3 -> pass
+[1970.7] P0: Select creatures to block Orcish Bowmasters (368) or select another attacker to declare blockers for. -> #406 [Orc Army Token] ok
+[1975.4] P3 -> pass
+[1978.8] P3 -> yield
+[1980.8] P0 -> pass
+[1983.3] P1 -> yield
+[2028.8] P2 -> #302.0 [Activate Captain Sisay]
+[2038.6] P3 -> pass
+[2039.6] P0 -> pass
+[2041.0] P1 -> yield
+[2043.9] P2: Select a card from your library -> 1 [Gandalf the White #241]
+[2045.3] P0 -> pass
+[2045.4] P2 HAND: Wild Growth; Emiel the Blessed; Toph, the Blind Bandit; Jennifer Walters; Selvala, Heart of the Wilds; Gandalf the White
+[2061.1] P2 -> #293.0 [Activate Voyaging Satyr] #302 [Captain Sisay]
+[2063.8] P3 -> pass
+[2064.9] P0 -> pass
+[2066.1] P1 -> yield
+[2067.1] P0 -> pass
+[2070.1] P2 -> #302.0 [Activate Captain Sisay]
+[2073.1] P3 -> pass
+[2074.4] P0 -> pass
+[2075.6] P1 -> yield
+[2080.0] P2: Select a card from your library -> 7 [Sigarda, Font of Blessings #274]
+[2081.0] P0 -> pass
+[2081.1] P2 HAND: Wild Growth; Emiel the Blessed; Toph, the Blind Bandit; Jennifer Walters; Selvala, Heart of the Wilds; Gandalf the White; Sigarda, Font of Blessings
+[2084.5] P2 -> pass
+[2089.0] P3 -> pass
+[2091.6] P3: White Plume Adventurer (398) / Select a creature to untap -> #354 [Incubation Druid]
+[2092.6] P0 -> pass
+[2096.1] P2 -> pass
+[2099.4] P3 -> #403.0 [Activate Tayam, Luminous Enigma] #354.m0 [Incubation Druid] g #339 [Emperor of Bones] #319 [Breena, the Demagogue] #361 [Marvin, Murderous Mimic]
+[2100.5] P0 -> pass
+[2101.9] P1 -> yield
+[2104.6] P2 -> pass
+[2111.5] P3: Select a card from your graveyard -> 1 [Eidolon of Rhetoric #336 (Graveyard)]
+[2112.5] P0 -> pass
+[2122.7] P2 -> pass
+[2125.6] P3 -> yield
+[2127.6] P0: Which room do you want to venture into? -> 0 [Undercity: Forge — Put two +1/+1 counters on target creature.  (Leads to: Trap!,…]
+[2128.6] P0: Undercity (411) - Forge — Put two +1/+1 counters on target creature.  (Leads to: Trap!, Arena) [Room: Forge] / Select target creature -> #100 [Yuriko, the Tiger's Shadow]
+[2129.6] P0 -> pass
+[2130.8] P1 -> yield
+[2134.4] P2 -> pass
+[2137.1] P3 -> yield
+[2138.1] P0 -> pass
+[2140.8] P2 -> pass
+[2140.9] P0 HAND: Lotus Petal; Snow-Covered Swamp; City of Brass
+[2145.8] P0 -> #80.0 [Play land Snow-Covered Swamp]
+[2145.9] P0 HAND: Lotus Petal; City of Brass
+[2148.2] P0 -> pass
+[2149.4] P0: Select creatures to attack P1 Kinnan or select player/card you wish to attack. -> ok [finish declaring attackers]
+[2150.6] P0 -> yield
+[2155.8] P2 -> #241.0 [Cast Gandalf the White] #225.m0 [Eiganjo, Seat of the Empire] #237.m0 [Forest] #282.m0 [Talon Gates of Madara] #271.m0 [Seedborn Muse]
+[2159.2] P2: Gandalf the White - Creature 4 / 5 / Pay Mana Cost: {W} -> ok [pay automatically with your floating mana]
+[2177.7] P3 -> pass
+[2178.9] P0 -> yield
+[2180.2] P1 -> yield
+[2181.3] P0 -> yield
+[2182.3] P1 -> yield
+[2185.8] P3 -> yield
+[2191.5] P1 -> pass
+[2191.6] P2 HAND: Wild Growth; Emiel the Blessed; Toph, the Blind Bandit; Jennifer Walters; Selvala, Heart of the Wilds; Sigarda, Font of Blessings
+[2213.0] P2 REASON: Kinnan's upkeep: flash Emiel via Gandalf (my one spell under Eidolon). Then loop Emiel blink Satyr + Shang-Chi haste + Satyr untap Cradle (8 creatures) = infinite G; Satyr on Sisay for searches; Emiel blink Ambrosia (triggers twice with Gandalf) to return and replay Talon Gates, phasing out Emperor of Bones first, then Safekeeper/Eidolon and all blockers. Phased-out creatures stay out through my turn. If Tayam adapts Emperor to bring Linvala, it is sacrificed at Kinnan's end step and I redo on my turn. Silence to table.
+[2213.5] P2 -> #230.0 [Cast Emiel the Blessed] #225.m0 [Eiganjo, Seat of the Empire] #237.m0 [Forest] #271.m0 [Seedborn Muse]
+[2216.6] P2: Emiel the Blessed - Creature 4 / 4 / Pay Mana Cost: {W} -> ok [pay automatically with your floating mana]
+[2265.4] TALK P3 Tayam opens a conversation (P1's turn 7, Upkeep step, Emiel the Blessed on the stack).
+[2265.4] TALK P3 Tayam: "This Emiel is the win: Emiel + Shang-Chi + Voyaging Satyr + Cradle is infinite mana right now, and Gandalf gives her flash. If either of you can counter Emiel or remove Emiel/Satyr/Shang-Chi, this is the moment. I'm holding a plan for her own turn, but I can't stop Emiel itself."
+[2265.4] P2 HAND: Wild Growth; Toph, the Blind Bandit; Jennifer Walters; Selvala, Heart of the Wilds; Sigarda, Font of Blessings
+[2269.2] TALK The conversation ends (nobody has more to say). P3 now has to decide.
+[2274.4] P3 REASON: Letting Emiel resolve (can't stop it). Plan: keep Druid untapped, adapt Emperor in Kinnan's END STEP so Linvala stays until Sisay's end step (she already used her one Eidolon spell this turn, so she can't flash Toph in response). Safekeeper shrouds Emperor/Linvala against Talon Gates/removal.
+[2274.7] P3 -> pass
+[2275.7] P0 -> yield
+[2276.9] P1 -> pass
+[2278.0] P1 -> pass
+[2285.5] P2 -> #240.m0 [Gaea's Cradle] #293.0 [Voyaging Satyr] #240 [Gaea's Cradle]
+[2289.7] P3 -> pass
+[2291.0] P0 -> yield
+[2292.4] P1 -> pass
+[2293.5] P1 -> pass
+[2297.8] P2 -> #230.0 [Activate Emiel the Blessed] #293 [Voyaging Satyr] ok
+[2302.0] P3 -> pass
+[2303.1] P0 -> yield
+[2304.2] P1 -> pass
+[2308.3] P2: Select order for simultaneous abilities [first in your list = Resolve first] -> ok
+[2310.1] P1 -> pass
+[2328.8] P2 -> #240.m0 [Gaea's Cradle] #293.0 [Voyaging Satyr] #240 [Gaea's Cradle]
+[2332.8] P3 -> pass
+[2334.3] P0 -> yield
+[2335.7] P1 -> pass
+[2336.7] P1 -> pass
+[2352.6] P2 -> #230.0 [Activate Emiel the Blessed] #203 [Ambrosia Whiteheart] ok
+[2356.1] P3 -> pass
+[2357.1] P0 -> yield
+[2358.1] P1 -> pass
+[2361.8] P2: Select order for simultaneous abilities [first in your list = Resolve first] -> 2,3,0,1,4,5 [Ambrosia Whiteheart: When Ambrosia Whiteheart enters, you may return another per…; Ambrosia Whiteheart: When Ambrosia Whiteheart enters, you may return another per…; Emiel the Blessed: Whenever another creature you control enters, you may pay {G/…; Emiel the Blessed: Whenever another creature you control enters, you may pay {G/…; Ambrosia Whiteheart: Landfall — Whenever a land you control enters, Ambrosia Whi…; Ambrosia Whiteheart: Landfall — Whenever a land you control enters, Ambrosia Whi…]
+[2362.9] P1 -> pass
+[2366.5] P2 -> #282.m0 [Talon Gates of Madara] pass
+[2373.4] P3 -> pass
+[2374.9] P1 -> pass
+[2378.8] P2: Use triggered ability of Ambrosia Whiteheart (203)? / Triggered by: Ambrosia Whiteheart (203) -> ok [Yes] #282 [Talon Gates of Madara]
+[2379.9] P1 -> pass
+[2380.0] P2 HAND: Wild Growth; Toph, the Blind Bandit; Jennifer Walters; Selvala, Heart of the Wilds; Sigarda, Font of Blessings; Talon Gates of Madara
+[2383.5] P2 -> #282.0 [Activate Talon Gates of Madara] ok
+[2386.2] P3 -> pass
+[2387.3] P0 -> yield
+[2388.4] P1 -> pass
+[2388.5] P2 HAND: Wild Growth; Toph, the Blind Bandit; Jennifer Walters; Selvala, Heart of the Wilds; Sigarda, Font of Blessings
+[2391.2] P2: Talon Gates of Madara (282) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (282)] / Select up t… -> #339 [Emperor of Bones]
+[2392.3] P1 -> pass
+[2395.5] P2 -> pass
+[2400.7] P3 -> #388.0 [Activate Sylvan Safekeeper] #339 [Emperor of Bones] #379 [Savannah]
+[2401.8] P0 -> yield
+[2403.3] P1 -> pass
+[2411.8] P2 -> pass
+[2412.9] P1 -> pass
+[2416.9] P2 -> pass pass
+[2421.0] P3 -> pass
+[2422.1] P1 -> pass
+[2425.2] P3 -> pass
+[2426.3] P1 -> pass
+[2430.4] P2 -> #282.m0 [Talon Gates of Madara] pass
+[2433.1] P3 -> pass
+[2434.3] P1 -> pass
+[2437.5] P2: Use triggered ability of Ambrosia Whiteheart (203)? / Triggered by: Ambrosia Whiteheart (203) -> ok [Yes] #282 [Talon Gates of Madara]
+[2438.6] P1 -> pass
+[2438.7] P2 HAND: Wild Growth; Toph, the Blind Bandit; Jennifer Walters; Selvala, Heart of the Wilds; Sigarda, Font of Blessings; Talon Gates of Madara
+[2441.9] P2 -> #282.0 [Activate Talon Gates of Madara] ok
+[2444.7] P3 -> pass
+[2445.9] P0 -> yield
+[2447.2] P1 -> pass
+[2447.3] P2 HAND: Wild Growth; Toph, the Blind Bandit; Jennifer Walters; Selvala, Heart of the Wilds; Sigarda, Font of Blessings
+[2450.3] P2: Talon Gates of Madara (282) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (282)] / Select up t… -> #336 [Eidolon of Rhetoric]
+[2451.4] P1 -> pass
+[2455.5] P2 -> pass pass
+[2496.5] P3 REASON: Not shrouding Eidolon: Sisay can loop Talon Gates via Emiel+Ambrosia infinitely and I have only 3 lands to sacrifice. Saving them for Safekeeper, the adapt mana, and Linvala at Kinnan's end step.
+[2496.8] P3 -> pass
+[2498.0] P1 -> pass
+[2501.3] P3 -> pass
+[2502.4] P1 -> pass
+[2536.0] P2 -> #240.m0 [Gaea's Cradle] #274.0 [Sigarda, Font of Blessings] #216.m1 [Brushland] w
+[2539.6] P2: Sigarda, Font of Blessings - Creature 4 / 4 / Pay Mana Cost: {2}{G} -> ok [pay automatically with your floating mana]
+[2544.2] P3 -> pass
+[2545.3] P0 -> yield
+[2546.4] P1 -> pass
+[2546.4] P2 HAND: Wild Growth; Toph, the Blind Bandit; Jennifer Walters; Selvala, Heart of the Wilds
+[2551.3] P2: Select order for simultaneous abilities [first in your list = Resolve first] -> ok #288.0 [Toph, the Blind Bandit] ok
+[2552.4] P1 -> pass
+[2565.1] P3 -> pass
+[2566.5] P0 -> yield
+[2568.1] P1 -> pass
+[2568.1] P2 HAND: Wild Growth; Jennifer Walters; Selvala, Heart of the Wilds
+[2575.1] P2: Select order for simultaneous abilities [first in your list = Resolve first] -> ok
+[2579.0] P2: Toph, the Blind Bandit (288) - When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 coun… -> #237 [Forest]
+[2582.0] P2: Toph, the Blind Bandit (288) - When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 coun… -> #240 [Gaea's Cradle]
+[2583.2] P1 -> pass
+[2587.5] P2 -> #248.0 [Cast Jennifer Walters] #282.m1 [Talon Gates of Madara] w
+[2591.8] P2: Talon Gates of Madara (282) - {1}, {T}: Add one mana of any color. / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[2594.7] P2: Jennifer Walters - Creature 2 / 3 / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[2598.7] P3 -> pass
+[2600.0] P0 -> yield
+[2601.9] P1 -> pass
+[2603.1] P1 -> pass
+[2603.2] P2 HAND: Wild Growth; Selvala, Heart of the Wilds
+[2612.8] P2 -> #230.0 [Activate Emiel the Blessed] #293 [Voyaging Satyr] ok
+[2615.6] P3 -> pass
+[2616.8] P0 -> yield
+[2619.5] P1 -> pass
+[2622.7] P2: Select order for simultaneous abilities [first in your list = Resolve first] -> ok #293.0 [Voyaging Satyr] #240 [Gaea's Cradle] #240.m0 [Gaea's Cradle]
+[2623.8] P1 -> pass
+[2623.9] P2 !! '#240.m0' is not an available action now.
+[2628.4] P2 -> pass #240.m0 [Gaea's Cradle]
+[2632.2] P3 -> pass pass pass pass
+[2633.2] P0 -> yield
+[2634.3] P1 -> pass
+[2635.4] P1 -> pass
+[2640.2] P2 -> loop 25 until g:200 #230.0 [Emiel the Blessed] #293 [Voyaging Satyr] ok ok #293.0 [Voyaging Satyr] #240 [Gaea's Cradle] pass #240.m0 [Gaea's Cradle]
+[2640.3] P3 !! An opponent acted, so the rest of your sequence was dropped: pass pass pass
+[2646.4] P3 -> ignore
+[2647.6] P0 -> yield
+[2649.5] P1 -> pass
+[2650.6] P1 -> pass
+[2654.2] P3 -> ignore
+[2655.3] P0 -> yield
+[2656.4] P1 -> pass
+[2657.5] P1 -> pass
+[2660.6] P3 -> resolve
+[2661.9] P1 -> pass
+[2661.9] P2 !! LOOP paused in repetition 1: your answers for one repetition do not cover this question. Answer it and the loop goes on, or send endloop to stop the loop here.
+[2666.7] P2: Emiel the Blessed (230) -  / Pay Mana Cost: {G/W} -> cancel [do not pay]
+[2667.7] P1 -> pass
+[2668.9] P1 -> pass
+[2670.1] P0 -> yield
+[2671.2] P1 -> pass
+[2673.0] P1 -> pass
+[2674.0] P0 -> yield
+[2675.3] P1 -> pass
+[2677.4] P1 -> pass
+[2678.6] P1 -> pass
+[2678.6] P2 !! LOOP paused in repetition 2: your answers for one repetition do not cover this question. Answer it and the loop goes on, or send endloop to stop the loop here.
+[2687.5] P2: Emiel the Blessed (230) -  / Pay Mana Cost: {G/W} -> cancel [do not pay] endloop
+[2688.7] P1 -> pass
+[2690.0] P1 -> pass
+[2690.0] LOOP by P2 ended after 1 complete repetitions: 'endloop' was not available.
+[2697.7] P2 -> loop 25 until g:200 #230.0 [Emiel the Blessed] #293 [Voyaging Satyr] ok ok #293.0 [Voyaging Satyr] #240 [Gaea's Cradle] pass cancel #240.m0 [Gaea's Cradle]
+[2699.1] P0 -> yield
+[2700.7] P1 -> pass
+[2701.8] P1 -> pass
+[2703.0] P0 -> yield
+[2704.2] P1 -> pass
+[2705.3] P1 -> pass
+[2706.6] P1 -> resolve
+[2708.0] P0 -> yield
+[2709.2] P1 -> pass
+[2710.4] P1 -> pass
+[2712.1] P0 -> yield
+[2713.2] P1 -> pass
+[2714.8] P1 -> pass
+[2716.0] P1 -> pass
+[2717.1] P1 -> pass
+[2718.3] P1 -> pass
+[2719.8] P0: P2 Sisay demonstrates a loop and proposes a shortcut. -> agree
+[2720.0] P1: P2 Sisay demonstrates a loop and proposes a shortcut. -> agree
+[2722.2] P3: P2 Sisay demonstrates a loop and proposes a shortcut. -> agree
+[2722.2] LOOP P2 proposed until g:200 max 25: #230.0 #293 ok ok #293.0 #240 pass cancel #240.m0 | everyone agreed
+[2729.7] LOOP by P2 ended after 22 complete repetitions: the goal g:200 is reached. (7544 ms)
+[2763.4] P2 -> loop 60 until g:600 #230.0 [Emiel the Blessed] #293 [Voyaging Satyr] ok ok #293.0 [Voyaging Satyr] #240 [Gaea's Cradle] pass cancel #240.m0 [Gaea's Cradle]
+[2765.0] P0 -> yield
+[2766.7] P1 -> pass
+[2767.9] P1 -> pass
+[2769.0] P0 -> yield
+[2770.3] P1 -> pass
+[2771.9] P1 -> pass
+[2773.0] P1 -> resolve
+[2774.3] P0 -> yield
+[2794.4] P1 -> resolve
+[2795.6] P0 -> yield
+[2796.9] P1 -> resolve
+[2798.2] P0: P2 Sisay demonstrates a loop and proposes a shortcut. -> agree
+[2799.0] P1: P2 Sisay demonstrates a loop and proposes a shortcut. -> agree
+[2801.0] P3: P2 Sisay demonstrates a loop and proposes a shortcut. -> agree
+[2801.0] LOOP P2 proposed until g:600 max 60: #230.0 #293 ok ok #293.0 #240 pass cancel #240.m0 | everyone agreed
+[2818.9] LOOP by P2 ended after 50 complete repetitions: the goal g:600 is reached. (17935 ms)
+[2825.9] P2 -> #230.0 [Activate Emiel the Blessed] #288 [Toph, the Blind Bandit] ok
+[2827.4] P0 -> yield
+[2828.4] P1 -> resolve
+[2833.9] P2: Toph, the Blind Bandit (288) - When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 coun… -> #216 [Brushland]
+[2840.3] P2: Toph, the Blind Bandit (288) - When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 coun… -> #225 [Eiganjo, Seat of the Empire] pass pass
+[2841.2] P2 !! 'pass' is not a usable mana source. Use one of the listed codes, such as #12 or #12.m1.
+[2845.7] P2: Emiel the Blessed (230) -  / Pay Mana Cost: {G/W} -> cancel [do not pay]
+[2858.8] P2 -> pass
+[2863.4] P2: Emiel the Blessed (230) -  / Pay Mana Cost: {G/W} -> cancel [do not pay] pass pass pass pass
+[2879.2] P2 -> loop 9 #230.0 [Emiel the Blessed] #288 [Toph, the Blind Bandit] ok #237 [Forest] #216 [Brushland] pass cancel pass cancel pass pass pass pass
+[2880.5] P0 -> yield
+[2881.8] P1 -> resolve
+[2883.6] P0 -> yield
+[2885.2] P1 -> resolve
+[2886.7] P0: P2 Sisay demonstrates a loop and proposes a shortcut. -> agree
+[2887.0] P1: P2 Sisay demonstrates a loop and proposes a shortcut. -> agree
+[2892.2] P3: P2 Sisay demonstrates a loop and proposes a shortcut. -> agree
+[2892.2] LOOP P2 proposed max 9: #230.0 #288 ok #237 #216 pass cancel pass cancel pass pass pass pass | everyone agreed
+[2895.9] LOOP by P2 ended after 9 complete repetitions: all repetitions are done. (3722 ms)
+[2899.7] P2 -> loop 9 #230.0 [Emiel the Blessed] #288 [Toph, the Blind Bandit] ok #216 [Brushland] #225 [Eiganjo, Seat of the Empire] pass cancel pass cancel pass pass pass pass
+[2901.7] P0 -> yield
+[2903.1] P1 -> resolve
+[2904.7] P0 -> yield
+[2906.1] P1 -> resolve
+[2907.8] P1: P2 Sisay demonstrates a loop and proposes a shortcut. -> agree
+[2908.0] P0: P2 Sisay demonstrates a loop and proposes a shortcut. -> agree
+[2910.4] P3: P2 Sisay demonstrates a loop and proposes a shortcut. -> agree
+[2910.4] LOOP P2 proposed max 9: #230.0 #288 ok #216 #225 pass cancel pass cancel pass pass pass pass | everyone agreed
+[2914.1] LOOP by P2 ended after 9 complete repetitions: all repetitions are done. (3640 ms)
+[2920.6] P2 -> loop 8 #230.0 [Emiel the Blessed] #288 [Toph, the Blind Bandit] ok #225 [Eiganjo, Seat of the Empire] #240 [Gaea's Cradle] pass cancel pass cancel pass pass pass pass
+[2922.0] P0 -> yield
+[2923.4] P1 -> resolve
+[2925.1] P0 -> yield
+[2926.6] P1 -> resolve
+[2928.0] P1: P2 Sisay demonstrates a loop and proposes a shortcut. -> agree
+[2928.3] P0: P2 Sisay demonstrates a loop and proposes a shortcut. -> agree
+[2930.9] P3: P2 Sisay demonstrates a loop and proposes a shortcut. -> agree
+[2930.9] LOOP P2 proposed max 8: #230.0 #288 ok #225 #240 pass cancel pass cancel pass pass pass pass | everyone agreed
+[2934.2] LOOP by P2 ended after 8 complete repetitions: all repetitions are done. (3275 ms)
+[2939.6] P2 -> loop 6 #230.0 [Emiel the Blessed] #288 [Toph, the Blind Bandit] ok #240 [Gaea's Cradle] #240 [Gaea's Cradle] pass cancel pass cancel pass pass pass pass
+[2940.8] P0 -> yield
+[2942.4] P1 -> resolve
+[2944.1] P0 -> yield
+[2945.1] P1 -> resolve
+[2946.6] P1: P2 Sisay demonstrates a loop and proposes a shortcut. -> agree
+[2946.8] P0: P2 Sisay demonstrates a loop and proposes a shortcut. -> agree
+[2948.5] P3: P2 Sisay demonstrates a loop and proposes a shortcut. -> agree
+[2948.5] LOOP P2 proposed max 6: #230.0 #288 ok #240 #240 pass cancel pass cancel pass pass pass pass | everyone agreed
+[2950.6] LOOP by P2 ended after 6 complete repetitions: all repetitions are done. (2126 ms)
+[2957.5] P2 -> loop 3 #230.0 [Emiel the Blessed] #288 [Toph, the Blind Bandit] ok #237 [Forest] #237 [Forest] pass cancel pass cancel pass pass pass pass
+[2958.7] P0 -> yield
+[2959.7] P1 -> resolve
+[2961.6] P0 -> yield
+[2963.2] P1 -> resolve
+[2964.5] P1: P2 Sisay demonstrates a loop and proposes a shortcut. -> agree
+[2964.8] P0: P2 Sisay demonstrates a loop and proposes a shortcut. -> agree
+[2966.7] P3: P2 Sisay demonstrates a loop and proposes a shortcut. -> agree
+[2966.7] LOOP P2 proposed max 3: #230.0 #288 ok #237 #237 pass cancel pass cancel pass pass pass pass | everyone agreed
+[2967.5] LOOP by P2 ended after 3 complete repetitions: all repetitions are done. (735 ms)
+[2971.1] P2 -> #230.0 [Activate Emiel the Blessed] #203 [Ambrosia Whiteheart] ok
+[2972.3] P0 -> yield
+[2973.3] P1 -> resolve
+[2979.6] P2 -> pass ok #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok
+[2982.7] P3 -> pass
+[2984.0] P0 -> yield
+[2985.1] P1 -> resolve
+[2989.1] P2: Talon Gates of Madara (282) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (282)] / Select up t… -> #388 [Sylvan Safekeeper] pass
+[3007.2] P3 -> pass
+[3013.8] P2 -> pass
+[3017.1] P3 -> pass
+[3025.8] P2 -> pass ok #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok #361 [Marvin, Murderous Mimic] pass pass
+[3025.9] P2 !! '#361' is not an available action now. Dropped the rest of your sequence: pass pass
+[3025.9] P2 HAND: Wild Growth; Selvala, Heart of the Wilds; Talon Gates of Madara
+[3032.9] P2 -> pass
+[3034.8] P0 -> yield
+[3035.8] P1 -> resolve
+[3035.9] P2 HAND: Wild Growth; Selvala, Heart of the Wilds
+[3082.7] P2: Talon Gates of Madara (282) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (282)] / Select up t… -> #361 [Marvin, Murderous Mimic] pass pass
+[3086.9] P2 -> #230.0 [Activate Emiel the Blessed] #203 [Ambrosia Whiteheart] ok pass ok #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok pass
+[3088.5] P0 -> yield
+[3090.3] P1 -> resolve
+[3091.1] P2 !! #282 is not one of the choices. Dropped the rest of your sequence: #282.0 ok pass
+[3095.8] P2: Use triggered ability of Ambrosia Whiteheart (203)? / Triggered by: Ambrosia Whiteheart (203) -> ok [Yes]
+[3099.4] P2: Ambrosia Whiteheart (203) / Select a card from your battlefield -> #282 [Talon Gates of Madara]
+[3099.4] P2 HAND: Wild Growth; Selvala, Heart of the Wilds; Talon Gates of Madara
+[3104.6] P2 -> #282.0 [Activate Talon Gates of Madara] ok
+[3105.9] P0 -> yield
+[3106.9] P1 -> resolve
+[3107.0] P2 HAND: Wild Growth; Selvala, Heart of the Wilds
+[3112.2] P2: Talon Gates of Madara (282) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (282)] / Select up t… -> #403 [Tayam, Luminous Enigma] pass pass
+[3116.9] P2 -> pass ok #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok #319 [Breena, the Demagogue] pass pass
+[3117.0] P2 !! '#319' is not an available action now. Dropped the rest of your sequence: pass pass
+[3117.0] P2 HAND: Wild Growth; Selvala, Heart of the Wilds; Talon Gates of Madara
+[3120.4] P2 -> pass #319 [Breena, the Demagogue] pass pass
+[3121.8] P0 -> yield
+[3123.3] P1 -> resolve
+[3123.5] P2 HAND: Wild Growth; Selvala, Heart of the Wilds
+[3135.1] P2 -> #230.0 [Activate Emiel the Blessed] #203 [Ambrosia Whiteheart] ok
+[3136.3] P0 -> yield
+[3137.8] P1 -> resolve
+[3144.3] P2 -> pass ok #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok
+[3145.7] P0 -> yield
+[3147.7] P1 -> resolve
+[3153.3] P2: Talon Gates of Madara (282) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (282)] / Select up t… -> #398 [White Plume Adventurer] pass pass pass ok #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok pass #334 [Dryad Arbor] pass pass
+[3155.2] P0 -> yield
+[3156.2] P1 -> resolve
+[3161.1] P2 -> #230.0 [Activate Emiel the Blessed] #203 [Ambrosia Whiteheart] ok pass ok #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok #100 [Yuriko, the Tiger's Shadow] pass pass pass ok #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok pass #62 [Orcish Bowmasters] pass pass
+[3162.4] P0 -> yield
+[3164.0] P1 -> resolve
+[3164.9] P2 !! #282 is not one of the choices. Dropped the rest of your sequence: #282.0 ok #100 pass pass pass ok #282 #282.0 ok pass #62 pass pass
+[3171.4] P2: Use triggered ability of Ambrosia Whiteheart (203)? / Triggered by: Ambrosia Whiteheart (203) -> ok [Yes] #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok #100 [Yuriko, the Tiger's Shadow] pass pass pass ok #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok pass #62 [Orcish Bowmasters] pass pass
+[3171.5] P2 !! '#100' is not an available action now. Dropped the rest of your sequence: pass pass pass ok #282 #282.0 ok pass #62 pass pass
+[3171.5] P2 HAND: Wild Growth; Selvala, Heart of the Wilds; Talon Gates of Madara
+[3177.1] P2 -> pass #100 [Yuriko, the Tiger's Shadow] pass pass
+[3178.4] P0 -> yield
+[3180.1] P1 -> resolve
+[3181.5] P0 -> yield
+[3181.7] P2 HAND: Wild Growth; Selvala, Heart of the Wilds
+[3186.4] P2 -> pass ok #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok
+[3188.3] P0 -> yield
+[3190.1] P1 -> resolve
+[3194.2] P2: Talon Gates of Madara (282) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (282)] / Select up t… -> #62 [Orcish Bowmasters] pass pass
+[3195.6] P0 -> yield
+[3200.3] P2 -> #230.0 [Activate Emiel the Blessed] #203 [Ambrosia Whiteheart] ok
+[3201.8] P0 -> yield
+[3203.4] P1 -> resolve
+[3206.2] P2 -> pass ok #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok
+[3207.7] P0 -> yield
+[3209.4] P1 -> resolve
+[3216.5] P2: Talon Gates of Madara (282) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (282)] / Select up t… -> #406 [Orc Army Token] pass pass pass ok #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok
+[3220.2] TALK P0 Yuriko opens a conversation (P1's turn 7, Upkeep step, Ambrosia Whiteheart on the stack).
+[3220.2] TALK P0 Yuriko: "Sisay's loop has run for many repetitions and I have no answer to it. I propose a draw to stop a game that is decided. If you refuse, I keep playing."
+[3220.2] TALK P0 PROPOSES A DRAW. It needs a yes from every player in the match, those knocked out included: P1, P2, P3.
+[3226.6] P3 REASON: Agree to draw: Sisay has infinite mana and phased out almost all my blockers; I have no outs. A draw (1 point) beats a sure loss.
+[3227.0] TALK P1 Kinnan: "Agreed. Sisay has an unanswered infinite-mana engine and I have no way to stop it, so a draw is better for me than a loss."
+[3227.0] TALK P1 AGREES to P0's proposal of a draw.
+[3227.0] TALK P2 Sisay: "No draw. I'm playing it out."
+[3227.0] TALK P2 REFUSES P0's proposal of a draw.
+[3227.0] TALK P3 Tayam: "Agreed."
+[3227.0] TALK P3 AGREES to P0's proposal of a draw.
+[3227.0] TALK NO DEAL: P0's proposal of a draw fails, because P2 did not agree. The game goes on.
+[3231.1] TALK The conversation ends (nobody has more to say). P0 now has to decide.
+[3232.2] P0 -> yield
+[3233.9] P1 -> resolve
+[3234.9] P2 !! #282 is not one of the choices. Dropped the rest of your sequence: #282.0 ok
+[3238.1] P2: Use triggered ability of Ambrosia Whiteheart (203)? / Triggered by: Ambrosia Whiteheart (203) -> ok [Yes] #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok
+[3240.0] P0 -> yield
+[3241.6] P1 -> resolve
+[3245.0] P2: Talon Gates of Madara (282) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (282)] / Select up t… -> #98 [Wonder] pass pass
+[3246.4] P0 -> yield
+[3251.0] P2 -> #230.0 [Activate Emiel the Blessed] #203 [Ambrosia Whiteheart] ok pass ok #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok
+[3253.0] P0 -> yield
+[3254.7] P1 -> resolve
+[3255.6] P2 !! #282 is not one of the choices. Dropped the rest of your sequence: #282.0 ok
+[3258.8] P2: Use triggered ability of Ambrosia Whiteheart (203)? / Triggered by: Ambrosia Whiteheart (203) -> ok [Yes] #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok
+[3277.1] P0 REASON: Opponent Sisay is resolving Ambrosia/Emiel/Talon Gates triggers during P1 upkeep. I have no interaction in hand that answers this board (Lotus Petal, City of Brass), so I am passing priority with yield to keep the game moving.
+[3277.3] P0 -> yield
+[3278.3] P1 -> resolve
+[3281.0] P2: Talon Gates of Madara (282) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (282)] / Select up t… -> #3 [Boggart Trawler] pass pass
+[3282.1] P0 -> yield
+[3287.2] P2 -> pass ok #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok
+[3288.4] P0 -> yield
+[3289.4] P1 -> resolve
+[3293.7] P2: Talon Gates of Madara (282) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (282)] / Select up t… -> #152 [Knacksaw Clique] pass pass
+[3295.5] P1 -> resolve
+[3298.8] P2 -> #230.0 [Activate Emiel the Blessed] #203 [Ambrosia Whiteheart] ok
+[3300.0] P0 -> yield
+[3301.8] P1 -> resolve
+[3305.1] P2 -> pass ok #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok
+[3306.2] P0 -> yield
+[3307.7] P1 -> resolve
+[3312.9] P2: Talon Gates of Madara (282) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (282)] / Select up t… -> #183 [Spellskite] pass pass
+[3314.8] P1 -> resolve
+[3317.5] P2 -> pass ok #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok
+[3318.7] P0 -> yield
+[3320.0] P1 -> resolve
+[3325.4] P2: Talon Gates of Madara (282) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (282)] / Select up t… -> #155 [Loam Dryad] pass pass
+[3326.4] P1 -> resolve
+[3331.6] P2 -> #230.0 [Activate Emiel the Blessed] #203 [Ambrosia Whiteheart] ok
+[3332.6] P0 -> yield
+[3333.9] P1 -> resolve
+[3339.2] P2 -> pass ok #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok
+[3340.4] P0 -> yield
+[3342.0] P1 -> resolve
+[3347.0] P2: Talon Gates of Madara (282) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (282)] / Select up t… -> #140 [Fyndhorn Elves] pass pass
+[3348.1] P1 -> resolve
+[3351.2] P2 -> pass ok #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok
+[3352.5] P0 -> yield
+[3353.6] P1 -> resolve
+[3357.1] P2: Talon Gates of Madara (282) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (282)] / Select up t… -> #108 [Birds of Paradise] pass pass
+[3358.6] P1 -> resolve
+[3373.0] P2 -> #230.0 [Activate Emiel the Blessed] #203 [Ambrosia Whiteheart] ok
+[3374.1] P0 -> yield
+[3375.1] P1 -> resolve
+[3378.0] P2 -> pass ok #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok
+[3379.2] P0 -> yield
+[3381.1] P1 -> resolve
+[3385.4] P2: Talon Gates of Madara (282) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (282)] / Select up t… -> #354 [Incubation Druid] pass pass
+[3388.9] P2 -> pass ok #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok
+[3390.1] P0 -> yield
+[3391.9] P1 -> resolve
+[3394.6] P2: Talon Gates of Madara (282) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (282)] / Select up t… -> #308 [Avacyn's Pilgrim] pass pass
+[3401.6] P2 -> #230.0 [Activate Emiel the Blessed] #203 [Ambrosia Whiteheart] ok
+[3402.7] P0 -> yield
+[3404.5] P1 -> resolve
+[3409.6] P2 -> pass ok #282 [Talon Gates of Madara] #282.0 [Talon Gates of Madara] ok
+[3412.2] P0 -> nextturn
+[3413.5] P1 -> resolve
+[3418.6] P2: Talon Gates of Madara (282) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (282)] / Select up t… -> #337 [Elves of Deep Shadow] pass pass
+[3425.7] P2 -> pass ok #282 [Talon Gates of Madara]
+[3425.8] P2 HAND: Wild Growth; Selvala, Heart of the Wilds; Talon Gates of Madara
+[3432.3] P2 REASON: All opposing creatures except shrouded Emperor are phased out until their controllers' next untap (after my turn). Keeping Talon Gates in hand to phase out Emperor or Linvala on my turn. Now resolving the stack and passing to my turn 8 for lethal attacks.
+[3432.7] P2 -> resolve
+[3439.0] P2: Emiel the Blessed (230) -  / Pay Mana Cost: {G/W} -> ok [pay automatically with your floating mana] ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok
+[3447.7] P2: Emiel the Blessed (230) -  / Pay Mana Cost: {G/W} -> ok [pay automatically with your floating mana] ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok ok
+[3451.2] P1 -> pass
+[3459.2] P2 -> yield
+[3459.4] P1 HAND: Nature's Rhythm; Deadeye Navigator; Arcane Signet; Riptide Shapeshifter
+[3462.5] P1 REASON: Turn 7 main phase. Sisay has infinite mana and a huge board of phasing/animated threats; I have 19 life, no creatures except none (Elves, Dryad, Birds, Spellskite, Clique all gone). Only 2 mana available (Forest, Island). Casting Arcane Signet as the only castable play to start ramp; the game is effectively lost unless Sisay stops.
+[3462.6] P1 -> #103.0 [Cast Arcane Signet] ok
+[3466.5] P2 -> yield
+[3466.6] P1 HAND: Nature's Rhythm; Deadeye Navigator; Riptide Shapeshifter
+[3468.2] P1 -> yield
+[3477.4] P2 -> #282.0 [Activate Talon Gates of Madara] #271 [Seedborn Muse] #302 [Captain Sisay] #273.m0 [Shang-Chi, Master of Kung Fu]
+[3481.9] P2: Select Mana to Produce -> g
+[3487.0] P2: Talon Gates of Madara (282) - {4}: Put Talon Gates of Madara from your hand onto the battlefield. / Pay Mana Cost: {2} -> g g
+[3490.6] P2: Talon Gates of Madara (282) - {4}: Put Talon Gates of Madara from your hand onto the battlefield. / Pay Mana Cost: {2} -> ok [pay automatically using [Ambrosia Whiteheart#203, Gandalf the White#241]]
+[3492.3] P1 -> resolve
+[3492.4] P2 HAND: Wild Growth; Selvala, Heart of the Wilds
+[3495.2] P2: Talon Gates of Madara (282) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (282)] / Select up t… -> #339 [Emperor of Bones] pass
+[3496.5] P1 -> resolve
+[3501.3] P2 -> pass
+[3505.3] P2 -> pass
+[3505.6] P2 HAND: Wild Growth; Selvala, Heart of the Wilds; Marvin, Murderous Mimic
+[3511.3] P2 REASON: Win attempt: every opposing creature is phased out and Jennifer stops opponents casting spells on my turn. Attacking: Forest 32 and Ashaya at Kinnan (19), Brushland 38 at Yuriko (36), Toph 154, Cradle 42 and Eiganjo 36 at Tayam (33), with the others spread out.
+[3511.6] P2 -> pass
+[3518.1] P2: Select creatures to attack P3 Tayam or select player/card you wish to attack. -> p3 [Tayam] #288 [Toph, the Blind Bandit] #240 [Gaea's Cradle] #274 [Sigarda, Font of Blessings] p0 [Yuriko] #216 [Brushland] #225 [Eiganjo, Seat of the Empire] #230 [Emiel the Blessed] p1 [Kinnan] #237 [Forest] #207 [Ashaya, Soul of the Wild] #248 [Jennifer Walters] ok
+[3520.1] P1 -> resolve
+[3520.1] P1 !! The stack is already empty. Use pass or yield to move on.
+[3521.0] P1 -> resolve
+[3521.1] P1 !! The stack is already empty. Use pass or yield to move on.
+[3522.8] P1 -> pass
+[3527.4] P2 -> pass
+[3527.8] GAME OVER Winner: P2 Sisay Turn 7.
+P0 Yuriko has lost because life total reached 0
+P1 Kinnan has lost because life total reached 0
+P2 Sisay has won because all opponents have lost
+P3 Tayam has lost because life total reached 0
+OUTCOME P0 Yuriko: loss
+OUTCOME P1 Kinnan: loss
+OUTCOME P2 Sisay: win
+OUTCOME P3 Tayam: loss
+
+P0 Yuriko: decisions 156, tokens executed 178, timeouts 0
+P1 Kinnan: decisions 239, tokens executed 262, timeouts 0
+P2 Sisay: decisions 209, tokens executed 1246, timeouts 0
+P3 Tayam: decisions 158, tokens executed 221, timeouts 0
+

@@ -1,0 +1,1230 @@
+MULLIGAN: P0 Yuriko has mulliganed down to 7 cards.
+MULLIGAN: P1 Tayam has mulliganed down to 7 cards.
+MULLIGAN: P3 Yuriko has mulliganed down to 7 cards.
+MULLIGAN: P0 Yuriko has kept a hand of 7 cards
+MULLIGAN: P1 Tayam has kept a hand of 7 cards
+MULLIGAN: P2 RogThras has kept a hand of 7 cards
+MULLIGAN: P3 Yuriko has kept a hand of 7 cards
+TURN: Turn 1 (P0 Yuriko)
+PHASE: P0 Yuriko's Main phase, precombat
+LAND: P0 Yuriko played City of Brass (7)
+LAND: City of Brass (7) picked {U}
+LAND: City of Brass (7) picked {U}
+LAND: City of Brass (7) picked {U}
+MANA: City of Brass (7) - {T}: Add one mana of any color.
+STACK_ADD: P0 Yuriko cast Mausoleum Wanderer
+STACK_ADD: P0 Yuriko triggered City of Brass
+DAMAGE: City of Brass (7) deals 1 non-combat damage to P0 Yuriko.
+LIFE: Life: P0 Yuriko 40 > 39
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (7)]
+STACK_RESOLVE: Mausoleum Wanderer - Creature 1 / 1
+TURN: Turn 1 (P1 Tayam)
+PHASE: P1 Tayam's Main phase, precombat
+LIFE: Life: P1 Tayam 40 > 38
+EFFECT_REPLACED: As Temple Garden enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: P1 Tayam played Temple Garden (188)
+MANA: Temple Garden (188) - {T}: Add {G}.
+STACK_ADD: P1 Tayam cast Elves of Deep Shadow
+STACK_RESOLVE: Elves of Deep Shadow - Creature 1 / 1
+TURN: Turn 1 (P2 RogThras)
+PHASE: P2 RogThras' Main phase, precombat
+LAND: P2 RogThras played Dryad Arbor (224)
+STACK_ADD: P2 RogThras cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 1 (P3 Yuriko)
+PHASE: P3 Yuriko's Main phase, precombat
+LAND: P3 Yuriko played Polluted Delta (368)
+LIFE: Life: P3 Yuriko 40 > 39
+ZONE_CHANGE: Polluted Delta (368) was put into Graveyard from Battlefield.
+STACK_ADD: P3 Yuriko activated Polluted Delta
+STACK_RESOLVE: Polluted Delta (368) - P3 Yuriko searches their library for an Island or Swamp card, puts it onto the battlefield, then shuffles.
+STACK_ADD: P3 Yuriko cast Chrome Mox
+STACK_RESOLVE: Chrome Mox
+STACK_ADD: P3 Yuriko triggered Chrome Mox
+STACK_RESOLVE: Imprint — When Chrome Mox enters, you may exile a nonartifact, nonland card from your hand. [Zone Changer: Chrome Mox (309)]
+MANA: Chrome Mox (309) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Swamp (390) - {T}: Add {B}.
+STACK_ADD: P3 Yuriko cast Silver-Fur Master
+STACK_RESOLVE: Silver-Fur Master - Creature 2 / 2
+TURN: Turn 2 (P0 Yuriko)
+PHASE: P0 Yuriko's Main phase, precombat
+LIFE: Life: P0 Yuriko 39 > 36
+EFFECT_REPLACED: As Sea Gate, Reborn enters, you may pay 3 life. If you don't, it enters tapped.
+LAND: P0 Yuriko played Sea Gate, Reborn (72)
+PHASE: P0 Yuriko's Declare Attackers Step
+COMBAT: P0 Yuriko assigned Mausoleum Wanderer (49) to attack P2 RogThras.
+PHASE: P0 Yuriko's Declare Blockers Step
+COMBAT: P2 RogThras didn't block Mausoleum Wanderer (49).
+LAND: City of Brass (7) picked {B}
+LAND: City of Brass (7) picked {B}
+LAND: City of Brass (7) picked {B}
+MANA: City of Brass (7) - {T}: Add one mana of any color.
+MANA: Sea Gate, Reborn (72) - {T}: Add {U}.
+STACK_ADD: P0 Yuriko activated Yuriko, the Tiger's Shadow
+STACK_ADD: P0 Yuriko triggered City of Brass
+DAMAGE: City of Brass (7) deals 1 non-combat damage to P0 Yuriko.
+LIFE: Life: P0 Yuriko 36 > 35
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (7)]
+STACK_RESOLVE: Yuriko, the Tiger's Shadow (100) - Put Yuriko, the Tiger's Shadow (100) onto the battlefield.
+PHASE: P0 Yuriko's Combat Damage Step
+DAMAGE: Yuriko, the Tiger's Shadow (100) deals 1 combat damage to P2 RogThras.
+LIFE: Life: P2 RogThras 40 > 39
+STACK_ADD: P0 Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: P1 Tayam 38 > 34
+LIFE: Life: P2 RogThras 39 > 35
+LIFE: Life: P3 Yuriko 39 > 35
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, the Tiger's Shadow (100), Damaged: P2 RogThras, Amount: 1]
+PHASE: P0 Yuriko's Cleanup step
+DISCARD: P0 Yuriko discards Gush (37).
+TURN: Turn 2 (P1 Tayam)
+PHASE: P1 Tayam's Main phase, precombat
+LAND: P1 Tayam played City of Brass (123)
+MANA: Temple Garden (188) - {T}: Add {G}.
+LAND: City of Brass (123) picked {W}
+LAND: City of Brass (123) picked {W}
+LAND: City of Brass (123) picked {W}
+MANA: City of Brass (123) - {T}: Add one mana of any color.
+DAMAGE: Elves of Deep Shadow (135) deals 1 non-combat damage to P1 Tayam.
+LIFE: Life: P1 Tayam 34 > 33
+MANA: Elves of Deep Shadow (135) - {T}: Add {B}. Elves of Deep Shadow deals 1 damage to you.
+STACK_ADD: P1 Tayam cast Faeburrow Elder
+STACK_ADD: P1 Tayam triggered City of Brass
+DAMAGE: City of Brass (123) deals 1 non-combat damage to P1 Tayam.
+LIFE: Life: P1 Tayam 33 > 32
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (123)]
+STACK_RESOLVE: Faeburrow Elder - Creature 0 / 0
+TURN: Turn 2 (P2 RogThras)
+PHASE: P2 RogThras' Main phase, precombat
+LAND: P2 RogThras played Gaea's Cradle (240)
+MANA: Gemstone Caverns (242) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+MANA: Dryad Arbor (224) - {T}: Add {G}.
+STACK_ADD: P2 RogThras cast Thrasios, Triton Hero
+STACK_RESOLVE: Thrasios, Triton Hero - Creature 1 / 3
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras cast Nature's Rhythm
+STACK_RESOLVE: Nature's Rhythm (264) - Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle. (X=1)
+TURN: Turn 2 (P3 Yuriko)
+PHASE: P3 Yuriko's Main phase, precombat
+LAND: P3 Yuriko played Otawara, Soaring City (367)
+PHASE: P3 Yuriko's Declare Attackers Step
+COMBAT: P3 Yuriko assigned Silver-Fur Master (379) to attack P2 RogThras.
+PHASE: P3 Yuriko's Declare Blockers Step
+COMBAT: P2 RogThras assigned Thrasios, Triton Hero (303) to block Silver-Fur Master (379).
+PHASE: P3 Yuriko's Combat Damage Step
+DAMAGE: Silver-Fur Master (379) deals 2 damage to Thrasios, Triton Hero (303).
+DAMAGE: Thrasios, Triton Hero (303) deals 1 damage to Silver-Fur Master (379).
+PHASE: P3 Yuriko's Main phase, postcombat
+MANA: Otawara, Soaring City (367) - {T}: Add {U}.
+MANA: Swamp (390) - {T}: Add {B}.
+MANA: Chrome Mox (309) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: P3 Yuriko cast Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Yuriko, the Tiger's Shadow - Creature 1 / 3
+TURN: Turn 3 (P0 Yuriko)
+PHASE: P0 Yuriko's Main phase, precombat
+MANA: Sea Gate, Reborn (72) - {T}: Add {U}.
+STACK_ADD: P0 Yuriko cast Grafdigger's Cage
+STACK_RESOLVE: Grafdigger's Cage
+LAND: City of Brass (7) picked {U}
+LAND: City of Brass (7) picked {U}
+LAND: City of Brass (7) picked {U}
+MANA: City of Brass (7) - {T}: Add one mana of any color.
+STACK_ADD: P0 Yuriko cast Mausoleum Wanderer
+STACK_ADD: P0 Yuriko triggered City of Brass
+DAMAGE: City of Brass (7) deals 1 non-combat damage to P0 Yuriko.
+LIFE: Life: P0 Yuriko 35 > 34
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (7)]
+STACK_RESOLVE: Mausoleum Wanderer - Creature 1 / 1
+TURN: Turn 3 (P1 Tayam)
+PHASE: P1 Tayam's Main phase, precombat
+MANA: Faeburrow Elder (141) - {T}: For each color among permanents you control, add one mana of that color.
+DAMAGE: Elves of Deep Shadow (135) deals 1 non-combat damage to P1 Tayam.
+LIFE: Life: P1 Tayam 32 > 31
+MANA: Elves of Deep Shadow (135) - {T}: Add {B}. Elves of Deep Shadow deals 1 damage to you.
+LAND: City of Brass (123) picked {G}
+LAND: City of Brass (123) picked {G}
+LAND: City of Brass (123) picked {G}
+MANA: City of Brass (123) - {T}: Add one mana of any color.
+STACK_ADD: P1 Tayam cast Tayam, Luminous Enigma
+STACK_ADD: P1 Tayam triggered City of Brass
+DAMAGE: City of Brass (123) deals 1 non-combat damage to P1 Tayam.
+LIFE: Life: P1 Tayam 31 > 30
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (123)]
+STACK_RESOLVE: Tayam, Luminous Enigma - Creature 3 / 3
+MANA: Temple Garden (188) - {T}: Add {W}.
+STACK_ADD: P1 Tayam cast Weathered Wayfarer
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Weathered Wayfarer - Creature 1 / 1
+TURN: Turn 3 (P2 RogThras)
+PHASE: P2 RogThras' Main phase, precombat
+LAND: P2 RogThras played Misty Rainforest (259)
+LIFE: Life: P2 RogThras 35 > 34
+ZONE_CHANGE: Misty Rainforest (259) was put into Graveyard from Battlefield.
+STACK_ADD: P2 RogThras activated Misty Rainforest
+STACK_RESOLVE: Misty Rainforest (259) - P2 RogThras searches their library for a Forest or Island card, puts it onto the battlefield, then shuffles.
+MANA: Tropical Island (292) - {T}: Add {U}.
+MANA: Gemstone Caverns (242) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_ADD: P2 RogThras cast Oboro Breezecaller
+STACK_RESOLVE: Oboro Breezecaller - Creature 1 / 1
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras activated Magus of the Candelabra targeting [Gaea's Cradle (240)]
+LIFE: Life: P3 Yuriko 35 > 31
+STACK_ADD: P3 Yuriko cast Snuff Out targeting [Oboro Breezecaller (265)]
+STACK_ADD: P2 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (240)]
+STACK_RESOLVE: Oboro Breezecaller (265) - Untap Gaea's Cradle (240).
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (240)]
+STACK_RESOLVE: Oboro Breezecaller (265) - Untap Gaea's Cradle (240).
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+STACK_ADD: P2 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (240)]
+STACK_RESOLVE: Oboro Breezecaller (265) - Untap Gaea's Cradle (240).
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+ZONE_CHANGE: Oboro Breezecaller (265) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Snuff Out (384) - Destroy Oboro Breezecaller (265). It can't be regenerated.
+STACK_RESOLVE: Magus of the Candelabra (252) - Untap Gaea's Cradle (240). (X=1)
+STACK_ADD: P2 RogThras cast Mox Amber
+STACK_RESOLVE: Mox Amber
+MANA: Dryad Arbor (224) - {T}: Add {G}.
+MANA: Mox Amber (261) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+STACK_ADD: P2 RogThras cast Formidable Speaker
+STACK_RESOLVE: Formidable Speaker - Creature 2 / 4
+STACK_ADD: P2 RogThras triggered Formidable Speaker
+DISCARD: P2 RogThras discards Gemstone Caverns (242).
+STACK_RESOLVE: When this creature enters, you may discard a card. If you do, search your library for a creature card, reveal it, put it into your hand, then shuffle. [Zone Changer: Formidable Speaker (239)]
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras cast Eternal Witness
+STACK_RESOLVE: Eternal Witness - Creature 2 / 1
+STACK_ADD: P2 RogThras triggered Eternal Witness targeting [Oboro Breezecaller (265)]
+STACK_RESOLVE: When Eternal Witness enters, you may return target card from your graveyard to your hand. (Targeting: [[Oboro Breezecaller (265)]]) [Zone Changer: Eternal Witness (229)]
+TURN: Turn 3 (P3 Yuriko)
+PHASE: P3 Yuriko's Main phase, precombat
+LAND: P3 Yuriko played Underground Sea (396)
+MANA: Otawara, Soaring City (367) - {T}: Add {U}.
+STACK_ADD: P3 Yuriko cast Mystical Tutor
+STACK_RESOLVE: Mystical Tutor (363) - P3 Yuriko searches their library for an instant or sorcery card, reveals it, puts it, then shuffles.
+TURN: Turn 4 (P0 Yuriko)
+PHASE: P0 Yuriko's Declare Attackers Step
+COMBAT: P0 Yuriko assigned Mausoleum Wanderer (49) to attack P2 RogThras.
+PHASE: P0 Yuriko's Declare Blockers Step
+COMBAT: P2 RogThras didn't block Mausoleum Wanderer (49).
+LAND: City of Brass (7) picked {B}
+LAND: City of Brass (7) picked {B}
+LAND: City of Brass (7) picked {B}
+MANA: City of Brass (7) - {T}: Add one mana of any color.
+MANA: Sea Gate, Reborn (72) - {T}: Add {U}.
+STACK_ADD: P0 Yuriko activated Silver-Fur Master
+STACK_ADD: P0 Yuriko triggered City of Brass
+DAMAGE: City of Brass (7) deals 1 non-combat damage to P0 Yuriko.
+LIFE: Life: P0 Yuriko 34 > 33
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (7)]
+STACK_RESOLVE: Silver-Fur Master (76) - P0 Yuriko puts Silver-Fur Master (76) from their hand onto the battlefield tapped and attacking.
+PHASE: P0 Yuriko's Combat Damage Step
+DAMAGE: Silver-Fur Master (76) deals 2 combat damage to P2 RogThras.
+LIFE: Life: P2 RogThras 34 > 32
+STACK_ADD: P0 Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Silver-Fur Master (76), Damaged: P2 RogThras, Amount: 2]
+PHASE: P0 Yuriko's Main phase, postcombat
+LAND: P0 Yuriko played Otawara, Soaring City (64)
+MANA: Otawara, Soaring City (64) - {T}: Add {U}.
+STACK_ADD: P0 Yuriko cast Mausoleum Wanderer
+STACK_RESOLVE: Mausoleum Wanderer - Creature 1 / 1
+TURN: Turn 4 (P1 Tayam)
+PHASE: P1 Tayam's Upkeep step
+MANA: Temple Garden (188) - {T}: Add {W}.
+STACK_ADD: P1 Tayam activated Weathered Wayfarer
+STACK_RESOLVE: Weathered Wayfarer (195) - P1 Tayam searches their library for a land card, reveals it, puts it into their hand, then shuffles.
+PHASE: P1 Tayam's Main phase, precombat
+LAND: P1 Tayam played Gaea's Cradle (145)
+LAND: City of Brass (123) picked {G}
+LAND: City of Brass (123) picked {G}
+LAND: City of Brass (123) picked {G}
+MANA: City of Brass (123) - {T}: Add one mana of any color.
+DAMAGE: Elves of Deep Shadow (135) deals 1 non-combat damage to P1 Tayam.
+LIFE: Life: P1 Tayam 30 > 29
+MANA: Elves of Deep Shadow (135) - {T}: Add {B}. Elves of Deep Shadow deals 1 damage to you.
+STACK_ADD: P1 Tayam cast Bloom Tender
+STACK_ADD: P1 Tayam triggered City of Brass
+DAMAGE: City of Brass (123) deals 1 non-combat damage to P1 Tayam.
+LIFE: Life: P1 Tayam 29 > 28
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (123)]
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Bloom Tender - Creature 1 / 1
+MANA: Faeburrow Elder (141) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam cast Sylvan Safekeeper
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Sylvan Safekeeper - Creature 1 / 1
+STACK_ADD: P1 Tayam cast Emperor of Bones
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Emperor of Bones - Creature 2 / 2
+MANA: Gaea's Cradle (145) - {T}: Add {G} for each creature you control.
+STACK_ADD: P1 Tayam cast Enduring Vitality
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Enduring Vitality - Creature 3 / 3
+STACK_ADD: P1 Tayam cast Manglehorn
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Manglehorn - Creature 2 / 2
+STACK_ADD: P1 Tayam triggered Manglehorn targeting [Grafdigger's Cage (36)]
+ZONE_CHANGE: Grafdigger's Cage (36) was put into Graveyard from Battlefield.
+STACK_RESOLVE: When Manglehorn enters, you may destroy target artifact. (Targeting: [[Grafdigger's Cage (36)]]) [Zone Changer: Manglehorn (157)]
+LAND: Tayam, Luminous Enigma (201) picked {B}
+LAND: Tayam, Luminous Enigma (201) picked {B}
+LAND: Tayam, Luminous Enigma (201) picked {B}
+MANA: Tayam, Luminous Enigma (201) - {T}: Add one mana of any color.
+STACK_ADD: P1 Tayam activated Emperor of Bones
+STACK_RESOLVE: Emperor of Bones (137) - Adapt 2
+STACK_ADD: P1 Tayam triggered Emperor of Bones
+STACK_RESOLVE: Whenever one or more +1/+1 counters are put on Emperor of Bones, put a creature card exiled with Emperor of Bones onto the battlefield under your control with a finality counter on it. It gains haste. Sacrifice it at the beginning of the next end step. [Added once: Emperor of Bones (137) Amount: 2]
+PHASE: P1 Tayam's Beginning of Combat Step
+STACK_ADD: P1 Tayam triggered Emperor of Bones targeting [Nature's Rhythm (264)]
+STACK_RESOLVE: At the beginning of combat on your turn, exile up to one target card from a graveyard. (Targeting: [[Nature's Rhythm (264)]]) [Phase: P1 Tayam]
+TURN: Turn 4 (P2 RogThras)
+PHASE: P2 RogThras' Main phase, precombat
+LAND: P2 RogThras played Minamo, School at Water's Edge (257)
+MANA: Minamo, School at Water's Edge (257) - {T}: Add {U}.
+MANA: Dryad Arbor (224) - {T}: Add {G}.
+STACK_ADD: P2 RogThras cast Oboro Breezecaller
+STACK_RESOLVE: Oboro Breezecaller - Creature 1 / 1
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras activated Magus of the Candelabra targeting [Gaea's Cradle (240)]
+LIFE: Life: P0 Yuriko 33 > 32
+STACK_ADD: P0 Yuriko cast Contagion targeting [Oboro Breezecaller (265), Dryad Arbor (224)]
+STACK_ADD: P2 RogThras cast Fierce Guardianship targeting [Distribute two -2/-1 counters among one or two target creatures. (You may pay 1 life and exile a black card from your hand rather than pay this spell's mana cost.) ]
+STACK_ADD: P0 Yuriko cast Fierce Guardianship targeting [Counter target noncreature spell. (If you control a commander, you may cast this spell without paying its mana cost.) ]
+STACK_ADD: P2 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (240)]
+STACK_RESOLVE: Oboro Breezecaller (265) - Untap Gaea's Cradle (240).
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras activated Formidable Speaker targeting [Gaea's Cradle (240)]
+STACK_RESOLVE: Formidable Speaker (239) - Untap Gaea's Cradle (240).
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (240)]
+STACK_RESOLVE: Oboro Breezecaller (265) - Untap Gaea's Cradle (240).
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+MANA: Mox Amber (261) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+STACK_ADD: P2 RogThras cast Chain of Vapor targeting [Oboro Breezecaller (265)]
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+STACK_RESOLVE: Chain of Vapor (214) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may copy this spell and may choose a new target for that copy. (Targeting: Oboro Breezecaller (265))
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Fierce Guardianship (26) - Counter Fierce Guardianship (232).
+STACK_RESOLVE: Contagion ability fizzles.
+STACK_RESOLVE: Magus of the Candelabra (252) - Untap Gaea's Cradle (240). (X=1)
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+STACK_ADD: P2 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P2 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (303) - P2 RogThras scries 1. P2 RogThras reveals the top card of their library. P2 RogThras draws a card.
+STACK_ADD: P2 RogThras cast Mox Diamond
+DISCARD: P2 RogThras discards Polluted Delta (269).
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+EFFECT_REPLACED: If Mox Diamond would enter, you may discard a land card instead. If you do, put Mox Diamond onto the battlefield. If you don't, put it into its owner's graveyard.
+STACK_RESOLVE: Mox Diamond
+PHASE: P2 RogThras' Cleanup step
+DISCARD: P2 RogThras discards Emergence Zone (227).
+DISCARD: P2 RogThras discards Dryad Arbor (224).
+TURN: Turn 4 (P3 Yuriko)
+PHASE: P3 Yuriko's Main phase, precombat
+LAND: P3 Yuriko played Gemstone Caverns (338)
+STACK_ADD: P3 Yuriko cast Deadly Rollick targeting [Formidable Speaker (239)]
+ZONE_CHANGE: Formidable Speaker (239) was put into Exile from Battlefield.
+STACK_RESOLVE: Deadly Rollick (317) - Exile Formidable Speaker (239).
+TURN: Turn 5 (P0 Yuriko)
+PHASE: P0 Yuriko's Main phase, precombat
+STACK_ADD: P0 Yuriko cast Mox Amber
+EFFECT_REPLACED: Artifacts your opponents control enter tapped.
+STACK_RESOLVE: Mox Amber
+LAND: City of Brass (7) picked {B}
+LAND: City of Brass (7) picked {B}
+LAND: City of Brass (7) picked {B}
+MANA: City of Brass (7) - {T}: Add one mana of any color.
+MANA: Sea Gate, Reborn (72) - {T}: Add {U}.
+STACK_ADD: P0 Yuriko cast Lim-Dûl's Vault
+STACK_ADD: P0 Yuriko triggered City of Brass
+DAMAGE: City of Brass (7) deals 1 non-combat damage to P0 Yuriko.
+LIFE: Life: P0 Yuriko 32 > 31
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (7)]
+LIFE: Life: P0 Yuriko 31 > 30
+LIFE: Life: P0 Yuriko 30 > 29
+LIFE: Life: P0 Yuriko 29 > 28
+LIFE: Life: P0 Yuriko 28 > 27
+LIFE: Life: P0 Yuriko 27 > 26
+LIFE: Life: P0 Yuriko 26 > 25
+STACK_RESOLVE: Lim-Dûl's Vault (46) - Look at the top five cards of your library. As many times as you choose, you may pay 1 life, put those cards on the bottom of your library in any order, then look at the top five cards of your library. Then shuffle and put the last cards you looked at this way on top in any order.
+PHASE: P0 Yuriko's Declare Attackers Step
+COMBAT: P0 Yuriko assigned Yuriko, the Tiger's Shadow (100) and Mausoleum Wanderer (49) to attack P2 RogThras.
+PHASE: P0 Yuriko's Declare Blockers Step
+COMBAT: P2 RogThras assigned Thrasios, Triton Hero (303) to block Yuriko, the Tiger's Shadow (100). / P2 RogThras didn't block Mausoleum Wanderer (49).
+PHASE: P0 Yuriko's Combat Damage Step
+DAMAGE: Yuriko, the Tiger's Shadow (100) deals 2 damage to Thrasios, Triton Hero (303).
+DAMAGE: Mausoleum Wanderer (49) deals 1 combat damage to P2 RogThras.
+DAMAGE: Thrasios, Triton Hero (303) deals 1 damage to Yuriko, the Tiger's Shadow (100).
+LIFE: Life: P2 RogThras 32 > 31
+TURN: Turn 5 (P1 Tayam)
+PHASE: P1 Tayam's Upkeep step
+MANA: Temple Garden (188) - {T}: Add {W}.
+STACK_ADD: P1 Tayam activated Weathered Wayfarer
+STACK_RESOLVE: Weathered Wayfarer (195) - P1 Tayam searches their library for a land card, reveals it, puts it into their hand, then shuffles.
+PHASE: P1 Tayam's Main phase, precombat
+LAND: P1 Tayam played Gavony Township (146)
+MANA: Gaea's Cradle (145) - {T}: Add {G} for each creature you control.
+LAND: Manglehorn (157) picked {W}
+LAND: Manglehorn (157) picked {W}
+LAND: Manglehorn (157) picked {W}
+MANA: Manglehorn (157) - {T}: Add one mana of any color.
+STACK_ADD: P1 Tayam activated Gavony Township
+STACK_RESOLVE: Gavony Township (146) - Put a +1/+1 counter on each valid permanent.
+STACK_ADD: P1 Tayam triggered Emperor of Bones
+STACK_RESOLVE: Whenever one or more +1/+1 counters are put on Emperor of Bones, put a creature card exiled with Emperor of Bones onto the battlefield under your control with a finality counter on it. It gains haste. Sacrifice it at the beginning of the next end step. [Added once: Emperor of Bones (137) Amount: 1]
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Solitude (184), Polluted Delta (171) and Carrion Feeder (119).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Sol Ring (183), Bartolomé del Presidio (110) and The Queen of Dale (190).
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+MANA: Sol Ring (183) - {T}: Add {C}{C}.
+LAND: Emperor of Bones (137) picked {B}
+LAND: Emperor of Bones (137) picked {B}
+LAND: Emperor of Bones (137) picked {B}
+MANA: Emperor of Bones (137) - {T}: Add one mana of any color.
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Deafening Silence (128), Knight of the Reliquary (153) and Avacyn's Pilgrim (106).
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+LIFE: Life: P1 Tayam 28 > 27
+ZONE_CHANGE: Polluted Delta (171) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Tayam activated Polluted Delta
+STACK_RESOLVE: Polluted Delta (171) - P1 Tayam searches their library for an Island or Swamp card, puts it onto the battlefield, then shuffles.
+LAND: City of Brass (123) picked {G}
+LAND: City of Brass (123) picked {G}
+LAND: City of Brass (123) picked {G}
+MANA: City of Brass (123) - {T}: Add one mana of any color.
+LAND: Sylvan Safekeeper (186) picked {G}
+LAND: Sylvan Safekeeper (186) picked {G}
+LAND: Sylvan Safekeeper (186) picked {G}
+MANA: Sylvan Safekeeper (186) - {T}: Add one mana of any color.
+LAND: Enduring Vitality (138) picked {G}
+LAND: Enduring Vitality (138) picked {G}
+LAND: Enduring Vitality (138) picked {G}
+MANA: Enduring Vitality (138) - {T}: Add one mana of any color.
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+STACK_ADD: P1 Tayam triggered City of Brass
+DAMAGE: City of Brass (123) deals 1 non-combat damage to P1 Tayam.
+LIFE: Life: P1 Tayam 27 > 26
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (123)]
+ZONE_CHANGE: P1 Tayam milled Overgrown Tomb (167), Dryad Arbor (132) and Tyvar, Jubilant Brawler (191).
+EFFECT_REPLACED: Tyvar, Jubilant Brawler enters with three loyalty counters on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+MANA: Faeburrow Elder (141) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Tyvar, Jubilant Brawler targeting [Faeburrow Elder (141)]
+STACK_RESOLVE: Tyvar, Jubilant Brawler (191) - Untap Faeburrow Elder (141).
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled White Plume Adventurer (196), Shifting Woodland (182) and Boseiju, Who Endures (116).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+ZONE_CHANGE: Temple Garden (188) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Tayam activated Knight of the Reliquary
+STACK_RESOLVE: Knight of the Reliquary (153) - P1 Tayam searches their library for a land card, puts it onto the battlefield, then shuffles.
+ZONE_CHANGE: Weathered Wayfarer (195) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (119) - P1 Tayam puts a +1/+1 counter on Carrion Feeder (119).
+MANA: Bloom Tender (115) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Scroll of Fate (178), Cavern of Souls (120) and Scryb Ranger (180).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+MANA: Bayou (111) - {T}: Add {G}.
+MANA: Faeburrow Elder (141) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Scryb Ranger targeting [Faeburrow Elder (141)]
+STACK_RESOLVE: Scryb Ranger (180) - Untap Faeburrow Elder (141).
+STACK_ADD: P1 Tayam activated Emperor of Bones
+STACK_RESOLVE: Emperor of Bones (137) - Adapt 2
+STACK_ADD: P1 Tayam triggered Emperor of Bones
+STACK_RESOLVE: Whenever one or more +1/+1 counters are put on Emperor of Bones, put a creature card exiled with Emperor of Bones onto the battlefield under your control with a finality counter on it. It gains haste. Sacrifice it at the beginning of the next end step. [Added once: Emperor of Bones (137) Amount: 2]
+ZONE_CHANGE: Manglehorn (157) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (119) - P1 Tayam puts a +1/+1 counter on Carrion Feeder (119).
+DAMAGE: Elves of Deep Shadow (135) deals 1 non-combat damage to P1 Tayam.
+LIFE: Life: P1 Tayam 26 > 25
+MANA: Elves of Deep Shadow (135) - {T}: Add {B}. Elves of Deep Shadow deals 1 damage to you.
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Survival of the Fittest (185), Talon Gates of Madara (187) and Birthing Pod (113).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P1 Tayam triggered White Plume Adventurer
+STACK_RESOLVE: When White Plume Adventurer enters, you take the initiative. [Zone Changer: White Plume Adventurer (196)]
+STACK_ADD: P1 Tayam triggered The Initiative
+STACK_RESOLVE: Whenever you take the initiative and at the beginning of your upkeep, venture into Undercity. (If you're in a dungeon, advance to the next room. If not, enter Undercity. You can take the initiative even if you already have it.) [Player: P1 Tayam, ]
+STACK_ADD: P1 Tayam triggered Undercity
+STACK_RESOLVE: Secret Entrance — Search your library for a basic land card, reveal it, put it into your hand, then shuffle.  (Leads to: Forge, Lost Well) [Room: Secret Entrance]
+PHASE: P1 Tayam's Beginning of Combat Step
+STACK_ADD: P1 Tayam triggered Emperor of Bones targeting [Solitude (184)]
+STACK_RESOLVE: At the beginning of combat on your turn, exile up to one target card from a graveyard. (Targeting: [[Solitude (184)]]) [Phase: P1 Tayam]
+TURN: Turn 5 (P2 RogThras)
+PHASE: P2 RogThras' Upkeep step
+STACK_ADD: P1 Tayam triggered White Plume Adventurer
+STACK_RESOLVE: At the beginning of each opponent's upkeep, untap a creature you control. If you've completed a dungeon, untap all creatures you control instead. [Phase: P2 RogThras]
+PHASE: P2 RogThras' Main phase, precombat
+LAND: P2 RogThras played Tropical Island (292)
+MANA: Mox Amber (261) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+MANA: Forest (238) - {T}: Add {G}.
+STACK_ADD: P2 RogThras cast Samut, Tyrant of Naktamun
+STACK_RESOLVE: Samut, Tyrant of Naktamun - Creature 2 / 1
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras cast Finale of Devastation
+STACK_RESOLVE: Finale of Devastation (233) - P2 RogThras searches their library and/or graveyard for a creature card, puts it onto the battlefield, then shuffles if they searched their library. If X is 10 or more, creatures you control get +X/+X and gain haste until end of turn. (X=3)
+STACK_ADD: P2 RogThras triggered Spellseeker
+STACK_RESOLVE: When Spellseeker enters, you may search your library for an instant or sorcery card with mana value 2 or less, reveal it, put it into your hand, then shuffle. [Zone Changer: Spellseeker (282)]
+LAND: Mox Diamond (262) picked {G}
+LAND: Mox Diamond (262) picked {G}
+LAND: Mox Diamond (262) picked {G}
+MANA: Mox Diamond (262) - {T}: Add one mana of any color.
+STACK_ADD: P2 RogThras activated Magus of the Candelabra targeting [Gaea's Cradle (240)]
+LAND: Carrion Feeder (119) picked {B}
+LAND: Carrion Feeder (119) picked {B}
+LAND: Carrion Feeder (119) picked {B}
+MANA: Carrion Feeder (119) - {T}: Add one mana of any color.
+LAND: Scryb Ranger (180) picked {G}
+LAND: Scryb Ranger (180) picked {G}
+LAND: Scryb Ranger (180) picked {G}
+MANA: Scryb Ranger (180) - {T}: Add one mana of any color.
+STACK_ADD: P1 Tayam activated Emperor of Bones
+STACK_RESOLVE: Emperor of Bones (137) - Adapt 2
+STACK_ADD: P1 Tayam triggered Emperor of Bones
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Whenever one or more +1/+1 counters are put on Emperor of Bones, put a creature card exiled with Emperor of Bones onto the battlefield under your control with a finality counter on it. It gains haste. Sacrifice it at the beginning of the next end step. [Added once: Emperor of Bones (137) Amount: 2]
+STACK_ADD: P1 Tayam triggered Solitude targeting [Eternal Witness (229)]
+ZONE_CHANGE: Eternal Witness (229) was put into Exile from Battlefield.
+LIFE: Life: P2 RogThras 31 > 33
+STACK_RESOLVE: When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. (Targeting: [[Eternal Witness (229)]]) [Zone Changer: Solitude (184)]
+STACK_RESOLVE: Magus of the Candelabra (252) - Untap Gaea's Cradle (240). (X=1)
+STACK_ADD: P2 RogThras cast Summoner's Pact
+STACK_RESOLVE: Summoner's Pact (286) - P2 RogThras searches their library for a green creature card you own, reveals it, puts it into their hand, then shuffles. At the beginning of your next upkeep, pay {2}{G}{G}. If you don't, you lose the game.
+MANA: Gaea's Cradle (240) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 RogThras cast The Unbeatable Squirrel Girl
+STACK_RESOLVE: The Unbeatable Squirrel Girl - Creature 4 / 4
+STACK_ADD: P2 RogThras triggered The Unbeatable Squirrel Girl
+MANA: Faeburrow Elder (141) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Archon of Emeria (104), Aven Mindcensor (108) and Leyline of Abundance (154).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_RESOLVE: Do You Like Squirrels? — Whenever The Unbeatable Squirrel Girl enters or attacks, create a 1/1 green Squirrel creature token. [Zone Changer: The Unbeatable Squirrel Girl (290)]
+PHASE: P2 RogThras' End step
+STACK_ADD: P1 Tayam triggered Emperor of Bones
+ZONE_CHANGE: Solitude (184) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Tayam activated Carrion Feeder
+STACK_RESOLVE: Carrion Feeder (119) - P1 Tayam puts a +1/+1 counter on Carrion Feeder (119).
+STACK_RESOLVE: Sacrifice Solitude (184) at the beginning of the next end step. ([Solitude (184)]) [Phase: P2 RogThras]
+TURN: Turn 5 (P3 Yuriko)
+PHASE: P3 Yuriko's Upkeep step
+STACK_ADD: P1 Tayam triggered White Plume Adventurer
+STACK_RESOLVE: At the beginning of each opponent's upkeep, untap a creature you control. If you've completed a dungeon, untap all creatures you control instead. [Phase: P3 Yuriko]
+TURN: Turn 6 (P0 Yuriko)
+PHASE: P0 Yuriko's Upkeep step
+STACK_ADD: P1 Tayam triggered White Plume Adventurer
+STACK_RESOLVE: At the beginning of each opponent's upkeep, untap a creature you control. If you've completed a dungeon, untap all creatures you control instead. [Phase: P0 Yuriko]
+PHASE: P0 Yuriko's Main phase, precombat
+LAND: P0 Yuriko played Swamp (87)
+MANA: Sea Gate, Reborn (72) - {T}: Add {U}.
+MANA: Otawara, Soaring City (64) - {T}: Add {U}.
+MANA: Swamp (87) - {T}: Add {B}.
+STACK_ADD: P0 Yuriko cast Irma, Part-Time Mutant
+STACK_RESOLVE: Irma, Part-Time Mutant - Creature 1 / 1
+PHASE: P0 Yuriko's Beginning of Combat Step
+STACK_ADD: P0 Yuriko triggered Irma, Part-Time Mutant targeting [Yuriko, the Tiger's Shadow (100)]
+STACK_RESOLVE: At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you control, except her name is Irma, Part-Time Mutant and she has this ability. Then put a +1/+1 counter on her. (Targeting: [[Yuriko, the Tiger's Shadow (100)]]) [Phase: P0 Yuriko]
+PHASE: P0 Yuriko's Declare Attackers Step
+COMBAT: P0 Yuriko assigned Yuriko, the Tiger's Shadow (100), Silver-Fur Master (76) and Mausoleum Wanderer (49) to attack P3 Yuriko.
+PHASE: P0 Yuriko's Declare Blockers Step
+COMBAT: P3 Yuriko assigned Yuriko, the Tiger's Shadow (403) and Silver-Fur Master (379) to block Yuriko, the Tiger's Shadow (100). / P3 Yuriko didn't block Silver-Fur Master (76). / P3 Yuriko didn't block Mausoleum Wanderer (49).
+PHASE: P0 Yuriko's Combat Damage Step
+DAMAGE: Yuriko, the Tiger's Shadow (100) deals 2 damage to Silver-Fur Master (379).
+DAMAGE: Silver-Fur Master (76) deals 2 combat damage to P3 Yuriko.
+DAMAGE: Mausoleum Wanderer (49) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Yuriko, the Tiger's Shadow (403) deals 2 damage to Yuriko, the Tiger's Shadow (100).
+DAMAGE: Silver-Fur Master (379) deals 2 damage to Yuriko, the Tiger's Shadow (100).
+LIFE: Life: P3 Yuriko 31 > 28
+ZONE_CHANGE: Yuriko, the Tiger's Shadow (100) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Silver-Fur Master (379) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Yuriko triggered Irma, Part-Time Mutant
+STACK_ADD: P0 Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: P1 Tayam 25 > 10
+LIFE: Life: P2 RogThras 33 > 18
+LIFE: Life: P3 Yuriko 28 > 13
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Silver-Fur Master (76), Damaged: P3 Yuriko, Amount: 2]
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Silver-Fur Master (76), Damaged: P3 Yuriko, Amount: 2]
+PHASE: P0 Yuriko's End step
+MANA: Faeburrow Elder (141) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Chord of Calling (122), Birds of Paradise (112) and Collector's Cage (124).
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+LAND: Tayam, Luminous Enigma (201) picked {B}
+LAND: Tayam, Luminous Enigma (201) picked {B}
+LAND: Tayam, Luminous Enigma (201) picked {B}
+MANA: Tayam, Luminous Enigma (201) - {T}: Add one mana of any color.
+LAND: Knight of the Reliquary (153) picked {G}
+LAND: Knight of the Reliquary (153) picked {G}
+LAND: Knight of the Reliquary (153) picked {G}
+MANA: Knight of the Reliquary (153) - {T}: Add one mana of any color.
+STACK_ADD: P1 Tayam activated Emperor of Bones
+STACK_RESOLVE: Emperor of Bones (137) - Adapt 2
+STACK_ADD: P1 Tayam triggered Emperor of Bones
+STACK_RESOLVE: Whenever one or more +1/+1 counters are put on Emperor of Bones, put a creature card exiled with Emperor of Bones onto the battlefield under your control with a finality counter on it. It gains haste. Sacrifice it at the beginning of the next end step. [Added once: Emperor of Bones (137) Amount: 2]
+MANA: Bloom Tender (115) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Eidolon of Rhetoric (134), Patrol Signaler (168) and Marvin, Murderous Mimic (159).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Godless Shrine (148), Crop Rotation (126) and Lion's Eye Diamond (155).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+LAND: White Plume Adventurer (196) picked {W}
+LAND: White Plume Adventurer (196) picked {W}
+LAND: White Plume Adventurer (196) picked {W}
+MANA: White Plume Adventurer (196) - {T}: Add one mana of any color.
+LAND: Archon of Emeria (104) picked {G}
+LAND: Archon of Emeria (104) picked {G}
+LAND: Archon of Emeria (104) picked {G}
+MANA: Archon of Emeria (104) - {T}: Add one mana of any color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Misty Rainforest (160), Drannith Magistrate (131) and Windswept Heath (197).
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+DISCARD: P1 Tayam discards Savannah (177).
+DISCARD: P1 Tayam discards Carpet of Flowers (118).
+DISCARD: P1 Tayam discards Bayou (111).
+DISCARD: P1 Tayam discards Forest (143).
+ZONE_CHANGE: Lion's Eye Diamond (155) was put into Graveyard from Battlefield.
+LAND: Lion's Eye Diamond (155) picked {G}
+LAND: Lion's Eye Diamond (155) picked {G}
+LAND: Lion's Eye Diamond (155) picked {G}
+MANA: Lion's Eye Diamond (155) - Discard your hand, Sacrifice Lion's Eye Diamond: Add three mana of any one color. Activate only as an instant.
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Incubation Druid (152), Yavimaya, Cradle of Growth (199) and Ancient Tomb (103).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Scrubland (179), Necrotic Ooze (163) and Opposition Agent (165).
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Earthcraft (133), Agatha's Soul Cauldron (102) and Badgermole Cub (109).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Green Sun's Zenith (149), Hermit Druid (150) and Elvish Mystic (136).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Devoted Druid (130), Wall of Roots (194) and Verdant Catacombs (193).
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Arid Mesa (105), Quirion Ranger (173) and Wooded Foothills (198).
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled The Cabbage Merchant (189), Formidable Speaker (144) and Expedition Map (140).
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Mana Confluence (156), Marsh Flats (158) and Recruiter of the Guard (175).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P1 Tayam triggered Recruiter of the Guard
+STACK_RESOLVE: When Recruiter of the Guard enters, you may search your library for a creature card with toughness 2 or less, reveal it, put it into your hand, then shuffle. [Zone Changer: Recruiter of the Guard (175)]
+STACK_ADD: P1 Tayam cast Orcish Bowmasters
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Orcish Bowmasters - Creature 1 / 1
+STACK_ADD: P1 Tayam triggered Orcish Bowmasters targeting [P3 Yuriko]
+DAMAGE: Orcish Bowmasters (166) deals 1 non-combat damage to P3 Yuriko.
+LIFE: Life: P3 Yuriko 13 > 12
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Yuriko]]) [Zone Changer: Orcish Bowmasters (166)]
+ZONE_CHANGE: Orcish Bowmasters (166) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Tayam activated Carrion Feeder
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Nullmage Advocate (164), Centaur Garden (121) and Nature's Chosen (161).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P1 Tayam triggered Orcish Bowmasters targeting [P3 Yuriko]
+DAMAGE: Orcish Bowmasters (166) deals 1 non-combat damage to P3 Yuriko.
+LIFE: Life: P3 Yuriko 12 > 11
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Yuriko]]) [Zone Changer: Orcish Bowmasters (166)]
+ZONE_CHANGE: Orcish Bowmasters (166) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Tayam activated Carrion Feeder
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Delighted Halfling (129), Shang-Chi, Master of Kung Fu (181) and Bloodstained Mire (114).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P1 Tayam triggered Orcish Bowmasters targeting [P3 Yuriko]
+DAMAGE: Orcish Bowmasters (166) deals 1 non-combat damage to P3 Yuriko.
+LIFE: Life: P3 Yuriko 11 > 10
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Yuriko]]) [Zone Changer: Orcish Bowmasters (166)]
+ZONE_CHANGE: Orcish Bowmasters (166) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Tayam activated Carrion Feeder
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Command Tower (125), Gemstone Caverns (147) and Aven Interrupter (107).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P1 Tayam triggered Orcish Bowmasters targeting [P3 Yuriko]
+DAMAGE: Orcish Bowmasters (166) deals 1 non-combat damage to P3 Yuriko.
+LIFE: Life: P3 Yuriko 10 > 9
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Yuriko]]) [Zone Changer: Orcish Bowmasters (166)]
+ZONE_CHANGE: Orcish Bowmasters (166) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Tayam activated Carrion Feeder
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Icatian Moneychanger (151), Nature's Rhythm (162) and Cryptolith Rite (127).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P1 Tayam triggered Orcish Bowmasters targeting [P3 Yuriko]
+DAMAGE: Orcish Bowmasters (166) deals 1 non-combat damage to P3 Yuriko.
+LIFE: Life: P3 Yuriko 9 > 8
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Yuriko]]) [Zone Changer: Orcish Bowmasters (166)]
+ZONE_CHANGE: Orcish Bowmasters (166) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Tayam activated Carrion Feeder
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Breena, the Demagogue (117), Urza's Saga (192) and Plains (170).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P1 Tayam triggered Orcish Bowmasters targeting [P3 Yuriko]
+DAMAGE: Orcish Bowmasters (166) deals 1 non-combat damage to P3 Yuriko.
+LIFE: Life: P3 Yuriko 8 > 7
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Yuriko]]) [Zone Changer: Orcish Bowmasters (166)]
+ZONE_CHANGE: Orcish Bowmasters (166) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Tayam activated Carrion Feeder
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Flooded Strand (142), Pulsemage Advocate (172) and Ethersworn Canonist (139).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P1 Tayam triggered Orcish Bowmasters targeting [P3 Yuriko]
+DAMAGE: Orcish Bowmasters (166) deals 1 non-combat damage to P3 Yuriko.
+LIFE: Life: P3 Yuriko 7 > 6
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Yuriko]]) [Zone Changer: Orcish Bowmasters (166)]
+ZONE_CHANGE: Orcish Bowmasters (166) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Tayam activated Carrion Feeder
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled Ranger-Captain of Eos (174), Rishkar, Peema Renegade (176) and Young Wolf (200).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P1 Tayam triggered Orcish Bowmasters targeting [P3 Yuriko]
+DAMAGE: Orcish Bowmasters (166) deals 1 non-combat damage to P3 Yuriko.
+LIFE: Life: P3 Yuriko 6 > 5
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Yuriko]]) [Zone Changer: Orcish Bowmasters (166)]
+ZONE_CHANGE: Orcish Bowmasters (166) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Tayam activated Carrion Feeder
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P1 Tayam triggered Orcish Bowmasters targeting [P3 Yuriko]
+DAMAGE: Orcish Bowmasters (166) deals 1 non-combat damage to P3 Yuriko.
+LIFE: Life: P3 Yuriko 5 > 4
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Yuriko]]) [Zone Changer: Orcish Bowmasters (166)]
+ZONE_CHANGE: Orcish Bowmasters (166) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Tayam activated Carrion Feeder
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P1 Tayam triggered Orcish Bowmasters targeting [P3 Yuriko]
+DAMAGE: Orcish Bowmasters (166) deals 1 non-combat damage to P3 Yuriko.
+LIFE: Life: P3 Yuriko 4 > 3
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Yuriko]]) [Zone Changer: Orcish Bowmasters (166)]
+ZONE_CHANGE: Orcish Bowmasters (166) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Tayam activated Carrion Feeder
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P1 Tayam triggered Orcish Bowmasters targeting [P3 Yuriko]
+DAMAGE: Orcish Bowmasters (166) deals 1 non-combat damage to P3 Yuriko.
+LIFE: Life: P3 Yuriko 3 > 2
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Yuriko]]) [Zone Changer: Orcish Bowmasters (166)]
+ZONE_CHANGE: Orcish Bowmasters (166) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Tayam activated Carrion Feeder
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P1 Tayam triggered Orcish Bowmasters targeting [P3 Yuriko]
+DAMAGE: Orcish Bowmasters (166) deals 1 non-combat damage to P3 Yuriko.
+LIFE: Life: P3 Yuriko 2 > 1
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Yuriko]]) [Zone Changer: Orcish Bowmasters (166)]
+ZONE_CHANGE: Orcish Bowmasters (166) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Tayam activated Carrion Feeder
+STACK_ADD: P1 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P1 Tayam milled .
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (201) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P1 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P1 Tayam triggered Orcish Bowmasters targeting [P3 Yuriko]
+DAMAGE: Orcish Bowmasters (166) deals 1 non-combat damage to P3 Yuriko.
+LIFE: Life: P3 Yuriko 1 > 0
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[P3 Yuriko]]) [Zone Changer: Orcish Bowmasters (166)]
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Marvin, Murderous Mimic (159) - P1 Tayam creates a 1/1 white Kithkin Soldier creature token.
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic
+MANA: Marvin, Murderous Mimic (159) - {T}: For each color among permanents you control, add one mana of that color.
+STACK_ADD: P1 Tayam activated Marvin, Murderous Mimic

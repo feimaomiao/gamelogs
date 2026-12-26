@@ -1,0 +1,14 @@
+Winner: P3 Tayam Turn 16.
+P0 Winota has lost because life total reached 0
+P1 RogThras has lost because life total reached 0
+P2 Yuriko has lost because life total reached 0
+P3 Tayam has won because all opponents have lost
+OUTCOME P0 Winota: loss
+OUTCOME P1 RogThras: loss
+OUTCOME P2 Yuriko: loss
+OUTCOME P3 Tayam: win
+
+P0 Winota: decisions 147, tokens executed 251, timeouts 0
+P1 RogThras: decisions 59, tokens executed 85, timeouts 0
+P2 Yuriko: decisions 151, tokens executed 221, timeouts 0
+P3 Tayam: decisions 211, tokens executed 307, timeouts 0

@@ -1,0 +1,16 @@
+pilot-01/blue-farm fable
+pilot-02/sisay opus
+pilot-03/winota haiku
+pilot-04/winota helium
+pilot-05/tayam haiku
+pilot-06/kinnan haiku
+pilot-07/kinnan haiku
+pilot-08/rog-si haiku
+pilot-09/rog-thras sonnet
+pilot-10/yuriko haiku
+pilot-11/rog-thras helium
+pilot-12/tayam opus
+pilot-13/yuriko sonnet
+pilot-14/rog-si haiku
+pilot-15/blue-farm haiku
+pilot-16/sisay haiku

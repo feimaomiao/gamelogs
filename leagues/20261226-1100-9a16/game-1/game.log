@@ -1,0 +1,554 @@
+MULLIGAN: P0 RogSi has mulliganed down to 7 cards.
+MULLIGAN: P1 BlueFarm has mulliganed down to 7 cards.
+MULLIGAN: P2 Yuriko has mulliganed down to 7 cards.
+MULLIGAN: P3 Yuriko has mulliganed down to 7 cards.
+MULLIGAN: P0 RogSi has mulliganed down to 6 cards.
+MULLIGAN: P0 RogSi has kept a hand of 6 cards
+MULLIGAN: P1 BlueFarm has kept a hand of 7 cards
+MULLIGAN: P2 Yuriko has kept a hand of 7 cards
+MULLIGAN: P3 Yuriko has kept a hand of 7 cards
+TURN: Turn 1 (P0 RogSi)
+PHASE: P0 RogSi's Main phase, precombat
+LAND: P0 RogSi played Scalding Tarn (76)
+STACK_ADD: P0 RogSi cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+LIFE: Life: P0 RogSi 40 > 39
+ZONE_CHANGE: Scalding Tarn (76) was put into Graveyard from Battlefield.
+STACK_ADD: P0 RogSi activated Scalding Tarn
+STACK_RESOLVE: Scalding Tarn (76) - P0 RogSi searches their library for an Island or Mountain card, puts it onto the battlefield, then shuffles.
+MANA: Underground Sea (88) - {T}: Add {U}.
+STACK_ADD: P0 RogSi cast Vexing Bauble
+STACK_RESOLVE: Vexing Bauble
+TURN: Turn 1 (P1 BlueFarm)
+PHASE: P1 BlueFarm's Main phase, precombat
+LAND: P1 BlueFarm played Scrubland (176)
+TURN: Turn 1 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+LAND: P2 Yuriko played Prismatic Vista (268)
+LIFE: Life: P2 Yuriko 40 > 39
+ZONE_CHANGE: Prismatic Vista (268) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Yuriko activated Prismatic Vista
+STACK_RESOLVE: Prismatic Vista (268) - P2 Yuriko searches their library for a basic land card, puts it onto the battlefield, then shuffles.
+MANA: Island (246) - {T}: Add {U}.
+STACK_ADD: P2 Yuriko cast Mockingbird
+STACK_RESOLVE: Mockingbird - Creature 1 / 1 (X=0)
+TURN: Turn 1 (P3 Yuriko)
+PHASE: P3 Yuriko's Main phase, precombat
+LAND: P3 Yuriko played Island (347)
+TURN: Turn 2 (P0 RogSi)
+PHASE: P0 RogSi's Main phase, precombat
+LAND: P0 RogSi played Marsh Flats (52)
+LIFE: Life: P0 RogSi 39 > 38
+ZONE_CHANGE: Marsh Flats (52) was put into Graveyard from Battlefield.
+STACK_ADD: P0 RogSi activated Marsh Flats
+EFFECT_REPLACED: As Watery Grave enters, you may pay 2 life. If you don't, it enters tapped.
+STACK_RESOLVE: Marsh Flats (52) - P0 RogSi searches their library for a Plains or Swamp card, puts it onto the battlefield, then shuffles.
+TURN: Turn 2 (P1 BlueFarm)
+PHASE: P1 BlueFarm's Main phase, precombat
+LAND: P1 BlueFarm played Underground Sea (190)
+MANA: Scrubland (176) - {T}: Add {W}.
+MANA: Underground Sea (190) - {T}: Add {B}.
+MANA: Simian Spirit Guide (179) - Exile Simian Spirit Guide from your hand: Add {R}.
+STACK_ADD: P1 BlueFarm cast Tymna the Weaver
+STACK_RESOLVE: Tymna the Weaver - Creature 2 / 2
+PHASE: P1 BlueFarm's Main phase, postcombat
+STACK_ADD: P1 BlueFarm triggered Tymna the Weaver
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: P1 BlueFarm]
+TURN: Turn 2 (P2 Yuriko)
+PHASE: P2 Yuriko's Declare Attackers Step
+COMBAT: P2 Yuriko assigned Mockingbird (256) to attack P0 RogSi.
+PHASE: P2 Yuriko's Declare Blockers Step
+COMBAT: P0 RogSi didn't block Mockingbird (256).
+MANA: Gemstone Caverns (237) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+MANA: Island (246) - {T}: Add {U}.
+STACK_ADD: P2 Yuriko activated Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Yuriko, the Tiger's Shadow (302) - Put Yuriko, the Tiger's Shadow (302) onto the battlefield.
+PHASE: P2 Yuriko's Combat Damage Step
+DAMAGE: Yuriko, the Tiger's Shadow (302) deals 1 combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 38 > 37
+STACK_ADD: P2 Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: P3 Yuriko 40 > 39
+LIFE: Life: P0 RogSi 37 > 36
+LIFE: Life: P1 BlueFarm 40 > 39
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, the Tiger's Shadow (302), Damaged: P0 RogSi, Amount: 1]
+TURN: Turn 2 (P3 Yuriko)
+PHASE: P3 Yuriko's Main phase, precombat
+EFFECT_REPLACED: Morphic Pool enters tapped unless you have two or more opponents.
+LAND: P3 Yuriko played Morphic Pool (359)
+TURN: Turn 3 (P0 RogSi)
+PHASE: P0 RogSi's Main phase, precombat
+LAND: P0 RogSi played Phyrexian Tower (68)
+MANA: Underground Sea (88) - {T}: Add {U}.
+MANA: Watery Grave (95) - {T}: Add {B}.
+MANA: Phyrexian Tower (68) - {T}: Add {C}.
+STACK_ADD: P0 RogSi cast Silas Renn, Seeker Adept
+STACK_RESOLVE: Silas Renn, Seeker Adept - Creature 2 / 2
+TURN: Turn 3 (P1 BlueFarm)
+PHASE: P1 BlueFarm's Main phase, precombat
+LAND: P1 BlueFarm played Plateau (165)
+PHASE: P1 BlueFarm's Declare Attackers Step
+COMBAT: P1 BlueFarm assigned Tymna the Weaver (202) to attack P2 Yuriko.
+PHASE: P1 BlueFarm's Declare Blockers Step
+COMBAT: P2 Yuriko didn't block Tymna the Weaver (202).
+PHASE: P1 BlueFarm's Combat Damage Step
+DAMAGE: Tymna the Weaver (202) deals 2 combat damage to P2 Yuriko.
+LIFE: Life: P1 BlueFarm 39 > 41
+LIFE: Life: P2 Yuriko 39 > 37
+PHASE: P1 BlueFarm's Main phase, postcombat
+STACK_ADD: P1 BlueFarm triggered Tymna the Weaver
+LIFE: Life: P1 BlueFarm 41 > 40
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: P1 BlueFarm]
+MANA: Underground Sea (190) - {T}: Add {U}.
+MANA: Scrubland (176) - {T}: Add {B}.
+MANA: Plateau (165) - {T}: Add {R}.
+STACK_ADD: P1 BlueFarm cast Mockingbird
+EFFECT_REPLACED: You may have Yuriko, the Tiger's Shadow enter the battlefield as a copy of any creature on the battlefield with mana value less than or equal to the amount of mana spent to cast Yuriko, the Tiger's Shadow, except it's a Bird in addition to its other types and it has flying.
+STACK_RESOLVE: Mockingbird - Creature 1 / 1 (X=2)
+TURN: Turn 3 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+MANA: Gemstone Caverns (237) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+MANA: Island (246) - {T}: Add {U}.
+STACK_ADD: P2 Yuriko cast Demonic Tutor
+STACK_RESOLVE: Demonic Tutor (218) - Search your library for a card, put that card into your hand, then shuffle.
+LAND: P2 Yuriko played Underground Sea (295)
+MANA: Underground Sea (295) - {T}: Add {U}.
+STACK_ADD: P2 Yuriko cast Mockingbird
+STACK_RESOLVE: Mockingbird - Creature 1 / 1 (X=0)
+TURN: Turn 3 (P3 Yuriko)
+PHASE: P3 Yuriko's Main phase, precombat
+LAND: P3 Yuriko played Prismatic Vista (369)
+LIFE: Life: P3 Yuriko 39 > 38
+ZONE_CHANGE: Prismatic Vista (369) was put into Graveyard from Battlefield.
+STACK_ADD: P3 Yuriko activated Prismatic Vista
+STACK_RESOLVE: Prismatic Vista (369) - P3 Yuriko searches their library for a basic land card, puts it onto the battlefield, then shuffles.
+TURN: Turn 4 (P0 RogSi)
+TURN: Turn 4 (P1 BlueFarm)
+PHASE: P1 BlueFarm's Main phase, precombat
+LAND: P1 BlueFarm played Windswept Heath (198)
+LIFE: Life: P1 BlueFarm 40 > 39
+ZONE_CHANGE: Windswept Heath (198) was put into Graveyard from Battlefield.
+STACK_ADD: P1 BlueFarm activated Windswept Heath
+STACK_RESOLVE: Windswept Heath (198) - P1 BlueFarm searches their library for a Forest or Plains card, puts it onto the battlefield, then shuffles.
+MANA: Plateau (165) - {T}: Add {R}.
+MANA: Tundra (189) - {T}: Add {W}.
+STACK_ADD: P1 BlueFarm cast Ragavan, Nimble Pilferer
+STACK_RESOLVE: Ragavan, Nimble Pilferer (Dash)
+PHASE: P1 BlueFarm's Declare Attackers Step
+COMBAT: P1 BlueFarm assigned Tymna the Weaver (202) and Ragavan, Nimble Pilferer (167) to attack P3 Yuriko. / P1 BlueFarm assigned Yuriko, the Tiger's Shadow (155) to attack P0 RogSi.
+PHASE: P1 BlueFarm's Declare Blockers Step
+COMBAT: P3 Yuriko didn't block Tymna the Weaver (202). / P3 Yuriko didn't block Ragavan, Nimble Pilferer (167).
+COMBAT: P0 RogSi didn't block Yuriko, the Tiger's Shadow (155).
+PHASE: P1 BlueFarm's Combat Damage Step
+DAMAGE: Tymna the Weaver (202) deals 2 combat damage to P3 Yuriko.
+LIFE: Life: P1 BlueFarm 39 > 41
+DAMAGE: Ragavan, Nimble Pilferer (167) deals 2 combat damage to P3 Yuriko.
+DAMAGE: Yuriko, the Tiger's Shadow (155) deals 1 combat damage to P0 RogSi.
+LIFE: Life: P0 RogSi 36 > 35
+LIFE: Life: P3 Yuriko 38 > 34
+STACK_ADD: P1 BlueFarm triggered Yuriko, the Tiger's Shadow
+STACK_ADD: P1 BlueFarm triggered Ragavan, Nimble Pilferer
+STACK_RESOLVE: Whenever Ragavan, Nimble Pilferer deals combat damage to a player, create a Treasure token and exile the top card of that player's library. Until end of turn, you may cast that card. [Damage Source: Ragavan, Nimble Pilferer (167), Damaged: P3 Yuriko, Amount: 2]
+LIFE: Life: P2 Yuriko 37 > 36
+LIFE: Life: P3 Yuriko 34 > 33
+LIFE: Life: P0 RogSi 35 > 34
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, the Tiger's Shadow (155), Damaged: P0 RogSi, Amount: 1]
+PHASE: P1 BlueFarm's Main phase, postcombat
+STACK_ADD: P1 BlueFarm triggered Tymna the Weaver
+LIFE: Life: P1 BlueFarm 41 > 39
+STACK_RESOLVE: At the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards. [Phase: P1 BlueFarm]
+MANA: Scrubland (176) - {T}: Add {W}.
+ZONE_CHANGE: Treasure Token (406) was put into Graveyard from Battlefield.
+LAND: Treasure Token (406) picked {W}
+LAND: Treasure Token (406) picked {W}
+LAND: Treasure Token (406) picked {W}
+MANA: Treasure Token (406) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: P1 BlueFarm cast Grand Abolisher
+MANA: Phyrexian Tower (68) - {T}: Add {C}.
+ZONE_CHANGE: Vexing Bauble (93) was put into Graveyard from Battlefield.
+STACK_ADD: P0 RogSi activated Vexing Bauble
+LIFE: Life: P0 RogSi 34 > 33
+STACK_ADD: P0 RogSi cast Force of Will targeting [Grand Abolisher - Creature 2 / 2]
+STACK_ADD: P1 BlueFarm cast Pact of Negation targeting [Counter target spell. (You may pay 1 life and exile a blue card from your hand rather than pay this spell's mana cost.) ]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Pact of Negation (164) - Counter Force of Will (38). At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game.
+STACK_RESOLVE: Vexing Bauble (93) - P0 RogSi draws a card.
+STACK_RESOLVE: Grand Abolisher - Creature 2 / 2
+MANA: Underground Sea (190) - {T}: Add {B}.
+STACK_ADD: P1 BlueFarm cast Dark Ritual
+STACK_RESOLVE: Dark Ritual (120) - P1 BlueFarm adds {B}{B}{B}.
+STACK_ADD: P1 BlueFarm cast Necropotence
+STACK_RESOLVE: Necropotence
+LIFE: Life: P1 BlueFarm 39 > 38
+STACK_ADD: P1 BlueFarm activated Necropotence
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+LIFE: Life: P1 BlueFarm 38 > 37
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 37 > 36
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 36 > 35
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 35 > 34
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 34 > 33
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 33 > 32
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 32 > 31
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 31 > 30
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 30 > 29
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 29 > 28
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 28 > 27
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 27 > 26
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 26 > 25
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 25 > 24
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 24 > 23
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 23 > 22
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 22 > 21
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 21 > 20
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 20 > 19
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 19 > 18
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 18 > 17
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 17 > 16
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 16 > 15
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 15 > 14
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 14 > 13
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 13 > 12
+STACK_ADD: P1 BlueFarm activated Necropotence
+LIFE: Life: P1 BlueFarm 12 > 11
+STACK_ADD: P1 BlueFarm activated Necropotence
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+STACK_RESOLVE: Necropotence (162) - Exile the top card of your library face down. Put the exiled card into your hand.
+PHASE: P1 BlueFarm's End step
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Ragavan, Nimble Pilferer
+STACK_RESOLVE: Return Ragavan, Nimble Pilferer (167) to your hand at the beginning of the next end step. ([Ragavan, Nimble Pilferer (167)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H1)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H2)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H3)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H4)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H5)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H6)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H7)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H8)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H9)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H10)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H11)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H12)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H13)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H14)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H15)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H16)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H17)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H18)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H19)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H20)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H21)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H22)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H23)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H24)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H25)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H26)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H27)]) [Phase: P1 BlueFarm]
+STACK_RESOLVE: Put the exiled card into your hand. ([Face-down card (H28)]) [Phase: P1 BlueFarm]
+PHASE: P1 BlueFarm's Cleanup step
+DISCARD: P1 BlueFarm discards Wheel of Fortune (197).
+DISCARD: P1 BlueFarm discards Into the Flood Maw (142).
+DISCARD: P1 BlueFarm discards Ragavan, Nimble Pilferer (167).
+DISCARD: P1 BlueFarm discards Misty Rainforest (153).
+DISCARD: P1 BlueFarm discards Gemstone Caverns (137).
+DISCARD: P1 BlueFarm discards Flare of Duplication (131).
+DISCARD: P1 BlueFarm discards Smothering Tithe (180).
+DISCARD: P1 BlueFarm discards Samut, Tyrant of Naktamun (174).
+DISCARD: P1 BlueFarm discards Hexing Squelcher (140).
+DISCARD: P1 BlueFarm discards Mana Confluence (149).
+DISCARD: P1 BlueFarm discards Demonic Tutor (123).
+DISCARD: P1 BlueFarm discards Intuition (143).
+DISCARD: P1 BlueFarm discards Birgi, God of Storytelling (109).
+DISCARD: P1 BlueFarm discards Gamble (136).
+DISCARD: P1 BlueFarm discards Flooded Strand (132).
+DISCARD: P1 BlueFarm discards Rograkh, Son of Rohgahh (173).
+DISCARD: P1 BlueFarm discards Mnemonic Betrayal (154).
+DISCARD: P1 BlueFarm discards Volcanic Island (196).
+DISCARD: P1 BlueFarm discards Voice of Victory (195).
+DISCARD: P1 BlueFarm discards Rhystic Study (171).
+DISCARD: P1 BlueFarm discards Force of Negation (134).
+DISCARD: P1 BlueFarm discards Arid Mesa (106).
+DISCARD: P1 BlueFarm discards Tarnished Citadel (185).
+DISCARD: P1 BlueFarm discards Scalding Tarn (175).
+DISCARD: P1 BlueFarm discards Ancient Tomb (104).
+DISCARD: P1 BlueFarm discards Underworld Breach (191).
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_ADD: P1 BlueFarm triggered Necropotence
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Wheel of Fortune (197), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Into the Flood Maw (142), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Ragavan, Nimble Pilferer (167), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Misty Rainforest (153), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Gemstone Caverns (137), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Flare of Duplication (131), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Smothering Tithe (180), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Samut, Tyrant of Naktamun (174), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Hexing Squelcher (140), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Mana Confluence (149), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Demonic Tutor (123), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Intuition (143), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Birgi, God of Storytelling (109), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Gamble (136), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Flooded Strand (132), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Rograkh, Son of Rohgahh (173), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Mnemonic Betrayal (154), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Volcanic Island (196), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Voice of Victory (195), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Rhystic Study (171), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Force of Negation (134), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Arid Mesa (106), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Tarnished Citadel (185), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Scalding Tarn (175), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Ancient Tomb (104), Cause: null]
+STACK_RESOLVE: Whenever you discard a card, exile that card from your graveyard. [Discarded: Underworld Breach (191), Cause: null]
+TURN: Turn 4 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+MANA: Underground Sea (295) - {T}: Add {B}.
+STACK_ADD: P2 Yuriko cast Imperial Seal
+LIFE: Life: P2 Yuriko 36 > 34
+STACK_RESOLVE: Imperial Seal (242) - P2 Yuriko searches their library for a card, reveals it, puts it, then shuffles. P2 Yuriko loses 2 life.
+PHASE: P2 Yuriko's Declare Attackers Step
+COMBAT: P2 Yuriko assigned Mockingbird (256) to attack P1 BlueFarm.
+PHASE: P2 Yuriko's Declare Blockers Step
+COMBAT: P1 BlueFarm didn't block Mockingbird (256).
+MANA: Island (246) - {T}: Add {U}.
+STACK_ADD: P2 Yuriko activated Moon-Circuit Hacker
+STACK_RESOLVE: Moon-Circuit Hacker (257) - P2 Yuriko puts Moon-Circuit Hacker (257) from their hand onto the battlefield tapped and attacking.
+PHASE: P2 Yuriko's Combat Damage Step
+DAMAGE: Moon-Circuit Hacker (257) deals 2 combat damage to P1 BlueFarm.
+LIFE: Life: P1 BlueFarm 11 > 9
+STACK_ADD: P2 Yuriko triggered Moon-Circuit Hacker
+STACK_ADD: P2 Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: P3 Yuriko 33 > 18
+LIFE: Life: P0 RogSi 33 > 18
+LIFE: Life: P1 BlueFarm 9 > -6
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Moon-Circuit Hacker (257), Damaged: P1 BlueFarm, Amount: 2]
+STACK_RESOLVE: Whenever Moon-Circuit Hacker deals combat damage to a player, you may draw a card. If you do, discard a card unless Moon-Circuit Hacker entered this turn. [Damage Source: Moon-Circuit Hacker (257), Damaged: P1 BlueFarm, Amount: 2]
+PHASE: P2 Yuriko's Main phase, postcombat
+STACK_ADD: P2 Yuriko cast Ornithopter
+STACK_RESOLVE: Ornithopter - Creature 0 / 2
+TURN: Turn 4 (P3 Yuriko)
+PHASE: P3 Yuriko's Main phase, precombat
+LAND: P3 Yuriko played Underground River (395)
+MANA: Swamp (390) - {T}: Add {B}.
+LAND: P3 Yuriko picked {B}
+LAND: P3 Yuriko picked {B}
+MANA: Morphic Pool (359) - {T}: Add {U} or {B}.
+MANA: Island (347) - {T}: Add {U}.
+MANA: Underground River (395) - {T}: Add {C}.
+STACK_ADD: P3 Yuriko cast Crippling Fear
+STACK_ADD: P0 RogSi cast Force of Negation targeting [Choose a creature type. Creatures that aren't of the chosen type get -3/-3 until end of turn. ]
+LIFE: Life: P3 Yuriko 18 > 17
+STACK_ADD: P3 Yuriko cast Force of Will targeting [Counter target noncreature spell. If that spell is countered this way, exile it instead of putting it into its owner's graveyard. (If it's not your turn, you may exile a blue card from your hand rather than pay this spell's mana cost.) ]
+STACK_ADD: P2 Yuriko cast Fierce Guardianship targeting [Counter target spell. (You may pay 1 life and exile a blue card from your hand rather than pay this spell's mana cost.) ]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Fierce Guardianship (228) - Counter Force of Will (336).
+ZONE_CHANGE: Send countered spell to Exile
+STACK_RESOLVE: Force of Negation (37) - Counter target noncreature spell. If that spell is countered this way, exile it instead of putting it into its owner's graveyard. (Targeting: Crippling Fear (314))
+STACK_ADD: P3 Yuriko cast Lotus Petal
+STACK_RESOLVE: Lotus Petal
+TURN: Turn 5 (P0 RogSi)
+PHASE: P0 RogSi's Main phase, precombat
+STACK_ADD: P0 RogSi cast Mox Amber
+STACK_RESOLVE: Mox Amber
+PHASE: P0 RogSi's End step
+MANA: Gemstone Caverns (237) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_ADD: P2 Yuriko cast Yuriko, Hope from the Shadows
+STACK_RESOLVE: Yuriko, Hope from the Shadows - Creature 1 / 1
+STACK_ADD: P2 Yuriko triggered Yuriko, Hope from the Shadows
+STACK_RESOLVE: P2 Yuriko surveiled 2 card(s) to the top of the library
+STACK_RESOLVE: When Yuriko enters, surveil 2. [Zone Changer: Yuriko, Hope from the Shadows (301)]
+TURN: Turn 5 (P2 Yuriko)
+PHASE: P2 Yuriko's Declare Attackers Step
+COMBAT: P2 Yuriko assigned Yuriko, the Tiger's Shadow (302), Moon-Circuit Hacker (257), Ornithopter (265) and Yuriko, Hope from the Shadows (301) to attack P3 Yuriko.
+PHASE: P2 Yuriko's Declare Blockers Step
+COMBAT: P3 Yuriko didn't block Yuriko, the Tiger's Shadow (302). / P3 Yuriko didn't block Moon-Circuit Hacker (257). / P3 Yuriko didn't block Ornithopter (265). / P3 Yuriko didn't block Yuriko, Hope from the Shadows (301).
+MANA: Island (246) - {T}: Add {U}.
+MANA: Underground Sea (295) - {T}: Add {B}.
+STACK_ADD: P2 Yuriko activated Sakashima's Student
+EFFECT_REPLACED: You may have Moon-Circuit Hacker enter as a copy of any creature on the battlefield, except it's a Ninja in addition to its other creature types.
+STACK_RESOLVE: Moon-Circuit Hacker (271) - P2 Yuriko puts Moon-Circuit Hacker (271) from their hand onto the battlefield tapped and attacking.
+PHASE: P2 Yuriko's Combat Damage Step
+DAMAGE: Yuriko, the Tiger's Shadow (302) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Moon-Circuit Hacker (257) deals 2 combat damage to P3 Yuriko.
+DAMAGE: Yuriko, Hope from the Shadows (301) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Moon-Circuit Hacker (271) deals 2 combat damage to P3 Yuriko.
+LIFE: Life: P3 Yuriko 17 > 11
+STACK_ADD: P2 Yuriko triggered Moon-Circuit Hacker
+STACK_ADD: P2 Yuriko triggered Moon-Circuit Hacker
+STACK_ADD: P2 Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_ADD: P2 Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_ADD: P2 Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_ADD: P2 Yuriko triggered Yuriko, the Tiger's Shadow
+LIFE: Life: P3 Yuriko 11 > 8
+LIFE: Life: P0 RogSi 18 > 15
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, the Tiger's Shadow (302), Damaged: P3 Yuriko, Amount: 1]
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Moon-Circuit Hacker (257), Damaged: P3 Yuriko, Amount: 2]
+LIFE: Life: P3 Yuriko 8 > 3
+LIFE: Life: P0 RogSi 15 > 10
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, Hope from the Shadows (301), Damaged: P3 Yuriko, Amount: 1]
+LIFE: Life: P3 Yuriko 3 > 1
+LIFE: Life: P0 RogSi 10 > 8
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Moon-Circuit Hacker (271), Damaged: P3 Yuriko, Amount: 2]
+DISCARD: P2 Yuriko discards Submerge (288).
+STACK_RESOLVE: Whenever Moon-Circuit Hacker deals combat damage to a player, you may draw a card. If you do, discard a card unless Moon-Circuit Hacker entered this turn. [Damage Source: Moon-Circuit Hacker (257), Damaged: P3 Yuriko, Amount: 2]
+STACK_RESOLVE: Whenever Moon-Circuit Hacker deals combat damage to a player, you may draw a card. If you do, discard a card unless Moon-Circuit Hacker entered this turn. [Damage Source: Moon-Circuit Hacker (271), Damaged: P3 Yuriko, Amount: 2]
+PHASE: P2 Yuriko's Main phase, postcombat
+LIFE: Life: P2 Yuriko 34 > 32
+EFFECT_REPLACED: As Watery Grave enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: P2 Yuriko played Watery Grave (298)
+MANA: Watery Grave (298) - {T}: Add {U}.
+MANA: Gemstone Caverns (237) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_ADD: P2 Yuriko cast Silver-Fur Master
+STACK_ADD: P0 RogSi cast Pact of Negation targeting [Silver-Fur Master - Creature 2 / 2]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Pact of Negation (66) - Counter Silver-Fur Master (278). At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game.
+STACK_ADD: P2 Yuriko cast Ornithopter
+STACK_RESOLVE: Ornithopter - Creature 0 / 2
+LIFE: Life: P2 Yuriko 32 > 30
+DISCARD: P2 Yuriko discards Street Wraith (287).
+STACK_ADD: P2 Yuriko activated Street Wraith
+STACK_RESOLVE: Street Wraith (287) - P2 Yuriko draws a card.
+PHASE: P2 Yuriko's Cleanup step
+DISCARD: P2 Yuriko discards Grafdigger's Cage (238).
+TURN: Turn 5 (P3 Yuriko)
+PHASE: P3 Yuriko's Main phase, precombat
+LAND: P3 Yuriko played Misty Rainforest (356)
+MANA: Island (347) - {T}: Add {U}.
+MANA: Swamp (390) - {T}: Add {B}.
+MANA: Underground River (395) - {T}: Add {C}.
+STACK_ADD: P3 Yuriko cast Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Yuriko, the Tiger's Shadow - Creature 1 / 3
+TURN: Turn 6 (P0 RogSi)
+PHASE: P0 RogSi's Upkeep step
+STACK_ADD: P0 RogSi triggered Pact of Negation
+MANA: Phyrexian Tower (68) - {T}: Add {C}.
+MANA: Mox Amber (58) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+STACK_ADD: P0 RogSi cast Cabal Ritual
+STACK_ADD: P2 Yuriko cast Disrupting Shoal targeting [Add {B}{B}{B}. Threshold — Add {B}{B}{B}{B}{B} instead if there are seven or more cards in your graveyard.]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Disrupting Shoal (220) - Counter Cabal Ritual (13). (X=2)
+STACK_RESOLVE: At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game. [Phase: P0 RogSi]
+TURN: Turn 6 (P2 Yuriko)
+PHASE: P2 Yuriko's Main phase, precombat
+LAND: P2 Yuriko played Snow-Covered Swamp (282)
+PHASE: P2 Yuriko's Declare Attackers Step
+COMBAT: P2 Yuriko assigned Yuriko, the Tiger's Shadow (302), Moon-Circuit Hacker (257), Yuriko, Hope from the Shadows (301), Moon-Circuit Hacker (271) and Ornithopter (265) to attack P3 Yuriko.
+PHASE: P2 Yuriko's Declare Blockers Step
+COMBAT: P3 Yuriko assigned Yuriko, the Tiger's Shadow (403) to block Yuriko, the Tiger's Shadow (302). / P3 Yuriko didn't block Moon-Circuit Hacker (257). / P3 Yuriko didn't block Yuriko, Hope from the Shadows (301). / P3 Yuriko didn't block Moon-Circuit Hacker (271). / P3 Yuriko didn't block Ornithopter (265).
+PHASE: P2 Yuriko's Combat Damage Step
+DAMAGE: Yuriko, the Tiger's Shadow (302) deals 1 damage to Yuriko, the Tiger's Shadow (403).
+DAMAGE: Moon-Circuit Hacker (257) deals 2 combat damage to P3 Yuriko.
+DAMAGE: Yuriko, Hope from the Shadows (301) deals 1 combat damage to P3 Yuriko.
+DAMAGE: Moon-Circuit Hacker (271) deals 2 combat damage to P3 Yuriko.
+DAMAGE: Yuriko, the Tiger's Shadow (403) deals 1 damage to Yuriko, the Tiger's Shadow (302).
+LIFE: Life: P3 Yuriko 1 > -4
+PLAYER_CONTROL: P0 RogSi has restored control over themself
+PLAYER_CONTROL: P1 BlueFarm has restored control over themself
+PLAYER_CONTROL: P2 Yuriko has restored control over themself
+PLAYER_CONTROL: P3 Yuriko has restored control over themself
+GAME_OUTCOME: Match Duration 23m : 37s
+GAME_OUTCOME: P0 RogSi has lost due to effect of spell 'Pact of Negation'
+GAME_OUTCOME: P1 BlueFarm has lost because life total reached 0
+GAME_OUTCOME: P2 Yuriko has won because all opponents have lost
+GAME_OUTCOME: P3 Yuriko has lost because life total reached 0
+MATCH_RESULTS: P0 RogSi: 0 P1 BlueFarm: 0 P2 Yuriko: 1 P3 Yuriko: 0

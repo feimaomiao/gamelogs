@@ -1,0 +1,1442 @@
+MULLIGAN: P1 Winota has mulliganed down to 7 cards.
+MULLIGAN: P0 RogThras has kept a hand of 7 cards
+MULLIGAN: P1 Winota has kept a hand of 7 cards
+MULLIGAN: P2 Kinnan has kept a hand of 7 cards
+MULLIGAN: P3 Kinnan has kept a hand of 7 cards
+TURN: Turn 1 (P0 RogThras)
+PHASE: P0 RogThras' Main phase, precombat
+LAND: P0 RogThras played Boseiju, Who Endures (6)
+MANA: Boseiju, Who Endures (6) - {T}: Add {G}.
+STACK_ADD: P0 RogThras cast Wild Growth targeting [Boseiju, Who Endures (6)]
+STACK_RESOLVE: Wild Growth (97) - Attach Wild Growth (97) to Boseiju, Who Endures (6).
+STACK_ADD: P0 RogThras cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 1 (P1 Winota)
+PHASE: P1 Winota's Main phase, precombat
+LAND: P1 Winota played City of Traitors (120)
+MANA: City of Traitors (120) - {T}: Add {C}{C}.
+STACK_ADD: P1 Winota cast Cursed Totem
+STACK_RESOLVE: Cursed Totem
+TURN: Turn 1 (P2 Kinnan)
+PHASE: P2 Kinnan's Main phase, precombat
+LAND: P2 Kinnan played Tropical Island (292)
+MANA: Tropical Island (292) - {T}: Add {G}.
+STACK_ADD: P2 Kinnan cast Birds of Paradise
+STACK_RESOLVE: Birds of Paradise - Creature 0 / 1
+STACK_ADD: P2 Kinnan cast Paradise Mantle
+STACK_RESOLVE: Paradise Mantle
+TURN: Turn 1 (P3 Kinnan)
+PHASE: P3 Kinnan's Main phase, precombat
+LIFE: Life: P3 Kinnan 40 > 38
+EFFECT_REPLACED: As this land enters, choose a basic land type. Then you may pay 2 life. If you don't, it enters tapped.
+LAND: P3 Kinnan played Multiversal Passage (367)
+STACK_ADD: P3 Kinnan cast Chrome Mox
+STACK_RESOLVE: Chrome Mox
+STACK_ADD: P3 Kinnan triggered Chrome Mox
+STACK_RESOLVE: Imprint — When Chrome Mox enters, you may exile a nonartifact, nonland card from your hand. [Zone Changer: Chrome Mox (318)]
+MANA: Chrome Mox (318) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Multiversal Passage (367) - {T}: Add {U}.
+STACK_ADD: P3 Kinnan cast Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+TURN: Turn 2 (P0 RogThras)
+PHASE: P0 RogThras' Main phase, precombat
+LAND: P0 RogThras played Talon Gates of Madara (87)
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting [Kinnan, Bonder Prodigy (403)]
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[Kinnan, Bonder Prodigy (403)]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Boseiju, Who Endures (6) - {T}: Add {G}.
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras cast Enduring Vitality
+STACK_RESOLVE: Enduring Vitality - Creature 3 / 3
+TURN: Turn 2 (P1 Winota)
+PHASE: P1 Winota's Main phase, precombat
+MANA: City of Traitors (120) - {T}: Add {C}{C}.
+LAND: P1 Winota played Plains (168)
+STACK_ADD: P1 Winota triggered City of Traitors
+ZONE_CHANGE: City of Traitors (120) was put into Graveyard from Battlefield.
+STACK_RESOLVE: When you play another land, sacrifice City of Traitors. [Land played: Plains (168)]
+MANA: Plains (168) - {T}: Add {W}.
+STACK_ADD: P1 Winota cast Thalia, Guardian of Thraben
+STACK_RESOLVE: Thalia, Guardian of Thraben - Creature 2 / 1
+TURN: Turn 2 (P2 Kinnan)
+PHASE: P2 Kinnan's Main phase, precombat
+EFFECT_REPLACED: This land enters tapped unless it's your first, second, or third turn of the game.
+LAND: P2 Kinnan played Starting Town (287)
+MANA: Tropical Island (292) - {T}: Add {G}.
+LIFE: Life: P2 Kinnan 40 > 39
+LAND: Starting Town (287) picked {U}
+LAND: Starting Town (287) picked {U}
+LAND: Starting Town (287) picked {U}
+MANA: Starting Town (287) - {T}, Pay 1 life: Add one mana of any color.
+STACK_ADD: P2 Kinnan cast Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+TURN: Turn 2 (P3 Kinnan)
+PHASE: P3 Kinnan's Main phase, precombat
+LAND: P3 Kinnan played Gaea's Cradle (343)
+MANA: Chrome Mox (318) - {T}: Add one mana of any of the exiled card's colors.
+STACK_ADD: P3 Kinnan cast Jaspera Sentinel
+STACK_RESOLVE: Jaspera Sentinel - Creature 1 / 2
+MANA: Gaea's Cradle (343) - {T}: Add {G} for each creature you control.
+STACK_ADD: P3 Kinnan cast Formidable Speaker
+STACK_RESOLVE: Formidable Speaker - Creature 2 / 4
+STACK_ADD: P3 Kinnan triggered Formidable Speaker
+DISCARD: P3 Kinnan discards Faerie Mastermind (333).
+STACK_RESOLVE: When this creature enters, you may discard a card. If you do, search your library for a creature card, reveal it, put it into your hand, then shuffle. [Zone Changer: Formidable Speaker (341)]
+TURN: Turn 3 (P0 RogThras)
+PHASE: P0 RogThras' Main phase, precombat
+LAND: P0 RogThras played Dryad Arbor (22)
+MANA: Boseiju, Who Endures (6) - {T}: Add {G}.
+LAND: Talon Gates of Madara (87) picked {U}
+LAND: Talon Gates of Madara (87) picked {U}
+LAND: Talon Gates of Madara (87) picked {U}
+MANA: Talon Gates of Madara (87) - {1}, {T}: Add one mana of any color.
+STACK_ADD: P0 RogThras cast Cloud of Faeries
+STACK_RESOLVE: Cloud of Faeries - Creature 1 / 1
+STACK_ADD: P0 RogThras triggered Cloud of Faeries
+STACK_RESOLVE: When Cloud of Faeries enters, untap up to two lands. [Zone Changer: Cloud of Faeries (16)]
+MANA: Boseiju, Who Endures (6) - {T}: Add {G}.
+LAND: Talon Gates of Madara (87) picked {U}
+LAND: Talon Gates of Madara (87) picked {U}
+LAND: Talon Gates of Madara (87) picked {U}
+MANA: Talon Gates of Madara (87) - {1}, {T}: Add one mana of any color.
+STACK_ADD: P0 RogThras cast Thrasios, Triton Hero
+STACK_RESOLVE: Thrasios, Triton Hero - Creature 1 / 3
+PHASE: P0 RogThras' Declare Attackers Step
+COMBAT: P0 RogThras assigned Enduring Vitality (26) to attack P1 Winota.
+PHASE: P0 RogThras' Declare Blockers Step
+COMBAT: P1 Winota didn't block Enduring Vitality (26).
+PHASE: P0 RogThras' Combat Damage Step
+DAMAGE: Enduring Vitality (26) deals 3 combat damage to P1 Winota.
+LIFE: Life: P1 Winota 40 > 37
+TURN: Turn 3 (P1 Winota)
+PHASE: P1 Winota's Main phase, precombat
+LAND: P1 Winota played Eiganjo, Seat of the Empire (128)
+MANA: Plains (168) - {T}: Add {W}.
+MANA: Eiganjo, Seat of the Empire (128) - {T}: Add {W}.
+STACK_ADD: P1 Winota cast Hushbringer
+STACK_RESOLVE: Hushbringer - Creature 1 / 2
+PHASE: P1 Winota's Declare Attackers Step
+COMBAT: P1 Winota assigned Thalia, Guardian of Thraben (193) to attack P2 Kinnan.
+PHASE: P1 Winota's Declare Blockers Step
+COMBAT: P2 Kinnan didn't block Thalia, Guardian of Thraben (193).
+PHASE: P1 Winota's First Strike Damage Step
+DAMAGE: Thalia, Guardian of Thraben (193) deals 2 combat damage to P2 Kinnan.
+LIFE: Life: P2 Kinnan 39 > 37
+TURN: Turn 3 (P2 Kinnan)
+PHASE: P2 Kinnan's Main phase, precombat
+LAND: P2 Kinnan played Gaea's Cradle (242)
+MANA: Tropical Island (292) - {T}: Add {U}.
+MANA: Gaea's Cradle (242) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 Kinnan cast Volatile Stormdrake
+STACK_RESOLVE: Volatile Stormdrake - Creature 3 / 2
+TURN: Turn 3 (P3 Kinnan)
+PHASE: P3 Kinnan's Main phase, precombat
+LAND: P3 Kinnan played Tropical Island (393)
+MANA: Chrome Mox (318) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Gaea's Cradle (343) - {T}: Add {G} for each creature you control.
+MANA: Multiversal Passage (367) - {T}: Add {U}.
+STACK_ADD: P3 Kinnan cast Rok-Tahk, Budding Scientist
+STACK_RESOLVE: Rok-Tahk, Budding Scientist - Creature 5 / 5
+TURN: Turn 4 (P0 RogThras)
+PHASE: P0 RogThras' Main phase, precombat
+MANA: Boseiju, Who Endures (6) - {T}: Add {G}.
+STACK_ADD: P0 RogThras cast Birds of Paradise
+STACK_RESOLVE: Birds of Paradise - Creature 0 / 1
+PHASE: P0 RogThras' Declare Attackers Step
+COMBAT: P0 RogThras assigned Enduring Vitality (26) to attack P1 Winota.
+PHASE: P0 RogThras' Declare Blockers Step
+COMBAT: P1 Winota didn't block Enduring Vitality (26).
+PHASE: P0 RogThras' Combat Damage Step
+DAMAGE: Enduring Vitality (26) deals 3 combat damage to P1 Winota.
+LIFE: Life: P1 Winota 37 > 34
+TURN: Turn 4 (P1 Winota)
+PHASE: P1 Winota's Main phase, precombat
+LAND: P1 Winota played Plains (167)
+MANA: Plains (168) - {T}: Add {W}.
+MANA: Eiganjo, Seat of the Empire (128) - {T}: Add {W}.
+MANA: Plains (167) - {T}: Add {W}.
+STACK_ADD: P1 Winota cast High Noon
+STACK_RESOLVE: High Noon
+TURN: Turn 4 (P2 Kinnan)
+PHASE: P2 Kinnan's Main phase, precombat
+LAND: P2 Kinnan played Command Tower (223)
+MANA: Tropical Island (292) - {T}: Add {U}.
+MANA: Starting Town (287) - {T}: Add {C}.
+STACK_ADD: P2 Kinnan cast Phantasmal Image
+EFFECT_REPLACED: You may have Rok-Tahk, Budding Scientist enter as a copy of any creature on the battlefield, except it's an Illusion in addition to its other types and it has "When this creature becomes the target of a spell or ability, sacrifice it."
+STACK_RESOLVE: Phantasmal Image - Creature 0 / 0
+TURN: Turn 4 (P3 Kinnan)
+PHASE: P3 Kinnan's Main phase, precombat
+MANA: Chrome Mox (318) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Multiversal Passage (367) - {T}: Add {U}.
+MANA: Tropical Island (393) - {T}: Add {G}.
+STACK_ADD: P3 Kinnan cast Ulvenwald Oddity
+STACK_RESOLVE: Ulvenwald Oddity - Creature 4 / 4
+PHASE: P3 Kinnan's End step
+LAND: P2 Kinnan picked {G}
+LAND: P2 Kinnan picked {G}
+LAND: P2 Kinnan picked {G}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Gaea's Cradle (242) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 Kinnan cast Archdruid's Charm
+DAMAGE: Volatile Stormdrake (295) deals 4 damage to Ulvenwald Oddity (394).
+STACK_RESOLVE: Archdruid's Charm (205) - Put a +1/+1 counter on Volatile Stormdrake (295). Then Volatile Stormdrake (295) deals damage equal to its power to Ulvenwald Oddity (394).
+ZONE_CHANGE: Ulvenwald Oddity (394) was put into Graveyard from Battlefield.
+TURN: Turn 5 (P0 RogThras)
+PHASE: P0 RogThras' Declare Attackers Step
+COMBAT: P0 RogThras assigned Enduring Vitality (26) to attack P1 Winota.
+PHASE: P0 RogThras' Declare Blockers Step
+COMBAT: P1 Winota didn't block Enduring Vitality (26).
+PHASE: P0 RogThras' Combat Damage Step
+DAMAGE: Enduring Vitality (26) deals 3 combat damage to P1 Winota.
+LIFE: Life: P1 Winota 34 > 31
+TURN: Turn 5 (P1 Winota)
+PHASE: P1 Winota's Main phase, precombat
+LAND: P1 Winota played Mountain (155)
+MANA: Mountain (155) - {T}: Add {R}.
+MANA: Plains (168) - {T}: Add {W}.
+MANA: Eiganjo, Seat of the Empire (128) - {T}: Add {W}.
+MANA: Plains (167) - {T}: Add {W}.
+STACK_ADD: P1 Winota cast Winota, Joiner of Forces
+STACK_RESOLVE: Winota, Joiner of Forces - Creature 4 / 4
+PHASE: P1 Winota's Declare Attackers Step
+COMBAT: P1 Winota assigned Hushbringer (141) to attack P3 Kinnan.
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Hushbringer (141)]
+PHASE: P1 Winota's Declare Blockers Step
+COMBAT: P3 Kinnan assigned Jaspera Sentinel (353) to block Hushbringer (141).
+PHASE: P1 Winota's Combat Damage Step
+DAMAGE: Hushbringer (141) deals 1 damage to Jaspera Sentinel (353).
+LIFE: Life: P1 Winota 31 > 32
+DAMAGE: Jaspera Sentinel (353) deals 1 damage to Hushbringer (141).
+TURN: Turn 5 (P2 Kinnan)
+PHASE: P2 Kinnan's Main phase, precombat
+LAND: P2 Kinnan played Waterlogged Grove (296)
+MANA: Tropical Island (292) - {T}: Add {G}.
+MANA: Starting Town (287) - {T}: Add {C}.
+STACK_ADD: P2 Kinnan cast Badgermole Cub
+STACK_RESOLVE: Badgermole Cub - Creature 2 / 2
+PHASE: P2 Kinnan's Declare Attackers Step
+COMBAT: P2 Kinnan assigned Volatile Stormdrake (295) to attack P1 Winota.
+PHASE: P2 Kinnan's Declare Blockers Step
+COMBAT: P1 Winota didn't block Volatile Stormdrake (295).
+PHASE: P2 Kinnan's Combat Damage Step
+DAMAGE: Volatile Stormdrake (295) deals 4 combat damage to P1 Winota.
+LIFE: Life: P1 Winota 32 > 28
+PHASE: P2 Kinnan's Main phase, postcombat
+LAND: P2 Kinnan picked {U}
+LAND: P2 Kinnan picked {U}
+LAND: P2 Kinnan picked {U}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+ZONE_CHANGE: Waterlogged Grove (296) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Kinnan activated Waterlogged Grove
+STACK_RESOLVE: Waterlogged Grove (296) - P2 Kinnan draws a card.
+TURN: Turn 5 (P3 Kinnan)
+PHASE: P3 Kinnan's Main phase, precombat
+MANA: Chrome Mox (318) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Multiversal Passage (367) - {T}: Add {U}.
+STACK_ADD: P3 Kinnan cast Enduring Vitality
+STACK_RESOLVE: Enduring Vitality - Creature 3 / 3
+TURN: Turn 6 (P0 RogThras)
+PHASE: P0 RogThras' Main phase, precombat
+LAND: P0 RogThras played Polluted Delta (67)
+LIFE: Life: P0 RogThras 40 > 39
+ZONE_CHANGE: Polluted Delta (67) was put into Graveyard from Battlefield.
+STACK_ADD: P0 RogThras activated Polluted Delta
+STACK_RESOLVE: Polluted Delta (67) - P0 RogThras searches their library for an Island or Swamp card, puts it onto the battlefield, then shuffles.
+MANA: Boseiju, Who Endures (6) - {T}: Add {G}.
+MANA: Tropical Island (90) - {T}: Add {G}.
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras cast Sowing Mycospawn
+STACK_ADD: P0 RogThras triggered Sowing Mycospawn
+STACK_RESOLVE: When you cast this spell, search your library for a land card, put it onto the battlefield, then shuffle. [Card: Sowing Mycospawn (79), Activator: P0 RogThras, SpellAbility: Sowing Mycospawn - Creature 3 / 3]
+STACK_RESOLVE: Sowing Mycospawn - Creature 3 / 3
+PHASE: P0 RogThras' Declare Attackers Step
+COMBAT: P0 RogThras assigned Enduring Vitality (26) to attack P1 Winota.
+PHASE: P0 RogThras' Declare Blockers Step
+COMBAT: P1 Winota assigned Winota, Joiner of Forces (201) to block Enduring Vitality (26).
+PHASE: P0 RogThras' Combat Damage Step
+DAMAGE: Enduring Vitality (26) deals 3 damage to Winota, Joiner of Forces (201).
+DAMAGE: Winota, Joiner of Forces (201) deals 4 damage to Enduring Vitality (26).
+ZONE_CHANGE: Enduring Vitality (26) was put into Graveyard from Battlefield.
+TURN: Turn 6 (P1 Winota)
+PHASE: P1 Winota's Main phase, precombat
+MANA: Plains (168) - {T}: Add {W}.
+MANA: Eiganjo, Seat of the Empire (128) - {T}: Add {W}.
+MANA: Mountain (155) - {T}: Add {R}.
+STACK_ADD: P1 Winota cast Rest in Peace
+STACK_RESOLVE: Rest in Peace
+STACK_ADD: P1 Winota triggered Rest in Peace
+STACK_RESOLVE: When Rest in Peace enters, exile all graveyards. [Zone Changer: Rest in Peace (180)]
+PHASE: P1 Winota's Declare Attackers Step
+COMBAT: P1 Winota assigned Hushbringer (141) to attack P0 RogThras.
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Hushbringer (141)]
+PHASE: P1 Winota's Declare Blockers Step
+COMBAT: P0 RogThras didn't block Hushbringer (141). / P0 RogThras assigned Thrasios, Triton Hero (101) to block Voice of Victory (196).
+PHASE: P1 Winota's Combat Damage Step
+DAMAGE: Hushbringer (141) deals 1 combat damage to P0 RogThras.
+LIFE: Life: P1 Winota 28 > 29
+DAMAGE: Voice of Victory (196) deals 1 damage to Thrasios, Triton Hero (101).
+DAMAGE: Thrasios, Triton Hero (101) deals 1 damage to Voice of Victory (196).
+LIFE: Life: P0 RogThras 39 > 38
+TURN: Turn 6 (P2 Kinnan)
+PHASE: P2 Kinnan's Main phase, precombat
+LAND: P2 Kinnan played Verdant Catacombs (294)
+LIFE: Life: P2 Kinnan 37 > 36
+ZONE_CHANGE: Verdant Catacombs (294) was put into Exile from Battlefield.
+EFFECT_REPLACED: If a card or token would be put into a graveyard from anywhere, exile it instead.
+STACK_ADD: P2 Kinnan activated Verdant Catacombs
+STACK_RESOLVE: Verdant Catacombs (294) - P2 Kinnan searches their library for a Swamp or Forest card, puts it onto the battlefield, then shuffles.
+MANA: Forest (239) - {T}: Add {G}.
+STACK_ADD: P2 Kinnan cast Gene Pollinator
+STACK_RESOLVE: Gene Pollinator - Creature 1 / 2
+PHASE: P2 Kinnan's Declare Attackers Step
+COMBAT: P2 Kinnan assigned Volatile Stormdrake (295) to attack P1 Winota.
+PHASE: P2 Kinnan's Declare Blockers Step
+COMBAT: P1 Winota didn't block Volatile Stormdrake (295).
+PHASE: P2 Kinnan's Combat Damage Step
+DAMAGE: Volatile Stormdrake (295) deals 4 combat damage to P1 Winota.
+LIFE: Life: P1 Winota 29 > 25
+TURN: Turn 6 (P3 Kinnan)
+PHASE: P3 Kinnan's Main phase, precombat
+MANA: Chrome Mox (318) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Gaea's Cradle (343) - {T}: Add {G} for each creature you control.
+STACK_ADD: P3 Kinnan cast Nature's Rhythm
+EFFECT_REPLACED: You may have Winota, Joiner of Forces enter as a copy of any nonland permanent on the battlefield.
+STACK_RESOLVE: Nature's Rhythm (368) - Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle. (X=4)
+EFFECT_REPLACED: If a card or token would be put into a graveyard from anywhere, exile it instead.
+TURN: Turn 7 (P0 RogThras)
+PHASE: P0 RogThras' Main phase, precombat
+MANA: Tropical Island (90) - {T}: Add {U}.
+MANA: Boseiju, Who Endures (6) - {T}: Add {G}.
+LAND: Talon Gates of Madara (87) picked {U}
+LAND: Talon Gates of Madara (87) picked {U}
+LAND: Talon Gates of Madara (87) picked {U}
+MANA: Talon Gates of Madara (87) - {1}, {T}: Add one mana of any color.
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras cast Step Through targeting [Winota, Joiner of Forces (201), Thalia, Guardian of Thraben (193)]
+STACK_RESOLVE: Step Through (83) - Return Winota, Joiner of Forces (201) and Thalia, Guardian of Thraben (193) to their owner's hand.
+EFFECT_REPLACED: If a card or token would be put into a graveyard from anywhere, exile it instead.
+PHASE: P0 RogThras' Declare Attackers Step
+COMBAT: P0 RogThras assigned Sowing Mycospawn (79), Cloud of Faeries (16) and Dryad Arbor (22) to attack P1 Winota.
+PHASE: P0 RogThras' Declare Blockers Step
+COMBAT: P1 Winota didn't block Sowing Mycospawn (79). / P1 Winota didn't block Cloud of Faeries (16). / P1 Winota didn't block Dryad Arbor (22).
+PHASE: P0 RogThras' Combat Damage Step
+DAMAGE: Sowing Mycospawn (79) deals 3 combat damage to P1 Winota.
+DAMAGE: Cloud of Faeries (16) deals 1 combat damage to P1 Winota.
+DAMAGE: Dryad Arbor (22) deals 1 combat damage to P1 Winota.
+LIFE: Life: P1 Winota 25 > 20
+TURN: Turn 7 (P1 Winota)
+PHASE: P1 Winota's Main phase, precombat
+MANA: Mountain (155) - {T}: Add {R}.
+MANA: Plains (168) - {T}: Add {W}.
+MANA: Eiganjo, Seat of the Empire (128) - {T}: Add {W}.
+MANA: Plains (167) - {T}: Add {W}.
+STACK_ADD: P1 Winota cast Winota, Joiner of Forces
+STACK_RESOLVE: Winota, Joiner of Forces - Creature 4 / 4
+PHASE: P1 Winota's Declare Attackers Step
+COMBAT: P1 Winota assigned Hushbringer (141) and Voice of Victory (196) to attack P0 RogThras.
+STACK_ADD: P1 Winota triggered Voice of Victory
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Hushbringer (141)]
+STACK_RESOLVE: Mobilize 2 (When this creature attacks, create two tapped and attacking 1/1 red Warrior creature tokens. Sacrifice them at the beginning of the next end step.) [Attacker: Voice of Victory (196)]
+PHASE: P1 Winota's Declare Blockers Step
+COMBAT: P0 RogThras didn't block Hushbringer (141). / P0 RogThras assigned Thrasios, Triton Hero (101) to block Voice of Victory (196). / P0 RogThras didn't block Thalia, Heretic Cathar (194). / P0 RogThras didn't block Warrior Token (406). / P0 RogThras didn't block Warrior Token (407).
+PHASE: P1 Winota's First Strike Damage Step
+DAMAGE: Thalia, Heretic Cathar (194) deals 3 combat damage to P0 RogThras.
+LIFE: Life: P0 RogThras 38 > 35
+PHASE: P1 Winota's Combat Damage Step
+DAMAGE: Hushbringer (141) deals 1 combat damage to P0 RogThras.
+LIFE: Life: P1 Winota 20 > 21
+DAMAGE: Voice of Victory (196) deals 1 damage to Thrasios, Triton Hero (101).
+DAMAGE: Warrior Token (406) deals 1 combat damage to P0 RogThras.
+DAMAGE: Warrior Token (407) deals 1 combat damage to P0 RogThras.
+DAMAGE: Thrasios, Triton Hero (101) deals 1 damage to Voice of Victory (196).
+LIFE: Life: P0 RogThras 35 > 32
+PHASE: P1 Winota's End step
+STACK_ADD: P1 Winota triggered Voice of Victory
+ZONE_CHANGE: Warrior Token (406) was put into Exile from Battlefield.
+EFFECT_REPLACED: If a card or token would be put into a graveyard from anywhere, exile it instead.
+ZONE_CHANGE: Warrior Token (407) was put into Exile from Battlefield.
+EFFECT_REPLACED: If a card or token would be put into a graveyard from anywhere, exile it instead.
+STACK_RESOLVE: Sacrifice Warrior Token (406) and Warrior Token (407) at the beginning of the next end step. ([Warrior Token (406), Warrior Token (407)]) [Phase: P1 Winota]
+TURN: Turn 7 (P2 Kinnan)
+PHASE: P2 Kinnan's Declare Attackers Step
+COMBAT: P2 Kinnan assigned Volatile Stormdrake (295) and Rok-Tahk, Budding Scientist (272) to attack P1 Winota.
+PHASE: P2 Kinnan's Declare Blockers Step
+COMBAT: P1 Winota didn't block Volatile Stormdrake (295). / P1 Winota didn't block Rok-Tahk, Budding Scientist (272).
+PHASE: P2 Kinnan's Combat Damage Step
+DAMAGE: Volatile Stormdrake (295) deals 4 combat damage to P1 Winota.
+DAMAGE: Rok-Tahk, Budding Scientist (272) deals 5 combat damage to P1 Winota.
+LIFE: Life: P1 Winota 21 > 12
+TURN: Turn 7 (P3 Kinnan)
+PHASE: P3 Kinnan's Declare Attackers Step
+COMBAT: P3 Kinnan assigned Rok-Tahk, Budding Scientist (379), Enduring Vitality (332), Jaspera Sentinel (353) and Formidable Speaker (341) to attack P1 Winota.
+STACK_ADD: P3 Kinnan triggered Winota, Joiner of Forces
+STACK_ADD: P3 Kinnan triggered Winota, Joiner of Forces
+STACK_ADD: P3 Kinnan triggered Winota, Joiner of Forces
+STACK_ADD: P3 Kinnan triggered Winota, Joiner of Forces
+STACK_ADD: P2 Kinnan cast Force of Vigor targeting [Cursed Totem (123), High Noon (139)]
+ZONE_CHANGE: Cursed Totem (123) was put into Exile from Battlefield.
+EFFECT_REPLACED: If a card or token would be put into a graveyard from anywhere, exile it instead.
+ZONE_CHANGE: High Noon (139) was put into Exile from Battlefield.
+EFFECT_REPLACED: If a card or token would be put into a graveyard from anywhere, exile it instead.
+STACK_RESOLVE: Force of Vigor (238) - Destroy Cursed Totem (123) and High Noon (139).
+EFFECT_REPLACED: If a card or token would be put into a graveyard from anywhere, exile it instead.
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Rok-Tahk, Budding Scientist (379)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Enduring Vitality (332)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Jaspera Sentinel (353)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Formidable Speaker (341)]
+PHASE: P3 Kinnan's Declare Blockers Step
+COMBAT: P1 Winota didn't block Rok-Tahk, Budding Scientist (379). / P1 Winota assigned Winota, Joiner of Forces (201) to block Enduring Vitality (332). / P1 Winota didn't block Jaspera Sentinel (353). / P1 Winota didn't block Formidable Speaker (341).
+MANA: Multiversal Passage (367) - {T}: Add {U}.
+MANA: Chrome Mox (318) - {T}: Add one mana of any of the exiled card's colors.
+MANA: Tropical Island (393) - {T}: Add {G}.
+MANA: Winota, Joiner of Forces (322) - {T}: Add {G}{G}.
+STACK_ADD: P3 Kinnan activated Kinnan, Bonder Prodigy
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Kinnan, Bonder Prodigy (403) - P3 Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+LAND: Enduring Vitality (332) picked {U}
+LAND: Enduring Vitality (332) picked {U}
+LAND: Enduring Vitality (332) picked {U}
+MANA: Enduring Vitality (332) - {T}: Add one mana of any color.
+MANA: Gaea's Cradle (343) - {T}: Add {G} for each creature you control.
+STACK_ADD: P3 Kinnan activated Kinnan, Bonder Prodigy
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+EFFECT_REPLACED: Leech Bonder enters with two -1/-1 counters on it.
+STACK_RESOLVE: Kinnan, Bonder Prodigy (403) - P3 Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+PHASE: P3 Kinnan's Combat Damage Step
+DAMAGE: Rok-Tahk, Budding Scientist (379) deals 5 combat damage to P1 Winota.
+DAMAGE: Enduring Vitality (332) deals 3 damage to Winota, Joiner of Forces (201).
+DAMAGE: Jaspera Sentinel (353) deals 1 combat damage to P1 Winota.
+DAMAGE: Formidable Speaker (341) deals 2 combat damage to P1 Winota.
+DAMAGE: Winota, Joiner of Forces (201) deals 4 damage to Enduring Vitality (332).
+LIFE: Life: P1 Winota 12 > 4
+ZONE_CHANGE: Enduring Vitality (332) was put into Exile from Battlefield.
+EFFECT_REPLACED: If a card or token would be put into a graveyard from anywhere, exile it instead.
+PHASE: P3 Kinnan's Main phase, postcombat
+MANA: Kinnan, Bonder Prodigy (403) - {T}: Add {G}{G}.
+STACK_ADD: P3 Kinnan cast Citanul Stalwart
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Citanul Stalwart - Creature 1 / 1
+PHASE: P3 Kinnan's End step
+MANA: Gaea's Cradle (242) - {T}: Add {G} for each creature you control.
+MANA: Tropical Island (292) - {T}: Add {U}.
+STACK_ADD: P2 Kinnan activated Kinnan, Bonder Prodigy
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - P2 Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+MANA: Birds of Paradise (209) - {T}: Add {G}{G}.
+MANA: Badgermole Cub (206) - {T}: Add {G}{G}.
+MANA: Kinnan, Bonder Prodigy (302) - {T}: Add {G}{G}.
+MANA: Gene Pollinator (244) - {T}: Add {G}{G}.
+LAND: P2 Kinnan picked {U}
+LAND: P2 Kinnan picked {U}
+LAND: P2 Kinnan picked {U}
+MANA: Command Tower (223) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P2 Kinnan activated Kinnan, Bonder Prodigy
+MANA: Forest (239) - {T}: Add {G}.
+MANA: Starting Town (287) - {T}: Add {C}.
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - P2 Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+TURN: Turn 8 (P0 RogThras)
+PHASE: P0 RogThras' Main phase, precombat
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras cast Finale of Devastation
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Finale of Devastation (31) - P0 RogThras searches their library and/or graveyard for a creature card, puts it onto the battlefield, then shuffles if they searched their library. If X is 10 or more, creatures you control get +X/+X and gain haste until end of turn. (X=2)
+EFFECT_REPLACED: If a card or token would be put into a graveyard from anywhere, exile it instead.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting [Thalia, Heretic Cathar (194)]
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[Thalia, Heretic Cathar (194)]]) [Zone Changer: Talon Gates of Madara (87)]
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+LAND: Talon Gates of Madara (87) picked {U}
+LAND: Talon Gates of Madara (87) picked {U}
+LAND: Talon Gates of Madara (87) picked {U}
+MANA: Talon Gates of Madara (87) - {1}, {T}: Add one mana of any color.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+LAND: Talon Gates of Madara (87) picked {U}
+LAND: Talon Gates of Madara (87) picked {U}
+LAND: Talon Gates of Madara (87) picked {U}
+MANA: Talon Gates of Madara (87) - {1}, {T}: Add one mana of any color.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras cast Training Grounds
+STACK_RESOLVE: Training Grounds
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+EFFECT_REPLACED: As Breeding Pool enters, you may pay 2 life. If you don't, it enters tapped.
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+STACK_ADD: P0 RogThras cast Marwyn, the Preserver
+STACK_RESOLVE: Marwyn, the Preserver - Creature 3 / 2
+STACK_ADD: P0 RogThras cast Delighted Halfling
+STACK_RESOLVE: Delighted Halfling - Creature 1 / 2
+STACK_ADD: P0 RogThras cast Gene Pollinator
+STACK_RESOLVE: Gene Pollinator - Creature 1 / 2
+STACK_ADD: P0 RogThras cast Badgermole Cub
+STACK_RESOLVE: Badgermole Cub - Creature 2 / 2
+STACK_ADD: P0 RogThras cast Carnivorous Cultivator
+EFFECT_REPLACED: This creature enters prepared.
+STACK_RESOLVE: Carnivorous Cultivator - Creature 2 / 3
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+MANA: Talon Gates of Madara (87) - {T}: Add {C}.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+LAND: Talon Gates of Madara (87) picked {U}
+LAND: Talon Gates of Madara (87) picked {U}
+LAND: Talon Gates of Madara (87) picked {U}
+MANA: Talon Gates of Madara (87) - {1}, {T}: Add one mana of any color.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+LAND: Talon Gates of Madara (87) picked {U}
+LAND: Talon Gates of Madara (87) picked {U}
+LAND: Talon Gates of Madara (87) picked {U}
+MANA: Talon Gates of Madara (87) - {1}, {T}: Add one mana of any color.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+LAND: Talon Gates of Madara (87) picked {U}
+LAND: Talon Gates of Madara (87) picked {U}
+LAND: Talon Gates of Madara (87) picked {U}
+MANA: Talon Gates of Madara (87) - {1}, {T}: Add one mana of any color.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+LAND: Talon Gates of Madara (87) picked {U}
+LAND: Talon Gates of Madara (87) picked {U}
+LAND: Talon Gates of Madara (87) picked {U}
+MANA: Talon Gates of Madara (87) - {1}, {T}: Add one mana of any color.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+LAND: Talon Gates of Madara (87) picked {U}
+LAND: Talon Gates of Madara (87) picked {U}
+LAND: Talon Gates of Madara (87) picked {U}
+MANA: Talon Gates of Madara (87) - {1}, {T}: Add one mana of any color.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras activated Talon Gates of Madara
+STACK_RESOLVE: Talon Gates of Madara (87) - P0 RogThras puts Talon Gates of Madara (87) from their hand onto the battlefield.
+STACK_ADD: P0 RogThras triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (87)]
+LAND: Talon Gates of Madara (87) picked {U}
+LAND: Talon Gates of Madara (87) picked {U}
+LAND: Talon Gates of Madara (87) picked {U}
+MANA: Talon Gates of Madara (87) - {1}, {T}: Add one mana of any color.
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+STACK_ADD: P0 RogThras cast Samut, Tyrant of Naktamun
+STACK_RESOLVE: Samut, Tyrant of Naktamun - Creature 2 / 1
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+EFFECT_REPLACED: Shifting Woodland enters tapped unless you control a Forest.
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P0 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (101) - P0 RogThras scries 1. P0 RogThras reveals the top card of their library. P0 RogThras draws a card.
+STACK_ADD: P0 RogThras cast Faerie Mastermind
+STACK_RESOLVE: Faerie Mastermind - Creature 2 / 1
+STACK_ADD: P0 RogThras activated Oboro Breezecaller targeting [Gaea's Cradle (38)]
+STACK_RESOLVE: Oboro Breezecaller (63) - Untap Gaea's Cradle (38).
+EFFECT_REPLACED: If a card or token would be put into a graveyard from anywhere, exile it instead.
+DISCARD: P0 RogThras discards Otawara, Soaring City (64).
+STACK_ADD: P0 RogThras activated Otawara, Soaring City targeting [Rest in Peace (180)]
+STACK_RESOLVE: Otawara, Soaring City (64) - Return Rest in Peace (180) to its owner's hand.
+LAND: Birds of Paradise (4) picked {R}
+LAND: Birds of Paradise (4) picked {R}
+LAND: Birds of Paradise (4) picked {R}
+MANA: Birds of Paradise (4) - {T}: Add one mana of any color.
+STACK_ADD: P0 RogThras cast Underworld Breach
+STACK_RESOLVE: Underworld Breach
+MANA: Gaea's Cradle (38) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 RogThras cast Lion's Eye Diamond
+STACK_RESOLVE: Lion's Eye Diamond
+STACK_ADD: P0 RogThras cast Llanowar Elves
+STACK_RESOLVE: Llanowar Elves - Creature 1 / 1
+STACK_ADD: P0 RogThras cast Magus of the Candelabra
+STACK_RESOLVE: Magus of the Candelabra - Creature 1 / 2
+STACK_ADD: P0 RogThras cast Mana Vault
+STACK_RESOLVE: Mana Vault
+STACK_ADD: P0 RogThras cast Sol Ring
+STACK_RESOLVE: Sol Ring
+STACK_ADD: P0 RogThras cast Springleaf Drum
+STACK_RESOLVE: Springleaf Drum
+STACK_ADD: P0 RogThras cast Mox Amber
+STACK_RESOLVE: Mox Amber
+STACK_ADD: P0 RogThras cast Expedition Map
+STACK_RESOLVE: Expedition Map
+STACK_ADD: P0 RogThras cast Candelabra of Tawnos
+STACK_RESOLVE: Candelabra of Tawnos
+STACK_ADD: P0 RogThras cast Relic of Legends
+STACK_RESOLVE: Relic of Legends
+STACK_ADD: P0 RogThras cast Earthcraft
+STACK_RESOLVE: Earthcraft
+STACK_ADD: P0 RogThras cast The Unbeatable Squirrel Girl
+STACK_RESOLVE: The Unbeatable Squirrel Girl - Creature 4 / 4
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras triggered Brain Freeze
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_RESOLVE: Storm (When you cast this spell, copy it for each other spell that was cast before it this turn. You may choose new targets for the copies.) [Card: Brain Freeze (7), Activator: P0 RogThras, SpellAbility: Target player mills three cards.]
+ZONE_CHANGE: P1 Winota milled Ragavan, Nimble Pilferer (176), Magus of the Moon (150) and Adeline, Resplendent Cathar (102).
+STACK_RESOLVE: Brain Freeze (410) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Goblin Rabblemaster (137), Archon of Emeria (108) and Mox Diamond (158).
+STACK_RESOLVE: Brain Freeze (411) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Swords to Plowshares (191), Rograkh, Son of Rohgahh (181) and Mox Opal (159).
+STACK_RESOLVE: Brain Freeze (412) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Boromir, Warden of the Tower (116), Spirit of the Labyrinth (190) and Legion Warboss (146).
+STACK_RESOLVE: Brain Freeze (413) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Imperial Recruiter (142), Plateau (172) and Ancient Tomb (103).
+STACK_RESOLVE: Brain Freeze (414) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled City of Brass (119), Deflecting Swat (125) and Ethersworn Canonist (131).
+STACK_RESOLVE: Brain Freeze (415) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Hope of Ghirapur (140), Battlefield Forge (112) and Recruiter of the Guard (178).
+STACK_RESOLVE: Brain Freeze (416) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Ranger-Captain of Eos (177), Ornithopter (163) and Inspiring Vantage (143).
+STACK_RESOLVE: Brain Freeze (417) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Sol Ring (187), Lotus Petal (148) and Blood Moon (114).
+STACK_RESOLVE: Brain Freeze (418) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Plains (170), Sacred Foundry (182) and Pyroblast (175).
+STACK_RESOLVE: Brain Freeze (419) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Gingerbrute (135), Blade Historian (113) and Gemstone Caverns (134).
+STACK_RESOLVE: Brain Freeze (420) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Red Elemental Blast (179), Aven Interrupter (110) and Command Tower (122).
+STACK_RESOLVE: Brain Freeze (421) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Port Razer (173), Grand Abolisher (138) and Arcane Signet (106).
+STACK_RESOLVE: Brain Freeze (422) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Glowrider (136), Cavern of Souls (117) and Flooded Strand (132).
+STACK_RESOLVE: Brain Freeze (423) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Bloodstained Mire (115), Witch Enchanter (199) and Orim's Chant (162).
+STACK_RESOLVE: Brain Freeze (424) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Soulless Jailer (188), Myrel, Shield of Argive (160) and Angrath's Marauders (105).
+STACK_RESOLVE: Brain Freeze (425) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Drannith Magistrate (126), Plains (166) and Chrome Mox (118).
+STACK_RESOLVE: Brain Freeze (426) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Plains (169), Mountain (156) and Silence (185).
+STACK_RESOLVE: Brain Freeze (427) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Windswept Heath (198), Marsh Flats (153) and Arid Mesa (109).
+STACK_RESOLVE: Brain Freeze (428) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Aven Mindcensor (111), Archivist of Oghma (107) and Esper Sentinel (130).
+STACK_RESOLVE: Brain Freeze (429) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Signal Pest (184), Wooded Foothills (200) and Loyal Apprentice (149).
+STACK_RESOLVE: Brain Freeze (430) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Gamble (133), Enlightened Tutor (129) and Plains (171).
+STACK_RESOLVE: Brain Freeze (431) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Sanctum Prelate (183), Spectator Seating (189) and Mana Confluence (151).
+STACK_RESOLVE: Brain Freeze (7) - P1 Winota mills three cards.
+DISCARD: P0 RogThras discards Mental Misstep (54).
+DISCARD: P0 RogThras discards Mindbreak Trap (56).
+DISCARD: P0 RogThras discards Summoner's Pact (84).
+DISCARD: P0 RogThras discards Cavern of Souls (11).
+DISCARD: P0 RogThras discards Chrome Mox (14).
+DISCARD: P0 RogThras discards Flusterstorm (34).
+DISCARD: P0 RogThras discards Fierce Guardianship (30).
+DISCARD: P0 RogThras discards Pia, Aether Ascetic (66).
+DISCARD: P0 RogThras discards Pact of Negation (65).
+DISCARD: P0 RogThras discards Snap (77).
+DISCARD: P0 RogThras discards Kinnan, Bonder Prodigy (45).
+DISCARD: P0 RogThras discards Spellseeker (80).
+DISCARD: P0 RogThras discards Louisoix's Sacrifice (49).
+DISCARD: P0 RogThras discards Invasion of Ikoria (43).
+DISCARD: P0 RogThras discards Green Sun's Zenith (42).
+DISCARD: P0 RogThras discards Borne Upon a Wind (5).
+DISCARD: P0 RogThras discards Force of Will (35).
+DISCARD: P0 RogThras discards Samut, Hazoret's Champion (71).
+DISCARD: P0 RogThras discards Rhystic Study (70).
+DISCARD: P0 RogThras discards Crop Rotation (18).
+DISCARD: P0 RogThras discards Talon Gates of Madara (87).
+DISCARD: P0 RogThras discards Chord of Calling (13).
+DISCARD: P0 RogThras discards Mockingbird (58).
+DISCARD: P0 RogThras discards Nature's Rhythm (62).
+DISCARD: P0 RogThras discards Ragavan, Nimble Pilferer (68).
+DISCARD: P0 RogThras discards Vibrance (95).
+DISCARD: P0 RogThras discards Gamble (39).
+DISCARD: P0 RogThras discards Mox Diamond (60).
+DISCARD: P0 RogThras discards Formidable Speaker (37).
+DISCARD: P0 RogThras discards Mystic Remora (61).
+DISCARD: P0 RogThras discards Flare of Duplication (32).
+ZONE_CHANGE: Lion's Eye Diamond (46) was put into Graveyard from Battlefield.
+LAND: Lion's Eye Diamond (46) picked {U}
+LAND: Lion's Eye Diamond (46) picked {U}
+LAND: Lion's Eye Diamond (46) picked {U}
+MANA: Lion's Eye Diamond (46) - Discard your hand, Sacrifice Lion's Eye Diamond: Add three mana of any one color. Activate only as an instant.
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras triggered Brain Freeze
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_RESOLVE: Storm (When you cast this spell, copy it for each other spell that was cast before it this turn. You may choose new targets for the copies.) [Card: Brain Freeze (7), Activator: P0 RogThras, SpellAbility: Escape— {1}{U}, Exile three other cards from your graveyard (You may cast this card from your graveyard for its escape cost.)]
+ZONE_CHANGE: P2 Kinnan milled Marvin, Murderous Mimic (260), Barkchannel Pathway (207) and Yavimaya Coast (301).
+STACK_RESOLVE: Brain Freeze (432) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Into the Flood Maw (250), Windswept Heath (297) and Shang-Chi, Master of Kung Fu (281).
+STACK_RESOLVE: Brain Freeze (433) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Elvish Spirit Guide (230), Summoner's Pact (289) and Swan Song (290).
+STACK_RESOLVE: Brain Freeze (434) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Woodland Bellower (299), Enduring Vitality (231) and Flusterstorm (236).
+STACK_RESOLVE: Brain Freeze (435) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Spellskite (284), Phyrexian Metamorph (273) and Lotus Petal (257).
+STACK_RESOLVE: Brain Freeze (436) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Fierce Guardianship (233), Great Oak Guardian (247) and Glen Elendra Archmage (246).
+STACK_RESOLVE: Brain Freeze (437) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Deadeye Navigator (225), Circle of Dreams Druid (218) and Brutalizer Exarch (214).
+STACK_RESOLVE: Brain Freeze (438) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Worldly Tutor (300), City of Brass (220) and Gemstone Caverns (243).
+STACK_RESOLVE: Brain Freeze (439) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Sphinx of the Second Sun (285), Formidable Speaker (240) and Wooded Foothills (298).
+STACK_RESOLVE: Brain Freeze (440) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Manglehorn (259), Collector Ouphe (222) and Nature's Rhythm (267).
+STACK_RESOLVE: Brain Freeze (441) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Flesh Duplicate (235), Misty Rainforest (263) and Jaspera Sentinel (252).
+STACK_RESOLVE: Brain Freeze (442) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Springleaf Drum (286), Elvish Mystic (229) and Gigantoplasm (245).
+STACK_RESOLVE: Brain Freeze (443) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Green Sun's Zenith (248), Forbidden Orchard (237) and Fyndhorn Elves (241).
+STACK_RESOLVE: Brain Freeze (444) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Disciple of Freyalise (228), Riptide Shapeshifter (277) and Prime Speaker Vannifar (275).
+STACK_RESOLVE: Brain Freeze (445) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Faerie Mastermind (232), Loam Dryad (256) and Leech Bonder (254).
+STACK_RESOLVE: Brain Freeze (446) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Sol Ring (283), Nyxbloom Ancient (268) and Cryptolith Rite (224).
+STACK_RESOLVE: Brain Freeze (447) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Mindbreak Trap (262), Stunt Double (288) and Bloom Tender (210).
+STACK_RESOLVE: Brain Freeze (448) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Pili-Pala (274), An Offer You Can't Refuse (203) and Botanical Sanctum (212).
+STACK_RESOLVE: Brain Freeze (449) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Breeding Pool (213), Multiversal Passage (266) and Chrome Mox (217).
+STACK_RESOLVE: Brain Freeze (450) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Biomancer's Familiar (208), Rejuvenating Springs (276) and Mox Diamond (265).
+STACK_RESOLVE: Brain Freeze (451) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Otawara, Soaring City (269), Llanowar Elves (255) and Seedborn Muse (280).
+STACK_RESOLVE: Brain Freeze (452) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Boseiju, Who Endures (211), Delighted Halfling (226) and Sink into Stupor (282).
+STACK_RESOLVE: Brain Freeze (453) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Saruli Caretaker (279), Tarnished Citadel (291) and Ulvenwald Oddity (293).
+STACK_RESOLVE: Brain Freeze (454) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Chord of Calling (216), Chain of Vapor (215) and Clever Impersonator (221).
+STACK_RESOLVE: Brain Freeze (7) - P2 Kinnan mills three cards. (Escaped)
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras triggered Brain Freeze
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_RESOLVE: Storm (When you cast this spell, copy it for each other spell that was cast before it this turn. You may choose new targets for the copies.) [Card: Brain Freeze (7), Activator: P0 RogThras, SpellAbility: Escape— {1}{U}, Exile three other cards from your graveyard (You may cast this card from your graveyard for its escape cost.)]
+ZONE_CHANGE: P3 Kinnan milled Force of Vigor (339), Badgermole Cub (307) and Paradise Mantle (372).
+STACK_RESOLVE: Brain Freeze (455) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Birds of Paradise (310), Gigantoplasm (346) and Deadeye Navigator (326).
+STACK_RESOLVE: Brain Freeze (456) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Seedborn Muse (381), Marvin, Murderous Mimic (361) and Nyxbloom Ancient (369).
+STACK_RESOLVE: Brain Freeze (457) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Gemstone Caverns (344), City of Brass (321) and Shang-Chi, Master of Kung Fu (382).
+STACK_RESOLVE: Brain Freeze (458) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Forest (340), Wooded Foothills (399) and Phyrexian Metamorph (374).
+STACK_RESOLVE: Brain Freeze (459) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Incubation Druid (350), Mox Amber (365) and Woodland Bellower (400).
+STACK_RESOLVE: Brain Freeze (460) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Tarnished Citadel (392), Botanical Sanctum (313) and Otawara, Soaring City (370).
+STACK_RESOLVE: Brain Freeze (461) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Sphinx of the Second Sun (386), Boseiju, Who Endures (312) and Saruli Caretaker (380).
+STACK_RESOLVE: Brain Freeze (462) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Mana Confluence (359), Flusterstorm (337) and Devoted Druid (328).
+STACK_RESOLVE: Brain Freeze (463) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Yavimaya Coast (402), Circle of Dreams Druid (319) and Windswept Heath (398).
+STACK_RESOLVE: Brain Freeze (464) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Mindbreak Trap (363), Riptide Shapeshifter (378) and Fierce Guardianship (334).
+STACK_RESOLVE: Brain Freeze (465) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Archdruid's Charm (306), Misty Rainforest (364) and Bloom Tender (311).
+STACK_RESOLVE: Brain Freeze (466) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Delighted Halfling (327), Phantasmal Image (373) and Elvish Spirit Guide (331).
+STACK_RESOLVE: Brain Freeze (467) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Mental Misstep (362), Biomancer's Familiar (309) and Springleaf Drum (387).
+STACK_RESOLVE: Brain Freeze (468) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Disciple of Freyalise (329), Sink into Stupor (383) and Into the Flood Maw (351).
+STACK_RESOLVE: Brain Freeze (469) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Loam Dryad (357), Sol Ring (384) and Collector Ouphe (323).
+STACK_RESOLVE: Brain Freeze (470) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Llanowar Elves (356), Cryptolith Rite (325) and Rejuvenating Springs (377).
+STACK_RESOLVE: Brain Freeze (471) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Great Oak Guardian (348), Summoner's Pact (390) and Flesh Duplicate (336).
+STACK_RESOLVE: Brain Freeze (472) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Volatile Stormdrake (396), Pili-Pala (375) and Pact of Negation (371).
+STACK_RESOLVE: Brain Freeze (473) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Verdant Catacombs (395), Command Tower (324) and Lotus Petal (358).
+STACK_RESOLVE: Brain Freeze (474) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Brutalizer Exarch (315), Fyndhorn Elves (342) and Knacksaw Clique (354).
+STACK_RESOLVE: Brain Freeze (475) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Swan Song (391), Barkchannel Pathway (308) and Elvish Mystic (330).
+STACK_RESOLVE: Brain Freeze (476) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Starting Town (388), Breeding Pool (314) and Stunt Double (389).
+STACK_RESOLVE: Brain Freeze (477) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Island (352), An Offer You Can't Refuse (304) and Arcane Signet (305).
+STACK_RESOLVE: Brain Freeze (478) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Glen Elendra Archmage (347), Spellskite (385) and Forbidden Orchard (338).
+STACK_RESOLVE: Brain Freeze (7) - P3 Kinnan mills three cards. (Escaped)
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras triggered Brain Freeze
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P1 Winota]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P2 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_ADD: P0 RogThras cast Brain Freeze targeting [P3 Kinnan]
+STACK_RESOLVE: Storm (When you cast this spell, copy it for each other spell that was cast before it this turn. You may choose new targets for the copies.) [Card: Brain Freeze (7), Activator: P0 RogThras, SpellAbility: Escape— {1}{U}, Exile three other cards from your graveyard (You may cast this card from your graveyard for its escape cost.)]
+ZONE_CHANGE: P3 Kinnan milled Green Sun's Zenith (349), Finale of Devastation (335) and Gene Pollinator (345).
+STACK_RESOLVE: Brain Freeze (479) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled Chain of Vapor (316), Waterlogged Grove (397) and Chord of Calling (317).
+STACK_RESOLVE: Brain Freeze (480) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled .
+STACK_RESOLVE: Brain Freeze (481) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled .
+STACK_RESOLVE: Brain Freeze (482) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled .
+STACK_RESOLVE: Brain Freeze (483) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled .
+STACK_RESOLVE: Brain Freeze (484) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled .
+STACK_RESOLVE: Brain Freeze (485) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled .
+STACK_RESOLVE: Brain Freeze (486) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled .
+STACK_RESOLVE: Brain Freeze (487) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled .
+STACK_RESOLVE: Brain Freeze (488) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled .
+STACK_RESOLVE: Brain Freeze (489) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled .
+STACK_RESOLVE: Brain Freeze (490) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled .
+STACK_RESOLVE: Brain Freeze (491) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled .
+STACK_RESOLVE: Brain Freeze (492) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P3 Kinnan milled .
+STACK_RESOLVE: Brain Freeze (493) - P3 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Mox Amber (264), Mental Misstep (261) and Mana Confluence (258).
+STACK_RESOLVE: Brain Freeze (494) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Pact of Negation (270), Rok-Tahk, Budding Scientist (278) and Arcane Signet (204).
+STACK_RESOLVE: Brain Freeze (495) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled Incubation Druid (249), Finale of Devastation (234) and Island (251).
+STACK_RESOLVE: Brain Freeze (496) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P2 Kinnan milled .
+STACK_RESOLVE: Brain Freeze (497) - P2 Kinnan mills three cards.
+ZONE_CHANGE: P1 Winota milled Talisman of Conviction (192), Phyrexian Walker (165) and Simian Spirit Guide (186).
+STACK_RESOLVE: Brain Freeze (498) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Needleverge Pathway (161), Eidolon of Rhetoric (127) and Thorn of Amethyst (195).
+STACK_RESOLVE: Brain Freeze (499) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Mana Vault (152), Linvala, Keeper of Silence (147) and Wheel of Fortune (197).
+STACK_RESOLVE: Brain Freeze (500) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Combat Celebrant (121), Phyrexian Revoker (164) and Mountain (154).
+STACK_RESOLVE: Brain Freeze (501) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled Lapse of Certainty (145) and Mox Amber (157).
+STACK_RESOLVE: Brain Freeze (502) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled .
+STACK_RESOLVE: Brain Freeze (503) - P1 Winota mills three cards.
+ZONE_CHANGE: P1 Winota milled .
+STACK_RESOLVE: Brain Freeze (7) - P1 Winota mills three cards. (Escaped)
+STACK_ADD: P0 RogThras activated Faerie Mastermind
+STACK_RESOLVE: Faerie Mastermind (29) - P0 RogThras, P1 Winota, P2 Kinnan and P3 Kinnan each draw a card.
+PLAYER_CONTROL: P0 RogThras has restored control over themself
+PLAYER_CONTROL: P1 Winota has restored control over themself
+PLAYER_CONTROL: P2 Kinnan has restored control over themself
+PLAYER_CONTROL: P3 Kinnan has restored control over themself
+GAME_OUTCOME: Match Duration 40m : 57s
+GAME_OUTCOME: P0 RogThras has won because all opponents have lost
+GAME_OUTCOME: P1 Winota has lost trying to draw cards from empty library
+GAME_OUTCOME: P2 Kinnan has lost trying to draw cards from empty library
+GAME_OUTCOME: P3 Kinnan has lost trying to draw cards from empty library
+MATCH_RESULTS: P0 RogThras: 1 P1 Winota: 0 P2 Kinnan: 0 P3 Kinnan: 0

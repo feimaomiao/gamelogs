@@ -1,0 +1,788 @@
+[   3.6] P0 HAND: Finale of Devastation; Rok-Tahk, Budding Scientist; Flusterstorm; Forbidden Orchard; Prime Speaker Vannifar; Elvish Spirit Guide; Waterlogged Grove
+[  19.6] P0 REASON: Hand: Finale of Devastation, Rok-Tahk, Flusterstorm, Forbidden Orchard, Prime Speaker Vannifar, Elvish Spirit Guide, Waterlogged Grove. Two lands (Grove, Orchard), no one-drop, Kinnan in command zone (GU). Plan if kept: T1 Grove, T2 Orchard + Kinnan, T3 needs a land draw for Vannifar/Guide; activation at 7 mana is turn 5-6 at best. Win turn: about 6 at the earliest and only with draws. Stoppers: nothing in hand against RogSi's turn 2-3 Ad Nauseam or Breach. Two lands with no one-drop on the play is a mulligan, and the first is free. Mulligan.
+[  19.8] P0: P0 Kinnan, you are going first! / Do you want to keep your hand? -> cancel [Mulligan]
+[  20.0] P1 HAND: Swords to Plowshares; Battlefield Forge; Plains; Arcane Signet; High Noon; Phyrexian Revoker; Soulless Jailer
+[  23.4] P1 REASON: Hand: Plains, Battlefield Forge, Arcane Signet, Swords, High Noon, Phyrexian Revoker, Soulless Jailer. Keep. Plan: T1 Plains, T2 Signet plus Revoker (name Kinnan, which stops the activation) or Jailer, T3 Forge and High Noon or Swords held up. Winota (2RW) castable around turn 3-4 with Signet and Forge for red. Winning turn about 5-6 with Winota attacks. Stops a faster opponent: Swords and Revoker on Kinnan. Kinnan's mulligan to 7 slows him, but Kinnan can turn fast mana on turn 2.
+[  23.6] P1: P0 Kinnan is going first. / P1 Winota, you are going 2nd. / Do you want to keep your hand? -> ok [Keep]
+[  23.6] P2 HAND: Expedition Map; Urza's Saga; Talon Gates of Madara; Birds of Paradise; Windswept Heath; Scroll of Fate; City of Brass
+[  31.6] P2 REASON: Keep. Plan: T1 Windswept Heath fetching Plains. T2 City of Brass casts Birds (G from City). T3 play Talon Gates, then Tayam from the command zone using Plains (W), City (B), Birds (G) and Gates (1). That is my third turn, so Tayam lands on turn 3 and I can begin activating with Birds and Scroll. Win turn: about turn 5 to 6, via Tayam activations, returning Wall/Birds-type permanents. Fast-deck stop: nothing in hand; I have no counterspell, so I rely on Tayam landing and on the table not having a turn-2 win. Kinnan goes first with 7 cards, and RogSi and Winota are both fast, so this is a risk.
+[  31.8] P2: P0 Kinnan is going first. / P2 Tayam, you are going 3rd. / Do you want to keep your hand? -> ok [Keep]
+[  31.8] P3 HAND: Mox Opal; Hexing Squelcher; Gamble; Springleaf Drum; Valley Floodcaller; Thassa's Oracle; Demonic Tutor
+[  34.2] P3 REASON: Hand: Mox Opal, Hexing Squelcher, Gamble, Springleaf Drum, Valley Floodcaller, Thassa's Oracle, Demonic Tutor. No land at all, and no real mana source (Opal needs three artifacts, Drum needs a creature). Plan if kept: nothing turn 1-3 without land; no win line exists. Mulligan (free). Nothing to win with; the table is fast (Kinnan, Winota, Tayam). Mulligan is correct.
+[  34.4] P3: P0 Kinnan is going first. / P3 RogSi, you are going 4th. / Do you want to keep your hand? -> cancel [Mulligan]
+[  34.6] P0 HAND: Badgermole Cub; Fyndhorn Elves; Island; Saruli Caretaker; Volatile Stormdrake; Faerie Mastermind; Swan Song
+[  37.2] P0 REASON: Second 7: Badgermole Cub, Fyndhorn Elves, Island, Saruli Caretaker, Volatile Stormdrake, Faerie Mastermind, Swan Song. One land, and it is blue, so none of the green one-drops or the Cub can be cast. No plan without at least two more lands. Mulligan to six.
+[  37.4] P0: P0 Kinnan, you are going first! / Do you want to keep your hand? -> cancel [Mulligan]
+[  37.6] P0 HAND: Fierce Guardianship; Gaea's Cradle; Citanul Stalwart; Flesh Duplicate; Deadeye Navigator; An Offer You Can't Refuse; Paradise Mantle
+[  42.3] P0: Return 1 card(s) to the bottom of your library -> #23 [Deadeye Navigator]
+[  42.3] P3 HAND: Geist of Saint Thalia; Command Tower; Birgi, God of Storytelling; Otawara, Soaring City; Scheming Symmetry; Swan Song; City of Traitors
+[  49.8] P3 REASON: Second hand: Geist, Command Tower, Birgi, Otawara, Scheming Symmetry, Swan Song, City of Traitors. Two lands (City of Traitors dies when I play another land). Nothing here wins or draws into a win; no Ad Nauseam, Necro, Remora, Rhystic, Oracle or tutor. It is category C under the guide. Mulligan to six. Win plan with a keep would be nothing before turn 5+, and P0 Kinnan and P1/P2 are fast. Mulligan.
+[  49.9] P3: P0 Kinnan is going first. / P3 RogSi, you are going 4th. / Do you want to keep your hand? -> cancel [Mulligan]
+[  50.1] P3 HAND: Arid Mesa; Chain of Vapor; Misty Rainforest; Tainted Pact; Mnemonic Betrayal; Gemstone Caverns; Mana Confluence
+[  58.6] P3 REASON: Third hand (six): Arid Mesa, Chain of Vapor, Misty Rainforest, Tainted Pact, Mnemonic Betrayal, Gemstone Caverns, Mana Confluence. Plan: T1 Misty for Island or Forest, Confluence/Caverns for mana, Tainted Pact to dig for Oracle/Necro/Ad Nauseam once I have black and blue. Win: not before about turn 4-5 with Pact digging. Bottoming Arid Mesa (fetch only Mountain/Plains, least useful). Stops: Chain of Vapor for a turbo payoff or a hate piece on turn 2-4. Nothing stops Kinnan's fast start before turn 3 except Chain.
+[  58.8] P3: Return 1 card(s) to the bottom of your library -> #308 [Arid Mesa] ok
+[  58.8] P0 HAND: Fierce Guardianship; Gaea's Cradle; Citanul Stalwart; Flesh Duplicate; An Offer You Can't Refuse; Paradise Mantle
+[  65.7] P0 REASON: Six-card hand: Fierce Guardianship, Gaea's Cradle, Citanul Stalwart, Flesh Duplicate, An Offer You Can't Refuse, Paradise Mantle. It has one land and no colored source. Plan: draw lands. Fierce Guardianship is free with my commander and counters RogSi's noncreature Ad Nauseam or Necropotence. Offer needs U. Win turn: nothing before turn 5 or later; the key piece is Kinnan on about turn 3 with two lands. Stops for a faster opponent: Guardianship and Offer on RogSi's payoff. A five-card hand is no better, since its odds of lands are no higher. Keep.
+[  65.9] P0: P0 Kinnan, you are going first! / Do you want to keep your hand? -> ok [Keep]
+[  65.9] P3 HAND: Chain of Vapor; Misty Rainforest; Tainted Pact; Mnemonic Betrayal; Gemstone Caverns; Mana Confluence
+[  68.2] P3 REASON: Keeping six: Chain of Vapor, Misty Rainforest, Tainted Pact, Mnemonic Betrayal, Gemstone Caverns, Mana Confluence. Plan: turn 1 Misty (fetch Island/Swamp source) or Caverns; turn 2 Tainted Pact with Confluence for black to dig for Oracle or Ad Nauseam; hold Chain of Vapor for a turbo piece. Win realistically turn 5+ depending on draws. Nothing stops a turn-3 kill from Kinnan except Chain of Vapor and Pact. Mulligan to five is worse.
+[  68.3] P3: P0 Kinnan is going first. / P3 RogSi, you are going 4th. / Do you want to keep your hand? -> ok [Keep]
+[  70.4] P3: Choose cards to activate from opening hand and their order [Activate first] -> 0 [Gemstone Caverns #344 (Hand)]
+[  70.5] P3 HAND: Chain of Vapor; Misty Rainforest; Tainted Pact; Mnemonic Betrayal; Mana Confluence
+[  71.4] P3: Gemstone Caverns (344) /  - If you do, exile a card from your hand. / Select a card from your hand -> #360 [Mnemonic Betrayal]
+[  71.6] P0 HAND: Fierce Guardianship; Gaea's Cradle; Citanul Stalwart; Flesh Duplicate; An Offer You Can't Refuse; Paradise Mantle; Riptide Shapeshifter
+[  75.3] P0 -> #40.0 [Play land Gaea's Cradle] #69.0 [Paradise Mantle] ok yield
+[  76.5] P3 HAND: Chain of Vapor; Misty Rainforest; Tainted Pact; Mana Confluence
+[  79.0] P3 -> yield
+[  79.1] P1 HAND: Swords to Plowshares; Battlefield Forge; Plains; Arcane Signet; High Noon; Phyrexian Revoker; Soulless Jailer; Bloodstained Mire
+[  83.8] P1 -> #115.0 [Play land Bloodstained Mire]
+[  83.9] P1 HAND: Swords to Plowshares; Battlefield Forge; Plains; Arcane Signet; High Noon; Phyrexian Revoker; Soulless Jailer
+[  85.4] P1 -> #115.0 [Activate Bloodstained Mire]
+[  86.3] P1: Pay 1 life? -> ok [Yes]
+[  87.6] P3 -> yield
+[  91.5] P1: Select a card from your library -> 3 [Plateau #172]
+[  93.1] P1 -> yield
+[  93.6] P2 HAND: Expedition Map; Urza's Saga; Talon Gates of Madara; Birds of Paradise; Windswept Heath; Scroll of Fate; City of Brass; Opposition Agent
+[  95.5] P2 -> #298.0 [Play land Windswept Heath]
+[  95.5] P2 HAND: Expedition Map; Urza's Saga; Talon Gates of Madara; Birds of Paradise; Scroll of Fate; City of Brass; Opposition Agent
+[  99.2] P2 -> #298.0 [Activate Windswept Heath]
+[ 100.1] P2: Pay 1 life? -> ok [Yes]
+[ 101.1] P3 -> yield
+[ 105.5] P2: Select a card from your library -> 0 [Bayou #212]
+[ 107.0] P2 -> #213.0 [Cast Birds of Paradise] ok
+[ 108.4] P3 -> yield
+[ 108.5] P2 HAND: Expedition Map; Urza's Saga; Talon Gates of Madara; Scroll of Fate; City of Brass; Opposition Agent
+[ 110.1] P2 -> nextturn
+[ 112.3] P1 -> pass
+[ 113.8] P3 -> pass
+[ 113.9] P3 HAND: Chain of Vapor; Misty Rainforest; Tainted Pact; Mana Confluence; Ragavan, Nimble Pilferer
+[ 117.7] P3 -> #359.0 [Play land Misty Rainforest]
+[ 117.7] P3 HAND: Chain of Vapor; Tainted Pact; Mana Confluence; Ragavan, Nimble Pilferer
+[ 118.7] P3 -> #359.0 [Activate Misty Rainforest]
+[ 119.7] P3: Pay 1 life? -> ok [Yes]
+[ 120.8] P1 -> yield
+[ 122.3] P3: Select a card from your library -> 0 [Underground Sea #391]
+[ 124.9] P3 -> #374.0 [Cast Ragavan, Nimble Pilferer] #344.m0 [Gemstone Caverns] hold
+[ 125.0] P3 HAND: Chain of Vapor; Tainted Pact; Mana Confluence
+[ 126.1] P3 -> pass
+[ 129.2] P1 -> pass
+[ 130.8] P3 -> #404.0 [Cast Rograkh, Son of Rohgahh [from Command]] pass
+[ 132.3] P1 -> yield
+[ 134.3] P3 REASON: Turn 1 (my first). Mana: Gemstone Caverns (any color with luck), Underground Sea. Played Misty for Underground Sea, cast Ragavan with Caverns, Rograkh free. Sea held for Chain of Vapor (U). Hand: Chain, Tainted Pact, Mana Confluence. No win this turn. Opponents: Kinnan has Cradle, Mantle; Winota has Plateau; Tayam has Bayou, Birds. Turn 2 plan: Pact for a dig with Confluence and Sea. Say nothing.
+[ 134.5] P3 -> yield
+[ 134.9] P0 HAND: Fierce Guardianship; Citanul Stalwart; Flesh Duplicate; An Offer You Can't Refuse; Riptide Shapeshifter; Ulvenwald Oddity
+[ 140.6] P0 REASON: Turn 2 (my second turn). I have Gaea's Cradle (no creatures, so it makes nothing) and Paradise Mantle (no creature to equip). No mana at all, and Fierce Guardianship cannot be free because I do not control Kinnan. Nothing to cast, so I pass. RogSi has Ragavan and Rograkh out and a Gemstone Caverns with a luck counter. Winota has Plateau, Tayam has Birds and Bayou.
+[ 140.7] P0 -> nextturn
+[ 143.7] P1 -> yield
+[ 145.8] P3 -> yield
+[ 147.1] P1 -> pass
+[ 147.3] P1 HAND: Swords to Plowshares; Battlefield Forge; Plains; Arcane Signet; High Noon; Phyrexian Revoker; Soulless Jailer; Needleverge Pathway
+[ 154.5] P1 -> #166.0 [Play land Plains]
+[ 154.6] P1 HAND: Swords to Plowshares; Battlefield Forge; Arcane Signet; High Noon; Phyrexian Revoker; Soulless Jailer; Needleverge Pathway
+[ 155.8] P1 -> #188.0 [Cast Soulless Jailer] ok
+[ 158.1] P3 -> yield
+[ 158.1] P1 HAND: Swords to Plowshares; Battlefield Forge; Arcane Signet; High Noon; Phyrexian Revoker; Needleverge Pathway
+[ 159.0] P1 -> yield
+[ 162.3] P2 -> pass
+[ 162.5] P2 HAND: Expedition Map; Urza's Saga; Talon Gates of Madara; Scroll of Fate; City of Brass; Opposition Agent; Archon of Emeria
+[ 168.4] P2 REASON: Turn 2. Drew Archon of Emeria. Soulless Jailer (Winota) now stops permanent cards from entering from graveyards, so Tayam's ability is shut off until I remove Jailer (Solitude, Manglehorn, Boseiju, Cage-type answers not in hand). Plan: play City of Brass, cast Archon with City (W), Bayou and Birds. Archon limits every player to one spell a turn, which slows RogSi's chains and Kinnan's and Winota's spells. Next turn: Gates or Saga, then Tayam with Bayou (B), City (W), Birds (G), and Gates (1).
+[ 168.6] P2 -> #224.0 [Play land City of Brass] #205.0 [Archon of Emeria]
+[ 169.6] P2: Archon of Emeria - Creature 2 / 3 / Pay Mana Cost: {2}{W} -> ok [pay automatically using [City of Brass#224, Bayou#212, Birds of Paradise#213]]
+[ 174.3] P3 -> pass
+[ 175.5] P3 -> pass
+[ 175.6] P2 HAND: Expedition Map; Urza's Saga; Talon Gates of Madara; Scroll of Fate; Opposition Agent
+[ 177.2] P2 -> nextturn
+[ 180.8] P3 -> #317.0 [Cast Chain of Vapor]
+[ 180.8] P3 HAND: Tainted Pact; Mana Confluence
+[ 182.0] P3: Chain of Vapor (317) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may … -> #205 [Archon of Emeria] ok
+[ 182.1] P2 HAND: Expedition Map; Urza's Saga; Talon Gates of Madara; Scroll of Fate; Opposition Agent; Archon of Emeria
+[ 184.6] P2: Chain of Vapor (317) / Select land to sacrifice (1 left) -> cancel
+[ 186.5] P3 -> pass
+[ 186.6] P3 HAND: Tainted Pact; Mana Confluence; Ad Nauseam
+[ 190.3] P3 -> #353.0 [Play land Mana Confluence]
+[ 190.4] P3 HAND: Tainted Pact; Ad Nauseam
+[ 194.8] P3 -> #389.0 [Cast Tainted Pact] #391.m1 [Underground Sea] #344.m0 [Gemstone Caverns] hold
+[ 194.8] P3 HAND: Ad Nauseam
+[ 196.5] P3: Select Mana to Produce -> b
+[ 197.7] P3 -> pass
+[ 199.7] P3: Do you want to move Imperial Seal from exile to hand? -> ok [Yes]
+[ 199.8] P3 HAND: Ad Nauseam; Imperial Seal
+[ 210.3] P3 -> pass
+[ 212.7] P3: Select creatures to attack P0 Kinnan or select player/card you wish to attack. -> p0 [Kinnan] #374 [Ragavan, Nimble Pilferer] ok
+[ 217.3] P3 -> #30.0 [Cast Faerie Mastermind [from Exile]] #353.m0 [Mana Confluence] u #406.m0 [Treasure Token] hold
+[ 218.6] P3: Select Mana to Produce -> u
+[ 219.8] P3 -> pass
+[ 220.2] P0 HAND: Fierce Guardianship; Citanul Stalwart; Flesh Duplicate; An Offer You Can't Refuse; Riptide Shapeshifter; Ulvenwald Oddity; Archdruid's Charm
+[ 226.5] P0 REASON: Turn 3 (my third turn). Still no land in hand: I drew Archdruid's Charm. My only mana is Gaea's Cradle, which makes nothing with no creatures, and Paradise Mantle has nothing to equip. I cannot cast anything, and Offer and Guardianship need blue. Nothing to do. RogSi has Faerie Mastermind (my card, under their control), Ragavan, Rograkh, and 2 cards in hand with 3 lands and Gemstone Caverns. Soulless Jailer is on Winota's board. Pass.
+[ 226.7] P0 -> nextturn
+[ 246.1] P1 REASON: Turn 3 (my third turn, upkeep). Mana: 2 lands in play (Plateau R/W, Plains W), land drop Battlefield Forge gives 3 mana (R/W/C). Opponents are all tapped out right now: RogSi's lands and Ragavan show tapped, Tayam's Bayou, City of Brass and Birds tapped. So anything I cast this turn resolves cleanly. Cannot win this turn. Line: play Forge, cast High Noon (Plains W + Forge C), keep Plateau open for Swords. High Noon stops RogSi's two-spell turns (Oracle plus Consultation, Ad Nauseam with a ritual) and Tayam's multi-spell turns, and resolves for sure now. Next turn: Pathway, Revoker (name Tayam, the engine), and Signet or Winota once Jailer can attack. Nothing of theirs can win before my next turn if High Noon holds. Say nothing to the table yet.
+[ 246.2] P1 -> pass
+[ 246.5] P1 HAND: Swords to Plowshares; Battlefield Forge; Arcane Signet; High Noon; Phyrexian Revoker; Needleverge Pathway; Pyroblast
+[ 249.5] P1 -> #112.0 [Play land Battlefield Forge] #139.0 [High Noon]
+[ 250.6] P1: High Noon / Pay Mana Cost: {1}{W} -> #166 [Plains] #112.m0 [Battlefield Forge]
+[ 250.8] P1 HAND: Swords to Plowshares; Arcane Signet; Phyrexian Revoker; Needleverge Pathway; Pyroblast
+[ 252.5] P1 -> yield
+[ 266.6] P2 -> pass
+[ 266.7] P2 HAND: Expedition Map; Urza's Saga; Talon Gates of Madara; Scroll of Fate; Opposition Agent; Archon of Emeria; Savannah
+[ 269.6] P2 -> #278.0 [Play land Savannah] #241.0 [Expedition Map] ok
+[ 271.2] P1 -> pass
+[ 271.2] P2 HAND: Urza's Saga; Talon Gates of Madara; Scroll of Fate; Opposition Agent; Archon of Emeria
+[ 275.6] P2 -> pass
+[ 276.7] P2: Select creatures to attack P3 RogSi or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 278.1] P2 -> pass
+[ 280.1] P2 -> pass
+[ 281.4] P1 -> yield
+[ 284.3] P3 -> pass
+[ 284.5] P3 HAND: Ad Nauseam; Imperial Seal; Defense Grid
+[ 302.0] P3 -> #348.0 [Cast Imperial Seal] #391.m1 [Underground Sea] hold
+[ 302.1] P3 HAND: Ad Nauseam; Defense Grid
+[ 303.2] P3 -> pass
+[ 306.0] P1 -> pass
+[ 309.4] P2 REASON: Opponent turn 3. RogSi cast Imperial Seal, a tutor. Responding with Opposition Agent (flash): it resolves first, so I control their search and take the card they find. High Noon limits RogSi to this one spell this turn. Paying with City (2), Savannah, and Birds (B). Winota's Soulless Jailer still shuts off Tayam's ability; I plan to kill it with Boseiju channel after Expedition Map fetches Boseiju.
+[ 309.6] P2 -> #266.0 [Cast Opposition Agent] ok
+[ 314.0] P1 -> pass
+[ 315.0] P1 -> pass
+[ 316.1] P1 -> pass
+[ 316.1] P2 HAND: Urza's Saga; Talon Gates of Madara; Scroll of Fate; Archon of Emeria
+[ 323.9] P2: Select a card from your library -> 22 [Demonic Tutor]
+[ 328.5] P3 -> pass
+[ 329.7] P3: Select creatures to attack P0 Kinnan or select player/card you wish to attack. -> p2 [Tayam] #30 [Faerie Mastermind] ok
+[ 333.0] P1 -> yield
+[ 334.6] P0 -> pass
+[ 334.7] P0 HAND: Fierce Guardianship; Citanul Stalwart; Flesh Duplicate; An Offer You Can't Refuse; Riptide Shapeshifter; Ulvenwald Oddity; Archdruid's Charm; Chain of Vapor
+[ 336.7] P0 REASON: Turn 4 (my fourth turn). Drew Chain of Vapor, no land again. Still no mana: Cradle makes nothing and I have no creatures. I will have to discard to seven at end of turn. Nothing castable. Opposition Agent (Tayam) took RogSi's Imperial Seal search; Ragavan and Faerie Mastermind are attacking. Passing.
+[ 336.8] P0 -> nextturn
+[ 338.6] P1 -> yield
+[ 341.2] P0: Cleanup Phase / Select 1 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #75 [Riptide Shapeshifter]
+[ 342.4] P1 -> pass
+[ 342.6] P1 HAND: Swords to Plowshares; Arcane Signet; Phyrexian Revoker; Needleverge Pathway; Pyroblast; Esper Sentinel
+[ 355.7] P1 REASON: Turn 4 (my fourth turn). Mana: Plateau (R/W), Plains (W), Battlefield Forge (R/W/C), plus Needleverge Pathway as land drop = 4 mana, and 4 is all colors needed for Winota (2RW). High Noon is in play, so I may cast only ONE spell this turn. Winota is that spell. Her trigger is an ability, not a spell, so High Noon does not limit it. Cannot win this turn (Winota is summoning sick). Line: play Pathway, cast Winota (Plateau R, Plains W, Forge and Pathway for the generic), then attack with Soulless Jailer (0 power, non-Human, still triggers Winota) and take a Human from the top six. Opponents have only about two mana open (Caverns and Mana Confluence), so a counter is possible but unlikely. Risk: Force of Will or Pact on Winota. Mastermind is tapped, so the blockers are Ragavan 2/1, Rograkh 0/1 and Opposition Agent 3/2. Plan to say nothing to the table.
+[ 355.9] P1 -> #161.0 [Play land Needleverge Pathway]
+[ 355.9] P1 HAND: Swords to Plowshares; Arcane Signet; Phyrexian Revoker; Pyroblast; Esper Sentinel
+[ 357.8] P1 -> #201.0 [Cast Winota, Joiner of Forces [from Command]]
+[ 358.8] P1: Winota, Joiner of Forces - Creature 4 / 4 / Pay Mana Cost: {2}{W}{R} -> ok [pay automatically using [Plains#166, Needleverge Pathway#161, Plateau#172, Battl…]
+[ 360.2] P1 -> pass
+[ 362.5] P1: Select creatures to attack P2 Tayam or select player/card you wish to attack. -> p2 [Tayam] #188 [Soulless Jailer] ok
+[ 367.3] P1: Choose card(s) to put into battlefield -> 2 [Boromir, Warden of the Tower #116]
+[ 369.3] P1: Winota, Joiner of Forces (201) /  -    / Choose which defender to attack with Boromir, Warden of the Tower -> p3 [RogSi]
+[ 374.1] P2: Select creatures to block Soulless Jailer (188) or select another attacker to declare blockers for. -> #266 [Opposition Agent] ok
+[ 377.1] P3: Select creatures to block Boromir, Warden of the Tower (116) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[ 378.1] P1 -> pass
+[ 380.2] P1 -> yield
+[ 383.0] P2 -> pass
+[ 383.1] P2 HAND: Urza's Saga; Talon Gates of Madara; Scroll of Fate; Archon of Emeria; Crop Rotation
+[ 392.6] P2 REASON: My turn 4. Hand: Saga, Gates, Scroll, Archon, Crop Rotation. Board: Birds, Opposition Agent 3/2, Map. Opponents: Winota 4/4 and Boromir 3/3 vigilance (Boromir counters any spell I cast without paying mana), Jailer 0/4 (blocks Tayam's ability), Ragavan, Rograkh, Faerie Mastermind on RogSi's side, Kinnan quiet with Cradle and Mantle. Plan: play Saga, activate Map (fetch Boseiju into hand), then channel Boseiju ({1}{G}) to destroy Jailer. Abilities, not spells, so High Noon and Boromir do not matter. Tayam next turn. Mana: Saga+Birds to Map, Savannah G+Bayou to channel, City left unused to avoid its damage. I say nothing to the table; a lock needs no talk.
+[ 392.8] P2 -> #293.0 [Play land Urza's Saga] #241.0 [Expedition Map]
+[ 396.0] P2: Expedition Map (241) - {2}, {T}, Sacrifice Expedition Map: Search your library for a land card, reveal it, put it into your hand, then shuffle. / Pay Mana Cost:… -> ok [pay automatically using [Bayou#212, Savannah#278]]
+[ 396.1] P2 HAND: Talon Gates of Madara; Scroll of Fate; Archon of Emeria; Crop Rotation
+[ 397.5] P2: Sacrifice Expedition Map? -> ok [Yes]
+[ 399.0] P1 -> yield
+[ 400.1] P2: Select a card from your library -> 3 [Boseiju, Who Endures]
+[ 400.1] P2 HAND: Talon Gates of Madara; Scroll of Fate; Archon of Emeria; Crop Rotation; Boseiju, Who Endures
+[ 402.3] P2 -> #217.0 [Activate Boseiju, Who Endures]
+[ 404.8] P2: Boseiju, Who Endures (217) - Channel — {1}{G}, Discard Boseiju, Who Endures: Destroy target artifact, enchantment, or nonbasic land an opponent controls. That p… -> #188 [Soulless Jailer]
+[ 406.5] P2: Boseiju, Who Endures (217) - Channel — {1}{G}, Discard Boseiju, Who Endures: Destroy target artifact, enchantment, or nonbasic land an opponent controls. That p… -> ok [pay automatically using [City of Brass#224, Birds of Paradise#213]]
+[ 409.4] P1 -> pass
+[ 410.4] P1 -> pass
+[ 413.2] P1: Search your library? -> ok [Yes]
+[ 413.2] P2 HAND: Talon Gates of Madara; Scroll of Fate; Archon of Emeria; Crop Rotation
+[ 416.4] P2: Select a card from your library -> 8 [Sacred Foundry #182]
+[ 423.0] P1: Select order for replacement effects -> 1,0 [Opposition Agent (266) - While an opponent is searching their library, they exil…; Sacred Foundry (182) - As Sacred Foundry enters, you may pay 2 life. If you don'…]
+[ 425.9] P1 -> yield
+[ 429.4] P2 -> nextturn
+[ 433.8] P3 -> pass
+[ 434.0] P3 HAND: Ad Nauseam; Defense Grid; Demonic Tutor
+[ 442.7] P3 -> #402.0 [Cast Silas Renn, Seeker Adept [from Command]] #391.m0 [Underground Sea] #391.m1 [Underground Sea] #344.m0 [Gemstone Caverns] hold
+[ 442.8] P3 !! '#391.m1' is not a usable mana source. Use one of the listed codes, such as #12 or #12.m1. Dropped the rest of your sequence: #344.m0 Your hold still counts.
+[ 444.3] P3: Silas Renn, Seeker Adept - Creature 2 / 2 / Pay Mana Cost: {1}{B} -> ok [pay automatically using [Gemstone Caverns#344, Mana Confluence#353]]
+[ 445.4] P3 -> pass
+[ 447.0] P1 -> pass
+[ 448.1] P3 -> pass
+[ 449.3] P3: Select creatures to attack P0 Kinnan or select player/card you wish to attack. -> p2 [Tayam] #30 [Faerie Mastermind] ok
+[ 451.6] P1 -> yield
+[ 451.6] P0 HAND: Fierce Guardianship; Citanul Stalwart; Flesh Duplicate; An Offer You Can't Refuse; Ulvenwald Oddity; Archdruid's Charm; Chain of Vapor
+[ 453.4] P0 -> pass
+[ 453.6] P0 HAND: Fierce Guardianship; Citanul Stalwart; Flesh Duplicate; An Offer You Can't Refuse; Ulvenwald Oddity; Archdruid's Charm; Chain of Vapor; Rok-Tahk, Budding Scientist
+[ 456.1] P0 -> nextturn
+[ 457.6] P1 -> yield
+[ 458.6] P0: Cleanup Phase / Select 1 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #76 [Rok-Tahk, Budding Scientist]
+[ 476.5] P1 -> pass
+[ 476.7] P1 HAND: Swords to Plowshares; Arcane Signet; Phyrexian Revoker; Pyroblast; Esper Sentinel; Archon of Emeria
+[ 481.4] P1 -> #108.0 [Cast Archon of Emeria]
+[ 482.9] P1: Archon of Emeria - Creature 2 / 3 / Pay Mana Cost: {2}{W} -> #166 [Plains] #161 [Needleverge Pathway] #112.m0 [Battlefield Forge]
+[ 483.0] P1 HAND: Swords to Plowshares; Arcane Signet; Phyrexian Revoker; Pyroblast; Esper Sentinel
+[ 484.6] P1 -> yield
+[ 491.4] P2 -> pass
+[ 491.6] P2 HAND: Talon Gates of Madara; Scroll of Fate; Archon of Emeria; Crop Rotation; Icatian Moneychanger
+[ 496.7] P2 -> pass
+[ 498.3] P1 -> yield
+[ 500.9] P2 -> #182.0 [Play land Sacred Foundry [from Exile]]
+[ 502.0] P2: Select order for replacement effects -> 0,1 [Archon of Emeria (108) - Nonbasic lands your opponents control enter tapped.; Sacred Foundry (182) - As Sacred Foundry enters, you may pay 2 life. If you don'…]
+[ 503.1] P2: Do you want to pay 2 life? -> cancel [No]
+[ 505.2] P2 -> #302.0 [Cast Tayam, Luminous Enigma [from Command]] #278.m0 [Savannah] #212.m0 [Bayou] #213 [Birds of Paradise] #293.m0 [Urza's Saga]
+[ 513.0] P1 -> pass
+[ 514.8] P2 -> nextturn
+[ 518.3] P1 -> #191.0 [Cast Swords to Plowshares] #172.m0 [Plateau]
+[ 518.4] P1 !! '#172.m0' is not a valid answer here.
+[ 518.4] P1 HAND: Arcane Signet; Phyrexian Revoker; Pyroblast; Esper Sentinel
+[ 519.6] P1: Swords to Plowshares (191) - Exile target creature. Its controller gains life equal to its power. / Select target creature -> #302 [Tayam, Luminous Enigma]
+[ 520.6] P1: Swords to Plowshares (191) - Exile Tayam, Luminous Enigma (302). P2 Tayam gains life equal to its power. / Pay Mana Cost: {W} -> ok [pay automatically using [Plateau#172]]
+[ 522.9] P2: Tayam, Luminous Enigma: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked, … -> ok [Yes]
+[ 524.1] P1 -> yield
+[ 528.0] P3 -> pass
+[ 528.2] P3 HAND: Ad Nauseam; Defense Grid; Demonic Tutor; Mox Opal
+[ 532.1] P3 -> #326.0 [Cast Defense Grid] #391.m0 [Underground Sea] #344.m0 [Gemstone Caverns] hold
+[ 532.2] P3 HAND: Ad Nauseam; Demonic Tutor; Mox Opal
+[ 534.0] P3: Select Mana to Produce -> b
+[ 535.0] P3 -> pass
+[ 537.9] P1 -> yield
+[ 539.4] P3 -> pass
+[ 540.9] P3: Select creatures to attack P0 Kinnan or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 541.2] P0 HAND: Fierce Guardianship; Citanul Stalwart; Flesh Duplicate; An Offer You Can't Refuse; Ulvenwald Oddity; Archdruid's Charm; Chain of Vapor
+[ 542.5] P0 -> pass
+[ 542.7] P0 HAND: Fierce Guardianship; Citanul Stalwart; Flesh Duplicate; An Offer You Can't Refuse; Ulvenwald Oddity; Archdruid's Charm; Chain of Vapor; Nature's Rhythm
+[ 544.4] P0 -> nextturn
+[ 546.0] P1 -> yield
+[ 547.1] P0: Cleanup Phase / Select 1 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #33 [Flesh Duplicate]
+[ 561.6] P1 -> pass
+[ 561.8] P1 HAND: Arcane Signet; Phyrexian Revoker; Pyroblast; Esper Sentinel; Mana Vault
+[ 565.0] P1 REASON: Turn 6 (my sixth turn). Mana: 4 lands (Plateau, Plains, Forge, Pathway), no land drop this turn. Defense Grid (RogSi) adds 3 to every spell except on RogSi's own turn, so my spells cost 4 or more now. Can I win this turn? No; Winota is my only engine and I have no lethal. Line: attack with Archon of Emeria only (flyer; the only non-Human attacker, so Winota's trigger finds a Human, tapped and attacking). Keep Winota and Boromir home, because Silas Renn (deathtouch) can block them. Keep 4 mana open for Pyroblast on RogSi's turn (blue targets: Thassa's Oracle, Force of Will, Brain Freeze, Silas Renn). Pyroblast on their turn costs 4 with the Grid, which I can pay. Threats: RogSi's Oracle or a Ad Nauseam line; High Noon limits them to one spell per turn. Say nothing to the table.
+[ 565.2] P1 -> pass
+[ 566.5] P1: Select creatures to attack P2 Tayam or select player/card you wish to attack. -> p3 [RogSi] #108 [Archon of Emeria] ok
+[ 567.6] P1 -> pass
+[ 574.4] P1: Choose card(s) to put into battlefield -> 1 [Witch Enchanter #199]
+[ 576.0] P1: Winota, Joiner of Forces (201) /  -    / Choose which defender to attack with Witch Enchanter -> p3 [RogSi]
+[ 581.1] P1: Witch Enchanter (199) - When Witch Enchanter enters, destroy target artifact or enchantment an opponent controls. [Zone Changer: Witch Enchanter (199)] / Select… -> #326 [Defense Grid]
+[ 582.1] P1 -> pass
+[ 585.5] P3: Select creatures to block Archon of Emeria (108) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[ 586.8] P1 -> pass
+[ 595.4] P1 -> #164.0 [Cast Phyrexian Revoker]
+[ 597.0] P1: Phyrexian Revoker - Creature 2 / 1 / Pay Mana Cost: {2} -> ok [pay automatically using [Needleverge Pathway#161, Plains#166]]
+[ 602.9] P1 HAND: Arcane Signet; Pyroblast; Esper Sentinel; Mana Vault
+[ 604.0] P1: Choose a nonland card name. -> =Kinnan, Bonder Prodigy
+[ 605.4] P1 -> yield
+[ 620.1] P2 REASON: My turn 6. Swords exiled Tayam; I put him back into the command zone (tax 2, so 6 mana). Now I have 6 mana: Bayou B, Foundry W, Savannah G, Birds, Saga C, City. Plan: play Talon Gates (enters tapped under Archon), then recast Tayam with all six, a single spell (High Noon limits me to one). Next turn: Moneychanger (3 credit counters plus Tayam's vigilance counter = 4 counters) and Saga's Construct gives counters for Tayam's activation to return Expedition Map or Boseiju from graveyard. Opponents: Winota's team is big now (Winota, Boromir, Archon, Witch Enchanter, Revoker on Kinnan). Revoker stops Kinnan's abilities. RogSi is at 28 life and taking damage from Winota's team. Opposition Agent holds RogSi tutors, so keep it alive.
+[ 620.2] P2 -> pass
+[ 620.4] P2 HAND: Talon Gates of Madara; Scroll of Fate; Archon of Emeria; Crop Rotation; Icatian Moneychanger; Ranger-Captain of Eos
+[ 629.4] P2 -> pass
+[ 631.4] P1 -> yield
+[ 632.6] P2: Select a card from your library -> 1 [Sol Ring #284]
+[ 636.2] P2 -> #302.0 [Cast Tayam, Luminous Enigma [from Command]] #284.m0 [Sol Ring] #213 [Birds of Paradise] #212.m0 [Bayou] #182.m0 [Sacred Foundry] #278.m1 [Savannah]
+[ 636.4] P2 !! This decision needs numbers, not '#212.m0'. Dropped the rest of your sequence: #182.m0 #278.m1
+[ 639.2] P2: Select Mana to Produce -> 0 [WHITE]
+[ 640.5] P2: Tayam, Luminous Enigma - Creature 3 / 3 / Pay Mana Cost: {1}{B}{G} -> ok [pay automatically using [Bayou#212, Savannah#278, Sacred Foundry#182]]
+[ 645.0] P1 -> yield
+[ 646.6] P2 -> #288.0 [Play land Talon Gates of Madara] nextturn
+[ 646.6] P2 !! 'nextturn' is not a valid answer here.
+[ 646.6] P2 HAND: Scroll of Fate; Archon of Emeria; Crop Rotation; Icatian Moneychanger; Ranger-Captain of Eos
+[ 648.8] P2: Talon Gates of Madara (288) - When Talon Gates of Madara enters, up to one target creature phases out. [Zone Changer: Talon Gates of Madara (288)] / Select up t… -> ok [OK - you have chosen NOTHING, so this picks no target]
+[ 650.0] P1 -> yield
+[ 651.4] P2: Select creatures to attack P3 RogSi or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 655.1] P3 -> pass
+[ 655.2] P3 HAND: Ad Nauseam; Demonic Tutor; Mox Opal; Gamble
+[ 660.9] P3 -> pass
+[ 662.1] P3: Select creatures to attack P0 Kinnan or select player/card you wish to attack. -> p1 [Winota] #30 [Faerie Mastermind] ok
+[ 665.5] P1 -> yield
+[ 666.5] P3 -> yield
+[ 668.5] P2 -> nextturn
+[ 668.5] P0 HAND: Fierce Guardianship; Citanul Stalwart; An Offer You Can't Refuse; Ulvenwald Oddity; Archdruid's Charm; Chain of Vapor; Nature's Rhythm
+[ 669.7] P0 -> pass
+[ 669.9] P0 HAND: Fierce Guardianship; Citanul Stalwart; An Offer You Can't Refuse; Ulvenwald Oddity; Archdruid's Charm; Chain of Vapor; Nature's Rhythm; Command Tower
+[ 678.7] P0 -> #21.0 [Play land Command Tower] #17.0 [Citanul Stalwart] ok hold
+[ 678.8] P0 !! 'ok' is not available now. Your hold still counts.
+[ 680.8] P0: Citanul Stalwart - Creature 1 / 1 / Pay Mana Cost: {G} -> cancel [do not pay]
+[ 680.8] P0 HAND: Fierce Guardianship; Citanul Stalwart; An Offer You Can't Refuse; Ulvenwald Oddity; Archdruid's Charm; Chain of Vapor; Nature's Rhythm
+[ 682.9] P0 REASON: Turn 7. Drew Command Tower, but Tayam's Urza's Saga (chapter II: nonbasic lands my opponents control enter tapped) made it enter tapped, so I have no mana this turn. Nothing castable. Next turn plan: Tower (any of G/U) plus Cradle with a creature. Stalwart first for Cradle mana, then Kinnan with Tower U and Cradle G if I get a second creature. Passing.
+[ 683.1] P0 -> nextturn
+[ 684.7] P1 -> yield
+[ 686.0] P3 -> yield
+[ 692.9] P1 -> pass
+[ 693.1] P1 HAND: Arcane Signet; Pyroblast; Esper Sentinel; Mana Vault; Glowrider
+[ 716.7] P1 -> pass
+[ 718.8] P1: Select creatures to attack P2 Tayam or select player/card you wish to attack. -> p3 [RogSi] #108 [Archon of Emeria] #164 [Phyrexian Revoker] ok
+[ 719.9] P1: Select order for simultaneous abilities [first in your list = Resolve first] -> 0,1 [Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…]
+[ 721.0] P1 -> pass
+[ 724.8] P3 -> pass
+[ 726.8] P1 -> pass
+[ 728.0] P3 -> pass
+[ 729.1] P3 -> pass
+[ 732.1] P3: Select creatures to block Phyrexian Revoker (164) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[ 733.8] P1 -> pass
+[ 737.8] P1 -> #130.0 [Cast Esper Sentinel] #166 [Plains]
+[ 739.0] P3 -> yield
+[ 739.1] P1 HAND: Arcane Signet; Pyroblast; Mana Vault; Glowrider
+[ 740.5] P1 -> yield
+[ 750.8] P2 -> pass
+[ 751.0] P2 HAND: Scroll of Fate; Archon of Emeria; Crop Rotation; Icatian Moneychanger; Ranger-Captain of Eos; Recruiter of the Guard
+[ 753.7] P2 -> #252.0 [Cast Icatian Moneychanger] #182.m0 [Sacred Foundry]
+[ 755.0] P3 -> yield
+[ 758.1] P1 -> yield
+[ 758.1] P2 HAND: Scroll of Fate; Archon of Emeria; Crop Rotation; Ranger-Captain of Eos; Recruiter of the Guard
+[ 759.9] P2: Select order for replacement effects -> 0,1 [Tayam, Luminous Enigma (302) - Each other creature you control enters with an ad…; Icatian Moneychanger (252) - Icatian Moneychanger enters with three credit count…]
+[ 763.3] P2 -> pass
+[ 764.4] P3 -> yield
+[ 765.4] P1 -> yield
+[ 766.5] P2 -> #302.0 [Activate Tayam, Luminous Enigma] #284.m0 [Sol Ring] #288.m0 [Talon Gates of Madara]
+[ 768.9] P2: Tayam, Luminous Enigma (302) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #252 [Icatian Moneychanger] #252 [Icatian Moneychanger] #252 [Icatian Moneychanger]
+[ 769.0] P2 !! This decision needs numbers, not '#252'. Dropped the rest of your sequence: #252
+[ 771.9] P2: Select type of counters to remove -> 0 [Vigilance]
+[ 773.0] P2: Tayam, Luminous Enigma (302) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #252 [Icatian Moneychanger] ok
+[ 773.0] P2 !! 'ok' is not available now.
+[ 774.1] P2: Tayam, Luminous Enigma (302) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #252 [Icatian Moneychanger]
+[ 775.3] P3 -> yield
+[ 776.7] P1 -> yield
+[ 784.1] P2: Select a card from your graveyard -> 2 [Expedition Map #241 (Graveyard)]
+[ 786.9] P2 -> #241.0 [Activate Expedition Map] #212.m0 [Bayou] #224.m0 [City of Brass]
+[ 788.9] P2: Select Mana to Produce -> g
+[ 789.9] P2: Sacrifice Expedition Map? -> ok [Yes]
+[ 791.8] P3 -> yield
+[ 796.0] P1 -> yield
+[ 798.6] P2: Select a card from your library -> 10 [Gavony Township #247]
+[ 798.6] P2 HAND: Scroll of Fate; Archon of Emeria; Crop Rotation; Ranger-Captain of Eos; Recruiter of the Guard; Gavony Township
+[ 800.1] P2 -> #247.0 [Play land Gavony Township] ok
+[ 800.3] P2 !! You have declared no attackers, and an ok inside a sequence may have been meant for another prompt. To attack with nothing, answer none.
+[ 800.3] P2 HAND: Scroll of Fate; Archon of Emeria; Crop Rotation; Ranger-Captain of Eos; Recruiter of the Guard
+[ 801.4] P2: Select creatures to attack P3 RogSi or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 803.7] P3 -> pass
+[ 803.8] P3 HAND: Ad Nauseam; Demonic Tutor; Mox Opal; Gamble; Grim Monolith
+[ 810.4] P3 -> #345.0 [Cast Grim Monolith] #391.m1 [Underground Sea] #344.m0 [Gemstone Caverns] b hold
+[ 810.5] P3 HAND: Ad Nauseam; Demonic Tutor; Mox Opal; Gamble
+[ 812.2] P3 -> pass
+[ 814.7] P1 -> yield
+[ 816.4] P2 -> nextturn
+[ 818.2] P3: Esper Sentinel (130) / Esper Sentinel (130) -  / Pay Mana Cost: {1} -> ok [pay automatically using [Mana Confluence#353]]
+[ 824.7] P3 -> pass
+[ 826.0] P3: Select creatures to attack P0 Kinnan or select player/card you wish to attack. -> p2 [Tayam] #30 [Faerie Mastermind] ok
+[ 827.8] P2: Select creatures to block Faerie Mastermind (30) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[ 830.1] P0 -> pass
+[ 830.4] P0 HAND: Fierce Guardianship; Citanul Stalwart; An Offer You Can't Refuse; Ulvenwald Oddity; Archdruid's Charm; Chain of Vapor; Nature's Rhythm; Shang-Chi, Master of Kung Fu
+[ 833.6] P0 -> #17.0 [Cast Citanul Stalwart] #21.m0 [Command Tower] ok hold
+[ 836.2] P1 -> yield
+[ 836.3] P0 HAND: Fierce Guardianship; An Offer You Can't Refuse; Ulvenwald Oddity; Archdruid's Charm; Chain of Vapor; Nature's Rhythm; Shang-Chi, Master of Kung Fu
+[ 840.6] P0 -> #69.0 [Activate Paradise Mantle]
+[ 841.6] P0: Paradise Mantle (69) - Equip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.) / Select target creature you control -> #17 [Citanul Stalwart] #40.m0 [Gaea's Cradle] ok
+[ 843.0] P1 -> yield
+[ 844.5] P0 -> nextturn
+[ 846.1] P1 -> pass
+[ 846.3] P1 HAND: Arcane Signet; Pyroblast; Mana Vault; Glowrider; Aven Interrupter
+[ 871.9] P1 -> #152.0 [Cast Mana Vault] #161 [Needleverge Pathway]
+[ 872.1] P1 HAND: Arcane Signet; Pyroblast; Glowrider; Aven Interrupter
+[ 899.4] P1 -> #139.0 [Activate High Noon]
+[ 901.1] P1: High Noon (139) - {4}{R}, Sacrifice High Noon: It deals 5 damage to any target. / Select any target -> #302 [Tayam, Luminous Enigma]
+[ 902.2] P1: High Noon (139) - {4}{R}, Sacrifice High Noon: It deals 5 damage to any target. / Pay Mana Cost: {4}{R} -> ok [pay automatically using [Plateau#172, Mana Vault#152, Plains#166]]
+[ 903.3] P1: Sacrifice High Noon? - High Noon deals 5 damage to Tayam, Luminous Enigma. -> ok [Yes]
+[ 906.4] P2: Tayam, Luminous Enigma: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked, … -> ok [Yes]
+[ 909.9] P1 -> pass
+[ 911.4] P1: Select creatures to attack P2 Tayam or select player/card you wish to attack. -> p3 [RogSi] #108 [Archon of Emeria] #164 [Phyrexian Revoker] ok
+[ 912.5] P1 -> pass
+[ 914.8] P1: Choose card(s) to put into battlefield -> 0 [Sanctum Prelate #183]
+[ 924.5] P1: Choose a number -> 2
+[ 925.8] P1: Winota, Joiner of Forces (201) /  -    / Choose which defender to attack with Sanctum Prelate -> p3 [RogSi]
+[ 926.9] P1 -> pass
+[ 933.2] P3: Select creatures to block Phyrexian Revoker (164) or select another attacker to declare blockers for. -> #404 [Rograkh, Son of Rohgahh] #164 [Phyrexian Revoker] ok
+[ 934.9] P1 -> pass
+[ 936.1] P3: Rograkh, Son of Rohgahh: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked,… -> ok [Yes]
+[ 938.8] P1 -> yield
+[ 950.8] P2 -> pass
+[ 952.5] P1 -> yield
+[ 954.2] P2 -> pass
+[ 954.4] P2 HAND: Scroll of Fate; Archon of Emeria; Crop Rotation; Ranger-Captain of Eos; Recruiter of the Guard; Nature's Chosen
+[ 957.6] P2 -> #302.0 [Cast Tayam, Luminous Enigma [from Command]] #284.m0 [Sol Ring] #212.m0 [Bayou] #278.m1 [Savannah] #182.m0 [Sacred Foundry] #213 [Birds of Paradise] 0 #288.m0 [Talon Gates of Madara] #247.m0 [Gavony Township]
+[ 960.5] P1 -> yield
+[ 962.3] P2: Select creatures to attack P3 RogSi or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 968.2] P3 -> #304.0 [Cast Ad Nauseam] #391.m1 [Underground Sea] #353.m0 [Mana Confluence] b #345.m0 [Grim Monolith] hold
+[ 968.4] P3 HAND: Demonic Tutor; Mox Opal; Gamble
+[ 970.3] P3 -> pass
+[ 972.9] P1 -> pass
+[ 975.3] P2 -> pass
+[ 976.4] P3: Esper Sentinel (130) / Esper Sentinel (130) -  / Pay Mana Cost: {1} -> ok [pay automatically using [Gemstone Caverns#344]]
+[ 978.1] P1 -> pass
+[ 979.1] P2 -> pass
+[ 979.1] P3 HAND: Demonic Tutor; Mox Opal; Gamble; Pyroblast
+[ 981.2] P3: Do you want to repeat this process again? -> ok [Yes]
+[ 981.3] P3 HAND: Demonic Tutor; Mox Opal; Gamble; Pyroblast; Deflecting Swat
+[ 983.3] P3: Do you want to repeat this process again? -> ok [Yes]
+[ 983.3] P3 HAND: Demonic Tutor; Mox Opal; Gamble; Pyroblast; Deflecting Swat; Lotus Petal
+[ 984.5] P3: Do you want to repeat this process again? -> ok [Yes]
+[ 984.5] P3 HAND: Demonic Tutor; Mox Opal; Gamble; Pyroblast; Deflecting Swat; Lotus Petal; Mystical Tutor
+[ 986.4] P3: Do you want to repeat this process again? -> ok [Yes]
+[ 986.4] P3 HAND: Demonic Tutor; Mox Opal; Gamble; Pyroblast; Deflecting Swat; Lotus Petal; Mystical Tutor; Borne Upon a Wind
+[ 988.3] P3: Do you want to repeat this process again? -> cancel [No]
+[ 988.5] P3 HAND: Demonic Tutor; Mox Opal; Gamble; Pyroblast; Deflecting Swat; Lotus Petal; Mystical Tutor; Borne Upon a Wind; An Offer You Can't Refuse
+[ 993.1] P3 -> pass
+[ 994.7] P3: Select creatures to attack P0 Kinnan or select player/card you wish to attack. -> p2 [Tayam] #30 [Faerie Mastermind] ok
+[ 996.8] P2 -> pass
+[1002.0] P1 -> yield
+[1003.1] P2 -> nextturn
+[1006.6] P3: Cleanup Phase / Select 2 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #363 [Mox Opal] #342 [Gamble]
+[1022.6] P0 -> pass
+[1022.8] P0 HAND: Fierce Guardianship; An Offer You Can't Refuse; Ulvenwald Oddity; Archdruid's Charm; Chain of Vapor; Nature's Rhythm; Shang-Chi, Master of Kung Fu; Force of Vigor
+[1026.4] P0 REASON: Turn 9 (my fifth turn). Mana: Command Tower (U or G), Gaea's Cradle (G per creature, one creature now so G), Citanul Stalwart (one mana, or two after Kinnan with Kinnan's trigger). No land in hand. Line: cast Kinnan with Tower for U and Cradle for G. Then tap Stalwart with Kinnan's trigger for two, and cast Shang-Chi with it. Next turn: Cradle with three creatures, plus Shang-Chi's two creature-only mana, aiming at Kinnan's seven-mana activation. Opponents: RogSi at 11 life after Ad Nauseam, with Pyroblast in hand (it can hit blue Kinnan). Tayam is dead to High Noon. Winota has a wide board, and Sanctum Prelate is naming 2, which stops Breach and Snap. Win plan: Kinnan activation on turn 11 or 13. Risk: Pyroblast or Red Elemental Blast on Kinnan. I will say nothing to the table yet.
+[1026.5] P0 -> #100.0 [Cast Kinnan, Bonder Prodigy [from Command]]
+[1028.0] P0: Kinnan, Bonder Prodigy - Creature 2 / 2 / Pay Mana Cost: {U}{G} -> ok [pay automatically using [Command Tower#21, Gaea's Cradle#40]]
+[1038.4] P1 -> pass
+[1038.4] P3 HAND: Demonic Tutor; Pyroblast; Deflecting Swat; Lotus Petal; Mystical Tutor; Borne Upon a Wind; An Offer You Can't Refuse
+[1041.1] P3 -> yield
+[1063.9] P0 -> upkeep:on
+[1066.1] P0 -> pass
+[1067.3] P0: Select creatures to attack P1 Winota or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1068.9] P0 -> pass
+[1070.2] P1 -> yield
+[1072.8] P0: Cleanup Phase / Select 1 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #65 [Nature's Rhythm]
+[1092.0] P1 -> pass
+[1093.6] P3 -> yield
+[1093.7] P0 HAND: Fierce Guardianship; An Offer You Can't Refuse; Ulvenwald Oddity; Archdruid's Charm; Chain of Vapor; Shang-Chi, Master of Kung Fu; Force of Vigor
+[1096.4] P0 -> #36.1 [Cast Force of Vigor]
+[1096.5] P0 HAND: Fierce Guardianship; An Offer You Can't Refuse; Ulvenwald Oddity; Archdruid's Charm; Chain of Vapor; Shang-Chi, Master of Kung Fu
+[1098.2] P0: Force of Vigor (36) - Destroy up to two target artifacts and/or enchantments. (If it's not your turn, you may exile a green card from your hand rather than pay … -> #164 [Phyrexian Revoker] #152 [Mana Vault] ok
+[1098.2] P0 !! 'ok' is not available now.
+[1099.2] P0: Force of Vigor (36) /  - Destroy up to two target artifacts and/or enchantments. (If it's not your turn, you may exile a green card from your hand rather than p… -> #3 [Archdruid's Charm]
+[1103.3] P1: Select order for simultaneous abilities [first in your list = Resolve first] -> 0,1 [Boromir, Warden of the Tower: Boromir, Warden of the Tower (116): Whenever an op…; Esper Sentinel: Esper Sentinel (130): Whenever an opponent casts their first non…]
+[1104.7] P1 -> pass
+[1109.2] P3 -> yield
+[1110.3] P1 -> pass
+[1112.6] P0: Esper Sentinel (130) / Esper Sentinel (130) -  / Pay Mana Cost: {1} -> ok [pay automatically using [Citanul Stalwart#17]]
+[1114.6] P1 -> pass
+[1116.0] P1: Mana Vault (152) -  / Pay Mana Cost: {4} -> cancel [do not pay]
+[1117.1] P1 -> pass
+[1117.2] P1 HAND: Arcane Signet; Pyroblast; Glowrider; Aven Interrupter; Orim's Chant
+[1122.3] P1 REASON: Turn 9 (my ninth turn, draw step done). Mana: Plateau (R/W), Plains (W), Battlefield Forge (R/W/C), Needleverge Pathway (R); Mana Vault stays tapped (I declined to pay 4). Four mana total. Hand: Arcane Signet, Pyroblast, Glowrider, Aven Interrupter, Orim's Chant. Board: Winota, Boromir, Archon of Emeria (flyer, non-Human), Witch Enchanter, Phyrexian Revoker (naming Kinnan), Esper Sentinel, Sanctum Prelate (names 2). Opponents: RogSi at 11 life with 7 cards in hand and mostly tapped lands. Tayam is back in their hand/board? Tayam recast on their turn, on the battlefield (3/3). Kinnan 2/2 out. Cannot win this turn: they have 7 untapped-able ground blockers, and Archon's trigger gives only one Human. Plan: attack with Archon only (flyer, no untapped flying blocker since Birds is tapped), targeting RogSi, to get one Human and 2 damage. Keep Revoker home (it blanks Kinnan's activation). Keep 4 mana open on their turn for one spell: Aven Interrupter (flash, exiles a big spell) or Orim's Chant (W: their spells blocked this turn) or Pyroblast (blue). Notes for the table: none; say nothing.
+[1122.4] P1 -> pass
+[1123.8] P1 -> pass
+[1125.1] P1: Select creatures to attack P2 Tayam or select player/card you wish to attack. -> p3 [RogSi] #108 [Archon of Emeria] ok
+[1126.3] P1 -> pass
+[1127.7] P3 -> yield
+[1134.0] P1: Choose card(s) to put into battlefield -> 1 [Angrath's Marauders #105]
+[1135.8] P1: Winota, Joiner of Forces (201) /  -    / Choose which defender to attack with Angrath's Marauders -> p3 [RogSi]
+[1139.6] P3: Select creatures to block Angrath's Marauders (105) or select another attacker to declare blockers for. -> #374 [Ragavan, Nimble Pilferer] ok
+[1140.9] P1 -> pass
+[1145.8] P1 -> yield
+[1153.1] P2 -> pass
+[1156.3] P3 -> yield
+[1158.6] P1 -> yield
+[1162.0] P2 -> pass
+[1162.2] P2 HAND: Scroll of Fate; Archon of Emeria; Crop Rotation; Ranger-Captain of Eos; Recruiter of the Guard; Nature's Chosen; Scryb Ranger
+[1164.0] P2 -> #247.0 [Activate Gavony Township] #212.m1 [Bayou] #182.m0 [Sacred Foundry] #288.m0 [Talon Gates of Madara] #213 [Birds of Paradise]
+[1166.4] P2: Select Mana to Produce -> g
+[1167.5] P3 -> yield
+[1170.2] P1 -> yield
+[1175.7] P2 -> #302.0 [Activate Tayam, Luminous Enigma] #284.m0 [Sol Ring] #278.m1 [Savannah]
+[1177.0] P2: Tayam, Luminous Enigma (302) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #252 [Icatian Moneychanger]
+[1178.2] P2: Select type of counters to remove -> 0 [CREDIT]
+[1179.5] P2: Tayam, Luminous Enigma (302) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #252 [Icatian Moneychanger] 0 #252 [Icatian Moneychanger] 0
+[1180.6] P3 -> yield
+[1183.4] P1 -> yield
+[1188.3] P2: Select a card from your graveyard -> 3 [Devoted Druid #231 (Graveyard)]
+[1191.5] P2 -> nextturn
+[1195.9] TALK P3 RogSi opens a conversation (P3's turn 9, Upkeep step).
+[1195.9] TALK P3 RogSi: "I am at 7 life facing Angrath's Marauders doubling damage, a wide board and Tayam. I cannot stop the next attack with what I hold. I propose a draw so all four of us get a point rather than a loss for me."
+[1195.9] TALK P3 PROPOSES A DRAW. It needs a yes from every player in the match, those knocked out included: P0, P1, P2.
+[1195.9] P0 HAND: Fierce Guardianship; An Offer You Can't Refuse; Ulvenwald Oddity; Chain of Vapor; Shang-Chi, Master of Kung Fu
+[1200.6] P0 REASON: Draw proposal from RogSi at 7 life. My position: no working mana engine (Kinnan's activation is shut off by Phyrexian Revoker, which I failed to kill because Boromir countered my free Force of Vigor). Winota has a wide board and Angrath's Marauders doubling damage, and Tayam is rebuilding. I have 38 life but no way to stop the next attack or race. A draw gives 1 point, and I am at 0. I judge my winning chances as low, so agreeing is better than playing on. Saying agree to the table.
+[1202.9] P2 REASON: RogSi proposed a draw at 7 life. My honest read: Winota's board (Marauders doubles damage, Winota triggers, Archon, Boromir) far outclasses mine, and Winota is at 36 with 5 cards. My Tayam/Township engine is just starting (Tayam 4/4, Devoted Druid, Moneychanger). I estimate my win chance at about 15-20%, with Winota the most likely winner. A draw gives me 1 point for certain, which beats my expected value of playing on. Voting yes. Nothing else to say to the table.
+[1203.2] TALK P0 Kinnan: "Agreed. I have no working mana engine right now, and the Winota board is too wide for me to race."
+[1203.2] TALK P0 AGREES to P3's proposal of a draw.
+[1203.2] TALK P1 Winota: "Refuse. I am far ahead on board and life, and I expect to win on my next turn. A draw is not better for me than that."
+[1203.2] TALK P1 REFUSES P3's proposal of a draw.
+[1203.2] TALK P2 Tayam: "I agree to the draw. Winota's board is far ahead of mine."
+[1203.2] TALK P2 AGREES to P3's proposal of a draw.
+[1203.2] TALK NO DEAL: P3's proposal of a draw fails, because P1 did not agree. The game goes on.
+[1213.0] TALK The conversation ends (nobody has more to say). P3 now has to decide.
+[1214.3] P3 -> pass
+[1214.4] P3 HAND: Demonic Tutor; Pyroblast; Deflecting Swat; Lotus Petal; Mystical Tutor; Borne Upon a Wind; An Offer You Can't Refuse; Phyrexian Tower
+[1219.1] P3 -> #371.0 [Play land Phyrexian Tower] #404.0 [Rograkh, Son of Rohgahh] #371.m0 [Phyrexian Tower] #344.m0 [Gemstone Caverns] hold
+[1219.5] P3 !! '#371.m0' is not a usable mana source. Use one of the listed codes, such as #12 or #12.m1. Dropped the rest of your sequence: #344.m0 Your hold still counts.
+[1220.6] P3: Rograkh, Son of Rohgahh - Creature 0 / 1 / Pay Mana Cost: {2} -> ok [pay automatically using [Underground Sea#391, Gemstone Caverns#344]]
+[1220.6] P3 HAND: Demonic Tutor; Pyroblast; Deflecting Swat; Lotus Petal; Mystical Tutor; Borne Upon a Wind; An Offer You Can't Refuse
+[1223.2] P3 -> pass
+[1225.1] P1 -> yield
+[1226.9] P2 -> nextturn
+[1228.4] P3 -> pass
+[1229.6] P3: Select creatures to attack P0 Kinnan or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1260.4] P0 REASON: Turn 10. RogSi's draw was refused by Winota, and Tayam agreed. Kinnan's activation is still blocked by Phyrexian Revoker naming it. Winota's board with Angrath's Marauders doubling damage could kill me in one attack, since my 38 life is only about 20 base power at 2x. Only one spell per turn is allowed (Archon). Plan: cast Oddity now with Cradle and Stalwart (Kinnan's trigger), keeping Command Tower untapped. On their upkeep, Chain of Vapor on Angrath's Marauders, with Tower's blue. This makes them spend their main phase recasting a seven-mana creature. Boromir counters a free spell, so pay the mana for Chain, or cast it while Boromir is out of the picture.
+[1260.5] P0 -> pass
+[1260.8] P0 HAND: Fierce Guardianship; An Offer You Can't Refuse; Ulvenwald Oddity; Chain of Vapor; Shang-Chi, Master of Kung Fu; Sink into Stupor
+[1265.2] P0 -> #80.1 [Play land Sink into Stupor]
+[1265.3] P0 HAND: Fierce Guardianship; An Offer You Can't Refuse; Ulvenwald Oddity; Chain of Vapor; Shang-Chi, Master of Kung Fu; Soporific Springs
+[1267.2] P0: Select order for replacement effects -> 1,0 [Archon of Emeria (108) - Nonbasic lands your opponents control enter tapped.; Soporific Springs (80) - As Soporific Springs enters, you may pay 3 life. If you…]
+[1268.4] P0: Do you want to pay 3 life? -> cancel [No]
+[1268.5] P0 HAND: Fierce Guardianship; An Offer You Can't Refuse; Ulvenwald Oddity; Chain of Vapor; Shang-Chi, Master of Kung Fu
+[1269.9] P0 -> #91.0 [Cast Ulvenwald Oddity]
+[1271.6] P0: Ulvenwald Oddity - Creature 4 / 4 / Pay Mana Cost: {2}{G}{G} -> #40.m0 [Gaea's Cradle]
+[1273.0] P0: Ulvenwald Oddity - Creature 4 / 4 / Pay Mana Cost: {2} -> #17.m1 [Citanul Stalwart]
+[1273.0] P0 HAND: Fierce Guardianship; An Offer You Can't Refuse; Chain of Vapor; Shang-Chi, Master of Kung Fu
+[1274.6] P0: Select Mana to Produce -> g
+[1277.9] P0: Ulvenwald Oddity - Creature 4 / 4 / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[1280.1] P1 -> yield
+[1281.4] P3 -> yield
+[1283.9] P0 -> pass
+[1285.0] P0: Select creatures to attack P1 Winota or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1287.0] P0 -> pass
+[1318.5] P1 -> pass
+[1319.8] P3 -> yield
+[1322.9] P0 -> #13.0 [Cast Chain of Vapor] #21.m0 [Command Tower] ok
+[1323.0] P0 !! '#21.m0' is not a valid answer here. Dropped the rest of your sequence: ok
+[1323.0] P0 HAND: Fierce Guardianship; An Offer You Can't Refuse; Shang-Chi, Master of Kung Fu
+[1324.2] P0: Chain of Vapor (13) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may c… -> #105 [Angrath's Marauders]
+[1325.2] P0: Chain of Vapor (13) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may c… -> ok [pay automatically using [Command Tower#21]]
+[1328.2] P1 -> #175.0 [Cast Pyroblast] #161.m0 [Needleverge Pathway]
+[1328.6] P1 !! This decision needs numbers, not '#161.m0'.
+[1330.1] P1: P1 Winota activated Pyroblast - Choose a mode -> 0 [Pyroblast: Counter target spell if it's blue.]
+[1330.1] P1 HAND: Arcane Signet; Glowrider; Aven Interrupter; Orim's Chant
+[1331.5] P1: Select target spell -> ok
+[1332.5] P1: Pyroblast (175) - Counter target spell if it's blue. (Targeting: Chain of Vapor (13)) / Pay Mana Cost: {R} -> ok [pay automatically using [Needleverge Pathway#161]]
+[1342.6] P3 -> #305.0 [Cast An Offer You Can't Refuse] #353.m0 [Mana Confluence] u hold
+[1342.7] P3 !! '#353.m0' is not a valid answer here. Dropped the rest of your sequence: u Your hold still counts.
+[1342.7] P3 HAND: Demonic Tutor; Pyroblast; Deflecting Swat; Lotus Petal; Mystical Tutor; Borne Upon a Wind
+[1344.2] P3: Select target noncreature spell -> ok
+[1345.3] P3: An Offer You Can't Refuse (305) - Counter Pyroblast (175). Its controller creates two Treasure tokens. / Pay Mana Cost: {U} -> ok [pay automatically using [Mana Confluence#353]]
+[1346.5] P3 -> pass
+[1351.3] P1 -> pass
+[1352.4] P3: Esper Sentinel (130) / Esper Sentinel (130) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[1352.5] P1 HAND: Arcane Signet; Glowrider; Aven Interrupter; Orim's Chant; Rest in Peace
+[1354.7] P1 -> pass
+[1359.5] P1 -> pass
+[1361.4] P0: Esper Sentinel (130) / Esper Sentinel (130) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[1361.5] P1 HAND: Arcane Signet; Glowrider; Aven Interrupter; Orim's Chant; Rest in Peace; Mountain
+[1363.9] P1 -> pass
+[1365.1] P1 -> pass
+[1365.3] P1 HAND: Arcane Signet; Glowrider; Aven Interrupter; Orim's Chant; Rest in Peace; Mountain; Angrath's Marauders
+[1366.6] P1: Chain of Vapor (13) / Select land to sacrifice (1 left) -> cancel
+[1370.6] P1 -> pass
+[1371.9] P1: Mana Vault (152) -  / Pay Mana Cost: {4} -> cancel [do not pay]
+[1373.0] P1 -> pass
+[1373.1] P1 HAND: Arcane Signet; Glowrider; Aven Interrupter; Orim's Chant; Rest in Peace; Mountain; Angrath's Marauders; Drannith Magistrate
+[1379.7] P1 -> pass
+[1382.4] P1 -> #155.0 [Play land Mountain]
+[1382.5] P1 HAND: Arcane Signet; Glowrider; Aven Interrupter; Orim's Chant; Rest in Peace; Angrath's Marauders; Drannith Magistrate
+[1383.7] P1 -> pass
+[1385.4] P1: Select creatures to attack P2 Tayam or select player/card you wish to attack. -> p3 [RogSi] #108 [Archon of Emeria] ok
+[1386.7] P1 -> pass
+[1391.8] P1: Choose card(s) to put into battlefield -> 0 [Myrel, Shield of Argive #160]
+[1392.9] P1: Winota, Joiner of Forces (201) /  -    / Choose which defender to attack with Myrel, Shield of Argive -> p3 [RogSi]
+[1393.1] P3 HAND: Demonic Tutor; Pyroblast; Deflecting Swat; Lotus Petal; Mystical Tutor; Borne Upon a Wind; Final Fortune
+[1398.2] P3: Select creatures to block Archon of Emeria (108) or select another attacker to declare blockers for. -> #30 [Faerie Mastermind] #108 [Archon of Emeria] #404 [Rograkh, Son of Rohgahh] #160 [Myrel, Shield of Argive] ok
+[1398.3] P3 !! Rograkh, Son of Rohgahh #404 was not accepted. It cannot block the attacker you are on (can block only #160).
+[1399.5] P3: Select creatures to block Archon of Emeria (108) or select another attacker to declare blockers for. -> #404 [Rograkh, Son of Rohgahh] #160 [Myrel, Shield of Argive] ok
+[1399.5] P3 !! Rograkh, Son of Rohgahh #404 was not accepted. It cannot block the attacker you are on (can block only #160).
+[1400.8] P3: Select creatures to block Archon of Emeria (108) or select another attacker to declare blockers for. -> #160 [Myrel, Shield of Argive] #404 [Rograkh, Son of Rohgahh] ok
+[1402.1] P1 -> pass
+[1403.4] P3: Rograkh, Son of Rohgahh: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked,… -> ok [Yes]
+[1406.3] P1 -> yield
+[1416.6] P2 -> pass
+[1418.2] P3 -> yield
+[1420.6] P1 -> yield
+[1424.2] P2 -> pass
+[1424.5] P2 HAND: Scroll of Fate; Archon of Emeria; Crop Rotation; Ranger-Captain of Eos; Recruiter of the Guard; Nature's Chosen; Scryb Ranger; Necrotic Ooze
+[1428.4] P2 -> #247.0 [Activate Gavony Township] #212.m1 [Bayou] #182.m0 [Sacred Foundry] #288.m0 [Talon Gates of Madara] #278.m0 [Savannah]
+[1429.7] P3 -> yield
+[1430.9] P1 -> yield
+[1435.5] P2 -> #302.0 [Activate Tayam, Luminous Enigma] #284.m0 [Sol Ring] #231.m0 [Devoted Druid]
+[1438.0] P2: Tayam, Luminous Enigma (302) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #302 [Tayam, Luminous Enigma]
+[1439.7] P2: Tayam, Luminous Enigma (302) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #231 [Devoted Druid]
+[1440.9] P2: Select type of counters to remove -> 0 [Vigilance]
+[1442.2] P2: Tayam, Luminous Enigma (302) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #252 [Icatian Moneychanger]
+[1443.7] P2: Select type of counters to remove -> 1 [CREDIT]
+[1445.2] P3 -> yield
+[1446.4] P1 -> yield
+[1450.0] P2: Select a card from your graveyard -> 0 [Aven Mindcensor #209 (Graveyard)]
+[1455.6] P2 -> yield
+[1458.0] P2: Cleanup Phase / Select 1 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #262 [Nature's Chosen]
+[1461.6] P3 -> pass
+[1461.8] P3 HAND: Demonic Tutor; Pyroblast; Deflecting Swat; Lotus Petal; Mystical Tutor; Borne Upon a Wind; Final Fortune; Command Tower
+[1464.9] P3 -> #321.0 [Play land Command Tower] #404.0 [Rograkh, Son of Rohgahh] #371.m0 [Phyrexian Tower] #321.m0 [Command Tower] #391.m0 [Underground Sea] #344.m0 [Gemstone Caverns] hold
+[1465.3] P3 !! '#321.m0' is not a usable mana source. Use one of the listed codes, such as #12 or #12.m1. Dropped the rest of your sequence: #391.m0 #344.m0 Your hold still counts.
+[1467.7] P3: Rograkh, Son of Rohgahh - Creature 0 / 1 / Pay Mana Cost: {3} -> ok [pay automatically using [Underground Sea#391, Gemstone Caverns#344, Mana Conflue…]
+[1467.8] P3 HAND: Demonic Tutor; Pyroblast; Deflecting Swat; Lotus Petal; Mystical Tutor; Borne Upon a Wind; Final Fortune
+[1468.9] P3 -> pass
+[1471.3] P1 -> pass
+[1471.4] P2 HAND: Scroll of Fate; Archon of Emeria; Crop Rotation; Ranger-Captain of Eos; Recruiter of the Guard; Scryb Ranger; Necrotic Ooze
+[1473.3] P2 -> yield
+[1474.3] P3 -> pass
+[1475.5] P3: Select creatures to attack P0 Kinnan or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1481.3] P1 -> #110.0 [Cast Aven Interrupter] #166 [Plains] #112.m1 [Battlefield Forge] #155 [Mountain]
+[1486.0] P2 -> pass
+[1486.1] P1 HAND: Arcane Signet; Glowrider; Orim's Chant; Rest in Peace; Angrath's Marauders; Drannith Magistrate
+[1487.6] P1 -> yield
+[1489.8] P2 -> #281.0 [Cast Scryb Ranger] #213 [Birds of Paradise] g #224.m0 [City of Brass] ok
+[1490.0] P2 !! This decision needs numbers, not 'ok'.
+[1490.0] P2 HAND: Scroll of Fate; Archon of Emeria; Crop Rotation; Ranger-Captain of Eos; Recruiter of the Guard; Necrotic Ooze
+[1491.5] P2: Select Mana to Produce -> w
+[1492.6] P2 -> resolve
+[1494.5] P1 -> yield
+[1495.7] P2 -> nextturn
+[1519.0] P0 -> pass
+[1519.2] P0 HAND: Fierce Guardianship; An Offer You Can't Refuse; Shang-Chi, Master of Kung Fu; Cryptolith Rite
+[1522.7] P0 REASON: Turn 11. RogSi is at 5 life and all their lands are tapped, so they have no mana on my turn. Their only blockers for an attack on RogSi are Silas Renn (2/2, deathtouch) and Rograkh (0/1). My attackers: Oddity 4/4, Kinnan 3/3, Stalwart 2/2, all trample and haste with Oddity's buff. Casting Shang-Chi first gives him haste too, so he adds 3 more trample. Their best block absorbs only 3 damage, so at least 9 gets through against 5 life. Winota has about 4 mana open (Plateau, Forge, two Treasures), so a Swords on Oddity is the risk. Revoker still stops Kinnan's activation, which is fine. Plan: cast Shang-Chi with Cradle, then attack RogSi with everything except Command Tower and Springs. Winota and Tayam can't block for RogSi. Winota will see this as a kill on RogSi, so I expect talk, and I will say nothing.
+[1522.9] P0 -> #79.0 [Cast Shang-Chi, Master of Kung Fu]
+[1526.3] P0: Shang-Chi, Master of Kung Fu - Creature 2 / 2 / Pay Mana Cost: {1}{G} -> #40.m0 [Gaea's Cradle]
+[1529.0] P1 -> yield
+[1530.5] P3 -> yield
+[1530.6] P0 HAND: Fierce Guardianship; An Offer You Can't Refuse; Cryptolith Rite
+[1547.3] P0 REASON: Correction: Oddity's team buff is on its back face (Behemoth), so Shang-Chi did not get haste or +1/+1, and Kinnan is 2/2 and Stalwart 1/1. An attack on RogSi at 5 life is not lethal: Silas (deathtouch) blocks Oddity and Rograkh blocks Kinnan, leaving about 3 damage, and I would lose Oddity. So I do not attack. Plan: next turn, transform Oddity for 7 (Cradle 4, Tower, Springs, Stalwart 2, Shang-Chi 3 via Kinnan's trigger, creature-ability mana only). Then Behemoth gives all my creatures +1/+1, trample and haste, which should be lethal on RogSi at 5. I keep Springs and Tower untapped for blue on their turn: Offer, and Fierce Guardianship is free since I control Kinnan. One spell a turn (Archon), so I can answer only one.
+[1547.5] P0 -> pass
+[1549.2] P0: Select creatures to attack P1 Winota or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1551.1] P0 -> pass
+[1553.6] P0 -> pass
+[1577.8] P1 REASON: Turn 11 (my eleventh turn). Mana: 5 lands (Plateau, Plains, Battlefield Forge, Needleverge Pathway, Mountain) and 2 Treasures = 7 mana, enough for Angrath's Marauders ({5}{R}{R}). My spell slot is free this turn: nothing cast yet. Plan: cast Marauders first (doubles all my damage). Then attack RogSi (5 life) with everything except Marauders (it is summoning sick): Winota, Boromir, Archon, Witch, Revoker, Sentinel, Prelate, Myrel, Aven Interrupter. Archon, Revoker and Interrupter are non-Human, so three Humans arrive attacking, for 12 attackers. RogSi's side has about 10 untapped potential blockers (Silas, Rograkh, Agent, Moneychanger, Tayam, Mindcensor, Scryb, Kinnan, Oddity, Shang-Chi). Myrel stops their creature and artifact abilities and all spells during my turn, so they cannot untap blockers. With 12 attackers against 10 blockers, two unblocked attackers doubled give at least 6 damage, which is lethal at 5 life. Risk: Winota can die to Silas (deathtouch) if blocked; accepted because the attack is lethal. Plan for mana: pay with Plateau, Plains, Forge (colorless), Treasures and Mountain/Pathway for red. Table talk: none.
+[1577.9] P1 -> pass
+[1580.1] P1: Mana Vault (152) -  / Pay Mana Cost: {4} -> cancel [do not pay]
+[1581.3] P1 -> pass
+[1581.5] P1 HAND: Arcane Signet; Glowrider; Orim's Chant; Rest in Peace; Angrath's Marauders; Drannith Magistrate; Magus of the Moon
+[1584.5] P1 -> pass
+[1587.3] P1 -> #105.0 [Cast Angrath's Marauders] #155.m0 [Mountain] #161.m0 [Needleverge Pathway] #172.m0 [Plateau] #166.m0 [Plains] #112.m0 [Battlefield Forge] #411.m0 [Treasure Token] #412.m0 [Treasure Token]
+[1587.5] P1 !! This decision needs numbers, not '#412.m0'.
+[1587.5] P1 HAND: Arcane Signet; Glowrider; Orim's Chant; Rest in Peace; Drannith Magistrate; Magus of the Moon
+[1589.6] P1: Select Mana to Produce -> r
+[1591.4] P1: Angrath's Marauders - Creature 4 / 4 / Pay Mana Cost: {1} -> ok [pay automatically using [Treasure Token#412]]
+[1593.2] P1 -> pass
+[1594.6] P1: Select creatures to attack P2 Tayam or select player/card you wish to attack. -> p3 [RogSi] #201 [Winota, Joiner of Forces] #116 [Boromir, Warden of the Tower] #108 [Archon of Emeria] #199 [Witch Enchanter] #164 [Phyrexian Revoker] #130 [Esper Sentinel] #183 [Sanctum Prelate] #160 [Myrel, Shield of Argive] #110 [Aven Interrupter] ok
+[1596.3] P1: Select order for simultaneous abilities [first in your list = Resolve first] -> 0,1,3,2 [Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Myrel, Shield of Argive: Whenever Myrel, Shield of Argive attacks, create X 1/1 …]
+[1597.6] P1 -> pass
+[1601.4] P1: Choose card(s) to put into battlefield -> 0 [Blade Historian #113]
+[1603.5] P1: Winota, Joiner of Forces (201) /  -    / Choose which defender to attack with Blade Historian -> p3 [RogSi]
+[1605.5] P1 -> pass
+[1608.3] P1: Choose card(s) to put into battlefield -> 0 [Voice of Victory #196]
+[1609.7] P1: Winota, Joiner of Forces (201) /  -    / Choose which defender to attack with Voice of Victory -> p3 [RogSi]
+[1611.0] P1 -> pass
+[1612.1] P1: Choose card(s) to put into battlefield -> 0 [Professional Face-Breaker #174]
+[1613.4] P1: Winota, Joiner of Forces (201) /  -    / Choose which defender to attack with Professional Face-Breaker -> p3 [RogSi]
+[1614.8] P1 -> pass
+[1617.1] P3: Select creatures to block Winota, Joiner of Forces (201) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[1618.4] P1 -> pass
+[1621.1] P1 -> pass
+[1622.8] P1 -> yield
+[1632.0] TALK P2 Tayam opens a conversation (P2's turn 11, Upkeep step, Icatian Moneychanger on the stack).
+[1632.0] TALK P2 Tayam: "RogSi is out. Winota's board, with Marauders doubling damage and Blade Historian giving double strike, can kill me next attack, and I cannot stop that with what I have. Kinnan has already agreed to a draw. I propose a draw so all four players keep their point, rather than me losing and the game going to Winota."
+[1632.0] TALK P2 PROPOSES A DRAW. It needs a yes from every player in the match, those knocked out included: P0, P1, P3.
+[1632.0] P3 HAND: empty
+[1637.5] TALK P3 AGREES to P2's proposal of a draw.
+[1637.5] TALK P1 Winota: "Refuse. My board wins over the next turns and I do not accept a draw from a winning position."
+[1637.5] TALK P1 REFUSES P2's proposal of a draw.
+[1637.5] TALK P0 Kinnan: "Agreed. Winota's board is far ahead and I cannot stop the next attack."
+[1637.5] TALK P0 AGREES to P2's proposal of a draw.
+[1637.5] TALK NO DEAL: P2's proposal of a draw fails, because P1 did not agree. The game goes on.
+[1642.3] TALK The conversation ends (nobody has more to say). P2 now has to decide.
+[1643.9] P2 -> pass
+[1645.4] P0 -> pass
+[1647.8] P1 -> yield
+[1649.6] P2 -> pass
+[1652.2] P0 -> pass
+[1652.4] P2 HAND: Scroll of Fate; Archon of Emeria; Crop Rotation; Ranger-Captain of Eos; Recruiter of the Guard; Necrotic Ooze; Enduring Vitality
+[1664.6] P2 -> #239.0 [Cast Enduring Vitality] #278.m1 [Savannah] #212.m1 [Bayou] #288.m0 [Talon Gates of Madara]
+[1667.1] P0 -> yield
+[1668.5] P1 -> yield
+[1668.6] P2 HAND: Scroll of Fate; Archon of Emeria; Crop Rotation; Ranger-Captain of Eos; Recruiter of the Guard; Necrotic Ooze
+[1671.0] P2 -> #302.0 [Activate Tayam, Luminous Enigma] #284.m0 [Sol Ring] #224.m0 [City of Brass]
+[1672.2] P2: Select Mana to Produce -> w
+[1674.7] P2: Tayam, Luminous Enigma (302) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #239 [Enduring Vitality] 0 #209 [Aven Mindcensor] 0 #281 [Scryb Ranger] 0
+[1674.7] P2 !! '0' is not a valid answer here. Dropped the rest of your sequence: #209 0 #281 0
+[1676.4] P2: Tayam, Luminous Enigma (302) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #209 [Aven Mindcensor]
+[1677.5] P2: Tayam, Luminous Enigma (302) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #281 [Scryb Ranger]
+[1678.9] P2 -> pass
+[1679.9] P0 -> yield
+[1681.3] P1 -> yield
+[1682.4] P2 -> pass
+[1685.3] P2: Select a card from your graveyard -> 9 [Orcish Bowmasters #267 (Graveyard)]
+[1687.8] P2: Orcish Bowmasters (267) - When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish… -> #417 [Soldier Token]
+[1689.8] P2 -> resolve
+[1691.4] P0 -> yield
+[1693.1] P1 -> yield
+[1696.0] P2 REASON: Turn 11. RogSi is out after Winota's alpha strike. Winota refused my draw proposal (Kinnan and RogSi agreed). Winota's board is far larger; I expect to lose unless she plays badly. Board now: Tayam 4/4, Agent 5/4, Moneychanger, Birds, Druid, Mindcensor, Scryb, Vitality 3/3, Bowmasters, Army token. I killed a Soldier token with Bowmasters (Myrel makes tokens equal to its Soldiers). Ending the turn with no attacks, keeping blockers untapped, and the Township unused. Next: block to survive and watch for a Winota misplay. Nothing to say at the table.
+[1696.1] P2 -> nextturn
+[1707.8] P0 -> pass
+[1708.0] P0 HAND: Fierce Guardianship; An Offer You Can't Refuse; Cryptolith Rite; Tarnished Citadel
+[1709.9] P0 -> #89.0 [Play land Tarnished Citadel]
+[1710.0] P0 HAND: Fierce Guardianship; An Offer You Can't Refuse; Cryptolith Rite
+[1712.2] P0 -> #91.0 [Activate Ulvenwald Oddity]
+[1713.5] P0: Ulvenwald Oddity (91) - {5}{G}{G}: Transform Ulvenwald Oddity. / Pay Mana Cost: {5}{G}{G} -> #40.m0 [Gaea's Cradle]
+[1715.8] P0: Ulvenwald Oddity (91) - {5}{G}{G}: Transform Ulvenwald Oddity. / Pay Mana Cost: {3} -> #80 [Soporific Springs] #21.m0 [Command Tower] #17.m1 [Citanul Stalwart]
+[1717.0] P0: Select Mana to Produce -> g
+[1719.9] P1 -> yield
+[1728.5] P0 REASON: Turn 12. Oddity transformed into Ulvenwald Behemoth (8/8 trample, haste). My other creatures get +1/+1, trample and haste: Kinnan 3/3, Shang-Chi 3/3, Stalwart 2/2 (tapped for mana). RogSi is out. Winota has about 15 creatures, several untapped (Boromir, Marauders, Historian, Voice, Face-Breaker, two Soldiers), and Tayam's side has many blockers too. An attack on Tayam (25) or Winota (33) is not lethal and would meet blocks, Marauders doubles their damage, and I would likely lose Behemoth. So I hold back as blockers. Winota refused the draw twice, and I expect to lose to their next attack unless they hold back. I will keep saying yes to draws if they are proposed.
+[1728.6] P0 -> pass
+[1729.9] P0: Select creatures to attack P1 Winota or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1731.2] P0 -> yield
+[1744.4] P1 -> pass
+[1745.7] P1: Mana Vault (152) -  / Pay Mana Cost: {4} -> cancel [do not pay]
+[1746.8] P1 -> pass
+[1746.9] P1 HAND: Arcane Signet; Glowrider; Orim's Chant; Rest in Peace; Drannith Magistrate; Magus of the Moon; Plains
+[1748.2] P1 -> pass
+[1749.9] P1 -> #167.0 [Play land Plains]
+[1750.0] P1 HAND: Arcane Signet; Glowrider; Orim's Chant; Rest in Peace; Drannith Magistrate; Magus of the Moon
+[1751.3] P1 -> pass
+[1754.3] P1: Select creatures to attack P2 Tayam or select player/card you wish to attack. -> p2 [Tayam] #201 [Winota, Joiner of Forces] #116 [Boromir, Warden of the Tower] #108 [Archon of Emeria] #199 [Witch Enchanter] #164 [Phyrexian Revoker] #130 [Esper Sentinel] #183 [Sanctum Prelate] #160 [Myrel, Shield of Argive] #110 [Aven Interrupter] #105 [Angrath's Marauders] #113 [Blade Historian] #196 [Voice of Victory] #174 [Professional Face-Breaker] #418 [Soldier Token] #419 [Soldier Token] ok
+[1755.8] P1: Select order for simultaneous abilities [first in your list = Resolve first] -> 0,1,2,3,4,5,6 [Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Myrel, Shield of Argive: Whenever Myrel, Shield of Argive attacks, create X 1/1 …; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Voice of Victory: Mobilize 2 (When this creature attacks, create two tapped and …; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…]
+[1757.4] P1 -> pass
+[1758.7] P1 -> pass
+[1759.9] P1: Choose card(s) to put into battlefield -> 1 [Thalia, Heretic Cathar #194]
+[1773.8] P1: Winota, Joiner of Forces (201) /  -    / Choose which defender to attack with Thalia, Heretic Cathar -> p2 [Tayam]
+[1774.8] P1 -> resolve
+[1776.7] P1: Choose card(s) to put into battlefield -> 1 [Adeline, Resplendent Cathar #102]
+[1777.7] P1: Winota, Joiner of Forces (201) /  -    / Choose which defender to attack with Adeline, Resplendent Cathar -> p2 [Tayam]
+[1778.8] P1: Voice of Victory (196) / Choose which defender to attack with Warrior Token -> p2 [Tayam]
+[1779.7] P1: Voice of Victory (196) / Choose which defender to attack with Warrior Token -> p2 [Tayam]
+[1785.0] P2: Select creatures to block Winota, Joiner of Forces (201) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[1786.3] P1 -> resolve
+[1786.3] P1 !! The stack is already empty. Use pass or yield to move on.
+[1787.3] P1 -> pass
+[1788.9] P1 -> resolve
+[1790.9] P1 -> pass
+[1791.9] P1 -> resolve
+[1793.2] P1 -> yield
+[1793.4] P0 HAND: Fierce Guardianship; An Offer You Can't Refuse; Cryptolith Rite; Llanowar Elves
+[1801.0] TALK P0 Kinnan opens a conversation (P0's turn 13, Main phase, precombat).
+[1801.0] TALK P0 Kinnan: "P1, I cannot win this from here and you cannot be stopped on this board. Accept the draw so we both keep a point rather than a loss."
+[1801.0] TALK P0 PROPOSES A DRAW. It needs a yes from every player in the match, those knocked out included: P1, P2, P3.
+[1801.0] P2 HAND: empty
+[1802.8] TALK P3 AGREES to P0's proposal of a draw.
+[1802.8] TALK P2 AGREES to P0's proposal of a draw.
+[1802.8] TALK P1 Winota: "Refused. Kinnan, you are one opponent away from a lone board with my army. I'm playing on to finish it."
+[1802.8] TALK P1 REFUSES P0's proposal of a draw.
+[1802.8] TALK NO DEAL: P0's proposal of a draw fails, because P1 did not agree. The game goes on.
+[1804.7] TALK The conversation ends (nobody has more to say). P0 now has to decide.
+[1807.3] P0 -> #53.0 [Cast Llanowar Elves] #40.m0 [Gaea's Cradle] ok
+[1808.4] P1 -> yield
+[1808.4] P0 HAND: Fierce Guardianship; An Offer You Can't Refuse; Cryptolith Rite
+[1809.7] P0 -> yield
+[1811.8] P1 -> resolve
+[1812.8] P1: Mana Vault (152) -  / Pay Mana Cost: {4} -> cancel [do not pay]
+[1813.8] P1 -> pass
+[1813.9] P1 HAND: Arcane Signet; Glowrider; Orim's Chant; Rest in Peace; Drannith Magistrate; Magus of the Moon; Command Tower
+[1814.8] P1 -> resolve
+[1816.8] P1 -> #122.0 [Play land Command Tower]
+[1816.9] P1 HAND: Arcane Signet; Glowrider; Orim's Chant; Rest in Peace; Drannith Magistrate; Magus of the Moon
+[1818.3] P1 -> #150.0 [Cast Magus of the Moon] ok
+[1818.6] P1 HAND: Arcane Signet; Glowrider; Orim's Chant; Rest in Peace; Drannith Magistrate
+[1819.9] P1 -> pass
+[1822.0] P1: Select creatures to attack P0 Kinnan or select player/card you wish to attack. -> p0 [Kinnan] #201 [Winota, Joiner of Forces] #116 [Boromir, Warden of the Tower] #108 [Archon of Emeria] #199 [Witch Enchanter] #164 [Phyrexian Revoker] #130 [Esper Sentinel] #183 [Sanctum Prelate] #160 [Myrel, Shield of Argive] #110 [Aven Interrupter] #105 [Angrath's Marauders] #113 [Blade Historian] #196 [Voice of Victory] #174 [Professional Face-Breaker] #418 [Soldier Token] #419 [Soldier Token] #425 [Soldier Token] #426 [Soldier Token] #427 [Soldier Token] #428 [Soldier Token] #429 [Soldier Token] #430 [Soldier Token] #194 [Thalia, Heretic Cathar] #102 [Adeline, Resplendent Cathar] ok
+[1823.5] P1: Select order for simultaneous abilities [first in your list = Resolve first] -> 0,1,2,3,4,5,6,7,8,9,10,11,12,13 [Adeline, Resplendent Cathar: Whenever you attack, for each opponent, create a 1/…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Myrel, Shield of Argive: Whenever Myrel, Shield of Argive attacks, create X 1/1 …; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Voice of Victory: Mobilize 2 (When this creature attacks, create two tapped and …; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…]
+[1824.5] P1 -> resolve
+[1825.7] P1: Choose card(s) to put into battlefield -> 0 [Recruiter of the Guard #178]
+[1826.8] P1: Use triggered ability of Recruiter of the Guard (178)? / Triggered by: Recruiter of the Guard (178) -> cancel [No]
+[1827.9] P1: Choose card(s) to put into battlefield -> 0 [Ranger-Captain of Eos #177]
+[1829.0] P1: Use triggered ability of Ranger-Captain of Eos (177)? / Triggered by: Ranger-Captain of Eos (177) -> cancel [No]
+[1831.4] P1: Choose card(s) to put into battlefield -> 1 [Ethersworn Canonist #131]
+[1832.6] P1: Choose card(s) to put into battlefield -> 0 [Thalia, Guardian of Thraben #193]
+[1833.8] P1: Choose card(s) to put into battlefield -> 0 [Imperial Recruiter #142]
+[1835.0] P1: Select a card from your library -> 12 [Ragavan, Nimble Pilferer #176]
+[1837.9] P0: Select creatures to block Winota, Joiner of Forces (201) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[1838.0] P1 HAND: Arcane Signet; Glowrider; Orim's Chant; Rest in Peace; Drannith Magistrate; Ragavan, Nimble Pilferer
+[1839.0] P1 -> resolve
+[1839.0] P1 !! The stack is already empty. Use pass or yield to move on.
+[1840.0] P1 -> pass
+[1840.3] GAME OVER Winner: P1 Winota Turn 13.
+P0 Kinnan has lost because life total reached 0
+P1 Winota has won because all opponents have lost
+P2 Tayam has lost because life total reached 0
+P3 RogSi has lost because life total reached 0
+OUTCOME P0 Kinnan: loss
+OUTCOME P1 Winota: win
+OUTCOME P2 Tayam: loss
+OUTCOME P3 RogSi: loss
+
+P0 Kinnan: decisions 77, tokens executed 91, timeouts 0
+P1 Winota: decisions 237, tokens executed 316, timeouts 0
+P2 Tayam: decisions 120, tokens executed 168, timeouts 0
+P3 RogSi: decisions 124, tokens executed 171, timeouts 0
+

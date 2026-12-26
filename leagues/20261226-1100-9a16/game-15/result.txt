@@ -1,0 +1,14 @@
+Winner: P1 Yuriko Turn 5.
+P0 Tayam has lost because an opponent has won by spell 'Thassa's Oracle'
+P1 Yuriko has won due to effect of 'Thassa's Oracle'
+P2 RogThras has lost because an opponent has won by spell 'Thassa's Oracle'
+P3 Sisay has lost because an opponent has won by spell 'Thassa's Oracle'
+OUTCOME P0 Tayam: loss
+OUTCOME P1 Yuriko: win
+OUTCOME P2 RogThras: loss
+OUTCOME P3 Sisay: loss
+
+P0 Tayam: decisions 32, tokens executed 43, timeouts 0
+P1 Yuriko: decisions 65, tokens executed 79, timeouts 0
+P2 RogThras: decisions 38, tokens executed 52, timeouts 0
+P3 Sisay: decisions 18, tokens executed 30, timeouts 0

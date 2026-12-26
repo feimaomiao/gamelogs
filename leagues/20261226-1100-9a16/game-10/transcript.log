@@ -1,0 +1,651 @@
+[   3.4] P0 HAND: Rhystic Study; Pact of Negation; Valley Floodcaller; Enlightened Tutor; Voice of Victory; Cabal Ritual; Underground Sea
+[  13.7] P0 REASON: Mulligan plan. Hand: Underground Sea as the only land, plus Rhystic Study, Pact of Negation, Valley Floodcaller, Enlightened Tutor, Voice of Victory, Cabal Ritual. I am on the play, so there is no draw on turn 1. Turn 1 Sea, turn 2 nothing castable without a second land. Need 3 lands to cast Rhystic on turn 3, and white for Tutor and Voice is not here. This one-lander does not win and has no plan to win before turn 5; a free mulligan is correct. Win line for a keep would be Rhystic turn 3 with land drops. Nothing stops a faster opponent here.
+[  13.9] P0: P0 BlueFarm, you are going first! / Do you want to keep your hand? -> cancel [Mulligan]
+[  14.0] P1 HAND: Boseiju, Who Endures; Island; Nature's Rhythm; Gene Pollinator; Knacksaw Clique; Paradise Mantle; Chrome Mox
+[  21.8] P1 REASON: Keep plan. Hand: Island, Boseiju (2 lands), Chrome Mox, Paradise Mantle (both 0), Gene Pollinator (G one-drop), Nature's Rhythm, Knacksaw Clique. Turn 1: Island, Chrome Mox imprinting Nature's Rhythm (green). Turn 2: Boseiju, cast Kinnan from command zone (GU from Island and Boseiju), then Pollinator with Mox mana, and Mox taps for 2 with Kinnan out. Turn 3: lands, Mox, Pollinator and Mantle give about 6-7 mana for the first Kinnan activation, or Clique for card advantage. Key piece: Kinnan on turn 2, activation on turn 3 or 4. Nothing stops a turbo win before turn 3 in my hand, and I accept that risk. Blue Farm can go fast with Ad Nauseam, so I watch its turn 2. Not a two-land keep with no one-drop; the Mox and Pollinator count.
+[  22.8] P1: P0 BlueFarm is going first. / P1 Kinnan, you are going 2nd. / Do you want to keep your hand? -> ok [Keep]
+[  22.9] P2 HAND: Splinter's Technique; Thassa's Oracle; Rhystic Study; Cursed Totem; Flusterstorm; Prosperous Thief; Street Wraith
+[  24.5] P2 REASON: Zero lands, mulligan. No plan.
+[  24.8] P2: P0 BlueFarm is going first. / P2 Yuriko, you are going 3rd. / Do you want to keep your hand? -> cancel [Mulligan]
+[  25.0] P3 HAND: Plains; Marvin, Murderous Mimic; Ranger-Captain of Eos; Crop Rotation; Tataru Taru; Temple Garden; Aven Interrupter
+[  36.8] P3 REASON: Mulligan decision, seat 4 vs BlueFarm (Kraum/Tymna turbo-midrange), Kinnan, Yuriko. Hand: Temple Garden, Plains, Marvin, Tataru Taru, Ranger-Captain of Eos, Aven Interrupter, Crop Rotation. Two real lands; Crop Rotation only swaps a land, it adds none. Plan: T1 Temple Garden tapped, T2 Plains and Tataru Taru (draw), T3 Ranger-Captain if a third land appears, which fetches a 1-drop mana elf or Delighted Halfling. Interrupter is the answer to BlueFarm's first big spell. Win turn: about turn 5-6 with Sisay from the command zone once I have 4 mana, which needs one more land or a mana elf. Nothing stops a turn 2-3 BlueFarm win except Interrupter, held for Ad Nauseam or Oracle. Keeping a 2-lander with cheap draws (Tataru), because a six-card hand is worse on average.
+[  36.9] P3: P0 BlueFarm is going first. / P3 Sisay, you are going 4th. / Do you want to keep your hand? -> ok [Keep]
+[  37.0] P0 HAND: Mnemonic Betrayal; Misty Rainforest; Mox Diamond; Ad Nauseam; Tainted Pact; Samut, Tyrant of Naktamun; Polluted Delta
+[  46.8] P0 REASON: Keep plan for the 7: Polluted Delta and Misty Rainforest, both fetching Islands or Swamps. Mox Diamond, Samut, Tainted Pact, Ad Nauseam and Mnemonic Betrayal. Turn 1 Delta for an Island. Turn 2 Misty for an Island, Samut or Pact if a land is drawn. Turn 3-4 Tainted Pact or find a land to reach 5 mana for Ad Nauseam on turn 4-5, or Mox Diamond if a spare land is drawn. Expected win: Ad Nauseam about turn 5, but only with two more lands. Nothing in hand stops a faster opponent. Six cards are worse than this seven, so keep.
+[  46.9] P0: P0 BlueFarm, you are going first! / Do you want to keep your hand? -> ok [Keep]
+[  47.0] P2 HAND: Mox Amber; Fourth Bridge Prowler; Enter the Infinite; Fell the Profane; Island; Gush; Command Tower
+[  49.8] P2 REASON: Keep: Island, Tower, Fell Mire, Prowler T1, Yuriko T2 via ninjutsu, Mox Amber, Gush, Enter the Infinite as payoff. Win ~T5-6 via flips. Fell the Profane is removal vs Kinnan/Sisay.
+[  50.0] P2: P0 BlueFarm is going first. / P2 Yuriko, you are going 3rd. / Do you want to keep your hand? -> ok [Keep]
+[  50.2] P0 HAND: Mnemonic Betrayal; Misty Rainforest; Mox Diamond; Ad Nauseam; Tainted Pact; Samut, Tyrant of Naktamun; Polluted Delta; Voice of Victory
+[  54.6] P0 -> #65.0 [Play land Polluted Delta]
+[  54.7] P0 HAND: Mnemonic Betrayal; Misty Rainforest; Mox Diamond; Ad Nauseam; Tainted Pact; Samut, Tyrant of Naktamun; Voice of Victory
+[  56.1] P0 -> #65.0 [Activate Polluted Delta] ok
+[  57.7] P0: Select a card from your library -> 3 [Underground Sea #89]
+[  60.0] P0 -> nextturn
+[  60.6] P1 HAND: Boseiju, Who Endures; Island; Nature's Rhythm; Gene Pollinator; Knacksaw Clique; Paradise Mantle; Chrome Mox; Pact of Negation
+[  67.0] P1 -> #150.0 [Play land Island]
+[  67.1] P1 HAND: Boseiju, Who Endures; Nature's Rhythm; Gene Pollinator; Knacksaw Clique; Paradise Mantle; Chrome Mox; Pact of Negation
+[  68.1] P1 -> #116.0 [Cast Chrome Mox]
+[  68.3] P1 HAND: Boseiju, Who Endures; Nature's Rhythm; Gene Pollinator; Knacksaw Clique; Paradise Mantle; Pact of Negation
+[  69.8] P1 -> pass
+[  70.9] P1: Use triggered ability of Chrome Mox (116)? / Triggered by: Chrome Mox (116) -> ok [Yes]
+[  72.0] P1: Chrome Mox (116) / Select a card from your hand -> #166 [Nature's Rhythm]
+[  72.0] P1 HAND: Boseiju, Who Endures; Gene Pollinator; Knacksaw Clique; Paradise Mantle; Pact of Negation
+[  74.4] P1 -> #170.0 [Cast Paradise Mantle] ok #143.0 [Gene Pollinator] ok
+[  74.8] P1 HAND: Boseiju, Who Endures; Knacksaw Clique; Pact of Negation
+[  77.0] P1 -> yield
+[  77.6] P2 HAND: Mox Amber; Fourth Bridge Prowler; Enter the Infinite; Fell the Profane; Island; Gush; Command Tower; Sol Ring
+[  82.8] P2 -> #210.0 [Play land Command Tower]
+[  82.9] P2 HAND: Mox Amber; Fourth Bridge Prowler; Enter the Infinite; Fell the Profane; Island; Gush; Sol Ring
+[  85.9] P2 -> #236.0 [Cast Fourth Bridge Prowler]
+[  87.8] P2: Fourth Bridge Prowler - Creature 1 / 1 / Pay Mana Cost: {B} -> ok [pay automatically using [Command Tower#210]]
+[  89.1] P1 -> pass
+[  89.2] P2 HAND: Mox Amber; Enter the Infinite; Fell the Profane; Island; Gush; Sol Ring
+[  90.9] P2: Fourth Bridge Prowler (236) - When Fourth Bridge Prowler enters, you may have target creature get -1/-1 until end of turn. [Zone Changer: Fourth Bridge Prowler … -> #143 [Gene Pollinator]
+[  92.5] P2: Use triggered ability of Fourth Bridge Prowler (236)? / Triggered by: Fourth Bridge Prowler (236) -> ok [Yes]
+[  94.7] P2 -> nextturn
+[  95.2] P3 HAND: Plains; Marvin, Murderous Mimic; Ranger-Captain of Eos; Crop Rotation; Tataru Taru; Temple Garden; Aven Interrupter; Mox Diamond
+[  99.7] P3 REASON: Turn 1 (my first turn, seat 4). Mana: none yet. Drew Mox Diamond. Casting it would mean discarding one of my two lands, so I hold it. Playing Temple Garden tapped, with no 2 life, since I have no 1-drop. Win this turn: no. Line: T2 Plains and Tataru or Marvin, T3 Ranger-Captain or Interrupter held up. Kinnan (P1) on turn 1 has Chrome Mox and Paradise Mantle with Gene Pollinator and Nature's Rhythm exiled, so it is a fast creature combo. I plan to keep Interrupter for Kinnan's first big activation or Kinnan itself. Table talk: nothing yet.
+[  99.9] P3 -> #385.0 [Play land Temple Garden]
+[ 100.8] P3: Do you want to pay 2 life? -> cancel [No]
+[ 100.8] P3 HAND: Plains; Marvin, Murderous Mimic; Ranger-Captain of Eos; Crop Rotation; Tataru Taru; Aven Interrupter; Mox Diamond
+[ 102.2] P3 -> yield
+[ 104.5] P0 -> pass
+[ 104.7] P0 HAND: Mnemonic Betrayal; Misty Rainforest; Mox Diamond; Ad Nauseam; Tainted Pact; Samut, Tyrant of Naktamun; Voice of Victory; Chain of Vapor
+[ 108.6] P0 -> #52.0 [Play land Misty Rainforest]
+[ 108.7] P0 HAND: Mnemonic Betrayal; Mox Diamond; Ad Nauseam; Tainted Pact; Samut, Tyrant of Naktamun; Voice of Victory; Chain of Vapor
+[ 109.8] P0 -> #52.0 [Activate Misty Rainforest] ok
+[ 111.5] P0: Select a card from your library -> 1 [Volcanic Island #95]
+[ 117.3] P0 -> pass
+[ 118.5] P0 -> pass
+[ 119.8] P0 -> pass
+[ 122.0] P1 -> pass
+[ 122.2] P1 HAND: Boseiju, Who Endures; Knacksaw Clique; Pact of Negation; Leech Bonder
+[ 132.5] P1 -> #110.0 [Play land Boseiju, Who Endures]
+[ 132.5] P1 HAND: Knacksaw Clique; Pact of Negation; Leech Bonder
+[ 134.1] P1 -> #201.0 [Cast Kinnan, Bonder Prodigy [from Command]] #150.m0 [Island] #110.m0 [Boseiju, Who Endures]
+[ 140.8] P0 -> pass
+[ 143.0] P1 -> #116.m0 [Chrome Mox]
+[ 144.7] P1 -> #143.m0 [Gene Pollinator]
+[ 146.3] P1: Gene Pollinator (143) /  - {T}, Tap an untapped Permanent you control: Add one mana of any color. / Select a(n) Permanent to tap (1 left) -> #170 [Paradise Mantle]
+[ 147.3] P1: Select Mana to Produce -> u
+[ 149.2] P1 -> #152.0 [Cast Knacksaw Clique] ok
+[ 155.3] P0 -> pass
+[ 155.3] P1 HAND: Pact of Negation; Leech Bonder
+[ 157.9] P1 REASON: Turn 2 (my second turn). Mana: Island U, Boseiju G, Chrome Mox G, Pollinator any (tapping Mantle). Kinnan doubles Mox and Pollinator. I cast Kinnan (Island plus Boseiju), then Mox and Pollinator for four mana, and Knacksaw Clique resolved. Not a win this turn. Next turn I want Leech Bonder and the Clique activation, then the first Kinnan activation by turn 4. Blue Farm has two open lands and could hold Force of Will, so I hold Pact in hand but cannot pay for it. Nothing to say to the table yet.
+[ 158.9] P1 -> yield
+[ 163.6] P0 -> #14.0 [Cast Chain of Vapor]
+[ 163.7] P0 HAND: Mnemonic Betrayal; Mox Diamond; Ad Nauseam; Tainted Pact; Samut, Tyrant of Naktamun; Voice of Victory
+[ 164.7] P0: Chain of Vapor (14) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may c… -> #201 [Kinnan, Bonder Prodigy]
+[ 166.0] P0: Chain of Vapor (14) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may c… -> #95.m0 [Volcanic Island] ok
+[ 169.1] P1 -> pass
+[ 170.3] P1: Apply replacement effect of Commander Effect? / If a commander would be put into its owner's hand or library from anywhere, its owner may put it into the comman… -> ok [Yes]
+[ 171.6] P1: Chain of Vapor (14) / Select land to sacrifice (1 left) -> cancel
+[ 173.4] P0 -> nextturn
+[ 173.5] P2 HAND: Mox Amber; Enter the Infinite; Fell the Profane; Island; Gush; Sol Ring; Snuff Out
+[ 185.4] P2 REASON: Clique 1/4 untapped can block Prowler so no attack. Play Fell Mire tapped, Sol Ring with Tower, Mox Amber. Next turn 5 mana with Island, can Fell the Profane Kinnan or ninjutsu.
+[ 185.6] P2 -> #227.1 [Play land Fell the Profane]
+[ 185.7] P2 HAND: Mox Amber; Enter the Infinite; Fell Mire; Island; Gush; Sol Ring; Snuff Out
+[ 187.2] P2: Do you want to pay 3 life? -> cancel [No]
+[ 187.2] P2 HAND: Mox Amber; Enter the Infinite; Island; Gush; Sol Ring; Snuff Out
+[ 189.3] P2 -> #284.0 [Cast Sol Ring] ok
+[ 190.8] P1 -> yield
+[ 190.9] P2 HAND: Mox Amber; Enter the Infinite; Island; Gush; Snuff Out
+[ 192.8] P2 -> nextturn
+[ 196.5] P3 -> pass
+[ 196.7] P3 HAND: Plains; Marvin, Murderous Mimic; Ranger-Captain of Eos; Crop Rotation; Tataru Taru; Aven Interrupter; Mox Diamond; Green Sun's Zenith
+[ 204.2] P3 REASON: Turn 2 (my second turn). Mana: Temple Garden untapped plus Plains from hand, so G/W plus W = 2 mana. Drew Green Sun's Zenith. Can I win this turn: no. Line: play Plains, cast Green Sun's Zenith with X=1 for Delighted Halfling or another 1-drop elf. Then turn 3 has 3 mana (2 lands + elf), enough for Ranger-Captain or Interrupter, and turn 4 gets Sisay. Opponents: P0 BlueFarm has Kraum and Tymna in command zone and used Chain of Vapor on Kinnan (commander returned to command zone, tax 2). P1 Kinnan has Knacksaw Clique, Gene Pollinator, Chrome Mox, Paradise Mantle, Boseiju. P2 Yuriko has Sol Ring, Fell Mire, Prowler. Risk: P0 holds counters with 2 open mana (Underground Sea, Volcanic). Accepting, since GSZ is cheap. Table talk: none needed.
+[ 204.3] P3 -> #368.0 [Play land Plains]
+[ 204.4] P3 HAND: Marvin, Murderous Mimic; Ranger-Captain of Eos; Crop Rotation; Tataru Taru; Aven Interrupter; Mox Diamond; Green Sun's Zenith
+[ 205.4] P3 -> #346.0 [Cast Green Sun's Zenith] 1 #385.m1 [Temple Garden] #368.m0 [Plains]
+[ 206.7] P1 -> yield
+[ 206.8] P3 HAND: Marvin, Murderous Mimic; Ranger-Captain of Eos; Crop Rotation; Tataru Taru; Aven Interrupter; Mox Diamond
+[ 214.1] P3: Select a card from your library -> 3 [Delighted Halfling #325]
+[ 215.7] P3 -> yield
+[ 217.5] P0 -> pass
+[ 217.7] P0 HAND: Mnemonic Betrayal; Mox Diamond; Ad Nauseam; Tainted Pact; Samut, Tyrant of Naktamun; Voice of Victory; Underworld Breach
+[ 219.7] P0 -> #83.0 [Cast Tainted Pact]
+[ 220.7] P0: Tainted Pact (83) - Exile the top card of your library. You may put that card into your hand unless it has the same name as another card exiled this way. Repeat… -> ok [pay automatically using [Underground Sea#89, Volcanic Island#95]]
+[ 222.5] P1 -> yield
+[ 222.6] P0 HAND: Mnemonic Betrayal; Mox Diamond; Ad Nauseam; Samut, Tyrant of Naktamun; Voice of Victory; Underworld Breach
+[ 225.2] P0: Do you want to move Dark Ritual from exile to hand? -> ok [Yes]
+[ 225.3] P0 HAND: Mnemonic Betrayal; Mox Diamond; Ad Nauseam; Samut, Tyrant of Naktamun; Voice of Victory; Underworld Breach; Dark Ritual
+[ 230.4] P0 REASON: Turn 3 (my second turn). Mana: two lands only, Underground Sea and Volcanic Island, both now tapped after Tainted Pact. Hit Dark Ritual, no land drop found. Cannot win this turn. Holding Mox Diamond: no spare land to discard. Plan next turn: if a land is drawn, Ritual (B from Sea) gives BBB, plus two lands for Ad Nauseam at 5 mana, which draws toward a land or a win. Opponents: Kinnan is in the command zone with tax 2 after my Chain, Clique and Pollinator are on their board, Yuriko has Sol Ring. Nothing I can do now. Say nothing to the table.
+[ 230.5] P0 -> nextturn
+[ 231.1] P1 HAND: Pact of Negation; Leech Bonder; Fierce Guardianship
+[ 241.9] P1 -> #201.0 [Cast Kinnan, Bonder Prodigy [from Command]] #150.m0 [Island] #110.m0 [Boseiju, Who Endures]
+[ 244.1] P1: Kinnan, Bonder Prodigy - Creature 2 / 2 / Pay Mana Cost: {2} -> ok [pay automatically using [Chrome Mox#116, Gene Pollinator#143]]
+[ 246.8] P1 REASON: Turn 3 (my third turn). Mana: Island U, Boseiju G, Chrome Mox G, Pollinator (tapping Mantle) U, total 4, all used. Kinnan cast from command zone (tax 2) and resolved; Blue Farm had tapped out for Tainted Pact, so no counter was up. Next turn: Mantle equips Clique (1) so Clique taps for mana, and Kinnan doubles it. Mana then: Island 1, Boseiju 1, Mox 2, Pollinator 2 (tapping Kinnan as its cost), Clique 2, minus equip 1 = 7 for the first activation of Kinnan on turn 4 if I draw no land. Blue Farm may Chain of Vapor or hold a counter. I keep Pact and Guardianship for noncreature spells. Nothing to say to the table.
+[ 248.1] P1 -> yield
+[ 250.8] P2 -> pass
+[ 251.0] P2 HAND: Mox Amber; Enter the Infinite; Island; Gush; Snuff Out; Agadeem's Awakening
+[ 258.9] P2 -> #246.0 [Play land Island]
+[ 258.9] P2 HAND: Mox Amber; Enter the Infinite; Gush; Snuff Out; Agadeem's Awakening
+[ 261.2] P2 -> #283.0 [Cast Snuff Out]
+[ 261.3] P2 HAND: Mox Amber; Enter the Infinite; Gush; Agadeem's Awakening
+[ 262.9] P2: Snuff Out (283) - Destroy target nonblack creature. It can't be regenerated. / Select target nonblack creature -> #201 [Kinnan, Bonder Prodigy]
+[ 264.4] P2: Snuff Out (283) - Destroy Kinnan, Bonder Prodigy (201). It can't be regenerated. / Pay Mana Cost: {3}{B} -> ok [pay automatically using [Fell Mire#227, Sol Ring#284, Island#246]]
+[ 267.0] P1 REASON: Snuff Out on Kinnan, my win condition, is on the stack. I have Fierce Guardianship, free because I control a commander, and it counters noncreature spells. Snuff Out is an instant, so this is the clear answer. I will counter it now. I am not paying Pact upkeep for it. Table: I have nothing to say that helps; Yuriko is clearly removal-heavy.
+[ 267.9] P1 -> #132.1 [Cast Fierce Guardianship]
+[ 268.0] P1 HAND: Pact of Negation; Leech Bonder
+[ 269.0] P1: Select target noncreature spell -> ok
+[ 273.1] P2 -> #260.0 [Cast Mox Amber] nextturn
+[ 274.2] P1 -> yield
+[ 277.5] P3 -> pass
+[ 277.7] P3 HAND: Marvin, Murderous Mimic; Ranger-Captain of Eos; Crop Rotation; Tataru Taru; Aven Interrupter; Mox Diamond; Sol Ring
+[ 290.9] P3 REASON: Turn 3 (my third turn). Drew Sol Ring, no land in hand. Mana: Halfling (C), Temple Garden (G/W), Plains (W). Plan: Sol Ring paid with Halfling C, then Sol Ring (CC) + Temple G + Plains W casts Captain Sisay from the command zone. Halfling's colored mana would make her uncounterable, but it cannot pay for Sol Ring and Sisay together. Opponents: BlueFarm's two lands are tapped, Kinnan's Island and Boseiju are tapped, Yuriko has only Command Tower open (Force of Will by pitch is the one risk). Win this turn: no. Sisay will be able to tap on turn 4 to find Ashaya, Gaea's Cradle or a protection piece. Kinnan (P1) is recast and summoning sick, with Knacksaw Clique and Pollinator, so its first activation is 7 mana, which it cannot reach yet. Table talk: nothing to add.
+[ 291.1] P3 -> #379.0 [Cast Sol Ring] #325.m0 [Delighted Halfling]
+[ 292.1] P1 -> yield
+[ 292.2] P3 HAND: Marvin, Murderous Mimic; Ranger-Captain of Eos; Crop Rotation; Tataru Taru; Aven Interrupter; Mox Diamond
+[ 293.7] P3 -> #403.0 [Cast Captain Sisay [from Command]] #379.m0 [Sol Ring] #385.m1 [Temple Garden] #368.m0 [Plains]
+[ 299.7] P1 -> yield
+[ 301.8] P3 -> yield
+[ 303.6] P0 -> pass
+[ 303.8] P0 HAND: Mnemonic Betrayal; Mox Diamond; Ad Nauseam; Samut, Tyrant of Naktamun; Voice of Victory; Underworld Breach; Dark Ritual; Borne Upon a Wind
+[ 311.8] P0 -> #19.0 [Cast Dark Ritual]
+[ 314.2] P0: Dark Ritual (19) - P0 BlueFarm adds {B}{B}{B}. / Pay Mana Cost: {B} -> #89.m1 [Underground Sea]
+[ 318.1] P1 -> pass
+[ 318.2] P0 HAND: Mnemonic Betrayal; Mox Diamond; Ad Nauseam; Samut, Tyrant of Naktamun; Voice of Victory; Underworld Breach; Borne Upon a Wind
+[ 321.5] P0 -> #10.0 [Cast Borne Upon a Wind]
+[ 323.0] P0: Borne Upon a Wind (10) - You may cast spells this turn as though they had flash. P0 BlueFarm draws a card. / Pay Mana Cost: {1}{U} -> #95.m0 [Volcanic Island] ok
+[ 324.4] P1 -> pass
+[ 324.5] P0 HAND: Mnemonic Betrayal; Mox Diamond; Ad Nauseam; Samut, Tyrant of Naktamun; Voice of Victory; Underworld Breach; Necrodominance
+[ 328.5] P0 REASON: Turn 4 (my third turn). Mana: still two lands, Sea and Volcanic. Dark Ritual gave BBB, and Borne Upon a Wind was paid with Volcanic plus one floating B. Borne drew Necrodominance (BBB), one mana short of casting it with the 2 B left, so I hold it. No land drop yet. I cannot win this turn or the next, and no one at the table has slowed down: Kinnan is back, Yuriko has Snuff Out used, Sisay has Sol Ring and Captain Sisay. My only defence is the hand, with Samut and Mnemonic needing a blue source and Voice needing white. Next turn: any land gives Ad Nauseam at 5 only with two more lands, so the real need is lands. Mox Diamond still needs a land to discard. Nothing to say to the table.
+[ 328.6] P0 -> nextturn
+[ 332.0] P1 -> pass
+[ 332.2] P1 HAND: Pact of Negation; Leech Bonder; Enduring Vitality
+[ 346.3] P1 REASON: Turn 4 (my fourth turn), no land in hand. Mana: Island U, Boseiju G, Mox G (Kinnan doubles it to GG), Pollinator (any, doubled; tapping Kinnan as its cost), Clique with Mantle equipped (any, doubled). Equip Mantle to Clique costs 1. Sum: 1 + 1 + 2 + 2 + 2 - 1 = 7, which pays {5}{G}{U} for Kinnan's activation this turn. Opponents have only Mox Amber untapped (one mana), and their Blue Farm lands are tapped, so no counter can hit an ability. Plan: activate now and put a non-Human creature in. Next turn Enduring Vitality. Pact stays in hand; I cannot pay its upkeep after tapping out. Yuriko and Sisay have no instant threat I can see. Table: nothing to say.
+[ 347.3] P1 -> #170.0 [Activate Paradise Mantle]
+[ 348.3] P1: Paradise Mantle (170) - Equip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.) / Select target creature you control -> #152 [Knacksaw Clique] #150.m0 [Island]
+[ 350.9] P1 -> #116.m0 [Chrome Mox]
+[ 352.5] P1 -> #110.m0 [Boseiju, Who Endures] #143.m0 [Gene Pollinator]
+[ 353.9] P1: Gene Pollinator (143) /  - {T}, Tap an untapped Permanent you control: Add one mana of any color. / Select a(n) Permanent to tap (1 left) -> #201 [Kinnan, Bonder Prodigy]
+[ 354.9] P1: Select Mana to Produce -> u
+[ 356.7] P1 -> #152.m0 [Knacksaw Clique]
+[ 357.8] P1: Select Mana to Produce -> g
+[ 359.3] P1 -> #201.0 [Activate Kinnan, Bonder Prodigy] ok
+[ 364.3] P1: Choose card(s) to put into battlefield -> 0 [Rok-Tahk, Budding Scientist #177]
+[ 366.7] P1 -> yield
+[ 367.1] P2 HAND: Enter the Infinite; Gush; Agadeem's Awakening
+[ 370.8] P2 -> pass
+[ 371.0] P2 HAND: Enter the Infinite; Gush; Agadeem's Awakening; Mothdust Changeling
+[ 379.0] P2 -> #203.1 [Play land Agadeem's Awakening] cancel
+[ 379.1] P2 HAND: Enter the Infinite; Gush; Mothdust Changeling
+[ 381.0] P2 -> #259.0 [Cast Mothdust Changeling] #246.m0 [Island]
+[ 382.1] P1 -> yield
+[ 382.2] P2 HAND: Enter the Infinite; Gush
+[ 383.9] P2 -> pass
+[ 385.7] P2: Select creatures to attack P3 Sisay or select player/card you wish to attack. -> p0 [BlueFarm] #236 [Fourth Bridge Prowler] ok
+[ 387.4] P2 -> #302.0 [Activate Yuriko, the Tiger's Shadow [from Command]] #236 [Fourth Bridge Prowler]
+[ 387.4] P2 !! '#236' is not a usable mana source. Use one of the listed codes, such as #12 or #12.m1.
+[ 389.3] P2: Yuriko, the Tiger's Shadow (302) - Commander Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from … -> ok [pay automatically using [Command Tower#210, Fell Mire#227]]
+[ 390.9] P2: Yuriko, the Tiger's Shadow (302) /  - Commander Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield fr… -> #236 [Fourth Bridge Prowler]
+[ 391.0] P2 HAND: Enter the Infinite; Gush; Fourth Bridge Prowler
+[ 392.6] P2 -> pass
+[ 394.2] P2 -> pass
+[ 394.5] P2 HAND: Enter the Infinite; Gush; Fourth Bridge Prowler; Marsh Flats
+[ 397.4] P2 -> #236.0 [Cast Fourth Bridge Prowler] #260.m0 [Mox Amber] b
+[ 399.7] P1 -> pass
+[ 399.8] P2 HAND: Enter the Infinite; Gush; Marsh Flats
+[ 401.9] P2: Fourth Bridge Prowler (236) - When Fourth Bridge Prowler enters, you may have target creature get -1/-1 until end of turn. [Zone Changer: Fourth Bridge Prowler … -> #407 [Murf] ok
+[ 403.6] P2: Use triggered ability of Fourth Bridge Prowler (236)? / Triggered by: Fourth Bridge Prowler (236) -> ok [Yes]
+[ 405.6] P2 -> nextturn
+[ 427.1] P3 REASON: Turn 4 (my fourth turn), upkeep. Mana on my side: Temple Garden, Plains, Halfling (1 for legendary spells only), Sol Ring CC = 5 total. Board changed: P1 Kinnan activated for 7 mana, got Rok-Tahk 5/5, which gives all its creatures T: GG. P0 BlueFarm used Dark Ritual and Borne Upon a Wind, and has Kraum and Tymna in command zone. P2 Yuriko hit with Ninjutsu for 1 and cast Mothdust Changeling and Prowler. Kinnan's whole board is tapped right now (Rok-Tahk is summoning sick), so Kinnan cannot respond on my turn. Sisay tutor: Linvala, Keeper of Silence. Linvala stops every activated ability of creatures my opponents control, which means Kinnan's activation, Pollinator, Clique, Mothdust's flying, and the GG that Rok-Tahk grants. Then I cast Linvala for {2}{W}{W}: Halfling colored (legendary, so uncounterable), Plains W, Sol Ring CC. Temple Garden stays open. Win this turn: no. Stop: Kinnan's next turn would otherwise run away with it, so this has to be now. Table talk: none needed yet.
+[ 427.2] P3 -> #403.0 [Activate Captain Sisay]
+[ 428.6] P3: Select a card from your library -> 13 [Linvala, Keeper of Silence #354]
+[ 428.6] P3 HAND: Marvin, Murderous Mimic; Ranger-Captain of Eos; Crop Rotation; Tataru Taru; Aven Interrupter; Mox Diamond; Linvala, Keeper of Silence
+[ 430.4] P3 -> pass
+[ 430.6] P3 HAND: Marvin, Murderous Mimic; Ranger-Captain of Eos; Crop Rotation; Tataru Taru; Aven Interrupter; Mox Diamond; Linvala, Keeper of Silence; Magus of the Candelabra
+[ 433.0] P3 -> #354.0 [Cast Linvala, Keeper of Silence] #325.m1 [Delighted Halfling] #368.m0 [Plains] #379.m0 [Sol Ring]
+[ 442.0] P1 -> pass
+[ 442.1] P3 HAND: Marvin, Murderous Mimic; Ranger-Captain of Eos; Crop Rotation; Tataru Taru; Aven Interrupter; Mox Diamond; Magus of the Candelabra
+[ 444.1] P3 -> #358.0 [Cast Magus of the Candelabra] #385.m1 [Temple Garden]
+[ 446.4] P1 -> pass
+[ 446.5] P3 HAND: Marvin, Murderous Mimic; Ranger-Captain of Eos; Crop Rotation; Tataru Taru; Aven Interrupter; Mox Diamond
+[ 448.0] P3 -> yield
+[ 448.6] P0 HAND: Mnemonic Betrayal; Mox Diamond; Ad Nauseam; Samut, Tyrant of Naktamun; Voice of Victory; Underworld Breach; Necrodominance; Demonic Consultation
+[ 477.5] P0 -> #21.0 [Cast Demonic Consultation]
+[ 478.5] P0: Demonic Consultation (21) - P0 BlueFarm names a card. P0 BlueFarm exiles the top six cards of their library. P0 BlueFarm exiles cards from their library until t… -> #89.m1 [Underground Sea]
+[ 482.3] P1 -> pass
+[ 488.1] P0 HAND: Mnemonic Betrayal; Mox Diamond; Ad Nauseam; Samut, Tyrant of Naktamun; Voice of Victory; Underworld Breach; Necrodominance
+[ 489.1] P0: Choose a card name -> =Badlands
+[ 489.3] P0 HAND: Mnemonic Betrayal; Mox Diamond; Ad Nauseam; Samut, Tyrant of Naktamun; Voice of Victory; Underworld Breach; Necrodominance; Badlands
+[ 499.4] P0 -> #6.0 [Play land Badlands]
+[ 499.4] P0 HAND: Mnemonic Betrayal; Mox Diamond; Ad Nauseam; Samut, Tyrant of Naktamun; Voice of Victory; Underworld Breach; Necrodominance
+[ 501.0] P0 -> #73.0 [Cast Samut, Tyrant of Naktamun] #95.m0 [Volcanic Island] #6.m0 [Badlands] ok
+[ 503.5] P1 -> yield
+[ 503.6] P0 HAND: Mnemonic Betrayal; Mox Diamond; Ad Nauseam; Voice of Victory; Underworld Breach; Necrodominance
+[ 507.0] P0 REASON: Turn 5 (my fourth turn). Mana: Underground Sea, Volcanic Island, Badlands, three lands now. Demonic Consultation naming Badlands exiled 17 cards from my library, including Sol Ring, Thassa's Oracle, Rhystic Study, Brain Freeze, LED, Force of Negation, Smothering Tithe. That was a bad naming: I named a land deep in the library and exiled most of my library's good cards. Cast Samut with Volcanic and Badlands. Next turn: three mana (Sea B, Volcanic, Badlands B), so Mnemonic Betrayal for {1}{U}{B} exiles Yuriko's Snuff Out, which Badlands (Swamp) lets me cast for 4 life with split second from Samut. Target: Kinnan or Linvala. Opponents: Kinnan with Rok-Tahk and Clique, Yuriko, Sisay with Linvala and Magus. Linvala stops my activated abilities, which I do not have. Nothing to say at the table.
+[ 507.1] P0 -> nextturn
+[ 507.8] P1 HAND: Pact of Negation; Leech Bonder; Enduring Vitality; Summoner's Pact
+[ 517.8] P1 REASON: Turn 5 (my fifth turn). Linvala, Keeper of Silence (Sisay's) is on the battlefield, so every activated ability of my creatures is off: Kinnan, Pollinator, Clique, and Rok-Tahk's mana grant. My usable mana is three (Island, Boseiju, Chrome Mox). No land in hand. Hand: Pact (cannot pay its upkeep, which needs 5 with Linvala on), Leech Bonder (body only), Enduring Vitality, Summoner's Pact (cannot pay 2GG). Plan: cast Enduring Vitality as a 3/3 blocker now. Outs to Linvala: Chain of Vapor, Into the Flood Maw, Sink into Stupor, Otawara, Volatile Stormdrake (I keep Linvala, MV 4). Blue Farm's Consultation exiled Oracle, Brain Freeze, LED, Rhystic and Grand Abolisher, so their win is slower now. Nothing to say to the table yet; I will watch Sisay's tutors.
+[ 519.0] P1 -> #130.0 [Cast Enduring Vitality] #150.m0 [Island] #110.m0 [Boseiju, Who Endures] #116.m0 [Chrome Mox]
+[ 519.3] P1 HAND: Pact of Negation; Leech Bonder; Summoner's Pact
+[ 524.7] P1 -> yield
+[ 535.2] P2 -> pass
+[ 535.4] P2 HAND: Enter the Infinite; Gush; Marsh Flats; Thassa's Oracle
+[ 539.5] P2 -> pass
+[ 541.2] P2: Select creatures to attack P3 Sisay or select player/card you wish to attack. -> p0 [BlueFarm] #259 [Mothdust Changeling] #302 [Yuriko, the Tiger's Shadow] #236 [Fourth Bridge Prowler] ok
+[ 547.7] P0: Select creatures to block Mothdust Changeling (259) or select another attacker to declare blockers for. -> #302 [Yuriko, the Tiger's Shadow] #73 [Samut, Tyrant of Naktamun] ok
+[ 550.4] P2 -> pass
+[ 552.6] P2 -> pass
+[ 554.9] P1 -> yield
+[ 555.1] P2 HAND: Enter the Infinite; Gush; Marsh Flats; Thassa's Oracle; Changeling Outcast
+[ 560.9] P2 -> #250.0 [Play land Marsh Flats]
+[ 561.0] P2 HAND: Enter the Infinite; Gush; Thassa's Oracle; Changeling Outcast
+[ 562.8] P2 -> #250.0 [Activate Marsh Flats]
+[ 564.3] P2: Pay 1 life? -> ok [Yes]
+[ 565.4] P1 -> yield
+[ 567.4] P2: Select a card from your library -> 2 [Underground Sea #295]
+[ 569.9] P2 -> #207.0 [Cast Changeling Outcast] #227.m0 [Fell Mire]
+[ 572.8] P1 -> yield
+[ 572.9] P2 HAND: Enter the Infinite; Gush; Thassa's Oracle
+[ 575.5] P2 -> #239.0 [Cast Gush] #246.m0 [Island] #284.m0 [Sol Ring] #203.m0 [Agadeem, the Undercrypt] #260.m0 [Mox Amber]
+[ 575.9] P2 HAND: Enter the Infinite; Thassa's Oracle
+[ 577.3] P2: Mox Amber (260) / Select Mana to Produce -> ok [Blue]
+[ 578.4] P1 -> yield
+[ 578.5] P2 HAND: Enter the Infinite; Thassa's Oracle; Prismatic Vista; Rhystic Study
+[ 582.1] P2 -> nextturn
+[ 632.9] P3 REASON: Turn 5 (my fifth turn). Mana by colour: Temple Garden G/W, Plains W, Halfling (C, or any colour for legendary spells only), Sol Ring CC. No land in hand. Linvala (P3's own) is in play and shuts off all opponents' creature abilities, which blanks Kinnan's Pollinator, Clique, Enduring Vitality and Rok-Tahk's GG. BlueFarm's Demonic Consultation exiled Thassa's Oracle, Brain Freeze, Lion's Eye Diamond, Force of Negation and Grand Abolisher, so its Oracle win is largely gone for now. Its lands are all tapped. Yuriko has Command Tower and Underground Sea open (2 mana). Win this turn: no. Line: Crop Rotation (Temple G, sacrificing Plains) fetches Gaea's Cradle from the library. Cradle then taps for G per creature, which is four (Halfling, Sisay, Linvala, Magus). Sisay taps to tutor Ashaya, who costs {3}{G}{G}. Pay it with Halfling's colour (legendary, so it cannot be countered) plus four from Cradle. Marvin then costs {2} from Sol Ring. Next turn I should have about 12 mana from Cradle and the creature-lands, enough for Emiel plus the Toph blink line or Magus loops. Risk: Force of Will or Flusterstorm on Crop Rotation, which I accept. Table talk: nothing to add now.
+[ 633.1] P3 -> #323.0 [Cast Crop Rotation] #385.m1 [Temple Garden]
+[ 633.3] P3 HAND: Marvin, Murderous Mimic; Ranger-Captain of Eos; Tataru Taru; Aven Interrupter; Mox Diamond
+[ 635.1] P3: Crop Rotation (323) /  - As an additional cost to cast this spell, sacrifice a land. / Search your library for a land card, put that card onto the battlefield, … -> #368 [Plains]
+[ 637.0] P1 -> yield
+[ 638.0] P3: Select a card from your library -> 11 [Gaea's Cradle #341]
+[ 639.8] P3 -> #403.0 [Activate Captain Sisay]
+[ 641.7] P1 -> yield
+[ 642.9] P3: Select a card from your library -> 1 [Ashaya, Soul of the Wild #308]
+[ 642.9] P3 HAND: Marvin, Murderous Mimic; Ranger-Captain of Eos; Tataru Taru; Aven Interrupter; Mox Diamond; Ashaya, Soul of the Wild
+[ 643.9] P3 -> pass
+[ 644.1] P3 HAND: Marvin, Murderous Mimic; Ranger-Captain of Eos; Tataru Taru; Aven Interrupter; Mox Diamond; Ashaya, Soul of the Wild; Gleaming Splendor
+[ 646.4] P3 -> #308.0 [Cast Ashaya, Soul of the Wild] #325.m1 [Delighted Halfling] #341.m0 [Gaea's Cradle]
+[ 648.8] P1 -> yield
+[ 648.9] P3 HAND: Marvin, Murderous Mimic; Ranger-Captain of Eos; Tataru Taru; Aven Interrupter; Mox Diamond; Gleaming Splendor
+[ 688.4] P3 -> #361.0 [Cast Marvin, Murderous Mimic] #379.m0 [Sol Ring]
+[ 693.8] P1 -> yield
+[ 693.9] P3 HAND: Ranger-Captain of Eos; Tataru Taru; Aven Interrupter; Mox Diamond; Gleaming Splendor
+[ 696.0] P3 -> yield
+[ 704.0] P0 -> pass
+[ 704.3] P0 HAND: Mnemonic Betrayal; Mox Diamond; Ad Nauseam; Voice of Victory; Underworld Breach; Necrodominance; Gamble
+[ 709.9] P0 -> #53.0 [Cast Mnemonic Betrayal] #95.m0 [Volcanic Island] #89.m0 [Underground Sea] #6.m0 [Badlands] ok
+[ 711.9] P1 -> yield
+[ 713.8] P3 -> yield
+[ 713.9] P0 HAND: Mox Diamond; Ad Nauseam; Voice of Victory; Underworld Breach; Necrodominance; Gamble
+[ 720.5] P0 -> #283.0 [Cast Snuff Out [from Exile]]
+[ 723.6] P0: Snuff Out (283) - Destroy target nonblack creature. It can't be regenerated. (If you control a Swamp, you may pay 4 life rather than pay this spell's mana cost.… -> #308 [Ashaya, Soul of the Wild]
+[ 724.7] P0: Pay 4 life? - Destroy Ashaya, Soul of the Wild. It can't be regenerated. -> ok [Yes]
+[ 726.5] P1 -> yield
+[ 728.9] P3 -> yield
+[ 740.0] P0 -> #239.0 [Cast Gush [from Exile]]
+[ 741.1] P0: Gush (239) /  - Draw two cards. (You may return two Islands you control to their owner's hand rather than pay this spell's mana cost.)  by Mnemonic Betrayal (53… -> #89 [Underground Sea] #95 [Volcanic Island] ok
+[ 742.2] P1 -> yield
+[ 743.8] P3 -> yield
+[ 743.9] P0 HAND: Mox Diamond; Ad Nauseam; Voice of Victory; Underworld Breach; Necrodominance; Gamble; Underground Sea; Volcanic Island; Esper Sentinel; Command Tower
+[ 762.3] P0 -> #56.0 [Cast Mox Diamond]
+[ 763.5] P1 -> yield
+[ 764.7] P3 -> yield
+[ 764.7] P0 HAND: Ad Nauseam; Voice of Victory; Underworld Breach; Necrodominance; Gamble; Underground Sea; Volcanic Island; Esper Sentinel; Command Tower
+[ 765.9] P0: Mox Diamond (56) /  -     / Discard 1 card(s) -> #95 [Volcanic Island] ok
+[ 766.0] P0 HAND: Ad Nauseam; Voice of Victory; Underworld Breach; Necrodominance; Gamble; Underground Sea; Esper Sentinel; Command Tower
+[ 769.5] P0 -> #17.0 [Play land Command Tower]
+[ 769.6] P0 HAND: Ad Nauseam; Voice of Victory; Underworld Breach; Necrodominance; Gamble; Underground Sea; Esper Sentinel
+[ 772.4] P0 -> #60.0 [Necrodominance] #6.m0 [Badlands] #17.m0 [Command Tower] #56.m0 [Mox Diamond] ok
+[ 772.5] P0 !! '#6.m0' is not a usable mana source. Use one of the listed codes, such as #12 or #12.m1. Dropped the rest of your sequence: #17.m0 #56.m0 ok
+[ 782.4] P0: Necrodominance / Pay Mana Cost: {B}{B}{B} -> none
+[ 782.5] P0 !! 'none' is not a usable mana source. Use one of the listed codes, such as #12 or #12.m1.
+[ 783.5] P0: Necrodominance / Pay Mana Cost: {B}{B}{B} -> cancel [do not pay]
+[ 786.5] P0 -> #25.0 [Cast Esper Sentinel] #17.m0 [Command Tower]
+[ 787.9] P1 -> yield
+[ 789.6] P3 -> yield
+[ 789.6] P0 HAND: Ad Nauseam; Voice of Victory; Underworld Breach; Necrodominance; Gamble; Underground Sea
+[ 791.6] P0 -> #35.0 [Cast Gamble] #56.m0 [Mox Diamond]
+[ 792.8] P1 -> yield
+[ 793.9] P3 -> yield
+[ 793.9] P0 HAND: Ad Nauseam; Voice of Victory; Underworld Breach; Necrodominance; Underground Sea
+[ 798.9] P0: Select a card from your library -> 32 [Mana Vault]
+[ 799.0] P0 HAND: Voice of Victory; Underworld Breach; Necrodominance; Underground Sea; Mana Vault
+[ 802.0] P0 -> nextturn
+[ 804.3] P1 -> pass
+[ 805.3] P3 -> yield
+[ 806.7] P1 -> pass
+[ 807.8] P1 -> pass
+[ 808.0] P1 HAND: Pact of Negation; Leech Bonder; Summoner's Pact; Marvin, Murderous Mimic
+[ 820.7] P1 -> #159.0 [Cast Marvin, Murderous Mimic] #116.m0 [Chrome Mox] ok
+[ 823.2] P3 -> yield
+[ 823.3] P1 HAND: Pact of Negation; Leech Bonder; Summoner's Pact
+[ 829.4] P1 -> pass
+[ 831.8] P1: Select creatures to attack P2 Yuriko or select player/card you wish to attack. -> p3 [Sisay] #177 [Rok-Tahk, Budding Scientist] #130 [Enduring Vitality] ok
+[ 843.8] P3: Select creatures to block Rok-Tahk, Budding Scientist (177) or select another attacker to declare blockers for. -> #177 [Rok-Tahk, Budding Scientist] #361 [Marvin, Murderous Mimic] #130 [Enduring Vitality] #354 [Linvala, Keeper of Silence] ok
+[ 845.9] P1 -> pass
+[ 847.9] P1 -> pass
+[ 850.1] P3 -> yield
+[ 851.7] P1 -> yield
+[ 852.1] P2 HAND: Enter the Infinite; Thassa's Oracle; Prismatic Vista; Rhystic Study; Imperial Seal
+[ 875.7] P2 REASON: Win line: Imperial Seal for Demonic Consultation on top, attack with unblockable Changeling Outcast + Yuriko, first Ninja trigger puts Consultation in hand, postcombat Consultation naming a card not in deck exiles library, then Oracle UU wins. BlueFarm tapped out; Kinnan has Island+Boseiju open and possible free counters. Pay 1 for Esper Sentinel. Say nothing to table.
+[ 876.0] P2 -> #268.0 [Play land Prismatic Vista] #242.0 [Imperial Seal] #227.m0 [Fell Mire]
+[ 876.2] P2 HAND: Enter the Infinite; Thassa's Oracle; Rhystic Study
+[ 878.6] P2 -> pass
+[ 879.7] P3 -> yield
+[ 881.6] P1 -> yield
+[ 883.8] P2: Esper Sentinel (25) / Esper Sentinel (25) -  / Pay Mana Cost: {1} -> #203.m0 [Agadeem, the Undercrypt]
+[ 885.3] P2 -> pass
+[ 887.3] P2: Select a card from your library -> 11 [Demonic Consultation]
+[ 889.3] P2 -> pass
+[ 893.2] P2: Select creatures to attack P3 Sisay or select player/card you wish to attack. -> p0 [BlueFarm] #207 [Changeling Outcast] #302 [Yuriko, the Tiger's Shadow] #236 [Fourth Bridge Prowler] #259 [Mothdust Changeling] ok
+[ 898.7] P0: Select creatures to block Yuriko, the Tiger's Shadow (302) or select another attacker to declare blockers for. -> #302 [Yuriko, the Tiger's Shadow] #25 [Esper Sentinel] ok
+[ 900.6] P2 -> pass
+[ 902.3] P2: Select order for simultaneous abilities [first in your list = Resolve first] -> ok
+[ 903.9] P2 -> resolve
+[ 905.3] P3 -> yield
+[ 906.7] P1 -> yield
+[ 907.1] P2 HAND: Enter the Infinite; Thassa's Oracle; Rhystic Study; Demonic Consultation; Wonder
+[ 912.4] P2 REASON: Cast Oracle first (UU from Island+Amber); if it resolves, respond to ETB trigger with Consultation (B from Sea) naming a card not in deck. Safe against counters on Oracle. No table talk.
+[ 912.8] P2 -> #292.0 [Cast Thassa's Oracle] #246.m0 [Island] #260.m0 [Mox Amber]
+[ 913.2] P2 HAND: Enter the Infinite; Rhystic Study; Demonic Consultation; Wonder
+[ 914.8] P2: Mox Amber (260) / Select Mana to Produce -> ok [Blue]
+[ 918.4] P3 -> yield
+[ 921.0] P1 -> yield
+[ 922.8] P2 -> #217.0 [Cast Demonic Consultation]
+[ 924.4] P2: Demonic Consultation (217) - P2 Yuriko names a card. P2 Yuriko exiles the top six cards of their library. P2 Yuriko exiles cards from their library until they e… -> ok [pay automatically using [Underground Sea#295]]
+[ 942.9] TALK P3 Sisay opens a conversation (P2's turn 6, Main phase, postcombat, Demonic Consultation on the stack).
+[ 942.9] TALK P3 Sisay: "P2, Demonic Consultation with Thassa's Oracle on the stack under it would empty your library and win for you. Please take it back."
+[ 942.9] TALK P3 ASKS P2 TO TAKE BACK Demonic Consultation. Only P2 decides.
+[ 942.9] P2 HAND: Enter the Infinite; Rhystic Study; Wonder
+[ 962.1] TALK P2 Yuriko: "No."
+[ 962.1] TALK P2 REFUSES P3's request that P2 take back Demonic Consultation.
+[ 962.1] TALK P1 Kinnan: "P2, Demonic Consultation plus Oracle empties your library and wins, so I am countering it with Pact of Negation. I cannot pay Pact's upkeep cost with Linvala out, so I will be out next turn, but this stops the win now."
+[ 962.1] TALK NO DEAL: P3's request that P2 take back Demonic Consultation fails, because P2 did not agree. The game goes on.
+[ 964.9] P1 REASON: Yuriko cast Thassa's Oracle and then Demonic Consultation on top of Oracle's trigger. With Consultation naming a card not in the library, the whole library is exiled, and Oracle then resolves as a win. Yuriko refused to take it back. I counter it with Pact of Negation, the only answer I hold. The cost is that I cannot pay Pact's upkeep (3UU) next turn: I have only one blue source (Island) and Linvala stops Kinnan's mana creatures, so I will lose next upkeep. That is still better than losing to Yuriko now, because only a draw (1 point for all, including knocked-out players) is possible after that. Expected points from this are slightly above zero versus zero, so counter. Table: I stated the reason openly.
+[ 967.7] TALK P3 Sisay: "I cannot stop it: my only open mana is green. P1, if you can stop Demonic Consultation, please do so now. The Oracle trigger under it wins for P2 if the library is empty."
+[ 969.4] TALK The conversation ends (nobody has more to say). P3 now has to decide.
+[ 971.5] P3 REASON: Demonic Consultation on the stack over Thassa's Oracle's ETB trigger (P2 Yuriko, postcombat). If Consultation names a card not in the library, the library empties and the trigger wins. I cannot stop it: my only open mana is Linvala and Magus, both green, and Interrupter needs 1WW, so no white source is available. Takeback refused. Passing. I told the table I cannot stop it and asked whoever can. Kinnan says it will counter with Pact. If Consultation finds a card in the library and the win does not happen, then next turn I need to kill Yuriko or set up Gleaming Splendor to slow the library.
+[ 971.7] P3 -> pass
+[ 974.0] P1 -> #169.0 [Cast Pact of Negation]
+[ 974.4] P1 HAND: Leech Bonder; Summoner's Pact
+[ 975.4] P1: Select target spell -> ok
+[ 981.2] P2 -> pass
+[ 982.3] P3 -> pass
+[ 984.5] P2 -> pass
+[ 985.6] P3 -> yield
+[ 987.6] P1 -> yield
+[1000.3] P2: Choose card(s) to put on top of P2 Yuriko library -> 0 [Force of Will #235]
+[1002.4] P2 -> #270.0 [Cast Rhystic Study] ok
+[1004.1] P3 -> yield
+[1005.2] P1 -> yield
+[1005.3] P2 HAND: Enter the Infinite; Wonder
+[1007.7] P2 -> nextturn
+[1085.4] P3 REASON: Turn 6 (my sixth turn), upkeep. Demonic Consultation was countered by Kinnan's Pact, which means P1 Kinnan must pay 3UU at its next upkeep or lose. With Linvala out, its mana is only Island, Boseiju and Chrome Mox, so it probably loses there. Ashaya died to Snuff Out, and Magus can no longer loop, because it can only untap lands and Magus is not one. My mana this turn: Halfling (W for legendary only), Temple (W/G, can be untapped once by Magus), Sol Ring CC, Cradle (G for each creature, so 4 or more), Linvala G. W is my bottleneck, since Temple is my only white source. Plan: Sisay taps to tutor Kutzil. Kutzil stops opponents casting spells on my turn, which protects my later combo turns. Cast it with Halfling W (uncounterable, Kutzil is legendary) and Cradle G. Then Magus untaps Temple for W, and Tataru Taru draws me a card. Win this turn: no. Risk: Yuriko has Rhystic Study, so I pay the 1 tax when asked. Table talk: nothing yet.
+[1085.5] P3 -> #403.0 [Activate Captain Sisay]
+[1087.7] P1 -> yield
+[1089.4] P3: Select a card from your library -> 10 [Kutzil, Malamet Exemplar #351]
+[1089.5] P3 HAND: Ranger-Captain of Eos; Tataru Taru; Aven Interrupter; Mox Diamond; Gleaming Splendor; Kutzil, Malamet Exemplar
+[1090.8] P3 -> pass
+[1091.0] P3 HAND: Ranger-Captain of Eos; Tataru Taru; Aven Interrupter; Mox Diamond; Gleaming Splendor; Kutzil, Malamet Exemplar; Chord of Calling
+[1098.3] P3 -> #351.0 [Cast Kutzil, Malamet Exemplar] #325.m1 [Delighted Halfling] #341.m0 [Gaea's Cradle]
+[1098.7] P3 !! '#341.m0' is not a valid answer here.
+[1098.7] P3 HAND: Ranger-Captain of Eos; Tataru Taru; Aven Interrupter; Mox Diamond; Gleaming Splendor; Chord of Calling
+[1100.8] P3: Delighted Halfling (325) / Select Mana to Produce -> cancel [White]
+[1102.5] P3: Kutzil, Malamet Exemplar - Creature 3 / 3 / Pay Mana Cost: {1}{G} -> ok [pay automatically using [Gaea's Cradle#341]]
+[1104.4] P3 -> pass
+[1106.1] P1 -> yield
+[1107.1] P3: Rhystic Study (270) / Rhystic Study (270) -  / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[1108.5] P3 -> pass
+[1122.7] P3 -> #384.0 [Cast Tataru Taru] #385.m0 [Temple Garden]
+[1125.2] P3: Tataru Taru - Creature 0 / 3 / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[1125.2] P3 HAND: Ranger-Captain of Eos; Aven Interrupter; Mox Diamond; Gleaming Splendor; Chord of Calling
+[1128.4] P3 -> pass
+[1129.6] P3: Rhystic Study (270) / Rhystic Study (270) -  / Pay Mana Cost: {1} -> ok [pay automatically using [Sol Ring#379]]
+[1131.6] P3 -> pass
+[1134.9] P3: Tataru Taru (384) - When Tataru Taru enters, you draw a card and target opponent may draw a card. [Zone Changer: Tataru Taru (384)] / Select target opponent -> p0 [BlueFarm]
+[1136.0] P3 -> pass
+[1138.3] P0: Do you want to draw a  card? -> ok [Yes]
+[1138.4] P3 HAND: Ranger-Captain of Eos; Aven Interrupter; Mox Diamond; Gleaming Splendor; Chord of Calling; White Plume Adventurer
+[1144.2] P3 -> pass
+[1146.7] P3 -> yield
+[1147.6] P0 HAND: Voice of Victory; Underworld Breach; Necrodominance; Underground Sea; Mana Vault; Mystic Remora; Fellwar Stone
+[1163.3] P0 -> #89.0 [Play land Underground Sea]
+[1163.4] P0 HAND: Voice of Victory; Underworld Breach; Necrodominance; Mana Vault; Mystic Remora; Fellwar Stone
+[1167.1] P0 -> #49.0 [Cast Mana Vault] #56.m0 [Mox Diamond]
+[1167.2] P0 HAND: Voice of Victory; Underworld Breach; Necrodominance; Mystic Remora; Fellwar Stone
+[1169.0] P0: Select Mana to Produce -> b
+[1170.6] P1 -> yield
+[1172.3] P3 -> yield
+[1175.2] P0: Rhystic Study (270) / Rhystic Study (270) -  / Pay Mana Cost: {1} -> #6.m0 [Badlands] ok
+[1177.2] P0 -> #99.0 [Cast Kraum, Ludevic's Opus [from Command]] #17.m0 [Command Tower] r #89.m0 [Underground Sea] #49.m0 [Mana Vault]
+[1180.0] P0: Kraum, Ludevic's Opus - Creature 4 / 4 / Pay Mana Cost: {R} -> cancel [do not pay]
+[1182.6] P0 -> #49.m0 [Mana Vault]
+[1184.5] P0 -> #99.0 [Cast Kraum, Ludevic's Opus [from Command]]
+[1186.3] P0: Kraum, Ludevic's Opus - Creature 4 / 4 / Pay Mana Cost: {3}{U}{R} -> #89.m0 [Underground Sea] #17 [Command Tower] r
+[1188.0] P0: Kraum, Ludevic's Opus - Creature 4 / 4 / Pay Mana Cost: {3} -> ok [pay automatically with your floating mana]
+[1189.2] P1 -> yield
+[1191.2] P3 -> yield
+[1192.4] P0: Rhystic Study (270) / Rhystic Study (270) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[1195.7] P2: Do you want to draw a  card? -> ok [Yes]
+[1196.8] P1 -> yield
+[1200.4] P0 REASON: Turn 7 (my fifth turn). Mana: Sea, Badlands, Command Tower, Mox Diamond, Mana Vault: about 6 mana. Cast Mana Vault, then Kraum (4/4 flying haste) from the command zone, leaving me tapped out. Rhystic Study tax meant I could not pay for the second time, so Yuriko draws. Kraum does not attack this turn: Linvala and Knacksaw Clique can double-block for 4 and kill it. Opponents: Sisay has Linvala, Kutzil, Tataru and Magus with two Treasures; Yuriko has Thassa's Oracle (countered by Kinnan's Pact) and Rhystic Study; Kinnan's Pact must be paid next upkeep. My life 22. Plan next turn: Necrodominance (BBB) or Tymna with Vault. No table talk needed.
+[1200.6] P0 -> nextturn
+[1202.6] P1 -> pass
+[1204.5] P3 -> yield
+[1206.3] P1: Pact of Negation (169) / Pact of Negation (169) -  / Pay Mana Cost: {3}{U}{U} -> cancel [do not pay]
+[1206.7] P2 HAND: Enter the Infinite; Wonder; Force of Will
+[1209.0] P2 -> pass
+[1209.1] P2 HAND: Enter the Infinite; Wonder; Force of Will; Mindbreak Trap
+[1231.8] P2 REASON: Mana 8-9, no win this turn (opps at 22/34, library 77). Sisay with Kutzil blocks my spells on their turn, so use FoW/Trap only on my turn. Crack Vista (shuffle ok now), attack with unblockable Outcast for flip value, dig for outs (Student as Oracle copy, Pact, Doomsday).
+[1232.1] P2 -> #268.0 [Activate Prismatic Vista] ok
+[1234.3] P3 -> yield
+[1236.5] P2: Select a card from your library -> 0 [Snow-Covered Island #281]
+[1239.0] P2 -> pass
+[1242.1] P2: Select creatures to attack P3 Sisay or select player/card you wish to attack. -> p0 [BlueFarm] #207 [Changeling Outcast] #259 [Mothdust Changeling] ok
+[1245.1] P0: Select creatures to block Mothdust Changeling (259) or select another attacker to declare blockers for. -> #259 [Mothdust Changeling] #99 [Kraum, Ludevic's Opus] ok
+[1246.7] P2 -> pass
+[1248.6] P2 -> resolve
+[1249.8] P3 -> yield
+[1250.0] P2 HAND: Enter the Infinite; Wonder; Force of Will; Mindbreak Trap; Sink into Stupor
+[1256.2] P2 -> #279.0 [Cast Sink into Stupor]
+[1256.3] P2 HAND: Enter the Infinite; Wonder; Force of Will; Mindbreak Trap
+[1258.7] P2: Sink into Stupor (279) - Return target spell or nonland permanent an opponent controls to its owner's hand. / Select target nonland permanent an opponent contro… -> #403 [Captain Sisay]
+[1261.2] P2: Sink into Stupor (279) - Return Captain Sisay (403) to its owner's hand. / Pay Mana Cost: {1}{U}{U} -> ok [pay automatically using [Island#246, Mox Amber#260, Sol Ring#284]]
+[1264.1] P3 -> yield
+[1265.3] P3: Apply replacement effect of Commander Effect? / If a commander would be put into its owner's hand or library from anywhere, its owner may put it into the comman… -> ok [Yes]
+[1268.9] P2 -> #300.0 [Cast Wonder] ok
+[1269.3] P2 HAND: Enter the Infinite; Force of Will; Mindbreak Trap
+[1271.5] P2 -> resolve
+[1272.8] P3 -> yield
+[1276.0] P2 -> resolve
+[1297.8] P3 -> pass
+[1298.0] P3 HAND: Ranger-Captain of Eos; Aven Interrupter; Mox Diamond; Gleaming Splendor; Chord of Calling; White Plume Adventurer; Avacyn's Pilgrim
+[1306.9] P3 REASON: Turn 7 (my seventh turn). P1 Kinnan is out: its Pact upkeep cost went unpaid. Now it is me against P0 BlueFarm (18 life, Kraum 4/4 flying haste, Mana Vault, Mox Diamond, Tymna in command zone) and P2 Yuriko (36 life, Rhystic Study, Thassa's Oracle, Wonder, ninjas). Yuriko's Sink into Stupor bounced Sisay to command zone (tax 2). Mana: 3 Treasures (any colour), Temple, Halfling (W for legendary only), Sol Ring CC, Cradle (G per creature, currently 5). Line: cast Avacyn's Pilgrim with Temple G, which makes Cradle produce 6. Then recast Captain Sisay from the command zone for 6: Halfling W (legendary, uncounterable), plus Cradle's G. Keep Sol Ring CC plus two Treasures (W W) for Aven Interrupter on their turn. Linvala stays untapped to block Kraum. Win this turn: no. Opponents have no open counter mana right now except Yuriko's few lands, so Sisay should resolve, and Halfling makes it uncounterable anyway. Table talk: nothing yet.
+[1307.0] P3 -> #309.0 [Cast Avacyn's Pilgrim] #385.m1 [Temple Garden]
+[1307.2] P3 HAND: Ranger-Captain of Eos; Aven Interrupter; Mox Diamond; Gleaming Splendor; Chord of Calling; White Plume Adventurer
+[1312.9] P3 -> pass
+[1314.6] P3: Rhystic Study (270) / Rhystic Study (270) -  / Pay Mana Cost: {1} -> ok [pay automatically using [Sol Ring#379]]
+[1316.8] P3 -> pass
+[1318.7] P3 -> #403.0 [Cast Captain Sisay [from Command]]
+[1321.0] P3: Captain Sisay - Creature 2 / 2 / Pay Mana Cost: {4}{W}{G} -> #325.m1 [Delighted Halfling] cancel
+[1323.7] P3: Captain Sisay - Creature 2 / 2 / Pay Mana Cost: {4}{G} -> ok [pay automatically using [Gaea's Cradle#341]]
+[1325.5] P3 -> pass
+[1326.6] P3: Rhystic Study (270) / Rhystic Study (270) -  / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[1328.1] P3 -> pass
+[1329.5] P3 -> pass
+[1330.7] P3 -> pass
+[1335.3] P3 -> yield
+[1337.1] P3 -> yield
+[1340.2] P0: Mana Vault (49) -  / Pay Mana Cost: {4} -> cancel [do not pay]
+[1340.5] P0 HAND: Voice of Victory; Underworld Breach; Necrodominance; Mystic Remora; Fellwar Stone; Rograkh, Son of Rohgahh; Arcane Signet; Bloodstained Mire
+[1353.4] P0 -> #9.0 [Play land Bloodstained Mire]
+[1353.4] P0 HAND: Voice of Victory; Underworld Breach; Necrodominance; Mystic Remora; Fellwar Stone; Rograkh, Son of Rohgahh; Arcane Signet
+[1354.7] P0 -> #9.0 [Activate Bloodstained Mire] ok
+[1355.9] P3 -> yield
+[1357.4] P0: Select a card from your library -> 1 [Scrubland #75]
+[1360.0] P0 -> #72.0 [Cast Rograkh, Son of Rohgahh] #60.0 [Necrodominance] #6.m0 [Badlands] #89.m1 [Underground Sea] #75.m1 [Scrubland]
+[1363.5] P2 -> pass
+[1366.1] P3 -> yield
+[1366.1] P0 !! An opponent acted, so the rest of your sequence was dropped: #60.0 #6.m0 #89.m1 #75.m1
+[1368.7] P0: Rhystic Study (270) / Rhystic Study (270) -  / Pay Mana Cost: {1} -> #6.m0 [Badlands] ok
+[1371.3] P2 -> resolve
+[1371.4] P0 HAND: Voice of Victory; Underworld Breach; Necrodominance; Mystic Remora; Fellwar Stone; Arcane Signet
+[1375.4] P0 -> #101.0 [Cast Tymna the Weaver [from Command]] #75.m0 [Scrubland] #89.m1 [Underground Sea] #56.m0 [Mox Diamond] ok
+[1375.6] P0 !! This decision needs numbers, not 'ok'.
+[1376.7] P0: Select Mana to Produce -> w
+[1378.4] P2 -> resolve
+[1382.8] P3 -> yield
+[1384.6] P0: Rhystic Study (270) / Rhystic Study (270) -  / Pay Mana Cost: {1} -> ok [pay automatically using [Command Tower#17]]
+[1386.9] P0 -> pass
+[1388.1] P0: Select creatures to attack P2 Yuriko or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1389.3] P3 -> yield
+[1390.4] P0: Pay 0 life? -> cancel [No]
+[1393.7] P2 -> pass
+[1393.9] P2 HAND: Enter the Infinite; Force of Will; Mindbreak Trap; Street Wraith
+[1399.5] P2 -> #287.1 [Activate Street Wraith]
+[1401.3] P2: Pay 2 life? -> ok [Yes]
+[1403.2] P3 -> yield
+[1403.3] P2 HAND: Enter the Infinite; Force of Will; Mindbreak Trap; Submerge
+[1409.6] P2 -> pass
+[1412.1] P2: Select creatures to attack P3 Sisay or select player/card you wish to attack. -> p0 [BlueFarm] #207 [Changeling Outcast] ok
+[1414.2] P2 -> pass
+[1417.6] P2 -> resolve
+[1420.2] P3 -> yield
+[1420.4] P2 HAND: Enter the Infinite; Force of Will; Mindbreak Trap; Submerge; Commandeer
+[1426.2] P2 -> #288.1 [Cast Submerge]
+[1426.3] P2 HAND: Enter the Infinite; Force of Will; Mindbreak Trap; Commandeer
+[1428.7] P2: Submerge (288) - Put target creature on top of its owner's library. (If an opponent controls a Forest and you control an Island, you may cast this spell without… -> #403 [Captain Sisay]
+[1437.4] P3 -> #310.0 [Cast Aven Interrupter] #415.m0 [Treasure Token] #417.m0 [Treasure Token] #419.m0 [Treasure Token]
+[1437.6] P3 HAND: Ranger-Captain of Eos; Mox Diamond; Gleaming Splendor; Chord of Calling; White Plume Adventurer
+[1440.0] P3: Select Mana to Produce -> 0 [WHITE]
+[1441.6] P3 -> pass
+[1452.0] P2 -> #253.0 [Cast Mindbreak Trap]
+[1452.4] P2 HAND: Enter the Infinite; Force of Will; Commandeer
+[1454.6] P2: Select target card -> s225 [Aven Interrupter - Creature 2 / 2] ok
+[1456.8] P2: Mindbreak Trap (253) - Exile any number of target spells. (Targeting: Aven Interrupter (310)) / Pay Mana Cost: {2}{U}{U} -> ok [pay automatically using [Island#246, Mox Amber#260, Sol Ring#284]]
+[1459.4] P2 -> resolve
+[1462.1] P3 -> pass
+[1464.0] P2 -> resolve
+[1465.6] P3 -> pass
+[1467.0] P3 -> pass
+[1468.2] P3 -> pass
+[1469.8] P3: Rhystic Study (270) / Rhystic Study (270) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[1471.9] P2: Do you want to draw a  card? -> ok [Yes]
+[1473.1] P3 -> pass
+[1474.2] P3: Apply replacement effect of Commander Effect? / If a commander would be put into its owner's hand or library from anywhere, its owner may put it into the comman… -> ok [Yes]
+[1474.3] P2 HAND: Enter the Infinite; Force of Will; Commandeer; Fblthp, Impossibly Lost
+[1481.4] P2 -> #226.0 [Cast Fblthp, Impossibly Lost] ok
+[1486.2] P3 -> yield
+[1514.2] P3 REASON: Turn 8 (my eighth turn), upkeep. P0 BlueFarm is at 8 life with Kraum 4/4 flying, Tymna 2/2 and Rograkh 0/1 as blockers. P2 Yuriko is at 34 and cannot block attacks aimed at P0. Sisay is in the command zone (tax 4) after Submerge. Interrupter was exiled by Mindbreak Trap. Attacking this turn is not lethal: P0 has three blockers, and Kraum would eat any of my attackers. Plan: cast White Plume Adventurer (paying Pilgrim W, Treasure and Sol Ring for the Rhystic tax too). Taking the initiative ventures into Undercity, and Secret Entrance fetches a basic land that I can play as my land drop. The Trap room in Undercity makes the target lose 5, which would be near lethal on P0. Hold Cradle, Temple, Halfling and the other Treasure for Chord of Calling at instant speed on their turn, to fetch Emiel or Toph. Win this turn: no. Table talk: nothing yet.
+[1514.3] P3 -> pass
+[1514.5] P3 HAND: Ranger-Captain of Eos; Mox Diamond; Gleaming Splendor; Chord of Calling; White Plume Adventurer; Eladamri's Call
+[1517.6] P3 -> pass
+[1519.6] P3: Select creatures to attack P0 BlueFarm or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1522.2] P3 -> #395.0 [Cast White Plume Adventurer] #309.m0 [Avacyn's Pilgrim] #422.m0 [Treasure Token] #379.m0 [Sol Ring]
+[1522.3] P3 !! This decision needs numbers, not '#379.m0'.
+[1522.3] P3 HAND: Ranger-Captain of Eos; Mox Diamond; Gleaming Splendor; Chord of Calling; Eladamri's Call
+[1524.3] P3: Select Mana to Produce -> 0 [WHITE]
+[1526.3] P3: White Plume Adventurer - Creature 3 / 3 / Pay Mana Cost: {1} -> ok [pay automatically using [Sol Ring#379]]
+[1527.8] P3 -> pass
+[1528.9] P3: Rhystic Study (270) / Rhystic Study (270) -  / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[1529.9] P3 -> pass
+[1531.2] P3 -> pass
+[1532.5] P3 -> pass
+[1534.6] P3 -> pass
+[1536.4] P3: Select a card from your library -> 2 [Snow-Covered Plains #378]
+[1536.4] P3 HAND: Ranger-Captain of Eos; Mox Diamond; Gleaming Splendor; Chord of Calling; Eladamri's Call; Snow-Covered Plains
+[1539.0] P3 -> #378.0 [Play land Snow-Covered Plains]
+[1539.1] P3 HAND: Ranger-Captain of Eos; Mox Diamond; Gleaming Splendor; Chord of Calling; Eladamri's Call
+[1543.7] P3 -> pass
+[1545.2] P3 -> pass
+[1547.3] P3 -> pass
+[1548.6] P3 -> pass
+[1559.6] P0: Mana Vault (49) -  / Pay Mana Cost: {4} -> cancel [do not pay]
+[1560.7] P3 -> pass
+[1560.9] P0 HAND: Voice of Victory; Underworld Breach; Necrodominance; Mystic Remora; Fellwar Stone; Arcane Signet; Lotus Petal; Marsh Flats
+[1585.1] P0 -> #94.0 [Cast Voice of Victory] #75.m0 [Scrubland] #6.m0 [Badlands]
+[1585.2] P2 HAND: Enter the Infinite; Force of Will; Commandeer
+[1591.5] P2 REASON: Voice of Victory from BlueFarm (7 life, 7 cards, big mana) stops my spells on their turn; likely precedes a win. FoW alt cost exiling Enter the Infinite (unrealistic 12 mana) to counter it now. Say nothing.
+[1591.7] P2 -> #235.1 [Cast Force of Will]
+[1592.1] P2 HAND: Enter the Infinite; Commandeer
+[1594.4] P2: Select target spell -> ok
+[1596.2] P2: Pay 1 life? -> ok [Yes]
+[1598.0] P2: Force of Will (235) /  - Counter target spell. (You may pay 1 life and exile a blue card from your hand rather than pay this spell's mana cost.)  / Exile 1 card… -> #222 [Enter the Infinite]
+[1598.1] P0 HAND: Underworld Breach; Necrodominance; Mystic Remora; Fellwar Stone; Arcane Signet; Lotus Petal; Marsh Flats
+[1601.2] P3 -> pass
+[1602.5] P3 -> pass
+[1604.8] P0: Rhystic Study (270) / Rhystic Study (270) -  / Pay Mana Cost: {1} -> ok [pay automatically using [Underground Sea#89]]
+[1607.5] P0 -> #4.0 [Cast Arcane Signet] #56.m0 [Mox Diamond] #17.m0 [Command Tower]
+[1607.6] P0 !! This decision needs numbers, not '#17.m0'.
+[1607.6] P0 HAND: Underworld Breach; Necrodominance; Mystic Remora; Fellwar Stone; Lotus Petal; Marsh Flats
+[1609.0] P0: Select Mana to Produce -> w
+[1610.2] P0: Arcane Signet / Pay Mana Cost: {1} -> ok [pay automatically using [Command Tower#17]]
+[1611.5] P3 -> pass
+[1612.5] P0: Rhystic Study (270) / Rhystic Study (270) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[1612.6] P2 HAND: Commandeer
+[1614.5] P2: Do you want to draw a  card? -> ok [Yes]
+[1615.7] P3 -> pass
+[1616.9] P3 -> pass
+[1620.4] P0 -> pass
+[1621.7] P0: Select creatures to attack P2 Yuriko or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1623.0] P3 -> pass
+[1624.1] P0: Pay 0 life? -> cancel [No]
+[1625.5] P0 -> nextturn
+[1647.9] P3 REASON: P0 BlueFarm's end step, turn 9. P0 is at 7 life with Kraum, Tymna, Rograkh and Arcane Signet. P2 Force of Will pitched a blue card to counter P0's Voice of Victory. My plan for my turn 10: Chord of Calling X=4 at this end step, paying with convoke of all my 7 creatures, which untap in my untap step. That fetches Emiel onto the battlefield. On my turn, Emiel can blink White Plume Adventurer for {3}. Each blink takes the initiative again, which makes me venture into Undercity. From Forge the next room is Trap!, which makes the target player lose 5 life. P0 is at 7, so the Trap plus combat damage can finish them. Win this turn: no. Opponent interaction: P2 has 2 cards in hand. Chord is an instant with convoke, so the mana is free. Table talk: none needed.
+[1648.0] P3 -> #320.0 [Cast Chord of Calling]
+[1648.4] P3 HAND: Ranger-Captain of Eos; Mox Diamond; Gleaming Splendor; Eladamri's Call
+[1649.6] P3: Choose X for Chord of Calling -> 4
+[1652.1] P3: Chord of Calling (320) /  - Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle. / Chord of Calling (32… -> #325 [Delighted Halfling] #358 [Magus of the Candelabra] #309 [Avacyn's Pilgrim] #351 [Kutzil, Malamet Exemplar] #354 [Linvala, Keeper of Silence] #384 [Tataru Taru] #395 [White Plume Adventurer] ok
+[1654.7] P3 -> pass
+[1656.2] P3: Rhystic Study (270) / Rhystic Study (270) -  / Pay Mana Cost: {1} -> #385.m1 [Temple Garden]
+[1658.1] P3 -> pass
+[1659.3] P3: Select a card from your library -> 6 [Emiel the Blessed]
+[1666.9] P3 -> #331.0 [Activate Emiel the Blessed]
+[1668.2] P3: Emiel the Blessed (331) - {3}: Exile another target creature you control, then return it to the battlefield under its owner's control.   / Select another target… -> #395 [White Plume Adventurer]
+[1669.3] P3: Emiel the Blessed (331) - {3}: Exile another target creature you control, then return it to the battlefield under its owner's control.   / Pay Mana Cost: {3} -> ok [pay automatically using [Gaea's Cradle#341]]
+[1672.3] P3: Select order for simultaneous abilities [first in your list = Resolve first] -> 1,0 [White Plume Adventurer: When White Plume Adventurer enters, you take the initiat…; Emiel the Blessed: Whenever another creature you control enters, you may pay {G/…]
+[1675.3] P3 -> pass
+[1676.9] P3 -> pass
+[1678.0] P3: Which room do you want to venture into? -> 0 [Undercity: Forge — Put two +1/+1 counters on target creature.  (Leads to: Trap!,…]
+[1680.0] P3: Undercity (426) - Forge — Put two +1/+1 counters on target creature.  (Leads to: Trap!, Arena) [Room: Forge] / Select target creature -> #354 [Linvala, Keeper of Silence]
+[1683.7] P3 -> pass
+[1686.1] P3 -> #331.0 [Activate Emiel the Blessed]
+[1687.2] P3: Emiel the Blessed (331) - {3}: Exile another target creature you control, then return it to the battlefield under its owner's control.   / Select another target… -> #395 [White Plume Adventurer]
+[1688.3] P3: Emiel the Blessed (331) - {3}: Exile another target creature you control, then return it to the battlefield under its owner's control.   / Pay Mana Cost: {3} -> ok [pay automatically with your floating mana]
+[1690.0] P3 -> pass
+[1691.1] P3 -> pass
+[1692.2] P3: Which room do you want to venture into? -> 0 [Undercity: Trap! — Target player loses 5 life.  (Leads to: Archive)]
+[1693.4] P3: Undercity (426) - Trap! — Target player loses 5 life.  (Leads to: Archive) [Room: Trap!] / Select target player -> p0 [BlueFarm]
+[1694.6] P3 -> pass
+[1699.8] P3 -> pass
+[1702.3] P3: Emiel the Blessed (331) -  / Pay Mana Cost: {G/W} -> ok [pay automatically with your floating mana]
+[1703.6] P3 -> pass
+[1704.8] P3: Emiel the Blessed (331) -  / Pay Mana Cost: {G/W} -> ok [pay automatically with your floating mana]
+[1707.7] P3 -> pass
+[1708.9] P3 -> yield
+[1710.4] P3: White Plume Adventurer (395) / Select a creature to untap -> #354 [Linvala, Keeper of Silence]
+[1710.6] P2 HAND: Commandeer; Doomsday; Silver-Fur Master
+[1753.6] P2 REASON: Sisay's Undercity trap put BlueFarm to 2. My line: Doomsday (BBB) with Shadow of Mortality (15) and Temporal Trespass (11) on top, attack with unblockable Outcast + others; ninjutsu Silver-Fur Master for a second Ninja hit; two flips drain 26 to Sisay (24) and kill BlueFarm. Risk: free counter on Doomsday; half life. Sisay combo likely wins soon anyway, so go now. No table talk.
+[1753.9] P2 -> #221.0 [Cast Doomsday] #227.m0 [Fell Mire] #203.m0 [Agadeem, the Undercrypt] #295.m1 [Underground Sea]
+[1756.9] P3 -> pass
+[1757.0] P2 HAND: Commandeer; Silver-Fur Master
+[1761.8] P2: Select 5 cards from your graveyard and library -> 60,73,23,17,24 [Shadow of Mortality; Temporal Trespass; Force of Negation; Fierce Guardianship; Force of Will]
+[1764.0] P2: Choose order of cards to put into the library [first in your list = Closest to top] -> 4,3,0,1,2 [Shadow of Mortality #275; Temporal Trespass #291; Force of Will #235; Fierce Guardianship #228; Force of Negation #234]
+[1781.8] P2 -> pass
+[1784.8] P2: Select creatures to attack P3 Sisay or select player/card you wish to attack. -> p0 [BlueFarm] #207 [Changeling Outcast] #236 [Fourth Bridge Prowler] #292 [Thassa's Oracle] #300 [Wonder] #226 [Fblthp, Impossibly Lost] ok
+[1797.2] P0: Select creatures to block Fourth Bridge Prowler (236) or select another attacker to declare blockers for. -> #300 [Wonder] #99 [Kraum, Ludevic's Opus] #292 [Thassa's Oracle] #101 [Tymna the Weaver] #226 [Fblthp, Impossibly Lost] #72 [Rograkh, Son of Rohgahh] ok
+[1801.3] P2 -> #278.0 [Activate Silver-Fur Master] #246.m0 [Island] #210.m0 [Command Tower]
+[1803.0] P2: Silver-Fur Master (278) /  - Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped… -> #236 [Fourth Bridge Prowler]
+[1806.8] P3 -> yield
+[1807.0] P2 HAND: Commandeer; Fourth Bridge Prowler
+[1809.3] P2: Select order for simultaneous abilities [first in your list = Resolve first] -> 0,1,2 [Yuriko, the Tiger's Shadow: Whenever a Ninja you control deals combat damage to …; Yuriko, the Tiger's Shadow: Whenever a Ninja you control deals combat damage to …; Fblthp, Impossibly Lost: Fblthp, Impossibly Lost (226): When one or more of your…]
+[1822.7] P3 -> yield
+[1823.1] GAME OVER Winner: P2 Yuriko Turn 9.
+P0 BlueFarm has lost because life total reached 0
+P1 Kinnan has lost due to effect of spell 'Pact of Negation'
+P2 Yuriko has won because all opponents have lost
+P3 Sisay has lost because life total reached 0
+OUTCOME P0 BlueFarm: loss
+OUTCOME P1 Kinnan: loss
+OUTCOME P2 Yuriko: win
+OUTCOME P3 Sisay: loss
+
+P0 BlueFarm: decisions 93, tokens executed 134, timeouts 0
+P1 Kinnan: decisions 91, tokens executed 110, timeouts 0
+P2 Yuriko: decisions 110, tokens executed 158, timeouts 0
+P3 Sisay: decisions 162, tokens executed 197, timeouts 0
+

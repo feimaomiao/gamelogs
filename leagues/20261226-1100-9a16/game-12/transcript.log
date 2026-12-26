@@ -1,0 +1,716 @@
+[   3.5] P0 HAND: Exotic Orchard; Snapback; Necrodominance; Silence; Esper Sentinel; Scalding Tarn; Gleaming Splendor
+[  26.0] P0 REASON: Hand: 2 lands, Sentinel, Silence, Snapback, Splendor, Necrodominance (BBB uncastable until T4ish). No acceleration, no real plan; win turn ~6+. Stops faster opp: Silence only. Free mulligan -> take it.
+[  26.0] P0: P0 BlueFarm, you are going first! / Do you want to keep your hand? -> cancel [Mulligan]
+[  26.2] P1 HAND: Mindbreak Trap; Verdant Catacombs; Snapback; City of Brass; Paradise Mantle; Pact of Negation; Valley Floodcaller
+[  33.6] P1 REASON: Mulligan decision. Plan for this hand: turn 1 City of Brass, turn 2 Paradise Mantle, turn 3 Floodcaller. Win turn: none in sight. The hand has two lands plus Mantle and only interaction (Pact, Mindbreak Trap, Snapback, Floodcaller). No Ad Nauseam, Necro, Oracle or Breach, and no way to win by turn 4 or 5. Pact needs five mana at my upkeep, so it is dead early. Other players are fast (Blue Farm, Rog/Thras, Kinnan), so a slow hand with no payoff is a C keep. Mulligan the first hand for free and look for a 7 with a real payoff or a 2-land hand with a route to Ad Nauseam or Necro. Nobody else is near a win, so this is about what I draw. Nothing to say to the table yet.
+[  33.8] P1: P0 BlueFarm is going first. / P1 RogSi, you are going 2nd. / Do you want to keep your hand? -> cancel [Mulligan]
+[  34.0] P2 HAND: Sowing Mycospawn; Mana Confluence; Springleaf Drum; Formidable Speaker; Chrome Mox; Candelabra of Tawnos; Chain of Vapor
+[  36.2] P2 REASON: One land hand with Mox; no real plan, mulligan (free).
+[  37.8] P2: P0 BlueFarm is going first. / P2 RogThras, you are going 3rd. / Do you want to keep your hand? -> cancel [Mulligan]
+[  38.0] P3 HAND: Elvish Spirit Guide; Manglehorn; Incubation Druid; Sol Ring; Springleaf Drum; Riptide Shapeshifter; Command Tower
+[  51.0] P3 REASON: Mulligan decision. Hand: Command Tower (only land), Sol Ring, Springleaf Drum, Incubation Druid, Elvish Spirit Guide, Manglehorn, Riptide Shapeshifter. Plan if kept: T1 Tower + Sol Ring, T2 Druid + Drum, T3 Kinnan, needing a land draw by turn 2 that is not guaranteed (about 26 percent per draw). Turn to win: Kinnan activation needs 7 mana, roughly turn 5 at best, and no land means it stalls. Opponents BlueFarm, RogSi and RogThras are all fast or turbo-capable. Nothing in hand stops a fast opponent. Per my notebook, a one-land hand is a mulligan. The first mulligan is free, so I mulligan.
+[  51.1] P3: P0 BlueFarm is going first. / P3 Kinnan, you are going 4th. / Do you want to keep your hand? -> cancel [Mulligan]
+[  51.3] P0 HAND: Pact of Negation; Fierce Guardianship; Brain Freeze; Rhystic Study; Spire of Industry; Ancient Tomb; Flare of Duplication
+[  63.4] P0 REASON: Keep: Tomb + Spire, Rhystic Study, Pact, Fierce, Brain Freeze, Flare. Need a coloured source/artifact (≈35 outs, ~62% by T2) for Rhystic T2; key piece = Rhystic Study turn 2-3, then commanders. Win turn ~5-6. Stops faster opp: Pact of Negation (only if I can pay 3UU) — otherwise effectively nothing. Risky but 6 random cards is likely worse.
+[  63.4] P0: P0 BlueFarm, you are going first! / Do you want to keep your hand? -> ok [Keep]
+[  63.4] P1 HAND: Rhystic Study; City of Brass; Demonic Tutor; Ragavan, Nimble Pilferer; Diabolic Intent; Cabal Ritual; Gamble
+[  67.4] P1 REASON: Mulligan again. This 7 has one land (City of Brass) and needs a second land before it casts anything: Rhystic Study costs 3, Demonic Tutor and Ritual need B from a second source, Ragavan and Gamble need R. My notebook says a zero- or one-land opener is a mulligan at once (game 2). The first mulligan was free, so this one costs a card. The plan if kept: none, since turns 1 to 2 have nothing to cast without a land draw. Nothing to say to the table.
+[  67.6] P1: P0 BlueFarm is going first. / P1 RogSi, you are going 2nd. / Do you want to keep your hand? -> cancel [Mulligan]
+[  67.8] P1 HAND: Pyroblast; Disrupting Shoal; Bloodstained Mire; Borne Upon a Wind; Mox Opal; Geist of Saint Thalia; City of Brass
+[  70.9] P1: Return 1 card(s) to the bottom of your library -> #161 [Mox Opal] ok
+[  71.0] P2 HAND: Gamble; Formidable Speaker; Command Tower; Shang-Chi, Master of Kung Fu; Veil of Summer; Valley Floodcaller; Mox Diamond
+[  73.5] P2 REASON: One land, Mox Diamond needs another land; mulligan to 6.
+[  73.7] P2: P0 BlueFarm is going first. / P2 RogThras, you are going 3rd. / Do you want to keep your hand? -> cancel [Mulligan]
+[  73.9] P2 HAND: Pia, Aether Ascetic; Invasion of Ikoria; Summoner's Pact; The Unbeatable Squirrel Girl; Flusterstorm; Underworld Breach; Delighted Halfling
+[  76.3] P2: Return 1 card(s) to the bottom of your library -> #293 [Underworld Breach]
+[  76.4] P3 HAND: Breeding Pool; Deadeye Navigator; Riptide Shapeshifter; Leech Bonder; Chrome Mox; Command Tower; Forbidden Orchard
+[  84.4] P3 REASON: Keep the new seven: Breeding Pool, Command Tower, Forbidden Orchard (3 lands, all colours), Chrome Mox, Leech Bonder, Deadeye Navigator, Riptide Shapeshifter. Plan: turn 1 Command Tower and Chrome Mox imprinting Leech Bonder for blue. Turn 2 Kinnan from Tower (G) and Mox (U), then Kinnan triggers on Mox for an extra mana. Turn 3 Pool and Orchard give 4 lands and 5 or more mana with the Mox trigger. Turn 4 Kinnan activation or a Deadeye line. Win turn about 4 to 5. Threats: a fast opponent. Nothing in hand stops it, but Kinnan turn 2 is the fastest line I have.
+[  84.6] P3: P0 BlueFarm is going first. / P3 Kinnan, you are going 4th. / Do you want to keep your hand? -> ok [Keep]
+[  84.6] P1 HAND: Pyroblast; Disrupting Shoal; Bloodstained Mire; Borne Upon a Wind; Geist of Saint Thalia; City of Brass
+[  87.7] P1 REASON: Keep six: City of Brass and Bloodstained Mire, Geist of Saint Thalia, Borne Upon a Wind, Disrupting Shoal and Pyroblast. Plan: turn 1 City, turn 2 Mire then Geist (flying 1/2 that makes noncreature spells cost 1 less). Turn 3 Borne Upon a Wind to dig, and hold Shoal or Pyroblast for blue threats (Blue Farm, Kinnan, Kraum). Win turn: nothing in hand; the key piece is Ad Nauseam or Necro from the draw, around turn 5 to 6. Going to five cards is worse. Stops for a faster opponent: Shoal and Pyroblast answer blue spells, not Ad Nauseam from black or red. Honest answer: nothing stops a fast turn-3 win from Blue Farm or Rog/Thras yet. Nothing to say to the table.
+[  87.9] P1: P0 BlueFarm is going first. / P1 RogSi, you are going 2nd. / Do you want to keep your hand? -> ok [Keep]
+[  87.9] P2 HAND: Pia, Aether Ascetic; Invasion of Ikoria; Summoner's Pact; The Unbeatable Squirrel Girl; Flusterstorm; Delighted Halfling
+[  89.7] P2 REASON: Zero lands; must mulligan to 5.
+[  89.9] P2: P0 BlueFarm is going first. / P2 RogThras, you are going 3rd. / Do you want to keep your hand? -> cancel [Mulligan]
+[  90.1] P2 HAND: Wooded Foothills; Badgermole Cub; Formidable Speaker; Volcanic Island; Marwyn, the Preserver; Snap; Flooded Strand
+[  93.5] P2: Return 2 card(s) to the bottom of your library -> #279 [Snap] #255 [Marwyn, the Preserver]
+[  93.5] P2 HAND: Wooded Foothills; Badgermole Cub; Formidable Speaker; Volcanic Island; Flooded Strand
+[  95.7] P2 REASON: Keep 5: 3 lands, Cub, Speaker (tutor). Plan: T2 Rograkh+Cub, T3 Speaker find engine. Nothing stops faster opponent.
+[  96.0] P2: P0 BlueFarm is going first. / P2 RogThras, you are going 3rd. / Do you want to keep your hand? -> ok [Keep]
+[  96.2] P0 HAND: Pact of Negation; Fierce Guardianship; Brain Freeze; Rhystic Study; Spire of Industry; Ancient Tomb; Flare of Duplication; Underground Sea
+[ 102.5] P0 REASON: T1: mana = U/B from Sea only. Cannot win. Line: Sea now, Tomb T2 into Rhystic Study. Nothing to cast this turn.
+[ 102.5] P0 -> #89.0 [Play land Underground Sea] yield
+[ 103.0] P1 HAND: Pyroblast; Disrupting Shoal; Bloodstained Mire; Borne Upon a Wind; Geist of Saint Thalia; City of Brass; Thassa's Oracle
+[ 108.9] P1 REASON: Turn 1, my first turn. Mana: nothing yet. I drew Thassa's Oracle. Plan: play Bloodstained Mire now, cast Rograkh free from the command zone, then turn 2 City of Brass plus a fetched Badlands or Blood Crypt to cast Geist. Can I win this turn? No. Line: land and Rograkh. No interaction held yet, since Pyroblast needs R and Shoal needs UU plus X. Win plan: Oracle needs devotion to blue at least my library size, which is far off, so this hand has no real win yet. Nothing to say to the table.
+[ 109.1] P1 -> #111.0 [Play land Bloodstained Mire] #202.0 [Rograkh, Son of Rohgahh] ok
+[ 109.3] P0 HAND: Pact of Negation; Fierce Guardianship; Brain Freeze; Rhystic Study; Spire of Industry; Ancient Tomb; Flare of Duplication
+[ 112.7] P0 -> yield
+[ 112.8] P1 HAND: Pyroblast; Disrupting Shoal; Borne Upon a Wind; Geist of Saint Thalia; City of Brass; Thassa's Oracle
+[ 117.7] P1 REASON: Turn 1 mana: Bloodstained Mire already used as my land drop. Cracking it now (1 life) gives me an untapped Swamp or Mountain, which fetches Badlands or Blood Crypt. That lets me hold Pyroblast (R) on the opponent's turn 1 against a blue spell, and sets up Geist on turn 2 with City of Brass. Thinning the deck helps the draws for Ad Nauseam or Necropotence. No win this turn. Nothing to say to the table.
+[ 117.9] P1 -> #111.0 [Activate Bloodstained Mire]
+[ 119.3] P1: Pay 1 life? -> ok [Yes]
+[ 123.0] P0 -> yield
+[ 125.1] P1: Select a card from your library -> 0 [Badlands #107]
+[ 126.7] P1 -> yield
+[ 127.2] P2 HAND: Wooded Foothills; Badgermole Cub; Formidable Speaker; Volcanic Island; Flooded Strand; Carnivorous Cultivator
+[ 131.1] P2 -> #300.0 [Play land Wooded Foothills]
+[ 131.1] P2 HAND: Badgermole Cub; Formidable Speaker; Volcanic Island; Flooded Strand; Carnivorous Cultivator
+[ 132.7] P2 -> #300.0 [Activate Wooded Foothills]
+[ 134.3] P2: Pay 1 life? -> ok [Yes]
+[ 138.6] P0 -> nextturn
+[ 139.8] P1 -> yield
+[ 141.5] P2: Select a card from your library -> 4 [Tropical Island #292]
+[ 142.9] P2 -> #301.0 [Cast Rograkh, Son of Rohgahh [from Command]]
+[ 144.5] P1 -> yield
+[ 146.4] P2 -> nextturn
+[ 147.0] P3 HAND: Breeding Pool; Deadeye Navigator; Riptide Shapeshifter; Leech Bonder; Chrome Mox; Command Tower; Forbidden Orchard; Volatile Stormdrake
+[ 153.0] P3 -> #314.0 [Play land Breeding Pool]
+[ 154.0] P3: Do you want to pay 2 life? -> cancel [No]
+[ 154.0] P3 HAND: Deadeye Navigator; Riptide Shapeshifter; Leech Bonder; Chrome Mox; Command Tower; Forbidden Orchard; Volatile Stormdrake
+[ 155.2] P3 -> #318.0 [Cast Chrome Mox]
+[ 157.5] P1 -> yield
+[ 158.5] P1 -> yield
+[ 158.6] P3 HAND: Deadeye Navigator; Riptide Shapeshifter; Leech Bonder; Command Tower; Forbidden Orchard; Volatile Stormdrake
+[ 159.5] P3: Use triggered ability of Chrome Mox (318)? / Triggered by: Chrome Mox (318) -> ok [Yes]
+[ 160.6] P3: Chrome Mox (318) / Select a card from your hand -> #355 [Leech Bonder]
+[ 160.6] P3 HAND: Deadeye Navigator; Riptide Shapeshifter; Command Tower; Forbidden Orchard; Volatile Stormdrake
+[ 163.3] P3 REASON: Turn 1 (my first turn). Mana: Breeding Pool entered tapped (I declined 2 life), Chrome Mox imprinting Leech Bonder for blue, so Mox gives U. No win this turn. Line: turn 2 Command Tower (G) plus Mox (U) cast Kinnan, the Mox tap triggers Kinnan for one more mana, and Pool gives a fourth. Opponents RogSi and RogThras both have Rograkh out. Nothing to say to the table now.
+[ 163.5] P3 -> nextturn
+[ 167.6] P0 -> pass
+[ 167.8] P0 HAND: Pact of Negation; Fierce Guardianship; Brain Freeze; Rhystic Study; Spire of Industry; Ancient Tomb; Flare of Duplication; Vampiric Tutor
+[ 173.0] P0 REASON: T2: Sea (U/B) + Tomb (CC) = 3. Can't win. Line: Tomb, Rhystic Study. Hold Vampiric Tutor for later (Sol Ring/answer/win piece). Rhystic on stack: if countered, so be it — Pact not payable, Fierce needs commander.
+[ 173.1] P0 -> #3.0 [Play land Ancient Tomb] #70.0 [Rhystic Study] ok
+[ 181.4] P1 REASON: Blue Farm cast Rhystic Study on its turn 2, with Underground Sea and Ancient Tomb. This is a card-draw engine that taxes my spells and draws for them, and my hand is slow with few payoffs, so I cannot afford a long card race. Pyroblast mode one counters it on the stack, for R from Badlands, which untaps on my turn. The other option is letting it resolve and destroying it later with Pyroblast, but that lets it draw off my first spells. Not stopping Kinnan's Chrome Mox or Rog/Thras's Rograkh. Giving up: Pyroblast's later use on Kinnan. Their Kraum and Tymna are the commanders that matter, and Pyroblast does not stop Tymna. Will say nothing to the table now.
+[ 181.6] P1 -> #171.0 [Cast Pyroblast]
+[ 182.6] P1: P1 RogSi activated Pyroblast - Choose a mode -> 0 [Pyroblast: Counter target spell if it's blue.]
+[ 182.6] P1 HAND: Disrupting Shoal; Borne Upon a Wind; Geist of Saint Thalia; City of Brass; Thassa's Oracle
+[ 183.8] P1: Select target spell -> ok
+[ 184.8] P1: Pyroblast (171) - Counter target spell if it's blue. (Targeting: Rhystic Study (70)) / Pay Mana Cost: {R} -> ok [pay automatically using [Badlands#107]]
+[ 184.8] P0 HAND: Pact of Negation; Fierce Guardianship; Brain Freeze; Spire of Industry; Flare of Duplication; Vampiric Tutor
+[ 193.0] P0 REASON: Not Pacting the Pyroblast: at upkeep I'd have only Sea + Tomb (one U, 3 mana) — would lose. Rhystic gets countered. Silence.
+[ 193.2] P0 -> resolve
+[ 198.7] P0 -> nextturn
+[ 199.2] P1 HAND: Disrupting Shoal; Borne Upon a Wind; Geist of Saint Thalia; City of Brass; Thassa's Oracle; Daze
+[ 203.4] P1 REASON: My second turn, turn 2. Mana: Badlands (B or R) and City of Brass (any, pings me when tapped). Pyroblast countered Rhystic Study on their turn, so Badlands is untapped again. Plan: play City of Brass and cast Geist of Saint Thalia with City for U and Badlands for generic. Geist makes my noncreature spells cost 1 less and is a flyer, so it helps Borne Upon a Wind and Shoal later. No win this turn; the hand's win plan is still missing. Holding Daze: no Island in play, so it is not castable for free. Not holding a counter this turn, since Shoal needs UU. Nothing to say to the table.
+[ 203.6] P1 -> #117.0 [Play land City of Brass] #141.0 [Geist of Saint Thalia] #107.m1 [Badlands] ok
+[ 203.7] P1 HAND: Disrupting Shoal; Borne Upon a Wind; Thassa's Oracle; Daze
+[ 204.9] P1 -> resolve
+[ 206.3] P1 -> yield
+[ 206.8] P2 HAND: Badgermole Cub; Formidable Speaker; Volcanic Island; Flooded Strand; Carnivorous Cultivator; Pact of Negation
+[ 211.5] P2 -> #298.0 [Play land Volcanic Island]
+[ 211.5] P2 HAND: Badgermole Cub; Formidable Speaker; Flooded Strand; Carnivorous Cultivator; Pact of Negation
+[ 213.6] P2 -> #204.0 [Cast Badgermole Cub]
+[ 215.2] P2: Badgermole Cub - Creature 2 / 2 / Pay Mana Cost: {1}{G} -> ok [pay automatically using [Tropical Island#292, Volcanic Island#298]]
+[ 217.5] P1 -> yield
+[ 217.6] P2 HAND: Formidable Speaker; Flooded Strand; Carnivorous Cultivator; Pact of Negation
+[ 219.0] P2: Badgermole Cub (204) - When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 count… -> #298 [Volcanic Island]
+[ 221.3] P2 -> yield
+[ 221.8] P3 HAND: Deadeye Navigator; Riptide Shapeshifter; Command Tower; Forbidden Orchard; Volatile Stormdrake; Misty Rainforest
+[ 234.7] P3 REASON: Turn 2 (my second turn). Mana: Breeding Pool (U or G), Chrome Mox (U), Command Tower to play now (G or U). Total with Kinnan's trigger on the Mox: 4. Line: play Command Tower, cast Kinnan from Tower (G) and Pool (U), tap Mox for U with Kinnan's extra U, then Volatile Stormdrake for 1U exchanging with Badgermole Cub (mana creature, MV 2, I pay 2 energy and keep it). Cub gives mana to whoever taps it, so it helps my Kinnan engine and hurts RogThras. Not a win this turn. Threat: RogSi has Pyroblast and may counter blue spells. Opponents have Rograkh x2, Geist, Cub, animated Volcanic Island. I will not say anything to the table yet.
+[ 234.9] P3 -> #324.0 [Play land Command Tower]
+[ 234.9] P3 HAND: Deadeye Navigator; Riptide Shapeshifter; Forbidden Orchard; Volatile Stormdrake; Misty Rainforest
+[ 235.9] P3 -> #403.0 [Cast Kinnan, Bonder Prodigy [from Command]] #324.m0 [Command Tower] #314.m0 [Breeding Pool]
+[ 244.0] P3: Kinnan, Bonder Prodigy - Creature 2 / 2 / Pay Mana Cost: {G} -> cancel [do not pay]
+[ 249.3] P3 -> #403.0 [Cast Kinnan, Bonder Prodigy [from Command]] #314.m1 [Breeding Pool]
+[ 251.1] P3: Kinnan, Bonder Prodigy - Creature 2 / 2 / Pay Mana Cost: {U} -> #324.m0 [Command Tower]
+[ 256.0] P1 REASON: P3 Kinnan cast Kinnan, Bonder Prodigy on turn 2. It is the engine that makes mana and puts non-Human creatures in play from turn 3 onward, so it is the card I most need to stop. I have no open mana (Badlands and City are tapped). Disrupting Shoal can be cast for free by exiling a blue card with mana value X from hand. Daze has mana value 2 and is nearly dead for me, since I have no Island to return. So I exile Daze, set X to 2, and counter Kinnan. Cost: one Daze and one Shoal. The Oracle and Borne Upon a Wind stay, because they are my win and card flow. I will say nothing to the table, since they can only see me hold more cards.
+[ 256.2] P1 -> #129.1 [Cast Disrupting Shoal]
+[ 256.2] P1 HAND: Borne Upon a Wind; Thassa's Oracle; Daze
+[ 257.9] P1: Choose X for Disrupting Shoal -> 2
+[ 258.8] P1: Select target spell -> ok
+[ 259.9] P1: Disrupting Shoal (129) /  -  (You may exile a blue card with mana value X from your hand rather than pay this spell's mana cost.)  Counter target spell if its m… -> #123 [Daze]
+[ 265.3] P2 -> yield
+[ 266.3] P3: Kinnan, Bonder Prodigy: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked, … -> ok [Yes]
+[ 269.7] P3 REASON: Turn 2 result: I mis-tapped Breeding Pool for blue (m0) instead of green (m1), so Kinnan's GU cost had no green and the cast was cancelled and recast. Kinnan then got countered by RogSi's Disrupting Shoal (exiling Daze, X=2). Kinnan is back in the command zone with tax 2 now. RogSi has used Pyroblast and Daze/Shoal and has 2 cards in hand. I have no mana left this turn. Nothing to say to the table. Next turn I have Pool, Command Tower, Misty Rainforest to play, Forbidden Orchard in hand, Chrome Mox, so Kinnan costs 4 total. Plan turn 3: play Misty, fetch a land, aim for Kinnan with 4 mana (2 base plus 2 tax) using green from Pool, not blue.
+[ 269.8] P3 -> nextturn
+[ 290.0] P0 -> pass
+[ 290.2] P0 HAND: Pact of Negation; Fierce Guardianship; Brain Freeze; Spire of Industry; Flare of Duplication; Vampiric Tutor; Borne Upon a Wind
+[ 320.7] P0 REASON: T3: Sea U/B, Tomb CC, Spire C (no artifact -> no W/R). Can't cast a commander, can't win. Line: play Spire, hold Sea; Vampiric Tutor at P3's end step for Sol Ring so T4 = Kraum (enables Fierce), keeping natural draws.
+[ 320.7] P0 -> #82.0 [Play land Spire of Industry] yield
+[ 321.1] P1 HAND: Borne Upon a Wind; Thassa's Oracle
+[ 323.9] P1 -> pass
+[ 324.1] P1 HAND: Borne Upon a Wind; Thassa's Oracle; Final Fortune
+[ 330.9] P1 REASON: My turn 3 (my second turn). Drew Final Fortune. No land this turn. Mana: Badlands (B or R) and City of Brass (any colour, 1 damage each tap). Hand: Borne Upon a Wind, Thassa's Oracle, Final Fortune. Plan: hold BUaW for the opponent's end step, where Geist makes it cost {U} only, so it draws and lets me look for lands before my turn. Oracle needs UU, and I have only City for blue, so it is stuck. Final Fortune needs RR and gives me an extra turn, which I can't use without a win. No win this turn or next; the real win needs Ad Nauseam, Necro or Oracle with a library-emptying piece. Attack with Geist for 1 in the air, since Cub is no flyer. Nothing to say to the table yet.
+[ 331.0] P1 -> pass
+[ 332.6] P1: Select creatures to attack P2 RogThras or select player/card you wish to attack. -> p0 [BlueFarm] #141 [Geist of Saint Thalia] ok
+[ 332.7] P0 HAND: Pact of Negation; Fierce Guardianship; Brain Freeze; Flare of Duplication; Vampiric Tutor; Borne Upon a Wind
+[ 336.5] P0 -> yield
+[ 340.7] P1 -> pass
+[ 342.7] P1 -> #112.0 [Cast Borne Upon a Wind]
+[ 344.0] P1: Borne Upon a Wind (112) - You may cast spells this turn as though they had flash. P1 RogSi draws a card. / Pay Mana Cost: {U} -> ok [pay automatically using [City of Brass#117]]
+[ 344.1] P1 HAND: Thassa's Oracle; Final Fortune
+[ 345.0] P1 -> resolve
+[ 346.6] P2 -> yield
+[ 351.4] P0 -> pass
+[ 354.8] P0 -> yield
+[ 354.8] P1 HAND: Thassa's Oracle; Final Fortune; Verdant Catacombs
+[ 358.5] P1 -> #193.0 [Play land Verdant Catacombs]
+[ 358.6] P1 HAND: Thassa's Oracle; Final Fortune
+[ 361.2] P1 -> #193.0 [Activate Verdant Catacombs] ok
+[ 364.5] P0 -> yield
+[ 365.5] P1: Select a card from your library -> 1 [Underground Sea #189]
+[ 368.4] P1 REASON: Turn 3 wrap-up. Borne Upon a Wind drew Verdant Catacombs, which I played and cracked for Underground Sea, so I now have a blue source. Board: Badlands, City of Brass (tapped), Underground Sea (untapped), Geist and Rograkh. Hand: Thassa's Oracle and Final Fortune. Nothing castable this turn with two untapped lands. Next turn: Oracle needs UU from Sea plus City. No win line yet; my library needs Ad Nauseam or Necro with mana, and Oracle would need devotion above library size, which is far off. Opponents: Blue Farm has Spire of Industry and Ancient Tomb, Rog/Thras has Cub and Volcanic, and Kinnan was countered. Nothing to say to the table.
+[ 368.6] P1 -> yield
+[ 368.9] P2 HAND: Formidable Speaker; Flooded Strand; Carnivorous Cultivator; Pact of Negation; Chain of Vapor
+[ 376.7] P2 -> #235.0 [Play land Flooded Strand]
+[ 376.7] P2 HAND: Formidable Speaker; Carnivorous Cultivator; Pact of Negation; Chain of Vapor
+[ 378.4] P2 -> #235.0 [Activate Flooded Strand] ok
+[ 381.8] P0 -> yield
+[ 382.8] P1 -> yield
+[ 384.3] P2: Select a card from your library -> 1 [Island #246]
+[ 386.2] P2 -> #239.0 [Cast Formidable Speaker]
+[ 388.4] P2: Formidable Speaker - Creature 2 / 4 / Pay Mana Cost: {2}{G} -> #298.m0 [Volcanic Island] #246 [Island]
+[ 390.0] P2: Formidable Speaker - Creature 2 / 4 / Pay Mana Cost: {G} -> ok [pay automatically with your floating mana]
+[ 393.3] P0 -> yield
+[ 394.3] P1 -> yield
+[ 394.3] P2 HAND: Carnivorous Cultivator; Pact of Negation; Chain of Vapor
+[ 399.1] P2 -> pass
+[ 403.3] P0 -> yield
+[ 404.2] P1 -> yield
+[ 406.1] P2: Formidable Speaker (239) / Select 1 more card to discard. -> #212 [Carnivorous Cultivator]
+[ 406.2] P2 HAND: Pact of Negation; Chain of Vapor
+[ 408.1] P2: Select a card from your library -> 22 [Sowing Mycospawn]
+[ 408.1] P2 HAND: Pact of Negation; Chain of Vapor; Sowing Mycospawn
+[ 409.7] P2 -> yield
+[ 410.3] P3 HAND: Deadeye Navigator; Riptide Shapeshifter; Forbidden Orchard; Volatile Stormdrake; Misty Rainforest; Archdruid's Charm
+[ 422.4] P3 REASON: Turn 3 (my third turn). Mana: Breeding Pool (G or U), Command Tower (G or U), Chrome Mox (U), and Misty Rainforest, which I play now to fetch Tropical Island (untapped, G or U). That is 4 mana, exactly Kinnan's cost of GU plus 2 tax. Line: Misty to Tropical, then Kinnan paying Pool for G and Tropical or Tower for U, Mox kept for a later trigger. No win this turn; turn 5 I have roughly 6 mana with Forbidden Orchard. Threats: RogThras has Thrasios in the command zone, Speaker and Cub, and Sowing Mycospawn in hand, so its engine is coming. RogSi has 2 cards in hand, and Pyroblast and Shoal are used. Opponents may counter Kinnan. Before the cast I will pay by hand: Pool G (m1) first. Nothing to say to the table.
+[ 422.5] P3 -> #364.0 [Play land Misty Rainforest]
+[ 422.6] P3 HAND: Deadeye Navigator; Riptide Shapeshifter; Forbidden Orchard; Volatile Stormdrake; Archdruid's Charm
+[ 423.5] P3 -> #364.0 [Activate Misty Rainforest]
+[ 424.4] P3: Pay 1 life? -> ok [Yes]
+[ 429.1] P0 -> pass
+[ 430.1] P1 -> yield
+[ 431.7] P2 -> yield
+[ 433.3] P3: Select a card from your library -> 2 [Tropical Island #393]
+[ 435.0] P3 -> #403.0 [Cast Kinnan, Bonder Prodigy [from Command]] #314.m1 [Breeding Pool] #393.m0 [Tropical Island] #324.m0 [Command Tower] #318.m0 [Chrome Mox]
+[ 438.2] P0 -> pass
+[ 439.6] P1 -> yield
+[ 442.0] P2 -> yield
+[ 444.3] P3 REASON: Turn 3 result: Kinnan resolved (no counter), paid Pool G, Tropical U, Tower and Mox. I am tapped out and have no win this turn. Next turn: Forbidden Orchard as land drop gives 4 lands plus Mox and Kinnan trigger, so 6 mana, and Stormdrake in hand. Turn 7 is the first activation (7 mana). Opponents: RogSi has 2 cards in hand, RogThras has 3 with Sowing Mycospawn, and Thrasios is in the command zone. Nothing to say to the table.
+[ 444.5] P3 -> nextturn
+[ 453.9] P0 -> #92.0 [Cast Vampiric Tutor] #89.m1 [Underground Sea]
+[ 455.0] P1 -> yield
+[ 457.6] P2 -> yield
+[ 457.7] P0 HAND: Pact of Negation; Fierce Guardianship; Brain Freeze; Flare of Duplication; Borne Upon a Wind
+[ 461.4] P0: Select a card from your library -> 73 [Sol Ring]
+[ 467.6] P0 -> pass
+[ 467.8] P0 HAND: Pact of Negation; Fierce Guardianship; Brain Freeze; Flare of Duplication; Borne Upon a Wind; Sol Ring
+[ 475.8] P0 REASON: T4: Sea U/B, Tomb CC, Spire (any colour once Sol Ring is out), Sol Ring CC = 6, minus 1 for Ring. Can't win. Line: Sol Ring, Kraum (U Sea, R Spire), attack an open player. Kraum turns on free Fierce; Pact still not payable (only 1 U source + Spire = UU possible actually: Sea U + Spire U + Sol 2 + Tomb 2 = 3UU OK next upkeep!). So Pact becomes live from now.
+[ 475.8] P0 -> #81.0 [Cast Sol Ring] #3.m0 [Ancient Tomb]
+[ 477.5] P1 -> yield
+[ 479.8] P2 -> pass
+[ 479.9] P0 HAND: Pact of Negation; Fierce Guardianship; Brain Freeze; Flare of Duplication; Borne Upon a Wind
+[ 485.6] P0 -> #99.0 [Cast Kraum, Ludevic's Opus [from Command]] #81.m0 [Sol Ring] #89.m0 [Underground Sea] #82.m1 [Spire of Industry] r
+[ 489.4] P0: Kraum, Ludevic's Opus - Creature 4 / 4 / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[ 490.9] P1 -> yield
+[ 492.8] P2 -> pass
+[ 497.4] P0 -> pass
+[ 501.0] P0: Select creatures to attack P1 RogSi or select player/card you wish to attack. -> p3 [Kinnan] #99 [Kraum, Ludevic's Opus] ok
+[ 503.4] P2 -> yield
+[ 505.2] P1 -> pass
+[ 505.4] P1 HAND: Thassa's Oracle; Final Fortune; Fellwar Stone
+[ 518.5] P1 REASON: My turn 4 (game turn 4). No land this turn; I drew Fellwar Stone. Mana by colour: Badlands (B or R), City of Brass (any), Underground Sea (U or B). Geist makes Fellwar Stone cost {1}, so I cast it with Badlands. Then Stone plus City and Sea give three mana for Silas Renn (1UB) from the command zone, a deathtouch 2/2 blocker. I hold Thassa's Oracle: it needs UU now, and it is a dead card without Consultation, Tainted Pact or Breach. Win this turn? No. Blue Farm now has Kraum 4/4 flying haste, which hit Kinnan. Their Sol Ring and Vampiric Tutor show they are digging. My win is still missing, so this is development. Nothing to say to the table.
+[ 518.7] P1 -> #131.0 [Cast Fellwar Stone] #107.m0 [Badlands] ok
+[ 520.4] P2 -> yield
+[ 524.0] P0 -> pass
+[ 524.1] P1 HAND: Thassa's Oracle; Final Fortune
+[ 525.9] P1 -> #200.0 [Cast Silas Renn, Seeker Adept [from Command]]
+[ 526.9] P1: Silas Renn, Seeker Adept - Creature 2 / 2 / Pay Mana Cost: {1}{U}{B} -> ok [pay automatically using [Fellwar Stone#131, Underground Sea#189, City of Brass#1…]
+[ 528.6] P2 -> yield
+[ 532.1] P0 -> resolve
+[ 536.8] P1 REASON: Mistake to record: Kraum triggers when I cast my second spell each turn. Casting Fellwar Stone and Silas both made Blue Farm draw a card. I had counted only the Stone. Kraum is now tapped from its attack on Kinnan, so it can't block this turn. Attack with Geist, flying, for 1 to Blue Farm, since no flyer can block. Hold Oracle. Nothing to say to the table.
+[ 536.9] P1 -> pass
+[ 538.3] P1: Select creatures to attack P2 RogThras or select player/card you wish to attack. -> p0 [BlueFarm] #141 [Geist of Saint Thalia] ok
+[ 540.7] P2 -> pass
+[ 540.9] P2 HAND: Pact of Negation; Chain of Vapor; Sowing Mycospawn; Borne Upon a Wind
+[ 554.3] P2 REASON: All opponents tapped out. Plan: Mycospawn (fetch Gaea's Cradle), tap Cradle for ~5, Speaker untaps it, then Thrasios + activation to dig. Nothing to say to table.
+[ 554.5] P2 -> #281.0 [Cast Sowing Mycospawn]
+[ 556.2] P2: Choose optional costs [Optional Costs] (for Sowing Mycospawn #281 (Hand)) -> none
+[ 557.7] P2: Sowing Mycospawn - Creature 3 / 3 / Pay Mana Cost: {3}{G} -> ok [pay automatically using [Tropical Island#292, Island#246, Volcanic Island#298]]
+[ 557.7] P2 HAND: Pact of Negation; Chain of Vapor; Borne Upon a Wind
+[ 559.1] P2 -> pass
+[ 559.2] P0 HAND: Pact of Negation; Fierce Guardianship; Brain Freeze; Flare of Duplication; Borne Upon a Wind; Flooded Strand
+[ 565.0] P0 -> pass
+[ 567.7] P2: Select a card from your library -> 10 [Gaea's Cradle #240]
+[ 570.2] P2 -> pass
+[ 574.3] P0 -> pass
+[ 581.4] P2 -> #240.m0 [Gaea's Cradle]
+[ 584.3] P2 -> #239.0 [Activate Formidable Speaker]
+[ 586.6] P2: Formidable Speaker (239) - {1}, {T}: Untap another target permanent. / Select another target permanent. -> #298 [Volcanic Island]
+[ 588.2] P2: Formidable Speaker (239) - {1}, {T}: Untap another target permanent. / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[ 591.8] P2 -> #303.0 [Cast Thrasios, Triton Hero [from Command]]
+[ 593.2] P2: Thrasios, Triton Hero - Creature 1 / 3 / Pay Mana Cost: {U}{G} -> ok [pay automatically using [Volcanic Island#298]]
+[ 595.0] P2 -> pass
+[ 600.1] P0 -> pass
+[ 601.6] P2 -> pass
+[ 601.7] P0 HAND: Pact of Negation; Fierce Guardianship; Brain Freeze; Flare of Duplication; Borne Upon a Wind; Flooded Strand; Verdant Catacombs
+[ 605.3] P0 -> pass
+[ 607.1] P2 -> #303.0 [Activate Thrasios, Triton Hero]
+[ 608.3] P2: Thrasios, Triton Hero (303) - {4}: Scry 1, then reveal the top card of your library. If it's a land card, put it onto the battlefield tapped. Otherwise, draw a … -> ok [pay automatically with your floating mana]
+[ 610.6] P2: Enduring Vitality (228) / Put Enduring Vitality on the top or bottom of your library? -> ok [Top]
+[ 610.6] P2 HAND: Pact of Negation; Chain of Vapor; Borne Upon a Wind; Enduring Vitality
+[ 613.1] P2 -> yield
+[ 624.7] P3 -> pass
+[ 624.9] P3 HAND: Deadeye Navigator; Riptide Shapeshifter; Forbidden Orchard; Volatile Stormdrake; Archdruid's Charm; Rejuvenating Springs
+[ 628.9] P3 REASON: Turn 4 (my fourth turn). Kraum hit me for 4 (35 life), and I was not asked to block. Mana: Breeding Pool, Command Tower, Tropical Island, Rejuvenating Springs (untapped, since I face two opponents), Chrome Mox plus Kinnan's trigger on it, so 6 mana. No win this turn. Plan: Volatile Stormdrake for 1U exchanging with Thrasios, Triton Hero (MV 2; I gain 4 energy and pay 2 to keep it), then activate Thrasios for 4 to draw. Thrasios is RogThras's engine with Cradle, so stealing it is the strongest answer; Archdruid's Charm (GGG) can kill it later if the Stormdrake is countered. Opponents: RogThras has 4 cards in hand, RogSi 2, BlueFarm 7 with Kraum and Tymna in command. Threat: Kraum is a 4/4 flying haste attacker. Nothing to say to the table yet.
+[ 629.0] P3 -> #377.0 [Play land Rejuvenating Springs]
+[ 629.1] P3 HAND: Deadeye Navigator; Riptide Shapeshifter; Forbidden Orchard; Volatile Stormdrake; Archdruid's Charm
+[ 630.5] P3 -> #396.0 [Cast Volatile Stormdrake] #393.m0 [Tropical Island] #324.m0 [Command Tower]
+[ 635.5] P0 -> pass
+[ 649.1] P2 REASON: Not using Pact on Stormdrake: keeping it for BlueFarm's likely win turn (they tutored with Vampiric, hold 7 cards). Drake swap is tolerable.
+[ 649.3] P2 -> pass
+[ 649.4] P3 HAND: Deadeye Navigator; Riptide Shapeshifter; Forbidden Orchard; Archdruid's Charm
+[ 651.0] P3: Volatile Stormdrake (396) - When Volatile Stormdrake enters, exchange control of Volatile Stormdrake and target creature an opponent controls. If you do, you ge… -> #303 [Thrasios, Triton Hero]
+[ 652.0] P3 -> pass
+[ 653.0] P3: Do you want to spend 2 Energy counter? -> ok [Yes]
+[ 655.9] P3 -> #303.0 [Activate Thrasios, Triton Hero]
+[ 657.7] P3: Thrasios, Triton Hero (303) - {4}: Scry 1, then reveal the top card of your library. If it's a land card, put it onto the battlefield tapped. Otherwise, draw a … -> cancel [do not pay]
+[ 659.2] P3 -> #318.m0 [Chrome Mox]
+[ 661.2] P3 -> #303.0 [Activate Thrasios, Triton Hero] ok
+[ 663.6] P3: Spellskite (385) / Put Spellskite on the top or bottom of your library? -> cancel [Bottom]
+[ 663.6] P3 HAND: Deadeye Navigator; Riptide Shapeshifter; Forbidden Orchard; Archdruid's Charm; Into the Flood Maw
+[ 668.4] P3 REASON: Turn 4 result: Stormdrake exchanged for Thrasios (paid 2 of 4 energy, so I kept it). Thrasios activation drew Into the Flood Maw; I bottomed Spellskite. I am tapped out. Stormdrake now belongs to RogThras (3/2 flyer, hexproof from activated and triggered abilities). Board: me Kinnan 2/2, Thrasios 1/3, Chrome Mox, four lands. Opponents: BlueFarm has Kraum 4/4 flyer haste, Sol Ring, Tymna in the command zone, 7 cards. RogSi has Geist, Silas Renn and Rograkh, 2 cards. RogThras has Cradle, Speaker, Cub, Mycospawn, Rograkh, Stormdrake, 4 cards. Next turn: 5 mana from lands plus Mox trigger, so Thrasios activation plus Into the Flood Maw if needed, or Archdruid's Charm (GGG) on Thrasios or Kinnan. Nothing to say to the table.
+[ 668.6] P3 -> nextturn
+[ 673.5] P0 -> pass
+[ 673.7] P0 HAND: Pact of Negation; Fierce Guardianship; Brain Freeze; Flare of Duplication; Borne Upon a Wind; Flooded Strand; Verdant Catacombs; Cavern of Souls
+[ 688.8] P0 REASON: T5: Sea U/B, Tomb CC, Spire any, Sol CC + Strand->Tundra W/U = 7. Can't win (hand: Pact, Fierce, Brain Freeze, Flare, Borne, lands). Line: Tymna, Borne to draw, Kraum hits Kinnan, Tymna draw. Hold Pact+Fierce for Kinnan/RogThras/RogSi win attempts.
+[ 688.8] P0 -> #31.0 [Play land Flooded Strand]
+[ 688.8] P0 HAND: Pact of Negation; Fierce Guardianship; Brain Freeze; Flare of Duplication; Borne Upon a Wind; Verdant Catacombs; Cavern of Souls
+[ 692.1] P0 -> #31.0 [Activate Flooded Strand]
+[ 695.4] P0: Pay 1 life? -> ok [Yes]
+[ 700.1] P0: Select a card from your library -> 2 [Tundra #88] #101.0 [Tymna the Weaver] #89.m1 [Underground Sea] #88.m0 #81.m0 [Sol Ring]
+[ 702.7] P2 -> pass
+[ 706.8] P0 -> #10.0 [Cast Borne Upon a Wind] #82.m1 [Spire of Industry] u
+[ 710.3] P0: Borne Upon a Wind (10) - You may cast spells this turn as though they had flash. P0 BlueFarm draws a card. / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[ 711.9] P2 -> pass
+[ 712.0] P0 HAND: Pact of Negation; Fierce Guardianship; Brain Freeze; Flare of Duplication; Verdant Catacombs; Cavern of Souls; Wishclaw Talisman
+[ 715.4] P0 -> pass
+[ 718.8] P0: Select creatures to attack P1 RogSi or select player/card you wish to attack. -> p3 [Kinnan] #99 [Kraum, Ludevic's Opus] ok
+[ 722.7] P0: Pay 1 life? -> ok [Yes]
+[ 722.7] P0 HAND: Pact of Negation; Fierce Guardianship; Brain Freeze; Flare of Duplication; Verdant Catacombs; Cavern of Souls; Wishclaw Talisman; Mana Vault
+[ 731.6] P0 -> #49.0 [Cast Mana Vault] #3.m0 [Ancient Tomb]
+[ 734.2] P2 -> pass
+[ 739.8] P1 -> pass
+[ 740.0] P1 HAND: Thassa's Oracle; Final Fortune; Imperial Seal
+[ 766.8] P1 REASON: Turn 5 (my third turn). Mana: Badlands, City, Underground Sea, Fellwar Stone (three colours). Hand: Thassa's Oracle, Final Fortune, Imperial Seal. Board changed a lot: Kinnan's Volatile Stormdrake stole Thrasios, and Rog-Thras now has Gaea's Cradle with five creatures. Blue Farm has Mana Vault, Sol Ring, Tymna and Kraum, and seven cards in hand. The fast threat is Rog-Thras's Cradle plus Thrasios under Kinnan. WIN LINE: Demonic Consultation (Geist makes it cost {B}) naming a card not in my library, such as Thassa's Oracle, which is in my hand. That empties the library into my hand. Then cast Oracle (UU) so its ETB trigger reads X ≥ 0 and wins. That needs 3 mana: B plus UU. Today: Imperial Seal (B) tutors Demonic Consultation to the top, so I draw it next turn. I hold Oracle in hand until the win turn so that Stormdrake and steal effects cannot hit it. Mana: Seal paid with Underground Sea (B), keeping Badlands, City and Stone up. Not winning this turn. What stops a faster opponent: nothing held, except counters I do not have. Blue Farm's hand is 7 and can counter Consultation or Oracle, and Rog-Thras has Fierce Guardianship. Nothing to say to the table yet.
+[ 767.0] P1 -> #146.0 [Cast Imperial Seal] #189.m1 [Underground Sea] ok
+[ 769.3] P2 -> pass
+[ 769.3] P0 HAND: Pact of Negation; Fierce Guardianship; Brain Freeze; Flare of Duplication; Verdant Catacombs; Cavern of Souls; Wishclaw Talisman
+[ 773.5] P0 -> pass
+[ 773.5] P1 HAND: Thassa's Oracle; Final Fortune
+[ 776.3] P1: Select a card from your library -> 19 [Demonic Consultation]
+[ 779.4] P1 -> pass
+[ 780.5] P1: Select creatures to attack P2 RogThras or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 781.6] P1 -> yield
+[ 785.6] P2 -> pass
+[ 785.7] P2 HAND: Pact of Negation; Chain of Vapor; Borne Upon a Wind; Enduring Vitality; Verdant Catacombs
+[ 812.0] P2 REASON: Plan: Catacombs->Breeding Pool, cast Enduring Vitality (more mana, Cradle 7), Speaker untap Cradle, Chain of Vapor on Thrasios (owner me, back to command zone), recast Thrasios and dig with remaining mana. Opponents mostly tapped out, I keep Pact for emergency (payable via Cradle).
+[ 812.2] P2 -> #296.0 [Play land Verdant Catacombs]
+[ 812.3] P2 HAND: Pact of Negation; Chain of Vapor; Borne Upon a Wind; Enduring Vitality
+[ 814.1] P2 -> #296.0 [Activate Verdant Catacombs] ok
+[ 815.7] P1 -> yield
+[ 820.4] P2: Select a card from your library -> 1 [Dryad Arbor #224]
+[ 822.5] P2 -> #228.0 [Cast Enduring Vitality]
+[ 824.9] P2: Enduring Vitality - Creature 3 / 3 / Pay Mana Cost: {1}{G}{G} -> ok [pay automatically using [Tropical Island#292, Volcanic Island#298]]
+[ 829.5] P0 -> pass
+[ 830.6] P1 -> yield
+[ 830.6] P2 HAND: Pact of Negation; Chain of Vapor; Borne Upon a Wind
+[ 833.5] P2 -> #214.0 [Cast Chain of Vapor]
+[ 833.7] P2 HAND: Pact of Negation; Borne Upon a Wind
+[ 835.4] P2: Chain of Vapor (214) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may … -> #303 [Thrasios, Triton Hero]
+[ 837.0] P2: Chain of Vapor (214) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may … -> ok [pay automatically using [Island#246]]
+[ 838.7] P2 -> pass
+[ 846.3] P0 -> pass
+[ 847.7] P1 -> yield
+[ 849.4] P2 -> pass
+[ 849.5] P0 HAND: Pact of Negation; Fierce Guardianship; Brain Freeze; Flare of Duplication; Verdant Catacombs; Cavern of Souls; Wishclaw Talisman; Hexing Squelcher
+[ 853.0] P0 -> pass
+[ 855.8] P2: Apply replacement effect of Commander Effect? / If a commander would be put into its owner's hand or library from anywhere, its owner may put it into the comman… -> cancel [No]
+[ 871.2] P3 REASON: RogThras cast Chain of Vapor on my Thrasios. Thrasios returns to RogThras's hand, and I may sacrifice a land to copy the spell. My choice: sacrifice Tropical Island and copy the spell onto Volatile Stormdrake. Stormdrake is owned by me, so it returns to my hand, and I can recast it for 1U to steal their best creature (Enduring Vitality or Speaker) with 4 energy. The cost is one land and 4 mana for the turn. If RogThras copies it onto my Kinnan, I will have to recast Kinnan. Chain of Vapor is an instant, so it can be countered, but nothing is open for me to hold. Say nothing to the table.
+[ 871.3] P3: Chain of Vapor (214) / Select land to sacrifice (1 left) -> #393 [Tropical Island]
+[ 872.8] P3: Chain of Vapor (407) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may … -> #396 [Volatile Stormdrake]
+[ 872.8] P2 HAND: Pact of Negation; Borne Upon a Wind; Thrasios, Triton Hero
+[ 880.4] P2 -> #396.m0 [Volatile Stormdrake]
+[ 882.1] P2: Select Mana to Produce -> u
+[ 884.1] P2 -> pass
+[ 887.6] P0 -> pass
+[ 888.6] P1 -> yield
+[ 895.3] P2: Chain of Vapor (407) / Select land to sacrifice (1 left) -> cancel
+[ 897.3] P2 -> #303.0 [Cast Thrasios, Triton Hero]
+[ 899.5] P2: Thrasios, Triton Hero - Creature 1 / 3 / Pay Mana Cost: {U}{G} -> ok [pay automatically with your floating mana]
+[ 943.1] P0 REASON: Thrasios recast by RogThras: not countering. Pact would cost 5 of my 11 mana next turn, when I plan Squelcher + Wishclaw -> Intuition (Breach/LED/Sevinne's) with Brain Freeze in hand = win. Thrasios activations are value, not a certain win; Fierce stays for a noncreature payoff. Silence at table: don't draw attention to my turn.
+[ 943.1] P0 -> pass
+[ 944.1] P1 -> yield
+[ 944.2] P2 HAND: Pact of Negation; Borne Upon a Wind
+[ 947.8] P2 -> #240.m0 [Gaea's Cradle]
+[ 949.9] P2 -> #239.0 [Activate Formidable Speaker] #240 [Gaea's Cradle] ok
+[ 952.8] P1 -> yield
+[ 955.8] P2 -> #240.m0 [Gaea's Cradle]
+[ 958.5] P2 -> #303.0 [Activate Thrasios, Triton Hero] ok
+[ 960.8] P1 -> yield
+[ 964.1] P2: Springheart Nantuko (283) / Put Springheart Nantuko on the top or bottom of your library? -> cancel [Bottom]
+[ 964.1] P2 HAND: Pact of Negation; Borne Upon a Wind; Mox Diamond
+[ 966.0] P2 -> #303.0 [Activate Thrasios, Triton Hero] ok
+[ 967.1] P1 -> yield
+[ 969.4] P2: Sol Ring (280) / Put Sol Ring on the top or bottom of your library? -> cancel [Bottom]
+[ 969.4] P2 HAND: Pact of Negation; Borne Upon a Wind; Mox Diamond; Cloud of Faeries
+[ 974.8] P2 -> #303.0 [Activate Thrasios, Triton Hero] ok
+[ 975.9] P1 -> yield
+[ 978.6] P2: Misty Rainforest (259) / Put Misty Rainforest on the top or bottom of your library? -> cancel [Bottom]
+[ 978.7] P2 HAND: Pact of Negation; Borne Upon a Wind; Mox Diamond; Cloud of Faeries; Wild Growth
+[ 982.6] P2 -> #218.0 [Cast Cloud of Faeries]
+[ 985.1] P2: Cloud of Faeries - Creature 1 / 1 / Pay Mana Cost: {1}{U} -> ok [pay automatically using [Rograkh, Son of Rohgahh#301]]
+[ 990.2] P0 -> pass
+[ 991.1] P1 -> yield
+[ 991.2] P2 HAND: Pact of Negation; Borne Upon a Wind; Mox Diamond; Wild Growth
+[ 993.1] P2 -> pass
+[ 994.2] P1 -> yield
+[ 995.8] P2: Cloud of Faeries (218) / Select up to two lands to untap -> #240 [Gaea's Cradle] #298 [Volcanic Island] ok
+[ 998.8] P2 -> #299.0 [Cast Wild Growth]
+[ 998.9] P2 HAND: Pact of Negation; Borne Upon a Wind; Mox Diamond
+[1000.7] P2: Wild Growth (299) - Wild Growth / Select target land -> #240 [Gaea's Cradle]
+[1002.5] P2: Wild Growth (299) - Attach Wild Growth (299) to Gaea's Cradle (240). / Pay Mana Cost: {G} -> ok [pay automatically with your floating mana]
+[1006.2] P0 -> pass
+[1007.5] P1 -> yield
+[1010.8] P2 -> #240.m0 [Gaea's Cradle]
+[1012.7] P2 -> #303.0 [Activate Thrasios, Triton Hero] ok
+[1013.7] P1 -> yield
+[1017.8] P2: Pia, Aether Ascetic (268) / Put Pia, Aether Ascetic on the top or bottom of your library? -> cancel [Bottom]
+[1017.9] P2 HAND: Pact of Negation; Borne Upon a Wind; Mox Diamond; Step Through
+[1053.5] P2 REASON: Wizardcycle Step Through for Breezecaller: Cradle 10 untapped repeatedly via land bounces gives ~30+ mana for many Thrasios digs, with only one counterable spell. Hold Pact for a counter on Breezecaller.
+[1053.7] P2 -> #285.1 [Activate Step Through] ok
+[1054.9] P1 -> yield
+[1054.9] P2 HAND: Pact of Negation; Borne Upon a Wind; Mox Diamond
+[1057.7] P2: Select a card from your library -> 1 [Oboro Breezecaller #265]
+[1057.7] P2 HAND: Pact of Negation; Borne Upon a Wind; Mox Diamond; Oboro Breezecaller
+[1060.8] P2 -> #265.0 [Cast Oboro Breezecaller]
+[1064.3] P2: Oboro Breezecaller - Creature 1 / 1 / Pay Mana Cost: {1}{U} -> #298.m0 [Volcanic Island]
+[1066.0] P2: Oboro Breezecaller - Creature 1 / 1 / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[1084.2] TALK P0 BlueFarm opens a conversation (P2's turn 5, Main phase, precombat, Oboro Breezecaller on the stack).
+[1084.2] TALK P0 BlueFarm: "Breezecaller + Cradle for 11 + Thrasios is the win right now. P1, P3: can either of you counter a creature (Red Elemental Blast, Force, Trap)? Say so now, otherwise I have to spend mine."
+[1084.2] P2 HAND: Pact of Negation; Borne Upon a Wind; Mox Diamond
+[1084.2] P3 HAND: Deadeye Navigator; Riptide Shapeshifter; Forbidden Orchard; Archdruid's Charm; Into the Flood Maw; Volatile Stormdrake
+[1088.0] TALK P1 RogSi: "I have no counter in hand, only Thassa's Oracle and Final Fortune. P3, can you answer the Breezecaller? I'm stuck until my next turn."
+[1091.6] TALK P3 Kinnan: "P3 here: I am tapped out, so I cannot answer the Breezecaller. Whoever can, act now. My Into the Flood Maw is my only answer and I need one blue mana for it."
+[1095.3] TALK The conversation ends (nobody has more to say). P0 now has to decide.
+[1102.6] P0 REASON: Pact of Negation on Oboro Breezecaller: with Cradle (11 with Wild Growth), 4 bounceable lands and Thrasios it is effectively RogThras's win now. P1 and P3 both said they can't answer; I'm the last who can. Upkeep payment 3UU is covered (Sea U, Tundra U, Vault 3 untapped; plus Sol/Tomb/Spire). Fierce stays to protect Pact from a counter-war. Costs me tempo on my win turn but losing now is worse.
+[1102.7] P0 -> #63.0 [Cast Pact of Negation]
+[1102.8] P0 HAND: Fierce Guardianship; Brain Freeze; Flare of Duplication; Verdant Catacombs; Cavern of Souls; Wishclaw Talisman; Hexing Squelcher
+[1106.5] P0: Select target spell -> ok
+[1110.3] P2 REASON: Countering BlueFarm's Pact with my Pact so Breezecaller resolves; I can pay 3UU next upkeep with Cradle.
+[1111.6] P1 -> yield
+[1113.4] P2 -> #267.0 [Cast Pact of Negation]
+[1113.5] P2 HAND: Borne Upon a Wind; Mox Diamond
+[1115.2] P2: Select target spell -> ok
+[1123.1] P0 -> #28.1 [Cast Fierce Guardianship]
+[1123.3] P0 HAND: Brain Freeze; Flare of Duplication; Verdant Catacombs; Cavern of Souls; Wishclaw Talisman; Hexing Squelcher
+[1127.1] P0: Select target noncreature spell -> ok
+[1128.7] P1 -> yield
+[1132.8] P2 -> pass
+[1142.7] P2 -> #303.0 [Activate Thrasios, Triton Hero] ok
+[1150.2] P0 -> pass
+[1151.3] P1 -> yield
+[1155.3] P2: Candelabra of Tawnos (211) / Put Candelabra of Tawnos on the top or bottom of your library? -> ok [Top]
+[1155.3] P2 HAND: Borne Upon a Wind; Mox Diamond; Candelabra of Tawnos
+[1159.0] P2 -> pass
+[1163.4] P0 -> pass
+[1168.8] P2 -> #211.0 [Cast Candelabra of Tawnos]
+[1170.8] P2: Candelabra of Tawnos / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[1173.0] P1 -> yield
+[1173.1] P2 HAND: Borne Upon a Wind; Mox Diamond
+[1178.2] P2 -> #204.m0 [Badgermole Cub]
+[1180.6] P2: Select Mana to Produce -> u
+[1183.0] P2 -> #211.0 [Activate Candelabra of Tawnos]
+[1184.7] P2: Choose X for Candelabra of Tawnos -> 2
+[1186.8] P2: Candelabra of Tawnos (211) - {X}, {T}: Untap X target lands. / Select X target lands / (2 more can be targeted) -> #240 [Gaea's Cradle] #298 [Volcanic Island] ok
+[1188.0] P1 -> yield
+[1190.3] P2 -> #240.m0 [Gaea's Cradle]
+[1192.4] P2 -> #303.0 [Activate Thrasios, Triton Hero] ok
+[1193.6] P1 -> yield
+[1195.3] P2: Ragavan, Nimble Pilferer (270) / Put Ragavan, Nimble Pilferer on the top or bottom of your library? -> cancel [Bottom]
+[1195.4] P2 HAND: Borne Upon a Wind; Mox Diamond; Samut, Hazoret's Champion
+[1200.2] P2 -> #273.0 [Cast Samut, Hazoret's Champion]
+[1202.3] P2: Samut, Hazoret's Champion - Creature 2 / 2 / Pay Mana Cost: {1}{R} -> #298.m1 [Volcanic Island]
+[1204.6] P2: Samut, Hazoret's Champion - Creature 2 / 2 / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[1205.7] P1 -> yield
+[1205.8] P2 HAND: Borne Upon a Wind; Mox Diamond
+[1209.4] P2 -> #303.0 [Activate Thrasios, Triton Hero] ok
+[1211.9] P1 -> yield
+[1215.0] P2: Faerie Mastermind (231) / Put Faerie Mastermind on the top or bottom of your library? -> cancel [Bottom]
+[1215.1] P2 HAND: Borne Upon a Wind; Mox Diamond; Force of Will
+[1224.7] P2 -> #303.0 [Activate Thrasios, Triton Hero]
+[1226.5] P2: Thrasios, Triton Hero (303) - {4}: Scry 1, then reveal the top card of your library. If it's a land card, put it onto the battlefield tapped. Otherwise, draw a … -> ok [pay automatically using [Cloud of Faeries#218]]
+[1227.6] P1 -> yield
+[1230.3] P2: Deserted Temple (223) / Put Deserted Temple on the top or bottom of your library? -> cancel [Bottom]
+[1233.5] P2 -> #303.0 [Activate Thrasios, Triton Hero] ok
+[1234.7] P1 -> yield
+[1236.4] P2: Elvish Spirit Guide (226) / Put Elvish Spirit Guide on the top or bottom of your library? -> cancel [Bottom]
+[1236.5] P2 HAND: Borne Upon a Wind; Mox Diamond; Force of Will; Training Grounds
+[1240.2] P2 -> #291.0 [Cast Training Grounds]
+[1242.1] P2: Training Grounds / Pay Mana Cost: {U} -> ok [pay automatically using [Sowing Mycospawn#281]]
+[1243.2] P1 -> yield
+[1243.3] P2 HAND: Borne Upon a Wind; Mox Diamond; Force of Will
+[1245.4] P2 -> #303.0 [Activate Thrasios, Triton Hero]
+[1247.1] P2: Thrasios, Triton Hero (303) - {4}: Scry 1, then reveal the top card of your library. If it's a land card, put it onto the battlefield tapped. Otherwise, draw a … -> ok [pay automatically with your floating mana]
+[1248.2] P1 -> yield
+[1251.1] P2: Birds of Paradise (206) / Put Birds of Paradise on the top or bottom of your library? -> cancel [Bottom]
+[1251.1] P2 HAND: Borne Upon a Wind; Mox Diamond; Force of Will; Llanowar Elves
+[1254.9] P2 -> #303.0 [Activate Thrasios, Triton Hero]
+[1256.7] P2: Thrasios, Triton Hero (303) - {4}: Scry 1, then reveal the top card of your library. If it's a land card, put it onto the battlefield tapped. Otherwise, draw a … -> ok [pay automatically using [Enduring Vitality#228]]
+[1258.7] P1 -> yield
+[1260.9] P2: Flusterstorm (236) / Put Flusterstorm on the top or bottom of your library? -> ok [Top]
+[1260.9] P2 HAND: Borne Upon a Wind; Mox Diamond; Force of Will; Llanowar Elves; Flusterstorm
+[1266.6] P2 -> yield
+[1282.6] P3 -> pass
+[1282.8] P3 HAND: Deadeye Navigator; Riptide Shapeshifter; Forbidden Orchard; Archdruid's Charm; Into the Flood Maw; Volatile Stormdrake; Tarnished Citadel
+[1285.4] P3 -> #392.0 [Play land Tarnished Citadel]
+[1285.4] P3 HAND: Deadeye Navigator; Riptide Shapeshifter; Forbidden Orchard; Archdruid's Charm; Into the Flood Maw; Volatile Stormdrake
+[1289.2] P3 -> #306.0 [Cast Archdruid's Charm] #314.m1 [Breeding Pool] #324.m0 [Command Tower] #377.m0 [Rejuvenating Springs]
+[1289.4] P3 !! This decision needs numbers, not '#314.m1'. Dropped the rest of your sequence: #324.m0 #377.m0
+[1290.4] P3: P3 Kinnan activated Archdruid's Charm - Choose a mode -> 1 [Archdruid's Charm: Put a +1/+1 counter on target creature you control. Then that…]
+[1290.4] P3 HAND: Deadeye Navigator; Riptide Shapeshifter; Forbidden Orchard; Into the Flood Maw; Volatile Stormdrake
+[1291.3] P3: Archdruid's Charm (306) - Put a +1/+1 counter on target creature you control. Then that creature deals damage equal to its power to target creature you don't co… -> #403 [Kinnan, Bonder Prodigy]
+[1293.4] P3: Archdruid's Charm (306) - Choose one — / • Search your library for a creature or land card and reveal it. Put it onto the battlefield tapped if it's a land card… -> #303 [Thrasios, Triton Hero]
+[1294.7] P3: Archdruid's Charm (306) - Put a +1/+1 counter on Kinnan, Bonder Prodigy (403). Then Kinnan, Bonder Prodigy (403) deals damage equal to its power to Thrasios, Tr… -> ok [pay automatically using [Command Tower#324, Rejuvenating Springs#377, Breeding P…]
+[1426.4] P0 -> pass
+[1428.9] P1 -> yield
+[1439.4] P2 REASON: Not countering Archdruid's Charm (kills Thrasios): Thrasios returns to command zone and costs only 4 next turn with Cradle; keep FoW/Flusterstorm for real threats. In response, tap Thrasios for mana and activate it once more to dig.
+[1439.6] P2 -> #303.0 [Thrasios, Triton Hero]
+[1441.6] P2: Thrasios, Triton Hero (303) - {4}: Scry 1, then reveal the top card of your library. If it's a land card, put it onto the battlefield tapped. Otherwise, draw a … -> #303 [Thrasios, Triton Hero]
+[1443.3] P2: Select Mana to Produce -> u
+[1445.4] P2: Thrasios, Triton Hero (303) - {4}: Scry 1, then reveal the top card of your library. If it's a land card, put it onto the battlefield tapped. Otherwise, draw a … -> ok [pay automatically with your floating mana]
+[1447.1] P3 -> pass
+[1451.5] P0 -> pass
+[1452.6] P1 -> yield
+[1455.9] P2: Kinnan, Bonder Prodigy (247) / Put Kinnan, Bonder Prodigy on the top or bottom of your library? -> ok [Top]
+[1457.5] P3 -> pass
+[1461.1] P0 -> pass
+[1461.1] P2 HAND: Borne Upon a Wind; Mox Diamond; Force of Will; Llanowar Elves; Flusterstorm; Kinnan, Bonder Prodigy
+[1463.4] P2 -> pass
+[1465.8] P2: Thrasios, Triton Hero: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked, i… -> ok [Yes]
+[1468.4] P3 -> #396.0 [Cast Volatile Stormdrake] #318.m0 [Chrome Mox]
+[1470.0] P3: Volatile Stormdrake - Creature 3 / 2 / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[1470.0] P3 HAND: Deadeye Navigator; Riptide Shapeshifter; Forbidden Orchard; Into the Flood Maw
+[1471.1] P3 -> pass
+[1472.9] P1 -> yield
+[1478.3] P2 -> pass
+[1479.4] P3 -> pass
+[1481.1] P2 -> pass
+[1483.3] P3: Volatile Stormdrake (396) - When Volatile Stormdrake enters, exchange control of Volatile Stormdrake and target creature an opponent controls. If you do, you ge… -> #228 [Enduring Vitality]
+[1484.3] P3 -> pass
+[1485.4] P1 -> yield
+[1486.4] P3: Do you want to spend 3 Energy counter? -> ok [Yes]
+[1499.1] P3 REASON: Stormdrake exchanged for Enduring Vitality (paid 3 energy, I keep it, 3 energy left). Thrasios was killed by Archdruid's Charm (Kinnan 3/3 dealt 3). Now: Volatile Stormdrake belongs to RogThras, but its owner is me. Into the Flood Maw on it (1 U, no gift) returns it to MY hand. Then I recast Stormdrake (1U) to steal a second creature, Badgermole Cub, with 7 energy. Mana: Kinnan taps for U (with his trigger, 2 total) plus Citadel for colorless. Kinnan is not sick, Vitality is sick. Turn-to-win is still far (7 mana activation), but this removes their creatures and keeps Kinnan safe. RogThras has 6 cards, Thrasios in command zone (tax 2), Cradle. BlueFarm has Kraum and 7 cards. I will say nothing to the table.
+[1499.2] P3 -> #351.0 [Cast Into the Flood Maw] #403.m0 [Kinnan, Bonder Prodigy]
+[1499.5] P3 !! This decision needs numbers, not '#403.m0'.
+[1500.4] P3: Choose optional costs [Optional Costs] (for Into the Flood Maw #351 (Hand)) -> none
+[1500.5] P3 HAND: Deadeye Navigator; Riptide Shapeshifter; Forbidden Orchard
+[1501.7] P3: Into the Flood Maw (351) - Return target creature an opponent controls to its owner's hand. If the gift was promised, instead return target nonland permanent an… -> #396 [Volatile Stormdrake]
+[1503.0] P3: Into the Flood Maw (351) - Return Volatile Stormdrake (396) to its owner's hand. / Pay Mana Cost: {U} -> #403 [Kinnan, Bonder Prodigy]
+[1503.1] P0 HAND: Brain Freeze; Flare of Duplication; Verdant Catacombs; Cavern of Souls; Wishclaw Talisman; Hexing Squelcher; Badlands
+[1506.8] P0 -> pass
+[1508.4] P1 -> yield
+[1519.4] P2 -> pass
+[1519.5] P3 HAND: Deadeye Navigator; Riptide Shapeshifter; Forbidden Orchard; Volatile Stormdrake
+[1521.4] P3 -> #396.0 [Cast Volatile Stormdrake] ok
+[1522.8] P1 -> yield
+[1530.3] P2 -> pass
+[1530.3] P3 HAND: Deadeye Navigator; Riptide Shapeshifter; Forbidden Orchard
+[1532.3] P3: Volatile Stormdrake (396) - When Volatile Stormdrake enters, exchange control of Volatile Stormdrake and target creature an opponent controls. If you do, you ge… -> #204 [Badgermole Cub]
+[1533.5] P3: Do you want to spend 2 Energy counter? -> ok [Yes]
+[1538.7] P3 REASON: Turn 5 result: I killed Thrasios with Archdruid's Charm, got Enduring Vitality from Stormdrake, Into the Flood Maw returned Stormdrake to my hand, and I recast it to steal Badgermole Cub (2 energy, 5 left). Mana: all used except Pool, Tower and Springs (3 untapped), nothing castable at 3. Next turn: Pool, Tower, Springs, Citadel, Mox and Kinnan's mana, plus Cub and Vitality (no longer sick), so 10 or more mana. Possible lines: Kinnan activation at 7 mana (look at top five, put a non-Human creature in), or Deadeye Navigator (6) with soulbond. Opponents: RogThras has Cradle, Speaker, Mycospawn, Samut, Cloud, Rograkh, Stormdrake, and Thrasios (tax 2) in command. Threats I can see: Cradle plus Breezecaller, Finale, and the big creature count. BlueFarm: Kraum and Tymna. I have nothing to say to the table.
+[1538.9] P3 -> nextturn
+[1676.5] P0: Select order for simultaneous abilities [first in your list = Resolve first] -> ok
+[1681.1] P0 -> pass
+[1684.1] P1 -> yield
+[1687.6] P0: Mana Vault (49) -  / Pay Mana Cost: {4} -> cancel [do not pay]
+[1692.8] P0 -> pass
+[1696.4] P0: Pact of Negation (63) / Pact of Negation (63) -  / Pay Mana Cost: {3}{U}{U} -> #89.m0 [Underground Sea] #88.m1 [Tundra] #49 [Mana Vault]
+[1700.4] P0 -> pass
+[1700.6] P0 HAND: Brain Freeze; Flare of Duplication; Verdant Catacombs; Cavern of Souls; Wishclaw Talisman; Hexing Squelcher; Badlands; Command Tower
+[1709.9] P0 -> pass
+[1718.6] P0 REASON: T6 after Pact: Spire (any), Tomb CC, Sol CC + land (Command Tower any) = 6 mana, 2 coloured. Cannot win this turn: Wishclaw->Intuition line needs ~9. Line: attack first (Kraum->P2, Tymna->P3 whose creatures are tapped) for Tymna draws, then main 2: Hexing Squelcher + Wishclaw (not activated, so no opponent gets a tutor). Turn 7: activate Wishclaw -> Intuition (Breach/LED/Sevinne's) + Brain Freeze, all uncounterable = deterministic. Waiting a turn because I'm 3 mana short; risk: P2 (FoW, Fluster, big Cradle, Thrasios tax 2) or P1 (Oracle + Seal card) go first; I have no counters left, only Flare. If a draw gives a free coloured source, switch to Squelcher + Wishclaw -> Silence in P2's upkeep.
+[1718.7] P0 -> pass
+[1722.2] P0: Select creatures to attack P1 RogSi or select player/card you wish to attack. -> p2 [RogThras] #99 [Kraum, Ludevic's Opus] p3 [Kinnan] #101 [Tymna the Weaver] ok
+[1726.0] P2: Select creatures to block Kraum, Ludevic's Opus (99) or select another attacker to declare blockers for. -> #99 [Kraum, Ludevic's Opus] #396 [Volatile Stormdrake] ok
+[1729.9] P0 -> pass
+[1733.5] P0 -> pass
+[1735.0] P1 -> yield
+[1738.7] P0: Pay 1 life? -> ok [Yes]
+[1738.7] P0 HAND: Brain Freeze; Flare of Duplication; Verdant Catacombs; Cavern of Souls; Wishclaw Talisman; Hexing Squelcher; Badlands; Command Tower; Volcanic Island
+[1746.5] P0 -> #17.0 [Play land Command Tower] #39.0 [Hexing Squelcher] #17.m0 [Command Tower] r #3.m0 [Ancient Tomb]
+[1748.1] P1 -> yield
+[1752.0] P2 -> pass
+[1752.1] P0 HAND: Brain Freeze; Flare of Duplication; Verdant Catacombs; Cavern of Souls; Wishclaw Talisman; Badlands; Volcanic Island
+[1758.1] P0 -> #98.0 [Cast Wishclaw Talisman] #82.m1 [Spire of Industry] b
+[1761.9] P0: Wishclaw Talisman / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[1762.9] P1 -> yield
+[1765.3] P2 -> pass
+[1765.4] P0 HAND: Brain Freeze; Flare of Duplication; Verdant Catacombs; Cavern of Souls; Badlands; Volcanic Island
+[1771.1] P0 -> pass
+[1776.2] P0 -> pass
+[1783.5] P1 -> pass
+[1783.7] P1 HAND: Thassa's Oracle; Final Fortune; Demonic Consultation
+[1790.8] P1 REASON: My turn 6 (game turn 6). Drew Demonic Consultation as predicted by Imperial Seal. WIN ATTEMPT. Mana: Badlands (B), Underground Sea (U or B), City of Brass (U), Fellwar Stone (U/B). Geist of Saint Thalia is alive, so Consultation costs {B}. Step 1: Demonic Consultation with Badlands for B, naming Thassa's Oracle (in my hand, so not in the library). That exiles the whole library, so the library is empty. Step 2: Thassa's Oracle with Sea and City for UU. Its ETB trigger reads devotion to blue (Oracle 2, Geist 1, Silas 1 = 4) against library 0, so it wins. Risk: if Consultation resolves and Oracle is countered, I lose on my next draw. Blue Farm's Hexing Squelcher stops only their own spells being countered, so it does not stop me. Rog-Thras has Force of Will (revealed to me in their library scry) and Flusterstorm, and Kinnan may have Mindbreak or Fierce Guardianship. Their hands are 6, 6 and 3 cards. There is no better moment. I keep Stone and Final Fortune for after. Table talk: I will say what I'm doing, since the table needs to know that Kinnan and Blue Farm have to answer Oracle. I will not reveal my hand contents beyond that.
+[1791.0] P1 -> #126.0 [Cast Demonic Consultation]
+[1793.1] P1: Demonic Consultation (126) - P1 RogSi names a card. P1 RogSi exiles the top six cards of their library. P1 RogSi exiles cards from their library until they exil… -> #107.m0 [Badlands]
+[1801.2] P2 REASON: RogSi cast Demonic Consultation holding Thassa's Oracle (said so). FoW on Consultation, exiling Borne. RogSi hand is only Oracle+Final Fortune so no backup.
+[1801.5] P2 -> #237.1 [Cast Force of Will]
+[1801.8] P2 HAND: Borne Upon a Wind; Mox Diamond; Llanowar Elves; Flusterstorm; Kinnan, Bonder Prodigy
+[1804.7] P2: Select target spell -> ok
+[1806.4] P2: Pay 1 life? -> ok [Yes]
+[1808.5] P2: Force of Will (237) /  - Counter target spell. (You may pay 1 life and exile a blue card from your hand rather than pay this spell's mana cost.)  / Exile 1 card… -> #207 [Borne Upon a Wind]
+[1808.6] P1 HAND: Thassa's Oracle; Final Fortune
+[1813.5] TALK P2 has answered P1's Demonic Consultation with Force of Will. This opens a conversation (P1's turn 6, Main phase, precombat, Force of Will on the stack).
+[1813.5] TALK P1 RogSi: "P2, you pay one card and one life to stop my Consultation. I'm asking you to take the Force of Will back so the spell can resolve."
+[1813.5] TALK P1 ASKS P2 TO TAKE BACK Force of Will. Only P2 decides.
+[1813.5] P2 HAND: Mox Diamond; Llanowar Elves; Flusterstorm; Kinnan, Bonder Prodigy
+[1817.0] TALK P2 RogThras: "No."
+[1817.0] TALK P2 REFUSES P1's request that P2 take back Force of Will.
+[1817.0] TALK NO DEAL: P1's request that P2 take back Force of Will fails, because P2 did not agree. The game goes on.
+[1820.6] TALK The conversation ends (nobody has more to say). The game goes on.
+[1825.8] P0 -> pass
+[1828.5] P1 -> pass
+[1839.1] P1 REASON: Force of Will from Rog-Thras countered Demonic Consultation. Table talk: P2 refused my takeback. I have no more ways to empty my library this turn. City, Underground Sea and Fellwar Stone are untapped; Badlands is tapped. Hand: Thassa's Oracle and Final Fortune. I hold Oracle as my finisher: its ETB only wins when the library is nearly empty (Breach route, Brain Freeze), so casting it now only digs. Final Fortune would make me lose at the end of the extra turn unless I win, so no. Plan: attack with Geist (flying, no untapped flyers on their side, Cloud is tapped) and pass. Their Kraum and Tymna are tapped. Table talk: none needed.
+[1839.2] P1 -> pass
+[1841.4] P1: Select creatures to attack P2 RogThras or select player/card you wish to attack. -> p0 [BlueFarm] #141 [Geist of Saint Thalia] ok
+[1843.3] P1 -> pass pass
+[1843.3] P1 !! Your sequence's pass was not used: the stack is already empty, so passing would have moved to the next step. Send pass alone if you want that. Dropped the rest of your sequence: pass
+[1844.7] P1 -> pass
+[1846.2] P1 -> yield
+[1854.2] P2 -> pass
+[1854.5] P2 HAND: Mox Diamond; Llanowar Elves; Flusterstorm; Kinnan, Bonder Prodigy; Biomancer's Familiar
+[1874.4] P2 REASON: Turn 6: Familiar+Training Grounds make Thrasios activations cost 1. Plan: Familiar, Kinnan from lands, tap Cradle, Candelabra and Speaker untap Cradle, recast Thrasios, dig massively. Hold Flusterstorm with a U source open if possible. Nothing to say.
+[1874.7] P2 -> #205.0 [Cast Biomancer's Familiar]
+[1877.3] P2: Biomancer's Familiar - Creature 2 / 2 / Pay Mana Cost: {U}{G} -> #246 [Island] #224.m0 [Dryad Arbor]
+[1878.5] P1 -> yield
+[1878.6] P2 HAND: Mox Diamond; Llanowar Elves; Flusterstorm; Kinnan, Bonder Prodigy
+[1880.9] P2 -> #247.0 [Cast Kinnan, Bonder Prodigy] #298.m0 [Volcanic Island] #292.m1 [Tropical Island]
+[1881.2] P2 HAND: Mox Diamond; Llanowar Elves; Flusterstorm
+[1883.1] P2 -> pass
+[1884.2] P1 -> yield
+[1886.1] P2 -> pass
+[1889.3] P2 -> #240.m0 [Gaea's Cradle]
+[1891.6] P2 -> #249.0 [Cast Llanowar Elves] ok
+[1894.1] P1 -> yield
+[1894.2] P2 HAND: Mox Diamond; Flusterstorm
+[1896.2] P2 -> #211.0 [Activate Candelabra of Tawnos] 3
+[1898.0] P2: Candelabra of Tawnos (211) - {X}, {T}: Untap X target lands. / Select X target lands / (3 more can be targeted) -> #240 [Gaea's Cradle] #246 [Island] #292 [Tropical Island] ok
+[1899.2] P1 -> yield
+[1902.0] P2 -> #303.0 [Cast Thrasios, Triton Hero [from Command]]
+[1904.1] P2: Thrasios, Triton Hero - Creature 1 / 3 / Pay Mana Cost: {2}{U}{G} -> ok [pay automatically using [Island#246]]
+[1905.3] P1 -> yield
+[1908.9] P2 -> #240.m0 [Gaea's Cradle]
+[1911.2] P2 -> #239.0 [Activate Formidable Speaker] #240 [Gaea's Cradle] ok
+[1912.5] P1 -> yield
+[1914.3] P2 -> #240.m0 [Gaea's Cradle]
+[1917.8] P2 -> #303.0 [Activate Thrasios, Triton Hero]
+[1919.6] P2: Thrasios, Triton Hero (303) - {4}: Scry 1, then reveal the top card of your library. If it's a land card, put it onto the battlefield tapped. Otherwise, draw a … -> ok [pay automatically with your floating mana]
+[1921.1] P1 -> yield
+[1923.5] P2: Cavern of Souls (213) / Put Cavern of Souls on the top or bottom of your library? -> cancel [Bottom]
+[1926.1] P2 -> #303.0 [Activate Thrasios, Triton Hero] ok
+[1927.3] P1 -> yield
+[1929.3] P2: Fierce Guardianship (232) / Put Fierce Guardianship on the top or bottom of your library? -> ok [Top]
+[1929.3] P2 HAND: Mox Diamond; Flusterstorm; Fierce Guardianship
+[1931.0] P2 -> #303.0 [Activate Thrasios, Triton Hero] ok
+[1932.3] P1 -> yield
+[1934.5] P2: Otawara, Soaring City (266) / Put Otawara, Soaring City on the top or bottom of your library? -> cancel [Bottom]
+[1934.6] P2 HAND: Mox Diamond; Flusterstorm; Fierce Guardianship; Magus of the Candelabra
+[1943.0] P2 -> #252.0 [Cast Magus of the Candelabra] ok
+[1944.4] P1 -> yield
+[1944.5] P2 HAND: Mox Diamond; Flusterstorm; Fierce Guardianship
+[1947.5] P2 -> #252.0 [Activate Magus of the Candelabra] 5
+[1949.7] P2: Magus of the Candelabra (252) - {X}, {T}: Untap X target lands. / Select X target lands / (5 more can be targeted) -> #240 [Gaea's Cradle] #246 [Island] #298 [Volcanic Island] #224 [Dryad Arbor] #238 [Forest] ok
+[1951.0] P1 -> yield
+[1954.3] P2 -> #303.0 [Activate Thrasios, Triton Hero] ok
+[1955.5] P1 -> yield
+[1968.2] P2: Eternal Witness (229) / Put Eternal Witness on the top or bottom of your library? -> ok [Top]
+[1968.3] P2 HAND: Mox Diamond; Flusterstorm; Fierce Guardianship; Eternal Witness
+[1970.4] P2 -> #303.0 [Activate Thrasios, Triton Hero] ok
+[1971.6] P1 -> yield
+[1985.0] P2: Summoner's Pact (286) / Put Summoner's Pact on the top or bottom of your library? -> ok [Top]
+[1985.1] P2 HAND: Mox Diamond; Flusterstorm; Fierce Guardianship; Eternal Witness; Summoner's Pact
+[1996.9] P2 REASON: Going for Squirrel Girl win: Pact -> Squirrel Girl; doubling costs only GGG with Familiar+Training Grounds; Samut gives haste; Cradle makes plenty of mana. Fierce Guardianship (free via Rograkh) held to protect Pact/noncreature. Cap tokens ~150 to avoid interface overflow.
+[1997.2] P2 -> #286.0 [Cast Summoner's Pact]
+[1997.4] P0 HAND: Brain Freeze; Flare of Duplication; Verdant Catacombs; Cavern of Souls; Badlands; Volcanic Island; Mox Diamond
+[2039.1] P0 -> watch:on pass
+[2040.3] P1 -> yield
+[2040.3] P2 HAND: Mox Diamond; Flusterstorm; Fierce Guardianship; Eternal Witness
+[2042.6] P2: Select a card from your library -> 9 [The Unbeatable Squirrel Girl #290]
+[2042.7] P2 HAND: Mox Diamond; Flusterstorm; Fierce Guardianship; Eternal Witness; The Unbeatable Squirrel Girl
+[2045.0] P2 -> #290.0 [Cast The Unbeatable Squirrel Girl]
+[2047.1] P2: The Unbeatable Squirrel Girl - Creature 4 / 4 / Pay Mana Cost: {1}{G}{G}{G} -> ok [pay automatically with your floating mana]
+[2048.9] P1 -> yield
+[2049.0] P2 HAND: Mox Diamond; Flusterstorm; Fierce Guardianship; Eternal Witness
+[2051.2] P2 -> pass
+[2052.3] P1 -> yield
+[2054.6] P2 -> #290.0 [Activate The Unbeatable Squirrel Girl]
+[2056.4] P2: The Unbeatable Squirrel Girl (290) - I LOVE Squirrels! — {1}{G}{G}{G}: Create X 1/1 green Squirrel creature tokens, where X is the number of Squirrels you contr… -> ok [pay automatically with your floating mana]
+[2057.6] P1 -> yield
+[2061.8] P2 -> #290.0 [Activate The Unbeatable Squirrel Girl] ok
+[2063.0] P1 -> yield
+[2065.9] P2 -> #290.0 [Activate The Unbeatable Squirrel Girl] ok
+[2067.2] P1 -> yield
+[2075.9] P2 -> #290.0 [Activate The Unbeatable Squirrel Girl] ok
+[2080.1] P1 -> yield
+[2083.6] P2 -> #290.0 [Activate The Unbeatable Squirrel Girl] ok
+[2084.9] P1 -> yield
+[2095.4] P2 -> pass
+[2108.8] P2: Select creatures to attack P3 Kinnan or select player/card you wish to attack. -> p0 [BlueFarm] #409x35
+[2108.8] P2 !! '#409x35' is not a valid answer here.
+[2112.2] P2: Select creatures to attack P0 BlueFarm or select player/card you wish to attack. -> x35 #409 [Squirrel Token]
+[2124.9] P2: Select creatures to attack P0 BlueFarm or select player/card you wish to attack. -> #411 [Squirrel Token] #412 [Squirrel Token] #414 #415
+[2164.7] P2: Select creatures to attack P0 BlueFarm or select player/card you wish to attack. -> #416 #417 #419 #420 #421 #422 #423 #424 #425 #426 #428 #429 #430 #431 #432 #433 #434 #435 #436 #437 #438
+[2168.3] P2: Select creatures to attack P0 BlueFarm or select player/card you wish to attack. -> p3 [Kinnan] #290 [The Unbeatable Squirrel Girl] #281 [Sowing Mycospawn] #439 #440 #441 #442 #443 #445 #446 #447 #448 #449 #450 #451 #452 #453 #454 #455 #456 #457 #458 #459 #460 #461 #462
+[2171.3] P2: Select creatures to attack P3 Kinnan or select player/card you wish to attack. -> p1 [RogSi] #463 #464 #465 #466 #467 #468 #469 #470 #471 #472 #473 #474 #475 #476
+[2173.8] P2: Select creatures to attack P1 RogSi or select player/card you wish to attack. -> ok [finish declaring attackers]
+[2176.5] P2 -> pass
+[2186.6] P0: Select creatures to block Squirrel Token (409) or select another attacker to declare blockers for. -> #409 [Squirrel Token] #39 [Hexing Squelcher] ok
+[2190.9] P1: Select creatures to block Squirrel Token (463) or select another attacker to declare blockers for. -> #200 [Silas Renn, Seeker Adept] #463 ok
+[2195.8] P2 -> pass
+[2213.3] P2 -> #229.0 [Cast Eternal Witness]
+[2217.0] P2: Eternal Witness - Creature 2 / 1 / Pay Mana Cost: {1}{G}{G} -> #478
+[2218.9] P2: Eternal Witness - Creature 2 / 1 / Pay Mana Cost: {1}{G} -> ok [pay automatically with your floating mana]
+[2248.5] P1 REASON: Big swing in P2's combat: Blue Farm (P0) and Kinnan (P3) were both knocked out by their own squirrel attacks plus Hexing Squelcher, so this is now a two-player game against Rog/Thras. Rog/Thras has about 62 Squirrel tokens from Squirrel Girl. I am at 20, and their attack on their next turn should be lethal. Silas blocked one squirrel. Geist is tapped from my own attack. My only out is a win on my own turn, which needs the library nearly empty for Oracle or a huge card flow. Library is 83. I hold Thassa's Oracle and Final Fortune, plus whatever I draw. Final Fortune's extra turn gives two draws before their next turn, but it makes me lose at the end of the extra turn unless I win, so I will only use it if I find a real win. Nothing to say to the table yet.
+[2248.6] P1 -> yield
+[2248.7] P2 HAND: Mox Diamond; Flusterstorm; Fierce Guardianship
+[2253.5] P2: Eternal Witness (229) - When Eternal Witness enters, you may return target card from your graveyard to your hand. [Zone Changer: Eternal Witness (229)] / Select… -> #237 [Force of Will]
+[2256.7] P2 -> pass
+[2259.6] P1 -> yield
+[2261.8] P2: Use triggered ability of Eternal Witness (229)? / Triggered by: Eternal Witness (229) -> ok [Yes]
+[2261.9] P2 HAND: Mox Diamond; Flusterstorm; Fierce Guardianship; Force of Will
+[2264.2] P2 -> yield
+[2266.2] P1 -> pass
+[2266.3] P1 HAND: Thassa's Oracle; Final Fortune; Gamble
+[2283.2] P1 REASON: My turn 7. Drew Gamble. Mana: Badlands (B/R), City (any), Underground Sea (U/B), Fellwar Stone (U/G/R/B). No win reachable: library 82, needs Oracle with the library at 4 or fewer, or Brain Freeze mill with Breach and Lion's Eye Diamond, neither possible in one or two turns. Rog/Thras has about 62 squirrels and 20 life against me, so the next attack is lethal. Gamble could fetch a card but cannot win this turn. Final Fortune would make me lose at its end step with no win, so it's out. Plan: hold Oracle and pass. Nothing to say to the table, except that a draw proposal would be refused.
+[2283.4] P1 -> pass
+[2287.0] P1: Select creatures to attack P2 RogThras or select player/card you wish to attack. -> ok [finish declaring attackers]
+[2291.2] P1 -> yield
+[2295.9] P2 -> pass
+[2298.4] P2 -> pass
+[2299.6] P1 -> yield
+[2302.9] P2: Summoner's Pact (286) / Summoner's Pact (286) -  / Pay Mana Cost: {2}{G}{G} -> #238 [Forest] #224.m0 [Dryad Arbor] #227 [Emergence Zone] #249.m0 [Llanowar Elves]
+[2306.7] P2 -> pass
+[2306.9] P2 HAND: Mox Diamond; Flusterstorm; Fierce Guardianship; Force of Will; Otawara, Soaring City
+[2309.7] P2 -> pass
+[2312.8] P2: Select creatures to attack P1 RogSi or select player/card you wish to attack. -> #290 [The Unbeatable Squirrel Girl] #281 [Sowing Mycospawn] #411 [Squirrel Token] #412 [Squirrel Token] #414 #415 #416 #417 #419 #420 #421 #422 #423 #424 #425 #426 #428 #429 #430 #431 #432 #433 #434 #435 #436 #437 #438 #439 #440 #441 #442 #443 #445 #446 #447 #448 #449 #450 #451 #452 #453 #454 #455 #456 ok
+[2315.7] P2 -> pass
+[2317.9] P1 -> pass
+[2319.0] P1 -> pass
+[2320.9] P1: Select creatures to block The Unbeatable Squirrel Girl (290) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[2323.2] P2 -> pass
+[2323.4] GAME OVER Winner: P2 RogThras Turn 7.
+P0 BlueFarm has lost because life total reached 0
+P1 RogSi has lost because life total reached 0
+P2 RogThras has won because all opponents have lost
+P3 Kinnan has lost because life total reached 0
+OUTCOME P0 BlueFarm: loss
+OUTCOME P1 RogSi: loss
+OUTCOME P2 RogThras: win
+OUTCOME P3 Kinnan: loss
+
+P0 BlueFarm: decisions 85, tokens executed 117, timeouts 0
+P1 RogSi: decisions 134, tokens executed 151, timeouts 0
+P2 RogThras: decisions 221, tokens executed 410, timeouts 0
+P3 Kinnan: decisions 59, tokens executed 71, timeouts 0
+

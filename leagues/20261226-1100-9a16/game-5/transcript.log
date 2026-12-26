@@ -1,0 +1,737 @@
+[   3.5] P0 HAND: Fyndhorn Elves; Temple Garden; Endurance; Badgermole Cub; Nykthos, Shrine to Nyx; Wooded Foothills; Elvish Spirit Guide
+[  22.5] P0 REASON: Mulligan plan. Hand: Fyndhorn Elves, Temple Garden, Wooded Foothills, Nykthos, Badgermole Cub, Elvish Spirit Guide, Endurance. Three lands, mana creatures and an answer, but no Sisay, no tutor and no engine that wins, so it has no real plan to win by turn 4-5. Mulligan is free and the guide says to mulligan mana creatures with no Sisay, tutor or engine. Turn 1-3 plan if I keep: Elves and Garden on turn 1, Cub turn 2, Endurance held. Win line: nothing in hand, so it depends on draws. Opponents Winota and BlueFarm are fast enough to beat that. Can't name a turn when the hand wins, so mulligan.
+[  22.6] P0: P0 Sisay, you are going first! / Do you want to keep your hand? -> cancel [Mulligan]
+[  22.8] P1 HAND: Magus of the Candelabra; Tataru Taru; Green Sun's Zenith; Fyndhorn Elves; Emiel the Blessed; Yavimaya, Cradle of Growth; Boseiju, Who Endures
+[  30.1] P1 REASON: Keep: T1 Yavimaya + Fyndhorn Elves. T2 Boseiju, GSZ X=1 for Avacyn's Pilgrim (white) or Magus + hold. T3 Sisay (2GW via Pilgrim). T4 Sisay searches Ashaya; Magus + Ashaya + Cradle = infinite mana, win ~T4-5. Stops faster opponents: Boseiju channel (Rhystic/Necro/Breach), otherwise nothing. Risk: no natural white source.
+[  30.5] P1: P0 Sisay is going first. / P1 Sisay, you are going 2nd. / Do you want to keep your hand? -> ok [Keep]
+[  30.5] P2 HAND: Enlightened Tutor; Phyrexian Walker; Lotus Petal; Plains; Aven Mindcensor; Deflecting Swat; Ancient Tomb
+[  42.0] P2 REASON: Keep hand (free mulligan not needed): Ancient Tomb, Plains, Lotus Petal, Phyrexian Walker, Enlightened Tutor, Aven Mindcensor, Deflecting Swat. Plan T1-T3: T1 play Plains, Phyrexian Walker, Lotus Petal; hold Enlightened Tutor for P1 end step (or P0's turn if needed) to fetch Cursed Totem (shuts down both Sisay decks) or Deafening Silence/High Noon if BlueFarm threatens a fast combo. T2 play Ancient Tomb and cast Cursed Totem (holding Plains + Lotus Petal). T3 flash Aven Mindcensor (with Tomb + Plains) or cast Winota if I draw a red source. Key pieces: Cursed Totem by T2 and Aven Mindcensor by T3, plus Phyrexian Walker as a non-Human trigger for Winota. Against a faster win before T2: Enlightened Tutor can find Deafening Silence/High Noon on T1, or nothing for a T1 BlueFarm win before my turn 1.
+[  46.6] P2: P0 Sisay is going first. / P2 Winota, you are going 3rd. / Do you want to keep your hand? -> ok [Keep]
+[  46.6] P3 HAND: City of Brass; Tainted Pact; Snapback; Sol Ring; Force of Will; Imperial Seal; Force of Negation
+[  57.6] P3 REASON: One-land hand (City + Sol Ring), two Forces, Seal, Tainted Pact: answers and half a combo but only one coloured source, no engine, can't cast Tymna. No real plan before turn 4+. Free mulligan: take it.
+[  57.7] P3: P0 Sisay is going first. / P3 BlueFarm, you are going 4th. / Do you want to keep your hand? -> cancel [Mulligan]
+[  57.8] P0 HAND: Selvala, Heart of the Wilds; Eiganjo, Seat of the Empire; Nature's Rhythm; Linvala, Keeper of Silence; Legolas's Quick Reflexes; Cavern of Souls; Ancient Tomb
+[  68.9] P0 REASON: Keep decision on the second seven: Selvala, Eiganjo, Nature's Rhythm, Linvala, Legolas's Quick Reflexes, Cavern of Souls, Ancient Tomb. Three lands but no green source yet, so the plan depends on drawing one. Turn 2 or 3 with a Forest or Temple Garden: Selvala (1GG needs two G, so I need two green sources). Turn 4: Linvala with Eiganjo plus a second white source, which is a real stop against Winota and BlueFarm creature threats. No win turn named: my real win needs Sisay, a tutor or Ashaya, none in hand. Mulligan to six is a bigger cost than a slow seven with a Linvala and Selvala plan. What stops a faster opponent: nothing in hand. Risk accepted.
+[  69.1] P0: P0 Sisay, you are going first! / Do you want to keep your hand? -> ok [Keep]
+[  69.1] P3 HAND: Diabolic Intent; Simian Spirit Guide; Ad Nauseam; Culling the Weak; Fellwar Stone; Rograkh, Son of Rohgahh; Arcane Signet
+[  89.9] P3 REASON: Keep, as a gamble: zero lands but Rograkh + Culling the Weak + SSG + Ad Nauseam = Ad Nauseam the turn I draw any black source (T1 ~21%), and any land -> Signet/Fellwar T2 -> Ad Naus T3 (~70% by T3). Expected win turn 3-4 via Ad Nauseam. What stops a faster opponent: nothing. Pod has no turbo (2 Sisay, Winota), so risk is locks/Silence not speed.
+[  89.9] P3: P0 Sisay is going first. / P3 BlueFarm, you are going 4th. / Do you want to keep your hand? -> ok [Keep]
+[  90.1] P0 HAND: Selvala, Heart of the Wilds; Eiganjo, Seat of the Empire; Nature's Rhythm; Linvala, Keeper of Silence; Legolas's Quick Reflexes; Cavern of Souls; Ancient Tomb; Jennifer Walters
+[  97.9] P0 REASON: Turn 1 plan. Mana: no colored source yet except Eiganjo (W), so I have C from Tomb and Cavern. Drew Jennifer Walters (1W, Human): turn 2 is Eiganjo (W) plus Cavern (any colour for a Human creature, uncounterable) to cast her, which stops opponents casting spells on my turn. Win: none this turn; Jennifer then Linvala (needs a second W) and Selvala (needs G). Not a win turn yet. Stopping a faster opponent: Jennifer on turn 2 stops their instant-speed answers during my turns. Playing Cavern now, naming Human.
+[  98.1] P0 -> #16.0 [Play land Cavern of Souls] Human
+[  98.1] P0 !! This decision needs numbers, not 'Human'.
+[  99.6] P0: Choose a creature type -> =Human
+[  99.7] P0 HAND: Selvala, Heart of the Wilds; Eiganjo, Seat of the Empire; Nature's Rhythm; Linvala, Keeper of Silence; Legolas's Quick Reflexes; Ancient Tomb; Jennifer Walters
+[ 101.8] P0 -> nextturn
+[ 102.3] P1 HAND: Magus of the Candelabra; Tataru Taru; Green Sun's Zenith; Fyndhorn Elves; Emiel the Blessed; Yavimaya, Cradle of Growth; Boseiju, Who Endures; Path to Exile
+[ 105.9] P1 REASON: T1: G only. Yavimaya + Fyndhorn Elves. No win. Keep Boseiju in hand for channel if possible.
+[ 106.4] P1 -> #199.0 [Play land Yavimaya, Cradle of Growth] #138.0 [Fyndhorn Elves] ok
+[ 106.8] P1 HAND: Magus of the Candelabra; Tataru Taru; Green Sun's Zenith; Emiel the Blessed; Boseiju, Who Endures; Path to Exile
+[ 109.1] P1 -> yield
+[ 109.6] P2 HAND: Enlightened Tutor; Phyrexian Walker; Lotus Petal; Plains; Aven Mindcensor; Deflecting Swat; Ancient Tomb; Command Tower
+[ 121.1] P2 REASON: Turn 1: 0 mana right now (before land drop). Cannot win this turn. Line: play Plains, cast Phyrexian Walker and Lotus Petal, pass with {W} open to cast Enlightened Tutor on P3's turn (at end step, or in response to a P3 Mystic Remora/Rhystic Study so it doesn't trigger draw). Tutor target will be Cursed Totem (shuts down both Sisay decks on T2 with Ancient Tomb) unless P3 BlueFarm's T1 play makes Deafening Silence / High Noon / Sol Ring better. Plan is T2 Ancient Tomb -> Cursed Totem, T3 Command Tower -> Winota (attacking with Phyrexian Walker).
+[ 126.1] P2 -> #271.0 [Play land Plains] #266.0 [Phyrexian Walker] #249.0 [Lotus Petal]
+[ 126.2] P2 !! '#249.0' is not an available action now.
+[ 126.2] P2 HAND: Enlightened Tutor; Lotus Petal; Aven Mindcensor; Deflecting Swat; Ancient Tomb; Command Tower
+[ 130.6] P2 -> resolve
+[ 137.3] P2 -> #249.0 [Cast Lotus Petal]
+[ 137.5] P2 HAND: Enlightened Tutor; Aven Mindcensor; Deflecting Swat; Ancient Tomb; Command Tower
+[ 142.2] P2 -> yield
+[ 142.7] P3 HAND: Diabolic Intent; Simian Spirit Guide; Ad Nauseam; Culling the Weak; Fellwar Stone; Rograkh, Son of Rohgahh; Arcane Signet; Flare of Duplication
+[ 148.7] P3 REASON: T1: no mana (SSG R only). Can't win. Cast Rograkh to avoid discarding to hand size; wait for a land.
+[ 148.7] P3 -> #375.0 [Cast Rograkh, Son of Rohgahh]
+[ 153.2] P2 -> resolve
+[ 153.3] P3 HAND: Diabolic Intent; Simian Spirit Guide; Ad Nauseam; Culling the Weak; Fellwar Stone; Arcane Signet; Flare of Duplication
+[ 156.5] P3 -> nextturn
+[ 169.8] P2 -> #230.0 [Cast Enlightened Tutor] #271.m0 [Plains]
+[ 170.0] P2 HAND: Aven Mindcensor; Deflecting Swat; Ancient Tomb; Command Tower
+[ 175.3] P2: Select a card from your library -> 3 [Cursed Totem #224]
+[ 179.3] P0 -> pass
+[ 179.4] P0 HAND: Selvala, Heart of the Wilds; Eiganjo, Seat of the Empire; Nature's Rhythm; Linvala, Keeper of Silence; Legolas's Quick Reflexes; Ancient Tomb; Jennifer Walters; Bridgeworks Battle
+[ 187.3] P0 REASON: Turn 2 (my second turn). Mana: Cavern (any colour for Human only, C otherwise), and Eiganjo (W) if played now. Bridgeworks Battle is my green source as a land (MDFC: enters tapped or pay 3 life) for next turn. Plan this turn: Eiganjo, Jennifer Walters for Eiganjo W plus Cavern for the generic part, paid with Cavern's Human-restricted mana so she cannot be countered. No win this turn. Turn 3 plan: Bridgeworks untapped as G plus Tomb for 5 mana, looking for a second green source for Selvala. Opponents: Winota has Lotus Petal, Phyrexian Walker and Cursed Totem on top of its library (Enlightened Tutor). BlueFarm has Rograkh. Jennifer stops their spells on my turn. Note: Totem stops Selvala's and Linvala-style abilities, so keep it in mind. Say nothing to the table.
+[ 187.5] P0 -> #23.0 [Play land Eiganjo, Seat of the Empire]
+[ 187.5] P0 HAND: Selvala, Heart of the Wilds; Nature's Rhythm; Linvala, Keeper of Silence; Legolas's Quick Reflexes; Ancient Tomb; Jennifer Walters; Bridgeworks Battle
+[ 191.3] P0 -> #46.0 [Cast Jennifer Walters] #23.m0 [Eiganjo, Seat of the Empire] #16.m1 [Cavern of Souls]
+[ 191.4] P0 HAND: Selvala, Heart of the Wilds; Nature's Rhythm; Linvala, Keeper of Silence; Legolas's Quick Reflexes; Ancient Tomb; Bridgeworks Battle
+[ 193.8] P0: Select Mana to Produce -> 0 [WHITE]
+[ 195.4] P0 -> nextturn
+[ 199.9] P1 -> pass
+[ 200.1] P1 HAND: Magus of the Candelabra; Tataru Taru; Green Sun's Zenith; Emiel the Blessed; Boseiju, Who Endures; Path to Exile; Linvala, Keeper of Silence
+[ 217.9] P1 REASON: Winota tutored Cursed Totem to top; it will shut my dorks and Sisay. Holding Boseiju in hand to channel it. With 2 G: GSZ X=1 for Delighted Halfling (any color, white source). No win this turn.
+[ 218.3] P1 -> #144.0 [Cast Green Sun's Zenith]
+[ 218.3] P1 HAND: Magus of the Candelabra; Tataru Taru; Emiel the Blessed; Boseiju, Who Endures; Path to Exile; Linvala, Keeper of Silence
+[ 221.4] P1: Choose X for Green Sun's Zenith -> 1 ok
+[ 225.0] P1: Select a card from your library -> 3 [Delighted Halfling #123]
+[ 237.7] P1 -> yield
+[ 242.4] P2 -> pass
+[ 242.5] P2 HAND: Aven Mindcensor; Deflecting Swat; Ancient Tomb; Command Tower; Cursed Totem
+[ 247.9] P2 REASON: Turn 2: Mana available after playing Ancient Tomb = {W} (Plains), {C}{C} (Ancient Tomb), {any} (Lotus Petal) = 4 mana total. Cannot win this turn. Line: Play Ancient Tomb, cast Cursed Totem paying {C}{C} from Ancient Tomb (2 damage to me, to 38 life). Keep Plains and Lotus Petal open (do not cast Winota yet because locking down both Sisay decks — including P1's Fyndhorn Elves and Delighted Halfling — is far stronger, and I still have Command Tower + Ancient Tomb + Plains for Turn 3 Winota!). Attack with Phyrexian Walker? No, 0 power and no Winota yet, just hold it as a blocker. Hold Aven Mindcensor for Turn 3 or instant-speed tutor response.
+[ 252.0] P2 -> #204.0 [Play land Ancient Tomb]
+[ 252.1] P2 HAND: Aven Mindcensor; Deflecting Swat; Command Tower; Cursed Totem
+[ 256.2] P2 -> #224.0 [Cast Cursed Totem] #204.m0 [Ancient Tomb]
+[ 256.4] P2 HAND: Aven Mindcensor; Deflecting Swat; Command Tower
+[ 259.0] P2 -> yield
+[ 259.4] P3 HAND: Diabolic Intent; Simian Spirit Guide; Ad Nauseam; Culling the Weak; Fellwar Stone; Arcane Signet; Flare of Duplication; Snapback
+[ 266.0] P3 REASON: T2: still no land, mana = R from SSG only. Cannot win. Pass, discard Flare of Duplication (least useful) at cleanup.
+[ 266.1] P3 -> nextturn
+[ 270.7] P2 -> pass
+[ 274.3] P3: Cleanup Phase / Select 1 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #333 [Flare of Duplication]
+[ 276.9] P0 -> pass
+[ 277.0] P0 HAND: Selvala, Heart of the Wilds; Nature's Rhythm; Linvala, Keeper of Silence; Legolas's Quick Reflexes; Ancient Tomb; Bridgeworks Battle; Delighted Halfling
+[ 292.9] P0 REASON: Turn 3 (my third turn). Mana: Cavern (C only, any colour restricted to Human creatures), Eiganjo (W or G, since P1's Yavimaya makes every land a Forest), Ancient Tomb (CC or G, 2 damage when tapped). Opponents: Winota has Cursed Totem out (activated abilities of CREATURES can't be activated, which blanks Selvala's, Halfling's and Jennifer's transform, and my Sisay if she comes). P1 Sisay has Fyndhorn Elves and Delighted Halfling. BlueFarm has no lands in play and Rograkh only. Plan: play Ancient Tomb (2 damage) and cast Selvala with Tomb G, Eiganjo G and Cavern C. Selvala's draw trigger still works under the Totem. Next turn: Bridgeworks as land (enters tapped free). Win: not yet. Linvala needs WW, which I don't have. Opponents' threats: Winota needs a board of non-Humans to attack and find Humans. I keep Quick Reflexes as a split-second answer to stop nothing here. Say nothing to the table.
+[ 293.0] P0 -> #2.0 [Play land Ancient Tomb]
+[ 293.1] P0 HAND: Selvala, Heart of the Wilds; Nature's Rhythm; Linvala, Keeper of Silence; Legolas's Quick Reflexes; Bridgeworks Battle; Delighted Halfling
+[ 295.6] P0 -> #70.0 [Cast Selvala, Heart of the Wilds] #2.m1 [Ancient Tomb] #23.m1 [Eiganjo, Seat of the Empire] #16.m0 [Cavern of Souls]
+[ 295.8] P0 HAND: Nature's Rhythm; Linvala, Keeper of Silence; Legolas's Quick Reflexes; Bridgeworks Battle; Delighted Halfling
+[ 297.7] P0 -> nextturn
+[ 298.2] P1 HAND: Magus of the Candelabra; Tataru Taru; Emiel the Blessed; Boseiju, Who Endures; Path to Exile; Linvala, Keeper of Silence; Sylvan Library
+[ 308.4] P1 REASON: T3: 1 G (Yavimaya), dorks off by Totem. No win. Hold Boseiju (my only Totem answer) until I draw a second land; cast Magus now so he is ready once Totem is gone.
+[ 308.8] P1 -> #156.0 [Cast Magus of the Candelabra] ok
+[ 313.7] P2 -> resolve
+[ 318.2] P2 -> resolve
+[ 318.3] P1 HAND: Tataru Taru; Emiel the Blessed; Boseiju, Who Endures; Path to Exile; Linvala, Keeper of Silence; Sylvan Library
+[ 321.5] P1 -> yield
+[ 326.7] P2 -> pass
+[ 330.8] P2 -> pass
+[ 330.9] P2 HAND: Aven Mindcensor; Deflecting Swat; Command Tower; Mox Diamond
+[ 338.6] P2 REASON: Turn 3: Mana after playing Command Tower = {W} (Plains), {R}/{W} (Command Tower), {C}{C} (Ancient Tomb), {any} (Lotus Petal) = 5 total. Cannot win this turn. Line: play Command Tower, cast Winota paying {2}{R}{W} with Ancient Tomb (38->36 life), Command Tower ({R}), and Plains ({W}). Keep Lotus Petal in reserve and Mox Diamond in hand (don't discard Command Tower to it). When Winota enters, Selvala triggers and lets ME draw a card (4 power > 2). Deflecting Swat becomes free once Winota is in play, protecting her from spot removal. Attack P3 BlueFarm with Phyrexian Walker (safest — P3 only has a 0/1 Rograkh so Walker cannot die in combat) to trigger Winota. Hold Aven Mindcensor for instant-speed tutor disruption or Turn 4.
+[ 342.8] P2 -> #223.0 [Play land Command Tower]
+[ 342.8] P2 HAND: Aven Mindcensor; Deflecting Swat; Mox Diamond
+[ 347.0] P2 -> #302.0 [Cast Winota, Joiner of Forces [from Command]] #204.m0 [Ancient Tomb] #223.m0 [Command Tower] r #271.m0 [Plains]
+[ 352.6] P2: Winota, Joiner of Forces - Creature 4 / 4 / Pay Mana Cost: {R} -> cancel [do not pay]
+[ 355.3] P2 -> #302.0 [Cast Winota, Joiner of Forces [from Command]]
+[ 359.4] P2: Winota, Joiner of Forces - Creature 4 / 4 / Pay Mana Cost: {2}{W}{R} -> ok [pay automatically using [Command Tower#223, Plains#271]]
+[ 363.8] P2 -> resolve
+[ 367.9] P2: Do you want to draw a  card? -> ok [Yes]
+[ 368.0] P2 HAND: Aven Mindcensor; Deflecting Swat; Mox Diamond; Aven Interrupter
+[ 372.5] P2 -> pass
+[ 377.5] P2: Select creatures to attack P3 BlueFarm or select player/card you wish to attack. -> #266 [Phyrexian Walker] ok
+[ 382.2] P2 -> resolve
+[ 386.8] P2: Choose card(s) to put into battlefield -> 0 [Ranger-Captain of Eos #278]
+[ 391.1] P2: Winota, Joiner of Forces (302) /  -    / Choose which defender to attack with Ranger-Captain of Eos -> p3 [BlueFarm]
+[ 395.3] P2: Use triggered ability of Ranger-Captain of Eos (278)? / Triggered by: Ranger-Captain of Eos (278) -> ok [Yes]
+[ 404.6] P2: Select a card from your library -> 0 [Esper Sentinel #231]
+[ 404.7] P3 HAND: Diabolic Intent; Simian Spirit Guide; Ad Nauseam; Culling the Weak; Fellwar Stone; Arcane Signet; Snapback
+[ 408.5] P3: Select creatures to block Phyrexian Walker (266) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[ 408.8] P2 HAND: Aven Mindcensor; Deflecting Swat; Mox Diamond; Aven Interrupter; Esper Sentinel
+[ 414.2] P2 -> #231.0 [Cast Esper Sentinel] #249.m0 [Lotus Petal] w
+[ 414.5] P2 HAND: Aven Mindcensor; Deflecting Swat; Mox Diamond; Aven Interrupter
+[ 419.3] P2 -> yield
+[ 419.7] P3 HAND: Diabolic Intent; Simian Spirit Guide; Ad Nauseam; Culling the Weak; Fellwar Stone; Arcane Signet; Snapback; Grand Abolisher
+[ 430.8] P3 REASON: T3: no land again; only R from SSG. Cannot win. Pass, discard Fellwar Stone (keep Snapback for hatebears, Abolisher for protection).
+[ 430.8] P3 -> nextturn
+[ 434.5] P3: Cleanup Phase / Select 1 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #330 [Fellwar Stone]
+[ 450.9] P0 -> pass
+[ 451.1] P0 HAND: Nature's Rhythm; Linvala, Keeper of Silence; Legolas's Quick Reflexes; Bridgeworks Battle; Delighted Halfling; Veil of Summer
+[ 454.2] P0 -> #13.0 [Cast Bridgeworks Battle]
+[ 454.3] P0 HAND: Nature's Rhythm; Linvala, Keeper of Silence; Legolas's Quick Reflexes; Delighted Halfling; Veil of Summer
+[ 456.7] P0: Bridgeworks Battle (13) - Target creature you control gets +2/+2 until end of turn. Then it fights up to one target creature you don't control.  / Select target… -> #46 [Jennifer Walters]
+[ 458.3] P0: Bridgeworks Battle (13) - Target creature you control gets +2/+2 until end of turn. Then it fights up to one target creature you don't control.  / Select up to … -> #302 [Winota, Joiner of Forces] ok
+[ 460.5] P0 -> pass
+[ 466.9] P2 REASON: P0 Sisay cast Bridgeworks Battle targeting Jennifer Walters (2/3 -> 4/5) to fight Winota (4/4). Cannot respond with Deflecting Swat or Aven Interrupter because Jennifer Walters stops opponents from casting spells during P0's turn. Esper Sentinel triggers so P0 either taps Cavern of Souls to pay {1} or gives me a card. Silence is best here — P0 already gets to resolve it cleanly, and losing Winota slows me down while keeping Cursed Totem intact against both Sisays.
+[ 471.0] P2 -> resolve
+[ 472.6] P0: Esper Sentinel (231) / Esper Sentinel (231) -  / Pay Mana Cost: {1} -> #16.m0 [Cavern of Souls]
+[ 476.6] P2: Winota, Joiner of Forces: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked… -> ok [Yes]
+[ 483.2] P0 REASON: Turn 4 (my fourth turn). Winota came down on their turn 3 and attacked with Ranger-Captain (fetched via Winota's trigger) and Walker. I cast Bridgeworks Battle (sorcery, noncreature), which Jennifer's static stops opponents from answering on my turn. Jennifer pumped to 4/5 fought Winota 4/4: Winota died, Jennifer survived with 4 damage. I paid the Esper Sentinel tax of 1 with Cavern to avoid a card for them. No attack: my creatures are my blockers, and Totem blocks the engine. Mana was Eiganjo G and Tomb CC, so no land drop this turn (I had none). Hand: Nature's Rhythm, Linvala (needs a second W), Quick Reflexes, Halfling, Veil of Summer. Next: find a second W or a Forest. Opponents: P2 Winota may recast for 6 (tax 2 from command zone). P1 Sisay has Magus and Yavimaya, which is the one to watch. Say nothing to the table.
+[ 483.3] P0 -> nextturn
+[ 483.9] P1 HAND: Tataru Taru; Emiel the Blessed; Boseiju, Who Endures; Path to Exile; Linvala, Keeper of Silence; Sylvan Library; Nykthos, Shrine to Nyx
+[ 499.4] P1 REASON: T4: Yavimaya G + Nykthos C. Channel Boseiju on Cursed Totem (it shuts my whole board and P0's). Then Elves+Halfling for Sylvan Library to dig for lands. No win this turn; Sisay next turn.
+[ 499.8] P1 -> #164.0 [Play land Nykthos, Shrine to Nyx] #112.1 [Boseiju, Who Endures]
+[ 499.9] P1 !! '#112.1' is not an available action now.
+[ 499.9] P1 HAND: Tataru Taru; Emiel the Blessed; Boseiju, Who Endures; Path to Exile; Linvala, Keeper of Silence; Sylvan Library
+[ 502.8] P1 -> #112.0 [Boseiju, Who Endures]
+[ 505.4] P1: Boseiju, Who Endures (112) - Channel — {1}{G}, Discard Boseiju, Who Endures: Destroy target artifact, enchantment, or nonbasic land an opponent controls. That p… -> #224 [Cursed Totem] ok
+[ 505.4] P1 !! 'ok' is not available now.
+[ 508.1] P1: Boseiju, Who Endures (112) - Channel — {1}{G}, Discard Boseiju, Who Endures: Destroy target artifact, enchantment, or nonbasic land an opponent controls. That p… -> #199 [Yavimaya, Cradle of Growth] #164.m0 [Nykthos, Shrine to Nyx]
+[ 514.6] P2: Search your library? -> ok [Yes]
+[ 519.3] P2: Select a card from your library -> 8 [Plateau #273]
+[ 519.4] P1 HAND: Tataru Taru; Emiel the Blessed; Path to Exile; Linvala, Keeper of Silence; Sylvan Library
+[ 526.6] P1 -> #180.0 [Cast Sylvan Library] #138.m0 [Fyndhorn Elves] #123.m0 [Delighted Halfling]
+[ 526.8] P1 HAND: Tataru Taru; Emiel the Blessed; Path to Exile; Linvala, Keeper of Silence
+[ 529.2] P1 -> resolve
+[ 534.0] P2 -> resolve
+[ 536.5] P1: Esper Sentinel (231) / Esper Sentinel (231) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[ 541.2] P1 -> yield
+[ 541.7] P2 HAND: Aven Mindcensor; Deflecting Swat; Mox Diamond; Aven Interrupter; Professional Face-Breaker
+[ 546.3] P2 -> pass
+[ 550.5] P2 -> pass
+[ 550.8] P2 HAND: Aven Mindcensor; Deflecting Swat; Mox Diamond; Aven Interrupter; Professional Face-Breaker; Archon of Emeria
+[ 560.1] P2 REASON: Turn 4: Mana available = 5 ({W} Plains, {R}/{W} Plateau, {R}/{W} Command Tower, {C}{C} Ancient Tomb). Winota costs 6 (tax 2), so I am 1 mana short of Winota. Cannot win this turn. Line: cast Archon of Emeria paying {C}{C} (Ancient Tomb, 36->34 life) + {W} (Plains). Archon is a flying non-Human (future Winota trigger), puts Rule of Law on the table against both Sisays (especially P1 with Sylvan Library + Magus + Nykthos) and BlueFarm, and makes opponents' nonbasic lands enter tapped (huge against Cradle). Keep Plateau and Command Tower open, hold Aven Mindcensor, Aven Interrupter, Deflecting Swat, Mox Diamond, and Professional Face-Breaker. In combat, attack P3 BlueFarm with Ranger-Captain of Eos (3/3) to pressure life or trade for Rograkh. Do not attack with Esper Sentinel (dies to Rograkh) or Phyrexian Walker (0 power).
+[ 565.0] P2 -> #209.0 [Cast Archon of Emeria] #204.m0 [Ancient Tomb] #271.m0 [Plains]
+[ 568.1] P1 -> yield
+[ 568.2] P2 HAND: Aven Mindcensor; Deflecting Swat; Mox Diamond; Aven Interrupter; Professional Face-Breaker
+[ 572.4] P2 -> resolve
+[ 575.3] P1 -> ignore
+[ 580.1] P2 -> pass
+[ 584.7] P2: Select creatures to attack P3 BlueFarm or select player/card you wish to attack. -> #278 [Ranger-Captain of Eos] ok
+[ 584.9] P3 HAND: Diabolic Intent; Simian Spirit Guide; Ad Nauseam; Culling the Weak; Arcane Signet; Snapback; Grand Abolisher
+[ 588.3] P3: Select creatures to block Ranger-Captain of Eos (278) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[ 592.4] P2 -> yield
+[ 596.7] P1 -> yield
+[ 596.9] P3 HAND: Diabolic Intent; Simian Spirit Guide; Ad Nauseam; Culling the Weak; Arcane Signet; Snapback; Grand Abolisher; Tainted Pact
+[ 601.0] P3 REASON: T4: no land for the fourth draw; only R from SSG. Cannot win. Archon of Emeria now limits to one spell a turn anyway. Pass; discard Grand Abolisher.
+[ 601.2] P3 -> nextturn
+[ 604.3] P1 -> yield
+[ 608.7] P2 -> pass
+[ 611.6] P3: Cleanup Phase / Select 1 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #341 [Grand Abolisher]
+[ 627.0] P0 -> pass
+[ 627.2] P0 HAND: Nature's Rhythm; Linvala, Keeper of Silence; Legolas's Quick Reflexes; Delighted Halfling; Veil of Summer; Magus of the Candelabra
+[ 631.4] P0 -> #70.m0 [Selvala, Heart of the Wilds]
+[ 633.9] P0: Selvala, Heart of the Wilds (70) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control. / Pay Mana Cost… -> #2.m1 [Ancient Tomb]
+[ 635.5] P0: Distribute 2 mana: how many to WHITE (2 left) -> 2
+[ 641.6] P0 -> #51.0 [Cast Linvala, Keeper of Silence]
+[ 643.1] P0: Linvala, Keeper of Silence - Creature 3 / 4 / Pay Mana Cost: {2}{W}{W} -> ok [pay automatically using [Eiganjo, Seat of the Empire#23, Cavern of Souls#16]]
+[ 649.3] P1 -> pass
+[ 654.1] P2 -> resolve
+[ 654.2] P0 HAND: Nature's Rhythm; Legolas's Quick Reflexes; Delighted Halfling; Veil of Summer; Magus of the Candelabra
+[ 657.4] P0 -> pass
+[ 660.1] P0: Select creatures to attack P1 Sisay or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 663.9] P1 -> pass
+[ 664.0] P1 HAND: Tataru Taru; Emiel the Blessed; Path to Exile; Linvala, Keeper of Silence; Wooded Foothills
+[ 669.7] P1 -> pass
+[ 674.5] P2 -> resolve
+[ 676.9] P1: Draw 2 Card(s)? -> ok [Yes]
+[ 676.9] P1 HAND: Tataru Taru; Emiel the Blessed; Path to Exile; Linvala, Keeper of Silence; Wooded Foothills; Swords to Plowshares; Worldly Tutor
+[ 690.3] P1: Sylvan Library (180) /  -    / Choose a card -> #179 [Swords to Plowshares]
+[ 692.9] P1: Sylvan Library (180) /  -    / Choose a card -> #197 [Worldly Tutor]
+[ 697.3] P1: Choose card order [first in your list = Put first] -> 1,0 [Worldly Tutor #197 (Hand); Swords to Plowshares #179 (Hand)]
+[ 700.4] P1: Do you want to pay 4 life? -> ok [Yes]
+[ 702.9] P1: Do you want to pay 4 life? -> cancel [No]
+[ 707.5] P1: Sylvan Library (180) / Select a card from your hand -> #179 [Swords to Plowshares]
+[ 707.7] P1 HAND: Tataru Taru; Emiel the Blessed; Path to Exile; Linvala, Keeper of Silence; Wooded Foothills; Worldly Tutor
+[ 737.1] P1 REASON: T5: G (Yavimaya) + C (Nykthos); P0's Linvala shuts my dorks and Magus, Archon limits to one spell/turn, my nonbasics enter tapped. Can't win. Play Foothills, fetch Savannah (tapped) for white next turn. Hold Worldly Tutor and Path. Plan T6: Path Linvala, unlock dorks; Sisay T7.
+[ 737.4] P1 -> #196.0 [Play land Wooded Foothills]
+[ 737.5] P1 HAND: Tataru Taru; Emiel the Blessed; Path to Exile; Linvala, Keeper of Silence; Worldly Tutor
+[ 758.0] P1 -> #197.0 [Cast Worldly Tutor] #199 [Yavimaya, Cradle of Growth]
+[ 762.9] P2 -> resolve
+[ 766.1] P1: Esper Sentinel (231) / Esper Sentinel (231) -  / Pay Mana Cost: {1} -> ok [pay automatically using [Nykthos, Shrine to Nyx#164]]
+[ 766.2] P1 HAND: Tataru Taru; Emiel the Blessed; Path to Exile; Linvala, Keeper of Silence
+[ 768.6] P1: Select a card from your library -> 26 [Solitude]
+[ 771.2] P1: Select creatures to attack P2 Winota or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 775.7] P2 -> pass
+[ 780.8] P2 -> pass
+[ 781.0] P2 HAND: Aven Mindcensor; Deflecting Swat; Mox Diamond; Aven Interrupter; Professional Face-Breaker; Jeska's Will
+[ 791.5] P2 REASON: Turn 5: Mana available = 5 ({W} Plains, {R}/{W} Plateau, {R}/{W} Command Tower, {C}{C} Ancient Tomb). Under my own Archon of Emeria (1 spell/turn). Winota costs 6, so 1 mana short. Cannot win this turn. Line: cast Professional Face-Breaker paying {C}{C} (Ancient Tomb, 34->32 life) + {R} (Plateau). Then attack P3 BlueFarm with Archon of Emeria (2/3 flying) and Ranger-Captain of Eos (3/3) to deal 5 damage (P3 to 29) and create a Treasure token from Face-Breaker, guaranteeing 6 mana for Winota on Turn 6 even without a land drop. I won't have 3 mana left up for Aven Mindcensor/Interrupter during P3/P0/P1's turns, which is an acceptable tradeoff: P1 tutored Solitude but is still double-locked by P0's Linvala and my Archon of Emeria.
+[ 795.5] P2 -> #275.0 [Cast Professional Face-Breaker] #204.m0 [Ancient Tomb] #273.m1 [Plateau]
+[ 795.9] P2 HAND: Aven Mindcensor; Deflecting Swat; Mox Diamond; Aven Interrupter; Jeska's Will
+[ 802.0] P2: Select creatures to attack P3 BlueFarm or select player/card you wish to attack. -> p1 [Sisay] #209 [Archon of Emeria] p3 [BlueFarm] #278 [Ranger-Captain of Eos] ok
+[ 802.2] P3 HAND: Diabolic Intent; Simian Spirit Guide; Ad Nauseam; Culling the Weak; Arcane Signet; Snapback; Tainted Pact
+[ 805.5] P3: Select creatures to block Ranger-Captain of Eos (278) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[ 814.0] P2: Select order for simultaneous abilities [first in your list = Resolve first] -> ok
+[ 814.6] P3 HAND: Diabolic Intent; Simian Spirit Guide; Ad Nauseam; Culling the Weak; Arcane Signet; Snapback; Tainted Pact; Beseech the Mirror
+[ 820.7] P3 REASON: T5: fifth draw, no land. Only R. Cannot win; Archon also limits one spell/turn. Pass, discard Beseech the Mirror (BBB uncastable soon).
+[ 821.0] P3 -> nextturn
+[ 827.7] P2 -> pass
+[ 830.9] P3: Cleanup Phase / Select 1 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #310 [Beseech the Mirror]
+[ 855.9] P0 -> pass
+[ 856.1] P0 HAND: Nature's Rhythm; Legolas's Quick Reflexes; Delighted Halfling; Veil of Summer; Magus of the Candelabra; Path to Exile
+[ 861.5] P0 -> #70.m0 [Selvala, Heart of the Wilds]
+[ 863.3] P0: Selvala, Heart of the Wilds (70) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control. / Pay Mana Cost… -> #2.m1 [Ancient Tomb]
+[ 865.0] P0: Distribute 3 mana: how many to WHITE (3 left) -> 1
+[ 866.4] P0: Distribute 3 mana: how many to BLUE (2 left) -> 0
+[ 867.4] P0: Distribute 3 mana: how many to BLACK (2 left) -> 0
+[ 868.7] P0: Distribute 3 mana: how many to RED (2 left) -> 0
+[ 870.9] P0 -> #100.0 [Cast Captain Sisay [from Command]]
+[ 872.6] P0: Captain Sisay - Creature 2 / 2 / Pay Mana Cost: {2}{W}{G} -> #16.m0 [Cavern of Souls]
+[ 874.8] P0: Captain Sisay - Creature 2 / 2 / Pay Mana Cost: {1}{W}{G} -> ok [pay automatically with your floating mana]
+[ 878.3] P0 -> pass
+[ 879.4] P0: Select creatures to attack P1 Sisay or select player/card you wish to attack. -> #51 [Linvala, Keeper of Silence] ok
+[ 914.0] P1 -> pass
+[ 914.1] P1 HAND: Tataru Taru; Emiel the Blessed; Path to Exile; Linvala, Keeper of Silence; Solitude
+[ 917.3] P1 -> pass ok
+[ 922.4] P2 -> resolve
+[ 925.9] P0 -> yield
+[ 926.0] P1 HAND: Tataru Taru; Emiel the Blessed; Path to Exile; Linvala, Keeper of Silence; Solitude; Brushland; Shang-Chi, Master of Kung Fu
+[ 931.8] P1: Sylvan Library (180) /  -    / Choose a card -> #115 [Brushland]
+[ 934.3] P1: Sylvan Library (180) /  -    / Choose a card -> #172 [Shang-Chi, Master of Kung Fu]
+[ 938.0] P1: Choose card order [first in your list = Put first] -> 0,1 [Brushland #115 (Hand); Shang-Chi, Master of Kung Fu #172 (Hand)]
+[ 940.6] P1: Do you want to pay 4 life? -> ok [Yes]
+[ 943.2] P1: Do you want to pay 4 life? -> cancel [No]
+[ 945.8] P1: Sylvan Library (180) / Select a card from your hand -> #172 [Shang-Chi, Master of Kung Fu]
+[ 945.9] P1 HAND: Tataru Taru; Emiel the Blessed; Path to Exile; Linvala, Keeper of Silence; Solitude; Brushland
+[ 958.0] P1 REASON: T6: mana G (Yavimaya), G (Foothills as Forest), C (Nykthos); dorks locked by P0 Linvala, Archon = one spell per turn. No win. Play Brushland (tapped). Hold Solitude (evoke, pitch Tataru) for an opponent's turn, latest P3's end step, aimed at P0's Linvala (or Winota if she lands). Then T7 my Linvala via Brushland W + Halfling W, locking P0 Sisay/Selvala.
+[ 958.4] P1 -> #115.0 [Play land Brushland]
+[ 958.4] P1 HAND: Tataru Taru; Emiel the Blessed; Path to Exile; Linvala, Keeper of Silence; Solitude
+[ 961.4] P1 -> pass
+[ 964.3] P1: Select creatures to attack P2 Winota or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 968.1] P1 -> pass
+[ 970.8] P1 -> pass
+[ 977.4] P2 -> #212.0 [Cast Aven Mindcensor] #271.m0 [Plains] #223.m0 [Command Tower] #407.m0 [Treasure Token]
+[ 977.6] P2 HAND: Deflecting Swat; Mox Diamond; Aven Interrupter; Jeska's Will
+[ 982.6] P2: Select Mana to Produce -> w
+[ 992.5] P0 -> pass
+[ 995.7] P1 -> pass
+[1004.8] P0 REASON: P1 paid 4 life for Sylvan Library's extra draw in their draw step, and Winota's side flashed in Aven Mindcensor at their end step. I considered Path to Exile on Mindcensor now, which would use my one-spell allowance from Archon on their turn. I decided to keep Path: Winota can be recast for 6 (tax 2) and she is the engine, while Mindcensor is only a 2/1 that limits my search to the top four. Linvala in the air beats it. Solitude is coming from P1's top card; Path cannot stop its ETB, so it stays in hand for Winota or Archon. Say nothing to the table.
+[1005.0] P0 -> pass
+[1007.8] P1 -> pass
+[1009.5] P0 -> nextturn
+[1011.7] P2 -> pass
+[1011.9] P2 HAND: Deflecting Swat; Mox Diamond; Aven Interrupter; Jeska's Will; Witch Enchanter
+[1021.6] P2 REASON: Turn 6: Mana available = 6 ({W} Plains, {R}/{W} Plateau, {R}/{W} Command Tower, {C}{C} Ancient Tomb, {any} Treasure Token). Under Archon of Emeria (1 spell/turn). Cannot win in one burst this turn, but casting Winota puts me in a dominant position with 3 Winota triggers + Selvala card draw + free Deflecting Swat. Line: cast Winota ({2}{R}{W} + {2} tax = 6) using Ancient Tomb (32->30 life), Plains, Command Tower, Plateau, and Treasure Token. Keep Witch Enchanter in hand as artifact/enchantment removal (e.g. Sylvan Library / The One Ring). Attack with Phyrexian Walker (to P3), Archon of Emeria (flying, to P1), Aven Mindcensor (flying, to P3), and Ranger-Captain (to P3) to get 3 Winota triggers and 2 Treasures from Professional Face-Breaker.
+[1026.0] P2 -> #302.0 [Cast Winota, Joiner of Forces [from Command]]
+[1030.1] P2: Winota, Joiner of Forces - Creature 4 / 4 / Pay Mana Cost: {4}{W}{R} -> ok [pay automatically using [Command Tower#223, Plains#271, Ancient Tomb#204, Platea…]
+[1042.8] P1 REASON: Winota on stack with 3 non-Human attackers ready (Walker, Archon, Mindcensor): 3 Winota triggers could bring Drannith (blocks my commander) or more locks and lots of damage. P3 has no lands, P0 is tapped low and can only use Eiganjo on an attacker. I evoke Solitude (pitch Tataru) on Winota after she resolves, before combat. Linvala I handle with Path on T7. Silence to table.
+[1043.2] P1 -> pass
+[1047.3] P2: Do you want to draw a  card? -> ok [Yes]
+[1047.3] P2 HAND: Deflecting Swat; Mox Diamond; Aven Interrupter; Jeska's Will; Witch Enchanter; Glowrider
+[1050.0] P2 -> pass
+[1057.5] P2: Select creatures to attack P3 BlueFarm or select player/card you wish to attack. -> p0 [Sisay] #212 [Aven Mindcensor] p1 [Sisay] #209 [Archon of Emeria] p3 [BlueFarm] #266 [Phyrexian Walker] #278 [Ranger-Captain of Eos] #275 [Professional Face-Breaker] ok
+[1061.8] P2: Select order for simultaneous abilities [first in your list = Resolve first] -> ok
+[1068.9] P1 -> pass
+[1071.6] P1 -> pass
+[1074.7] P1 -> pass
+[1081.0] P2: Choose card(s) to put into battlefield -> 0 [Imperial Recruiter #243]
+[1088.8] P2: Winota, Joiner of Forces (302) /  -    / Choose which defender to attack with Imperial Recruiter -> p3 [BlueFarm]
+[1091.7] P1 -> pass
+[1103.1] P2: Select a card from your library -> 12 [Magus of the Moon #251]
+[1150.8] P1 REASON: Winota is the clear leader (8 creatures, 3+ triggers a turn, Magus of the Moon in hand). Exile her now with evoked Solitude (pitch Tataru) so next turn's attack brings no more Humans; tax makes her cost 8. T7 I Path P0's Linvala so my dorks work even under a Moon (creature mana). Silence to table.
+[1151.2] P1 -> #178.1 [Cast Solitude]
+[1151.3] P1 HAND: Tataru Taru; Emiel the Blessed; Path to Exile; Linvala, Keeper of Silence
+[1154.3] P1: Solitude (178) - As an additional cost to cast this spell, exile a white card from your hand. / Exile 1 card(s) from your hand -> #182 [Tataru Taru]
+[1154.4] P1 HAND: Emiel the Blessed; Path to Exile; Linvala, Keeper of Silence
+[1158.4] P1: Select order for simultaneous abilities [first in your list = Resolve first] -> 0,1 [Solitude: When Solitude enters, exile up to one other target creature. That crea…; Solitude: Evoke (You may cast this spell for its evoke cost. If you do, it's sac…]
+[1161.7] P1: Solitude (178) - When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. [Zone Changer: Solitude … -> #302 [Winota, Joiner of Forces] ok
+[1161.8] P2 HAND: Deflecting Swat; Mox Diamond; Aven Interrupter; Jeska's Will; Witch Enchanter; Glowrider; Magus of the Moon
+[1167.0] P2: Winota, Joiner of Forces: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked… -> ok [Yes]
+[1169.6] P1 -> yield
+[1169.8] P3 HAND: Diabolic Intent; Simian Spirit Guide; Ad Nauseam; Culling the Weak; Arcane Signet; Snapback; Tainted Pact
+[1175.0] P3: Select creatures to block Phyrexian Walker (266) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[1180.0] P2: Select order for simultaneous abilities [first in your list = Resolve first] -> ok
+[1182.5] P1 -> ignore
+[1187.8] P2 -> yield
+[1190.9] P1 -> yield
+[1191.1] P3 HAND: Diabolic Intent; Simian Spirit Guide; Ad Nauseam; Culling the Weak; Arcane Signet; Snapback; Tainted Pact; Force of Will
+[1197.1] P3 REASON: T6: no land again. Only R. Cannot win. Now hold Force of Will (pitch Snapback) to stop a Sisay win attempt (e.g. Finale, a key noncreature spell). Discard Diabolic Intent. Use yield rather than nextturn to keep interaction.
+[1197.2] P3 -> yield
+[1200.9] P1 -> yield
+[1205.4] P2 -> pass
+[1208.6] P3: Cleanup Phase / Select 1 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #326 [Diabolic Intent]
+[1248.8] P0 -> pass
+[1249.0] P0 HAND: Nature's Rhythm; Legolas's Quick Reflexes; Delighted Halfling; Veil of Summer; Magus of the Candelabra; Path to Exile; Chrome Mox
+[1252.6] P0 -> #64.0 [Cast Path to Exile]
+[1252.6] P0 HAND: Nature's Rhythm; Legolas's Quick Reflexes; Delighted Halfling; Veil of Summer; Magus of the Candelabra; Chrome Mox
+[1254.6] P0: Path to Exile (64) - Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuff… -> #212 [Aven Mindcensor]
+[1256.4] P0: Path to Exile (64) - Exile Aven Mindcensor (212). P2 Winota may search their library for a basic land card, put that card onto the battlefield tapped, then shuf… -> #23.m0 [Eiganjo, Seat of the Empire]
+[1258.4] P0 -> pass
+[1261.6] P1 -> yield
+[1266.9] P2 -> resolve
+[1269.1] P0: Esper Sentinel (231) / Esper Sentinel (231) -  / Pay Mana Cost: {1} -> ok [pay automatically using [Cavern of Souls#16]]
+[1270.7] P0 -> pass
+[1276.0] P2: Search your library? -> ok [Yes]
+[1281.0] P2: Select a card from your library -> 3 [Plains #267]
+[1286.2] P0 -> #100.0 [Activate Captain Sisay]
+[1288.7] P1 -> yield
+[1290.6] P0: Select a card from your library -> 1 [Ashaya, Soul of the Wild #5]
+[1290.7] P0 HAND: Nature's Rhythm; Legolas's Quick Reflexes; Delighted Halfling; Veil of Summer; Magus of the Candelabra; Chrome Mox; Ashaya, Soul of the Wild
+[1296.0] P0 -> pass
+[1297.7] P0: Select creatures to attack P1 Sisay or select player/card you wish to attack. -> #51 [Linvala, Keeper of Silence] #46 [Jennifer Walters] ok
+[1304.1] P1 REASON: Triple-block Jennifer Walters (2/3) with Elves, Halfling, Magus: 3 damage kills her, removing the no-spells-on-P0's-turn lock; P0 has used its one spell (Archon) and Eiganjo is tapped. I lose at most one dork, which is locked by Linvala anyway.
+[1304.6] P1: Select creatures to block Jennifer Walters (46) or select another attacker to declare blockers for. -> #46 [Jennifer Walters] #138 [Fyndhorn Elves] #123 [Delighted Halfling] #156 [Magus of the Candelabra] ok
+[1309.1] P0: Jennifer Walters #46 (Battlefield) deals 2 combat damage among Fyndhorn Elves #138 (Battlefield, P1 Sisay), Delighted Halfling #123 (Battlefield, P1 Sisay), Mag… -> 0 [lethal damage to each in this order, the rest to the last one]
+[1315.5] P2 -> pass
+[1315.5] P3 HAND: Simian Spirit Guide; Ad Nauseam; Culling the Weak; Arcane Signet; Snapback; Tainted Pact; Force of Will
+[1319.6] P3 -> yield
+[1332.6] P1 -> pass
+[1332.7] P1 HAND: Emiel the Blessed; Path to Exile; Linvala, Keeper of Silence; Shang-Chi, Master of Kung Fu
+[1335.7] P1 -> pass ok
+[1340.2] P2 -> resolve
+[1343.6] P3 -> ignore yield
+[1348.2] P0 REASON: Mistake: I attacked with Jennifer 2/3 into three untapped creatures with 1 power each (Elves, Halfling, Magus). P1 triple-blocked and killed her, since 3 damage is lethal to toughness 3. I should have counted possible multi-blocks before attacking, and kept Jennifer home: her static stops opponents casting spells on my turn. Lost Jennifer and her protection on my turns. Killed Fyndhorn Elves with the damage. Lesson: count the total power of untapped potential blockers before attacking with an important creature. P1 at 22 after Linvala's 3. Now passing through their turn; I have Quick Reflexes and Veil (one spell allowed on their turn under Archon) and Path is used. Say nothing to the table.
+[1348.4] P0 -> yield
+[1348.4] P1 HAND: Emiel the Blessed; Path to Exile; Linvala, Keeper of Silence; Shang-Chi, Master of Kung Fu; Awakening; Crop Rotation
+[1368.7] P1: Sylvan Library (180) /  -    / Choose a card -> #172 [Shang-Chi, Master of Kung Fu] #109 [Awakening]
+[1371.4] P1: Choose card order [first in your list = Put first] -> 0,1 [Shang-Chi, Master of Kung Fu #172 (Hand); Awakening #109 (Hand)]
+[1374.0] P1: Do you want to pay 4 life? -> cancel [No]
+[1377.2] P1: Sylvan Library (180) / Select a card from your hand -> #109 [Awakening]
+[1377.3] P1 HAND: Emiel the Blessed; Path to Exile; Linvala, Keeper of Silence; Shang-Chi, Master of Kung Fu; Crop Rotation
+[1379.6] P1: Do you want to pay 4 life? -> cancel [No]
+[1379.7] P1 HAND: Emiel the Blessed; Path to Exile; Linvala, Keeper of Silence; Crop Rotation
+[1388.0] P1 REASON: T7: lands G,G,C,W(Brushland); Halfling/Magus locked. No win possible (Archon: 1 spell). Path P0's Linvala now to unlock my creatures (works even if Winota's Magus of the Moon lands). Keep G open for Crop Rotation in P2's turn: in response to Magus of the Moon, sac Foothills for a basic Forest. T8: my Linvala or Sisay.
+[1388.3] P1 -> #165.0 [Cast Path to Exile]
+[1388.4] P1 HAND: Emiel the Blessed; Linvala, Keeper of Silence; Crop Rotation
+[1391.0] P1: Path to Exile (165) - Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuf… -> #51 [Linvala, Keeper of Silence]
+[1393.5] P1: Path to Exile (165) - Exile Linvala, Keeper of Silence (51). P0 Sisay may search their library for a basic land card, put that card onto the battlefield tapped,… -> ok [pay automatically using [Brushland#115]]
+[1397.0] P1 -> pass
+[1407.5] P2 REASON: CRITICAL: P1 Sisay cast Path to Exile targeting P0's Linvala, Keeper of Silence. If this resolves, P0 gets a basic land (beating my Magus of the Moon next turn and enabling Ashaya in P0's hand!) and P1 unlocks Delighted Halfling + Magus of the Candelabra. Instead of Aven Interrupter (which plots Path for {2} next turn), I will cast Deflecting Swat for {2}{R} using my 3 Treasures, redirecting Path to Exile to P1's Magus of the Candelabra. This keeps Linvala alive (locking P1's Halfling), denies P0 a basic land (so Turn 7 Magus of the Moon locks P0 completely out of Ashaya/Selvala/Sisay), removes P1's combo piece permanently, and sends Path to the graveyard. I still have 5 lands (6 mana) on Turn 7 to cast Magus of the Moon. Silence is best — no need to announce Magus of the Moon before it hits play.
+[1412.3] P2 -> #226.0 [Cast Deflecting Swat]
+[1412.4] P2 HAND: Mox Diamond; Aven Interrupter; Jeska's Will; Witch Enchanter; Glowrider; Magus of the Moon
+[1419.4] P2: Select target spell or ability -> s125 [Path to Exile (165) - Exile Linvala, Keeper of Silence (51). P0 Sisay may search…] ok
+[1435.5] P3 !! An opponent acted, so the rest of your sequence was dropped: yield
+[1438.9] P3 -> yield
+[1441.1] P0 -> #49.0 [Cast Legolas's Quick Reflexes] #51 [Linvala, Keeper of Silence] #2.m1 [Ancient Tomb]
+[1450.0] P0: Esper Sentinel (231) / Esper Sentinel (231) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[1453.2] P1 -> pass
+[1453.3] P2 HAND: Mox Diamond; Aven Interrupter; Jeska's Will; Witch Enchanter; Glowrider; Magus of the Moon; Pyroblast
+[1466.3] P2: Do you want to change targets of Path to Exile (165)? -> ok [Yes]
+[1472.1] P2: Path to Exile (165) - Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuf… -> #156 [Magus of the Candelabra]
+[1475.6] P1 -> pass
+[1478.6] P1: Esper Sentinel (231) / Esper Sentinel (231) -  / Pay Mana Cost: {1} -> #164.m0 [Nykthos, Shrine to Nyx]
+[1481.3] P1 -> pass
+[1484.4] P1: Search your library? -> ok [Yes]
+[1487.2] P1: Select a card from your library -> 1 [Plains #166]
+[1490.7] P1 -> pass
+[1494.3] P1: Select creatures to attack P2 Winota or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1497.9] P1 -> yield
+[1502.9] P2 -> pass
+[1503.0] P2 HAND: Mox Diamond; Aven Interrupter; Jeska's Will; Witch Enchanter; Glowrider; Magus of the Moon; Pyroblast; Arid Mesa
+[1512.4] P2 REASON: Turn 7: Mana after playing and cracking Arid Mesa (before Magus of the Moon!) = 6 ({W}{W}{W} from 3 Plains, {R}/{W} Plateau, {R}/{W} Command Tower, {C}{C} Ancient Tomb). Under Archon of Emeria (1 spell/turn). Winota costs 8 (tax 4), so 2 mana short. Cannot win this turn. Line: play Arid Mesa, crack it for a third basic Plains (so I have 3 Plains + 3 Mountains under my own Magus of the Moon), then cast Magus of the Moon paying {C}{C} (Ancient Tomb, 34->32 life) + {R} (Plateau). Magus locks P0 out of Ashaya/Selvala/white/green, turns P1's Nykthos/Wooded Foothills/Yavimaya/Brushland into Mountains (leaving only 1 Plains while Linvala locks Halfling), and bricks BlueFarm (0 basics). Then attack P1 with Archon of Emeria (flying) and P3 with Professional Face-Breaker (menace) + Ranger-Captain of Eos for 7 damage and 2 Treasures, setting up Turn 8 Winota with 8+ mana!
+[1517.7] P2 -> #210.0 [Play land Arid Mesa]
+[1517.7] P2 HAND: Mox Diamond; Aven Interrupter; Jeska's Will; Witch Enchanter; Glowrider; Magus of the Moon; Pyroblast
+[1524.9] P2 -> #210.0 [Activate Arid Mesa]
+[1529.1] P2: Pay 1 life? -> ok [Yes]
+[1532.8] P3 -> yield
+[1532.9] P0 HAND: Nature's Rhythm; Delighted Halfling; Veil of Summer; Magus of the Candelabra; Chrome Mox; Ashaya, Soul of the Wild
+[1535.8] P0 -> yield
+[1539.3] P1 -> pass
+[1543.7] P2: Select a card from your library -> 3 [Plains #268]
+[1552.6] P2 -> #251.0 [Cast Magus of the Moon] #204.m0 [Ancient Tomb] #273.m1 [Plateau]
+[1559.0] P3 REASON: Magus of the Moon on stack: holding Force of Will. It hurts the Sisay decks (Cradle, Nykthos, Yavimaya) more than me with zero lands; I'm not winning soon, so slowing the table is good for me. Let it resolve; silence.
+[1559.0] P3 -> yield
+[1562.6] P0 -> yield
+[1571.4] P1 REASON: Magus of the Moon on the stack would make all my nonbasics Mountains. In response: crack Foothills for basic Forest (not a spell), and Crop Rotation (my one spell this turn) sacrificing Yavimaya (tapped for G first) for Snow-Covered Plains. Then next turn I have G, W, W + 2 R for Linvala or Sisay.
+[1571.5] P1 -> #196.0 [Activate Wooded Foothills]
+[1574.0] P1: Pay 1 life? -> ok [Yes]
+[1577.3] P3 -> yield
+[1579.2] P0 -> yield
+[1582.0] P1: Select a card from your library -> 0 [Forest #136]
+[1585.7] P1 -> #199.m0 [Yavimaya, Cradle of Growth] #121.0 [Crop Rotation]
+[1588.4] P1: Crop Rotation (121) - P1 Sisay searches their library for a land card, puts it onto the battlefield, then shuffles. / Pay Mana Cost: {G} -> ok [pay automatically with your floating mana]
+[1588.5] P1 HAND: Emiel the Blessed; Linvala, Keeper of Silence
+[1593.6] P1: Crop Rotation (121) /  - As an additional cost to cast this spell, sacrifice a land. / Search your library for a land card, put that card onto the battlefield, … -> #164 [Nykthos, Shrine to Nyx]
+[1593.8] P2 HAND: Mox Diamond; Aven Interrupter; Jeska's Will; Witch Enchanter; Glowrider; Pyroblast
+[1602.2] P3 -> yield
+[1603.8] P0 -> yield
+[1606.9] P1: Esper Sentinel (231) / Esper Sentinel (231) -  / Pay Mana Cost: {1} -> ok [pay automatically using [Forest#136]]
+[1609.8] P1: Select a card from your library -> 15 [Snow-Covered Plains #176]
+[1613.3] P3 -> ignore yield
+[1619.3] P2: Select creatures to attack P3 BlueFarm or select player/card you wish to attack. -> p1 [Sisay] #209 [Archon of Emeria] p3 [BlueFarm] #275 [Professional Face-Breaker] #278 [Ranger-Captain of Eos] ok
+[1623.1] P3: Select creatures to block Professional Face-Breaker (275) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[1626.7] P3 -> ignore yield
+[1628.4] P0 -> yield
+[1632.4] P3 -> pass
+[1632.6] P3 HAND: Simian Spirit Guide; Ad Nauseam; Culling the Weak; Arcane Signet; Snapback; Tainted Pact; Force of Will; Command Tower
+[1638.3] P3 REASON: T7: drew Command Tower; enters tapped (Archon) and is a Mountain (Magus of the Moon). Mana: R (SSG) only. Cannot win. Play land, hold FoW. Next turn Signet for black.
+[1638.3] P3 -> #320.0 [Play land Command Tower]
+[1638.4] P3 HAND: Simian Spirit Guide; Ad Nauseam; Culling the Weak; Arcane Signet; Snapback; Tainted Pact; Force of Will
+[1641.9] P3 -> yield
+[1657.6] P0 -> nextturn
+[1662.3] P2 -> pass
+[1674.6] P0 -> pass
+[1674.8] P0 HAND: Nature's Rhythm; Delighted Halfling; Veil of Summer; Magus of the Candelabra; Chrome Mox; Ashaya, Soul of the Wild; The Cabbage Merchant
+[1677.1] P0 -> #100.0 [Activate Captain Sisay]
+[1682.1] P2 -> resolve
+[1688.1] P3 -> yield
+[1691.3] P0: Select a card from your library -> 19 [Yavimaya, Cradle of Growth #98]
+[1691.3] P0 HAND: Nature's Rhythm; Delighted Halfling; Veil of Summer; Magus of the Candelabra; Chrome Mox; Ashaya, Soul of the Wild; The Cabbage Merchant; Yavimaya, Cradle of Growth
+[1693.5] P0 -> #98.0 [Play land Yavimaya, Cradle of Growth]
+[1693.5] P0 HAND: Nature's Rhythm; Delighted Halfling; Veil of Summer; Magus of the Candelabra; Chrome Mox; Ashaya, Soul of the Wild; The Cabbage Merchant
+[1703.7] P0 -> #70.m0 [Selvala, Heart of the Wilds]
+[1713.4] P0: Selvala, Heart of the Wilds (70) - {G}, {T}: Add X mana in any combination of colors, where X is the greatest power among creatures you control. / Pay Mana Cost… -> cancel [do not pay]
+[1715.6] P0 -> #18.0 [Cast Chrome Mox]
+[1723.3] P2 -> #211.0 [Cast Aven Interrupter] #271.m0 [Plains] #267.m0 [Plains] #268.m0 [Plains]
+[1723.6] P0 HAND: Nature's Rhythm; Delighted Halfling; Veil of Summer; Magus of the Candelabra; Ashaya, Soul of the Wild; The Cabbage Merchant
+[1730.8] P3 -> yield
+[1731.0] P2 HAND: Mox Diamond; Jeska's Will; Witch Enchanter; Glowrider; Pyroblast
+[1735.6] P2: Choose target spell -> ok
+[1739.2] P3 -> yield
+[1742.8] P0: Esper Sentinel (231) / Esper Sentinel (231) -  / Pay Mana Cost: {1} -> ok [pay automatically using [Cavern of Souls#16]]
+[1745.8] P0: Select creatures to attack P1 Sisay or select player/card you wish to attack. -> #51 [Linvala, Keeper of Silence] ok
+[1751.0] P2 -> resolve
+[1753.2] P0 -> yield
+[1753.2] P1 HAND: Emiel the Blessed; Linvala, Keeper of Silence; Sol Ring
+[1755.9] P1: Draw 2 Card(s)? -> ok [Yes]
+[1755.9] P1 HAND: Emiel the Blessed; Linvala, Keeper of Silence; Sol Ring; Legolas's Quick Reflexes; Lotus Petal
+[1763.4] P1: Sylvan Library (180) /  -    / Choose a card -> #177 [Sol Ring] #154 [Lotus Petal]
+[1766.1] P1: Choose card order [first in your list = Put first] -> 0,1 [Sol Ring #177 (Hand); Lotus Petal #154 (Hand)]
+[1768.7] P1: Do you want to pay 4 life? -> cancel [No]
+[1771.3] P1: Sylvan Library (180) / Select a card from your hand -> #154 [Lotus Petal]
+[1771.3] P1 HAND: Emiel the Blessed; Linvala, Keeper of Silence; Sol Ring; Legolas's Quick Reflexes
+[1773.8] P1: Do you want to pay 4 life? -> cancel [No]
+[1773.9] P1 HAND: Emiel the Blessed; Linvala, Keeper of Silence; Legolas's Quick Reflexes
+[1779.1] P1 REASON: T8: mana W,W (basics), G (Forest), R,R (Moon'd lands). Cannot win (Archon, P0 Linvala locks me). Cast my Linvala to lock P0's Sisay and Selvala (P0 holds Ashaya, biggest combo threat) plus Winota's Ranger-Captain/Face-Breaker. Keep Forest open for Legolas (split second hexproof) in an opponent's turn.
+[1779.7] P1 -> #152.0 [Cast Linvala, Keeper of Silence] #166.m0 [Plains] #176.m0 [Snow-Covered Plains] #199.m0 [Yavimaya, Cradle of Growth] #115.m0 [Brushland]
+[1785.8] P2 -> resolve
+[1790.5] P3 -> yield
+[1794.9] TALK P0 Sisay opens a conversation (P1's turn 8, Main phase, precombat, Linvala, Keeper of Silence on the stack).
+[1794.9] TALK P0 Sisay: "Linvala is a legend that stops my Captain Sisay and Selvala. Please take it back."
+[1794.9] TALK P0 ASKS P1 TO TAKE BACK Linvala, Keeper of Silence. Only P1 decides.
+[1794.9] P1 HAND: Emiel the Blessed; Legolas's Quick Reflexes
+[1801.7] TALK P1 Sisay: "No. Your Linvala has locked my board for three turns; mine stays."
+[1801.7] TALK P1 REFUSES P0's request that P1 take back Linvala, Keeper of Silence.
+[1801.7] TALK P2 Winota: "P1, P0's Linvala already locks your Delighted Halfling and P0 revealed Ashaya earlier. Keeping your Linvala stops P0's Captain Sisay and Selvala too."
+[1801.7] TALK NO DEAL: P0's request that P1 take back Linvala, Keeper of Silence fails, because P1 did not agree. The game goes on.
+[1806.2] TALK The conversation ends (nobody has more to say). P0 now has to decide.
+[1807.2] P0 -> yield
+[1811.4] P2 -> resolve
+[1814.9] P3 -> yield
+[1819.7] P2 -> resolve
+[1824.4] P1: Select creatures to attack P2 Winota or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1829.9] P2 -> pass
+[1836.6] P2 -> pass
+[1836.8] P2 HAND: Mox Diamond; Jeska's Will; Witch Enchanter; Glowrider; Pyroblast; Eidolon of Rhetoric
+[1849.5] P2 REASON: Turn 8: Mana available = 8 ({W}{W}{W} Plains, {R}{R}{R} Mountains, 2 Treasures), or 9 if I play Witch Enchanter as an untapped land (paying 3 life, 31->28). Under Archon of Emeria (1 spell/turn) — wait, Archon stops me from casting Pyroblast on the same turn anyway! So do NOT pay 3 life for Witch Enchanter as a land; keep Witch Enchanter in hand as artifact/enchantment removal and just cast Winota using all 8 mana (3 Plains, 3 Mountains, 2 Treasures). Winota triggers Selvala (draw a card) and gives me 3 Winota triggers this combat (Phyrexian Walker, Archon of Emeria, Aven Interrupter) plus Treasures from Professional Face-Breaker. Both Sisays are locked by each other's Linvala + my Magus of the Moon + Archon of Emeria, and P3 only has a Mountain. This puts me in an overwhelmingly dominant position to close the game in 1-2 turns.
+[1855.0] P2 -> #302.0 [Cast Winota, Joiner of Forces [from Command]] ok
+[1864.2] P3 REASON: Winota (8 mana, tax 4) on stack. P2 has 12 power already and three non-Human attackers; Winota triggers could kill me from 20 this turn and P2 is the clear leader. Nobody else has shown a counter (Sisay decks have none for creatures). It has to be me: Force of Will pitching Snapback. Silence at the table; nothing to gain by talking.
+[1864.2] P3 -> #337.1 [Cast Force of Will]
+[1864.4] P3 HAND: Simian Spirit Guide; Ad Nauseam; Culling the Weak; Arcane Signet; Snapback; Tainted Pact
+[1868.2] P3: Select target spell -> ok
+[1872.6] P3: Pay 1 life? -> ok [Yes]
+[1876.2] P3: Force of Will (337) /  - Counter target spell. (You may pay 1 life and exile a blue card from your hand rather than pay this spell's mana cost.)  / Exile 1 card… -> #383 [Snapback]
+[1884.8] P1 -> yield
+[1888.0] P3: Esper Sentinel (231) / Esper Sentinel (231) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[1888.2] P2 HAND: Mox Diamond; Jeska's Will; Witch Enchanter; Glowrider; Pyroblast; Eidolon of Rhetoric; Bloodstained Mire
+[1892.3] P2: Winota, Joiner of Forces: If a commander is in a graveyard or in exile and that card was put into that zone since the last time state-based actions were checked… -> ok [Yes]
+[1897.0] P2 -> #216.0 [Play land Bloodstained Mire]
+[1897.2] P2 HAND: Mox Diamond; Jeska's Will; Witch Enchanter; Glowrider; Pyroblast; Eidolon of Rhetoric
+[1903.1] P2: Select creatures to attack P3 BlueFarm or select player/card you wish to attack. -> p0 [Sisay] #211 [Aven Interrupter] p3 [BlueFarm] #209 [Archon of Emeria] #275 [Professional Face-Breaker] #278 [Ranger-Captain of Eos] ok
+[1903.4] P3 HAND: Simian Spirit Guide; Ad Nauseam; Culling the Weak; Arcane Signet; Tainted Pact
+[1911.1] P3: Select creatures to block Professional Face-Breaker (275) or select another attacker to declare blockers for. -> #278 [Ranger-Captain of Eos] #375 [Rograkh, Son of Rohgahh] ok
+[1912.1] P3 HAND: Simian Spirit Guide; Ad Nauseam; Culling the Weak; Arcane Signet; Tainted Pact; Gleaming Splendor
+[1917.1] P3 REASON: T8: mana R (Tower as Mountain) + R (SSG). Cannot win. Cast Arcane Signet (the one spell Archon allows) to get coloured mana next turn.
+[1917.2] P3 -> #307.0 [Cast Arcane Signet] ok
+[1920.3] P1 -> yield
+[1924.8] P2 -> resolve
+[1928.6] P3: Esper Sentinel (231) / Esper Sentinel (231) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[1929.2] P2 HAND: Mox Diamond; Jeska's Will; Witch Enchanter; Glowrider; Pyroblast; Eidolon of Rhetoric; Spectator Seating
+[1933.5] P2 -> pass
+[1933.8] P0 HAND: Nature's Rhythm; Delighted Halfling; Veil of Summer; Magus of the Candelabra; Ashaya, Soul of the Wild; The Cabbage Merchant; Sylvan Library
+[1943.2] P0 -> #18.0 [Cast Chrome Mox [from Exile]]
+[1946.3] P0: Chrome Mox (Plotted) / Pay Mana Cost: {2} -> ok [pay automatically using [Cavern of Souls#16, Eiganjo, Seat of the Empire#23]]
+[1948.9] P1 -> yield
+[1953.4] P2 -> resolve
+[1955.7] P0: Esper Sentinel (231) / Esper Sentinel (231) -  / Pay Mana Cost: {1} -> ok [pay automatically using [Ancient Tomb#2]]
+[1959.5] P1 -> yield
+[1964.0] P2 -> resolve
+[1965.9] P0: Use triggered ability of Chrome Mox (18)? / Triggered by: Chrome Mox (18) -> ok [Yes]
+[1966.9] P0: Chrome Mox (18) / Select a card from your hand -> #88 [Veil of Summer]
+[1967.1] P0 HAND: Nature's Rhythm; Delighted Halfling; Magus of the Candelabra; Ashaya, Soul of the Wild; The Cabbage Merchant; Sylvan Library
+[1969.2] P0: Select creatures to attack P1 Sisay or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1973.8] P2 -> pass
+[1977.1] P1 -> pass pass ok
+[1977.1] P1 !! Your sequence's pass was not used: the stack is already empty, so passing would have moved to the next step. Send pass alone if you want that. Dropped the rest of your sequence: pass ok
+[1980.0] P1 -> pass
+[1980.2] P1 HAND: Emiel the Blessed; Legolas's Quick Reflexes; Sol Ring
+[1982.6] P1 -> pass
+[1986.9] P2 -> resolve
+[1989.6] P1: Draw 2 Card(s)? -> ok [Yes]
+[1989.7] P1 HAND: Emiel the Blessed; Legolas's Quick Reflexes; Sol Ring; Lotus Petal; The One Ring
+[1994.8] P1: Sylvan Library (180) /  -    / Choose a card -> #177 [Sol Ring] #154 [Lotus Petal]
+[1997.3] P1: Choose card order [first in your list = Put first] -> 0,1 [Sol Ring #177 (Hand); Lotus Petal #154 (Hand)]
+[2000.0] P1: Do you want to pay 4 life? -> cancel [No]
+[2004.2] P1: Sylvan Library (180) / Select a card from your hand -> #154 [Lotus Petal]
+[2004.2] P1 HAND: Emiel the Blessed; Legolas's Quick Reflexes; Sol Ring; The One Ring
+[2006.9] P1: Do you want to pay 4 life? -> cancel [No]
+[2007.1] P1 HAND: Emiel the Blessed; Legolas's Quick Reflexes; The One Ring
+[2016.9] P1 REASON: T9: W,W,R,R,G. No win (Archon, P0 Linvala locks Halfling/Sisay, Moon). Cast The One Ring with R,R,W,W: protection until my next turn and card draw to dig for answers; keep Forest G for Legolas to protect my Linvala. Let Sentinel draw rather than lose the G.
+[2017.4] P1 -> #185.0 [Cast The One Ring] #199.m0 [Yavimaya, Cradle of Growth] #115.m0 [Brushland] #166.m0 [Plains] #176.m0 [Snow-Covered Plains]
+[2022.5] P2 -> resolve
+[2025.3] P1: Esper Sentinel (231) / Esper Sentinel (231) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[2025.4] P1 HAND: Emiel the Blessed; Legolas's Quick Reflexes
+[2028.6] P1 -> pass
+[2028.7] P2 HAND: Mox Diamond; Jeska's Will; Witch Enchanter; Glowrider; Pyroblast; Eidolon of Rhetoric; Spectator Seating; Wheel of Fortune
+[2034.1] P2 -> resolve
+[2036.9] P1 -> #185.0 [Activate The One Ring]
+[2041.3] P2 -> resolve
+[2041.6] P1 HAND: Emiel the Blessed; Legolas's Quick Reflexes; Sol Ring
+[2045.6] P1: Select creatures to attack P2 Winota or select player/card you wish to attack. -> ok [finish declaring attackers]
+[2051.0] P2 -> pass
+[2055.1] P2 -> pass
+[2055.3] P2 HAND: Mox Diamond; Jeska's Will; Witch Enchanter; Glowrider; Pyroblast; Eidolon of Rhetoric; Spectator Seating; Wheel of Fortune; Phyrexian Revoker
+[2064.2] P2 REASON: Turn 9: Mana after playing Spectator Seating = 10 ({W}{W}{W} Plains, {R}{R}{R}{R}{R} Mountains, 2 Treasures). Under Archon of Emeria (1 spell/turn). Line: play Spectator Seating, then cast Winota for 10 ({2}{R}{W} + {6} tax). P3 already spent Force of Will and only has 2 mana (cannot pay Pact of Negation upkeep!), and noncreature counters miss Winota. Note that P1 has protection from everything from The One Ring, so do NOT attack P1. Attack P3 BlueFarm (15 life, 0 blockers) with my whole board (13 power) for 3 Winota triggers (Phyrexian Walker, Archon of Emeria, Aven Interrupter) — easily lethal on P3 with even a small Human hit, plus another Treasure!
+[2068.5] P2 -> #290.0 [Play land Spectator Seating]
+[2068.5] P2 HAND: Mox Diamond; Jeska's Will; Witch Enchanter; Glowrider; Pyroblast; Eidolon of Rhetoric; Wheel of Fortune; Phyrexian Revoker
+[2072.9] P2 -> #302.0 [Cast Winota, Joiner of Forces [from Command]] ok
+[2076.9] P1 -> yield
+[2081.6] P2: Do you want to draw a  card? -> ok [Yes]
+[2081.7] P2 HAND: Mox Diamond; Jeska's Will; Witch Enchanter; Glowrider; Pyroblast; Eidolon of Rhetoric; Wheel of Fortune; Phyrexian Revoker; Hushbringer
+[2087.3] P2: Select creatures to attack P3 BlueFarm or select player/card you wish to attack. -> #266 [Phyrexian Walker] #278 [Ranger-Captain of Eos] #231 [Esper Sentinel] #209 [Archon of Emeria] #275 [Professional Face-Breaker] #243 [Imperial Recruiter] #251 [Magus of the Moon] #211 [Aven Interrupter] ok
+[2091.2] P1 -> yield
+[2096.4] P2: Choose card(s) to put into battlefield -> 2 [Thalia, Heretic Cathar #295] p3 [BlueFarm]
+[2101.8] P2: Choose card(s) to put into battlefield -> 0 [Recruiter of the Guard #279] p3 [BlueFarm]
+[2104.9] P1 -> yield
+[2114.7] P2: Use triggered ability of Recruiter of the Guard (279)? / Triggered by: Recruiter of the Guard (279) -> ok [Yes]
+[2120.2] P2: Select a card from your library -> 1 [Combat Celebrant #222]
+[2120.3] P2 HAND: Mox Diamond; Jeska's Will; Witch Enchanter; Glowrider; Pyroblast; Eidolon of Rhetoric; Wheel of Fortune; Phyrexian Revoker; Hushbringer; Combat Celebrant
+[2125.1] P2: Choose card(s) to put into battlefield -> 0 [Grand Abolisher #239] p3 [BlueFarm]
+[2131.3] P2: Cleanup Phase / Select 3 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #276 [Pyroblast] #259 [Mox Diamond] #228 [Eidolon of Rhetoric]
+[2131.5] P0 HAND: Nature's Rhythm; Delighted Halfling; Magus of the Candelabra; Ashaya, Soul of the Wild; The Cabbage Merchant; Sylvan Library; Seedborn Muse
+[2153.9] P0 REASON: Turn 10 (my fifth turn). P3 BlueFarm is out: Winota's army hit them for 16 on P2's turn. P2 board is now huge: Winota 4/4, Thalia, Grand Abolisher, Archon, Interrupter, Ranger-Captain, Face-Breaker and more, and it can recast Winota. P1 Sisay has its own Linvala, which locks my Selvala and Captain Sisay tutor. Magus of the Moon makes my nonbasic lands Mountains, so I have no G except Chrome Mox (imprinted Veil, G). Archon limits me to one spell a turn. Options: nothing wins this turn. Win plan: find a Plains for Swords or Solitude, and block with Linvala. This turn: Sylvan Library (1G), which draws extra cards for digging, paid with Mox G and a red land. Swords needs one W: the basic Plains or Snow-Covered Plains in library are my only W sources now. Life 34, so I can afford Library's life payments. Say nothing to the table.
+[2154.1] P0 -> #79.0 [Cast Sylvan Library]
+[2156.0] P0: Sylvan Library / Pay Mana Cost: {1}{G} -> ok [pay automatically using [Chrome Mox#18, Cavern of Souls#16]]
+[2166.6] P1 -> yield
+[2168.2] P0: Esper Sentinel (231) / Esper Sentinel (231) -  / Pay Mana Cost: {1} -> ok [pay automatically using [Eiganjo, Seat of the Empire#23]]
+[2168.4] P0 HAND: Nature's Rhythm; Delighted Halfling; Magus of the Candelabra; Ashaya, Soul of the Wild; The Cabbage Merchant; Seedborn Muse
+[2172.1] P0: Select creatures to attack P1 Sisay or select player/card you wish to attack. -> ok [finish declaring attackers]
+[2176.3] P1 -> pass
+[2179.0] P1 -> #185.0 [Activate The One Ring]
+[2179.2] P1 HAND: Emiel the Blessed; Legolas's Quick Reflexes; Sol Ring; Lotus Petal; Bountiful Promenade
+[2182.3] P1 -> pass
+[2182.4] P1 HAND: Emiel the Blessed; Legolas's Quick Reflexes; Sol Ring; Lotus Petal; Bountiful Promenade; Selvala, Heart of the Wilds
+[2184.7] P1 -> pass
+[2187.5] P1: Draw 2 Card(s)? -> ok [Yes]
+[2187.5] P1 HAND: Emiel the Blessed; Legolas's Quick Reflexes; Sol Ring; Lotus Petal; Bountiful Promenade; Selvala, Heart of the Wilds; Nature's Rhythm; Voice of Victory
+[2194.9] P1: Sylvan Library (180) /  -    / Choose a card -> #171 [Selvala, Heart of the Wilds] #191 [Voice of Victory]
+[2197.5] P1: Choose card order [first in your list = Put first] -> 0,1 [Selvala, Heart of the Wilds #171 (Hand); Voice of Victory #191 (Hand)]
+[2200.2] P1: Do you want to pay 4 life? -> cancel [No]
+[2203.5] P1: Sylvan Library (180) / Select a card from your hand -> #171 [Selvala, Heart of the Wilds]
+[2203.5] P1 HAND: Emiel the Blessed; Legolas's Quick Reflexes; Sol Ring; Lotus Petal; Bountiful Promenade; Nature's Rhythm; Voice of Victory
+[2206.0] P1: Do you want to pay 4 life? -> cancel [No]
+[2206.1] P1 HAND: Emiel the Blessed; Legolas's Quick Reflexes; Sol Ring; Lotus Petal; Bountiful Promenade; Nature's Rhythm
+[2214.4] P1 REASON: T10: mana W,W,R,R,G. Cannot win; Winota has 12+ creatures and can kill me (14 life) next turn. Best line: cast Emiel as a 4/4 blocker (WWRR), keep Forest for Legolas, and argue to Winota that my Linvala is what holds back P0's Sisay/Selvala with Ashaya in hand, so she should attack P0.
+[2215.0] P1 -> #113.0 [Play land Bountiful Promenade] #129.0 [Emiel the Blessed] #166.m0 [Plains] #176.m0 [Snow-Covered Plains] #199.m0 [Yavimaya, Cradle of Growth] #115.m0 [Brushland]
+[2215.0] P1 !! This decision needs numbers, not '#129.0'. Dropped the rest of your sequence: #166.m0 #176.m0 #199.m0 #115.m0
+[2217.6] P1: Select order for replacement effects -> 0,1 [Archon of Emeria (209) - Nonbasic lands your opponents control enter tapped.; Thalia, Heretic Cathar (295) - Creatures and nonbasic lands your opponents contr…]
+[2217.6] P1 HAND: Emiel the Blessed; Legolas's Quick Reflexes; Sol Ring; Lotus Petal; Nature's Rhythm
+[2225.1] P1 -> #129.0 [Cast Emiel the Blessed] #166.m0 [Plains] #176.m0 [Snow-Covered Plains] #199.m0 [Yavimaya, Cradle of Growth] #115.m0 [Brushland]
+[2225.6] P1 HAND: Legolas's Quick Reflexes; Sol Ring; Lotus Petal; Nature's Rhythm
+[2229.4] TALK P1 Sisay opens a conversation (P1's turn 10, Declare Attackers Step).
+[2229.4] TALK P1 Sisay: "P2: my Linvala is the only thing stopping P0's Captain Sisay and Selvala, and P0 tutored Ashaya two turns ago. If you kill me, my Linvala leaves and P0 untaps with a free Sisay plus Ashaya. Your real rival is P0, not me."
+[2229.4] P2 HAND: Jeska's Will; Witch Enchanter; Glowrider; Wheel of Fortune; Phyrexian Revoker; Hushbringer; Combat Celebrant
+[2235.7] TALK P2 Winota: "Agreed that P0 having Ashaya is a real problem — I plan to pressure P0 next turn."
+[2240.0] TALK P1 OFFERS P2 A DEAL until the end of turn 10: "Until the end of turn 10: P2 does not attack P1, and P1 does not attack P2 or target P2's permanents. My Linvala stays on P0.". Only P2 decides.
+[2246.3] TALK P2 Winota: "No deal, I need to keep my options open. Good luck against P0."
+[2246.3] TALK P2 REFUSES P1's offer of a deal to P2.
+[2246.3] TALK NO DEAL: P1's offer of a deal to P2 fails, because P2 did not agree. The game goes on.
+[2249.0] TALK The conversation ends (nobody has more to say). P1 now has to decide.
+[2251.5] P1: Select creatures to attack P2 Winota or select player/card you wish to attack. -> ok [finish declaring attackers]
+[2251.9] P2 HAND: Jeska's Will; Witch Enchanter; Glowrider; Wheel of Fortune; Phyrexian Revoker; Hushbringer; Combat Celebrant; Cavern of Souls
+[2265.0] P2 REASON: Turn 10: Mana available = 10 ({W}{W}{W} Plains, {R}{R}{R}{R}{R} Mountains, 2 Treasures). Under Archon of Emeria (1 spell/turn) AND Grand Abolisher (opponents cannot cast spells or activate abilities of artifacts/creatures/enchantments during my turn!). Line: cast Phyrexian Revoker ({2}) naming Captain Sisay so P0's Sisay stays shut down even after P1 dies. (Note Combat Celebrant has summoning sickness so it wouldn't exert this turn.) Then attack with everything at P0 (34 life) first to trigger Winota 3 times (Phyrexian Walker, Archon of Emeria, Aven Interrupter) and see if we flip Blade Historian / Angrath's Marauders / Adeline for massive damage. With Grand Abolisher out, nobody can interfere.
+[2270.9] P2 -> #265.0 [Cast Phyrexian Revoker] ok
+[2277.4] P2 HAND: Jeska's Will; Witch Enchanter; Glowrider; Wheel of Fortune; Hushbringer; Combat Celebrant; Cavern of Souls
+[2281.9] P2: Choose a nonland card name. -> =Captain Sisay
+[2287.0] P2 -> pass
+[2293.2] P2: Select creatures to attack P0 Sisay or select player/card you wish to attack. -> #266 [Phyrexian Walker] #209 [Archon of Emeria] #211 [Aven Interrupter] #295 [Thalia, Heretic Cathar] #278 [Ranger-Captain of Eos] #275 [Professional Face-Breaker] #243 [Imperial Recruiter] #279 [Recruiter of the Guard] ok
+[2301.3] P0: Select creatures to block Phyrexian Walker (266) or select another attacker to declare blockers for. -> #209 [Archon of Emeria] #51 [Linvala, Keeper of Silence]
+[2302.6] P0: Select creatures to block Archon of Emeria (209) or select another attacker to declare blockers for. -> #243 [Imperial Recruiter] #70 [Selvala, Heart of the Wilds] #279 [Recruiter of the Guard] #100 [Captain Sisay] ok
+[2309.7] P2 -> #245.0 [Cast Jeska's Will] ok
+[2309.9] P2 !! This decision needs numbers, not 'ok'.
+[2315.3] P2: P2 Winota activated Jeska's Will - Choose a mode -> 0 [Jeska's Will: Add {R} for each card in target opponent's hand.] 1
+[2315.3] P2 !! Pick 0 to 1 different options from the list.
+[2319.7] P2: P2 Winota activated Jeska's Will - Choose a mode -> 0 [Jeska's Will: Exile the top three cards of your library. You may play them this …]
+[2319.7] P2 HAND: Witch Enchanter; Glowrider; Wheel of Fortune; Hushbringer; Combat Celebrant; Cavern of Souls
+[2323.9] P2: Jeska's Will (245) - Add {R} for each card in target opponent's hand. Exile the top three cards of your library. You may play them this turn.   / Select target … -> p0 [Sisay] ok
+[2327.3] P0 -> yield
+[2334.5] P2 -> #270.0 [Play land Plains [from Exile]] #300.0 [Witch Enchanter] r r r #270.m0 [Plains]
+[2334.8] P2 HAND: Glowrider; Wheel of Fortune; Hushbringer; Combat Celebrant; Cavern of Souls
+[2339.4] P2: Witch Enchanter (300) - When Witch Enchanter enters, destroy target artifact or enchantment an opponent controls. [Zone Changer: Witch Enchanter (300)] / Select… -> #180 [Sylvan Library]
+[2347.0] P2 -> resolve
+[2352.0] P2 -> #222.0 [Cast Combat Celebrant] r r r
+[2352.2] P2 HAND: Glowrider; Wheel of Fortune; Hushbringer; Cavern of Souls
+[2356.2] P2 -> resolve
+[2361.5] P2 -> #242.0 [Cast Hushbringer] #290.m0 [Spectator Seating] #267.m0 [Plains]
+[2362.0] P2 HAND: Glowrider; Wheel of Fortune; Cavern of Souls
+[2367.0] P2 -> #292.0 [Cast Swords to Plowshares [from Exile]] #129 [Emiel the Blessed] #268.m0 [Plains]
+[2371.6] P1 -> yield
+[2378.3] P2 -> #237.0 [Cast Glowrider] ok
+[2384.2] P1 -> yield
+[2384.3] P0 HAND: Nature's Rhythm; Delighted Halfling; Magus of the Candelabra; Ashaya, Soul of the Wild; The Cabbage Merchant; Seedborn Muse; Brushland
+[2390.3] P0: Draw 2 Card(s)? -> ok [Yes]
+[2390.3] P0 HAND: Nature's Rhythm; Delighted Halfling; Magus of the Candelabra; Ashaya, Soul of the Wild; The Cabbage Merchant; Seedborn Muse; Brushland; The One Ring; Yasharn, Implacable Earth
+[2413.4] P0: Sylvan Library (79) /  -    / Choose a card -> #84 [The One Ring] #97 [Yasharn, Implacable Earth]
+[2418.9] P0: Choose card order [first in your list = Put first] -> cancel
+[2418.9] P0 !! This decision needs numbers, not 'cancel'.
+[2421.9] P0: Choose card order [first in your list = Put first] -> 0,1 [The One Ring #84 (Hand); Yasharn, Implacable Earth #97 (Hand)]
+[2423.3] P0: Do you want to pay 4 life? -> ok [Yes]
+[2425.5] P0: Do you want to pay 4 life? -> cancel [No]
+[2427.4] P0: Sylvan Library (79) / Select a card from your hand -> #97 [Yasharn, Implacable Earth]
+[2427.5] P0 HAND: Nature's Rhythm; Delighted Halfling; Magus of the Candelabra; Ashaya, Soul of the Wild; The Cabbage Merchant; Seedborn Muse; Brushland; The One Ring
+[2431.8] P0 -> #14.0 [Play land Brushland]
+[2431.9] P0 HAND: Nature's Rhythm; Delighted Halfling; Magus of the Candelabra; Ashaya, Soul of the Wild; The Cabbage Merchant; Seedborn Muse; The One Ring
+[2434.3] P0 -> #84.0 [Cast The One Ring] #16.m0 [Cavern of Souls] #23.m0 [Eiganjo, Seat of the Empire] #2.m0 [Ancient Tomb] #98.m0 [Yavimaya, Cradle of Growth]
+[2436.9] P0: The One Ring / Pay Mana Cost: {1} -> ok [pay automatically using [Chrome Mox#18]]
+[2455.7] P1 -> yield
+[2457.8] P0: Esper Sentinel (231) / Esper Sentinel (231) -  / Pay Mana Cost: {1} -> cancel [do not pay]
+[2458.0] P0 HAND: Nature's Rhythm; Delighted Halfling; Magus of the Candelabra; Ashaya, Soul of the Wild; The Cabbage Merchant; Seedborn Muse
+[2461.1] P0 -> pass
+[2463.9] P1 -> yield
+[2466.6] P0 -> #84.0 [Activate The One Ring]
+[2471.0] P1 -> yield
+[2471.1] P0 HAND: Nature's Rhythm; Delighted Halfling; Magus of the Candelabra; Ashaya, Soul of the Wild; The Cabbage Merchant; Seedborn Muse; Yasharn, Implacable Earth
+[2475.2] P0 REASON: Turn 11 (my sixth turn). P3 is out; this is now a three-player game. Archon died (I blocked it with Linvala), so my spells are no longer limited to one per turn. Sylvan Library: I paid 4 life to keep The One Ring and put Yasharn back on top, so Yasharn comes back as the next draw. Brushland entered tapped (Thalia). I cast The One Ring for 5 (Glowrider's tax): protection from everything until my next turn, which blunts P2's attack. The Ring's tap drew Yasharn. Mana: Mox G spent on the tax. My next turn: Brushland gives W, so Yasharn becomes castable (2GW) for Forest and Plains from its search. Life 20. Threats: Winota, Thalia, Combat Celebrant, Glowrider (tax on my noncreature spells), Hushbringer, Revoker naming Captain. P1 holds Linvala and Emiel was Swords'd. Say nothing to the table.
+[2475.3] P0 -> nextturn
+[2479.3] P1 -> pass
+[2484.9] P1 -> #185.0 [Activate The One Ring]
+[2485.0] P1 HAND: Legolas's Quick Reflexes; Sol Ring; Lotus Petal; Nature's Rhythm; Voice of Victory; Selvala, Heart of the Wilds; Utopia Sprawl
+[2489.6] P1 -> pass
+[2489.8] P1 HAND: Legolas's Quick Reflexes; Sol Ring; Lotus Petal; Nature's Rhythm; Voice of Victory; Selvala, Heart of the Wilds; Utopia Sprawl; Formidable Speaker
+[2496.5] P1 REASON: T11: no way to stop Winota's 30-power board next turn (Hushbringer blanks ETBs, Thalia taps my new creatures, Abolisher stops instants on her turn). Proposing a draw is the only thing left; Winota will likely refuse.
+[2497.0] TALK P1 Sisay opens a conversation (P1's turn 11, Main phase, precombat).
+[2497.0] TALK P1 Sisay: "Board is locked up and the clock is running. I propose a draw."
+[2497.0] TALK P1 PROPOSES A DRAW. It needs a yes from every player in the match, those knocked out included: P0, P2, P3.
+[2497.0] P2 HAND: Wheel of Fortune; Cavern of Souls; Ornithopter
+[2497.0] P3 HAND: empty
+[2501.9] P3 REASON: I am out of the game; a draw is worth 1 point to me versus 0. Agree to the draw.
+[2503.9] P2 REASON: P1 proposed a draw, claiming the board is locked up. Refusing immediately: I am overwhelmingly ahead with 15 creatures (29 power), Winota, Grand Abolisher, Combat Celebrant, Magus of the Moon, Hushbringer, Glowrider, Thalia Heretic Cathar, and Phyrexian Revoker naming Captain Sisay. P1 is at 16 life with no Ring protection and dies on Turn 11; P0 is at 20 life and has Ring protection for one turn but is dead on Turn 12. A win is 5 points vs 1 point for a draw.
+[2510.7] TALK P3 AGREES to P1's proposal of a draw.
+[2510.7] TALK P0 Sisay: "Agreed. P2's board is far ahead of mine, so I accept the draw."
+[2510.7] TALK P0 AGREES to P1's proposal of a draw.
+[2510.7] TALK P2 Winota: "No draw — I have a winning board and intend to play it out."
+[2510.7] TALK P2 REFUSES P1's proposal of a draw.
+[2510.7] TALK NO DEAL: P1's proposal of a draw fails, because P2 did not agree. The game goes on.
+[2520.1] TALK The conversation ends (nobody has more to say). P1 now has to decide.
+[2524.3] P1 -> pass
+[2527.8] P1: Select creatures to attack P2 Winota or select player/card you wish to attack. -> ok [finish declaring attackers]
+[2531.3] P1 -> nextturn
+[2534.2] P1: Cleanup Phase / Select 1 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #188 [Utopia Sprawl]
+[2534.4] P2 HAND: Wheel of Fortune; Cavern of Souls; Ornithopter; Blade Historian
+[2542.4] P2 REASON: Turn 11: Mana available = 10 ({W}{W}{W}{W} Plains, {R}{R}{R}{R}{R} Mountains, 1 Treasure). Under Grand Abolisher (opponents locked out on my turn). Line: cast Ornithopter ({0}) and Blade Historian ({R/W}x4) to give all attacking creatures double strike. P0 has protection from everything from The One Ring until Turn 12, so attack P1 Sisay (16 life, 2 blockers) with lethal double strike + 4 Winota triggers to eliminate P1 this turn. Do NOT exert Combat Celebrant (save it for Turn 12 when P0's Ring protection expires). Even with P1's Linvala leaving play, P0 is completely locked out on Turn 12 by Magus of the Moon (5 Mountains + 1 green Chrome Mox, cannot cast Ashaya), Phyrexian Revoker (Captain Sisay), Glowrider, Hushbringer, and Thalia Heretic Cathar, and P0 dies on Turn 12 to lethal double strike.
+[2546.8] P2 -> #264.0 [Cast Ornithopter]
+[2547.2] P2 HAND: Wheel of Fortune; Cavern of Souls; Blade Historian
+[2551.4] P2 -> #214.0 [Cast Blade Historian] ok
+[2551.6] P2 HAND: Wheel of Fortune; Cavern of Souls
+[2556.0] P2 -> pass
+[2563.4] P2: Select creatures to attack P0 Sisay or select player/card you wish to attack. -> p1 [Sisay] #266 [Phyrexian Walker] #211 [Aven Interrupter] #242 [Hushbringer] #278 [Ranger-Captain of Eos] #275 [Professional Face-Breaker] #295 [Thalia, Heretic Cathar] #300 [Witch Enchanter] #237 [Glowrider] #231 [Esper Sentinel] #222 [Combat Celebrant] #302 [Winota, Joiner of Forces] ok
+[2568.6] P2: Exert Attackers? -> 0 [Combat Celebrant #222 (Battlefield)]
+[2576.4] P2: Select order for simultaneous abilities [first in your list = Resolve first] -> 1,2,3,0 [Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Winota, Joiner of Forces: Whenever a non-Human creature you control attacks, loo…; Combat Celebrant: Combat Celebrant (222): When you do, untap all other creatures…]
+[2581.4] P2: Choose card(s) to put into battlefield -> 2 [Boromir, Warden of the Tower #217] p1 [Sisay]
+[2586.0] P2: Choose card(s) to put into battlefield -> 0 [Angrath's Marauders #206] p1 [Sisay]
+[2591.3] P2: Choose card(s) to put into battlefield -> 0 [Sanctum Prelate #284] p1 [Sisay]
+[2591.3] P2 !! This decision needs numbers, not 'p1'.
+[2596.3] P2: Choose a number -> 1
+[2600.5] P2: Winota, Joiner of Forces (302) /  -    / Choose which defender to attack with Sanctum Prelate -> p1 [Sisay]
+[2600.9] P1 HAND: Legolas's Quick Reflexes; Sol Ring; Lotus Petal; Nature's Rhythm; Voice of Victory; Selvala, Heart of the Wilds; Formidable Speaker
+[2603.7] P1: Select creatures to block Phyrexian Walker (266) or select another attacker to declare blockers for. -> #302 [Winota, Joiner of Forces] #152 [Linvala, Keeper of Silence] #206 [Angrath's Marauders] #123 [Delighted Halfling] ok
+[2611.5] P2: Select creatures to attack P0 Sisay or select player/card you wish to attack. -> ok [finish declaring attackers]
+[2616.3] P2 -> yield
+[2651.3] P0 -> pass
+[2658.3] P0 -> pass
+[2658.4] P0 HAND: Nature's Rhythm; Delighted Halfling; Magus of the Candelabra; Ashaya, Soul of the Wild; The Cabbage Merchant; Seedborn Muse; Yasharn, Implacable Earth; Quirion Ranger
+[2661.9] P0 -> pass
+[2663.8] P0: Draw 2 Card(s)? -> ok [Yes]
+[2663.8] P0 HAND: Nature's Rhythm; Delighted Halfling; Magus of the Candelabra; Ashaya, Soul of the Wild; The Cabbage Merchant; Seedborn Muse; Yasharn, Implacable Earth; Quirion Ranger; Finale of Devastation; Sol Ring
+[2667.0] P0: Sylvan Library (79) /  -    / Choose a card -> #66 [Quirion Ranger] #32 [Finale of Devastation]
+[2668.6] P0: Choose card order [first in your list = Put first] -> 0,1 [Quirion Ranger #66 (Hand); Finale of Devastation #32 (Hand)]
+[2670.4] P0: Do you want to pay 4 life? -> cancel [No]
+[2672.1] P0: Sylvan Library (79) / Select a card from your hand -> #66 [Quirion Ranger]
+[2672.2] P0 HAND: Nature's Rhythm; Delighted Halfling; Magus of the Candelabra; Ashaya, Soul of the Wild; The Cabbage Merchant; Seedborn Muse; Yasharn, Implacable Earth; Finale of Devastation; Sol Ring
+[2673.2] P0: Do you want to pay 4 life? -> cancel [No]
+[2673.3] P0 HAND: Nature's Rhythm; Delighted Halfling; Magus of the Candelabra; Ashaya, Soul of the Wild; The Cabbage Merchant; Seedborn Muse; Yasharn, Implacable Earth; Sol Ring
+[2681.9] P0 -> nextturn
+[2683.4] P0: Cleanup Phase / Select 1 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #69 [Seedborn Muse]
+[2683.6] P2 HAND: Wheel of Fortune; Cavern of Souls; Chrome Mox
+[2689.1] P2 REASON: Turn 12: Win on board! P0's One Ring protection is gone, Grand Abolisher stops any response on my turn, and I have 38 power with Blade Historian (double strike) and Angrath's Marauders (double damage) = 152 damage into 19 life and 3 blockers. Moving straight to combat and attacking with everything for the win.
+[2693.4] P2 -> pass
+[2699.1] P2: Select creatures to attack P0 Sisay or select player/card you wish to attack. -> #266 [Phyrexian Walker] #278 [Ranger-Captain of Eos] #231 [Esper Sentinel] #275 [Professional Face-Breaker] #251 [Magus of the Moon] #211 [Aven Interrupter] #302 [Winota, Joiner of Forces] #295 [Thalia, Heretic Cathar] #239 [Grand Abolisher] #265 [Phyrexian Revoker] #300 [Witch Enchanter] #242 [Hushbringer] #237 [Glowrider] #264 [Ornithopter] #214 [Blade Historian] #217 [Boromir, Warden of the Tower] #206 [Angrath's Marauders] #284 [Sanctum Prelate] ok
+[2704.0] P2: Select order for simultaneous abilities [first in your list = Resolve first] -> ok
+[2709.0] P2: Choose card(s) to put into battlefield -> 0 [Loyal Apprentice #250] p0 [Sisay]
+[2709.2] P2 !! This decision needs numbers, not 'p0'.
+[2714.2] P2: Choose card(s) to put into battlefield -> none
+[2716.8] P2: Choose card(s) to put into battlefield -> none
+[2717.2] P0 HAND: Nature's Rhythm; Delighted Halfling; Magus of the Candelabra; Ashaya, Soul of the Wild; The Cabbage Merchant; Yasharn, Implacable Earth; Sol Ring
+[2719.0] P0: Select creatures to block Phyrexian Walker (266) or select another attacker to declare blockers for. -> #302 [Winota, Joiner of Forces] #51 [Linvala, Keeper of Silence] #278 [Ranger-Captain of Eos] #70 [Selvala, Heart of the Wilds] #100 [Captain Sisay] ok
+[2723.6] P2: Ranger-Captain of Eos #278 (Battlefield) deals 3 combat damage among Selvala, Heart of the Wilds #70 (Battlefield, P0 Sisay), Captain Sisay #100 (Battlefield, P… -> 0 [lethal damage to each in this order, the rest to the last one]
+[2723.8] GAME OVER Winner: P2 Winota Turn 12.
+P0 Sisay has lost because life total reached 0
+P1 Sisay has lost because life total reached 0
+P2 Winota has won because all opponents have lost
+P3 BlueFarm has lost because life total reached 0
+OUTCOME P0 Sisay: loss
+OUTCOME P1 Sisay: loss
+OUTCOME P2 Winota: win
+OUTCOME P3 BlueFarm: loss
+
+P0 Sisay: decisions 116, tokens executed 143, timeouts 0
+P1 Sisay: decisions 154, tokens executed 189, timeouts 0
+P2 Winota: decisions 159, tokens executed 275, timeouts 0
+P3 BlueFarm: decisions 44, tokens executed 49, timeouts 0
+

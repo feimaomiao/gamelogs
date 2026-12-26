@@ -1,0 +1,973 @@
+MULLIGAN: P0 Kinnan has mulliganed down to 7 cards.
+MULLIGAN: P3 RogSi has mulliganed down to 7 cards.
+MULLIGAN: P0 Kinnan has mulliganed down to 6 cards.
+MULLIGAN: P3 RogSi has mulliganed down to 6 cards.
+MULLIGAN: P0 Kinnan has kept a hand of 6 cards
+MULLIGAN: P1 Winota has kept a hand of 7 cards
+MULLIGAN: P2 Tayam has kept a hand of 7 cards
+MULLIGAN: P3 RogSi has kept a hand of 6 cards
+TURN: Turn 1 (P0 Kinnan)
+PHASE: P0 Kinnan's Main phase, precombat
+LAND: P0 Kinnan played Gaea's Cradle (40)
+STACK_ADD: P0 Kinnan cast Paradise Mantle
+STACK_RESOLVE: Paradise Mantle
+TURN: Turn 1 (P1 Winota)
+PHASE: P1 Winota's Main phase, precombat
+LAND: P1 Winota played Bloodstained Mire (115)
+LIFE: Life: P1 Winota 40 > 39
+ZONE_CHANGE: Bloodstained Mire (115) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Winota activated Bloodstained Mire
+STACK_RESOLVE: Bloodstained Mire (115) - P1 Winota searches their library for a Swamp or Mountain card, puts it onto the battlefield, then shuffles.
+TURN: Turn 1 (P2 Tayam)
+PHASE: P2 Tayam's Main phase, precombat
+LAND: P2 Tayam played Windswept Heath (298)
+LIFE: Life: P2 Tayam 40 > 39
+ZONE_CHANGE: Windswept Heath (298) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Windswept Heath
+STACK_RESOLVE: Windswept Heath (298) - P2 Tayam searches their library for a Forest or Plains card, puts it onto the battlefield, then shuffles.
+MANA: Bayou (212) - {T}: Add {G}.
+STACK_ADD: P2 Tayam cast Birds of Paradise
+STACK_RESOLVE: Birds of Paradise - Creature 0 / 1
+TURN: Turn 1 (P3 RogSi)
+PHASE: P3 RogSi's Main phase, precombat
+LAND: P3 RogSi played Misty Rainforest (359)
+LIFE: Life: P3 RogSi 40 > 39
+ZONE_CHANGE: Misty Rainforest (359) was put into Graveyard from Battlefield.
+STACK_ADD: P3 RogSi activated Misty Rainforest
+STACK_RESOLVE: Misty Rainforest (359) - P3 RogSi searches their library for a Forest or Island card, puts it onto the battlefield, then shuffles.
+MANA: Gemstone Caverns (344) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_ADD: P3 RogSi cast Ragavan, Nimble Pilferer
+STACK_RESOLVE: Ragavan, Nimble Pilferer - Creature 2 / 1
+STACK_ADD: P3 RogSi cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 2 (P0 Kinnan)
+TURN: Turn 2 (P1 Winota)
+PHASE: P1 Winota's Main phase, precombat
+LAND: P1 Winota played Plains (166)
+MANA: Plains (166) - {T}: Add {W}.
+MANA: Plateau (172) - {T}: Add {R}.
+STACK_ADD: P1 Winota cast Soulless Jailer
+STACK_RESOLVE: Soulless Jailer - Creature 0 / 4
+TURN: Turn 2 (P2 Tayam)
+PHASE: P2 Tayam's Main phase, precombat
+LAND: P2 Tayam played City of Brass (224)
+LAND: City of Brass (224) picked {W}
+LAND: City of Brass (224) picked {W}
+LAND: City of Brass (224) picked {W}
+MANA: City of Brass (224) - {T}: Add one mana of any color.
+MANA: Bayou (212) - {T}: Add {G}.
+LAND: Birds of Paradise (213) picked {B}
+LAND: Birds of Paradise (213) picked {B}
+LAND: Birds of Paradise (213) picked {B}
+MANA: Birds of Paradise (213) - {T}: Add one mana of any color.
+STACK_ADD: P2 Tayam cast Archon of Emeria
+STACK_ADD: P2 Tayam triggered City of Brass
+DAMAGE: City of Brass (224) deals 1 non-combat damage to P2 Tayam.
+LIFE: Life: P2 Tayam 39 > 38
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (224)]
+STACK_RESOLVE: Archon of Emeria - Creature 2 / 3
+PHASE: P2 Tayam's End step
+MANA: Underground Sea (391) - {T}: Add {U}.
+STACK_ADD: P3 RogSi cast Chain of Vapor targeting [Archon of Emeria (205)]
+STACK_RESOLVE: Chain of Vapor (317) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may copy this spell and may choose a new target for that copy. (Targeting: Archon of Emeria (205))
+TURN: Turn 2 (P3 RogSi)
+PHASE: P3 RogSi's Main phase, precombat
+LAND: P3 RogSi played Mana Confluence (353)
+MANA: Underground Sea (391) - {T}: Add {B}.
+MANA: Gemstone Caverns (344) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_ADD: P3 RogSi cast Tainted Pact
+STACK_RESOLVE: Tainted Pact (389) - Exile the top card of your library. You may put that card into your hand unless it has the same name as another card exiled this way. Repeat this process until you put a card into your hand or you exile two cards with the same name, whichever comes first.
+PHASE: P3 RogSi's Declare Attackers Step
+COMBAT: P3 RogSi assigned Ragavan, Nimble Pilferer (374) to attack P0 Kinnan.
+PHASE: P3 RogSi's Declare Blockers Step
+COMBAT: P0 Kinnan didn't block Ragavan, Nimble Pilferer (374).
+PHASE: P3 RogSi's Combat Damage Step
+DAMAGE: Ragavan, Nimble Pilferer (374) deals 2 combat damage to P0 Kinnan.
+LIFE: Life: P0 Kinnan 40 > 38
+STACK_ADD: P3 RogSi triggered Ragavan, Nimble Pilferer
+STACK_RESOLVE: Whenever Ragavan, Nimble Pilferer deals combat damage to a player, create a Treasure token and exile the top card of that player's library. Until end of turn, you may cast that card. [Damage Source: Ragavan, Nimble Pilferer (374), Damaged: P0 Kinnan, Amount: 2]
+PHASE: P3 RogSi's Main phase, postcombat
+LIFE: Life: P3 RogSi 39 > 38
+LAND: Mana Confluence (353) picked {U}
+LAND: Mana Confluence (353) picked {U}
+LAND: Mana Confluence (353) picked {U}
+MANA: Mana Confluence (353) - {T}, Pay 1 life: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (406) was put into Graveyard from Battlefield.
+LAND: Treasure Token (406) picked {U}
+LAND: Treasure Token (406) picked {U}
+LAND: Treasure Token (406) picked {U}
+MANA: Treasure Token (406) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: P3 RogSi cast Faerie Mastermind
+STACK_RESOLVE: Faerie Mastermind - Creature 2 / 1
+TURN: Turn 3 (P0 Kinnan)
+TURN: Turn 3 (P1 Winota)
+PHASE: P1 Winota's Main phase, precombat
+LAND: P1 Winota played Battlefield Forge (112)
+MANA: Plains (166) - {T}: Add {W}.
+MANA: Battlefield Forge (112) - {T}: Add {C}.
+STACK_ADD: P1 Winota cast High Noon
+STACK_RESOLVE: High Noon
+TURN: Turn 3 (P2 Tayam)
+PHASE: P2 Tayam's Main phase, precombat
+LAND: P2 Tayam played Savannah (278)
+MANA: Bayou (212) - {T}: Add {G}.
+STACK_ADD: P2 Tayam cast Expedition Map
+STACK_RESOLVE: Expedition Map
+TURN: Turn 3 (P3 RogSi)
+PHASE: P3 RogSi's Main phase, precombat
+MANA: Underground Sea (391) - {T}: Add {B}.
+STACK_ADD: P3 RogSi cast Imperial Seal
+LAND: City of Brass (224) picked {B}
+LAND: City of Brass (224) picked {B}
+LAND: City of Brass (224) picked {B}
+MANA: City of Brass (224) - {T}: Add one mana of any color.
+MANA: Savannah (278) - {T}: Add {G}.
+LAND: Birds of Paradise (213) picked {W}
+LAND: Birds of Paradise (213) picked {W}
+LAND: Birds of Paradise (213) picked {W}
+MANA: Birds of Paradise (213) - {T}: Add one mana of any color.
+STACK_ADD: P2 Tayam cast Opposition Agent
+STACK_ADD: P2 Tayam triggered City of Brass
+DAMAGE: City of Brass (224) deals 1 non-combat damage to P2 Tayam.
+LIFE: Life: P2 Tayam 38 > 37
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (224)]
+STACK_RESOLVE: Opposition Agent - Creature 3 / 2
+PLAYER_CONTROL: P3 RogSi is controlled by P2 Tayam
+LIFE: Life: P3 RogSi 38 > 36
+STACK_RESOLVE: Imperial Seal (348) - P3 RogSi searches their library for a card, reveals it, puts it, then shuffles. P3 RogSi loses 2 life.
+PHASE: P3 RogSi's Declare Attackers Step
+COMBAT: P3 RogSi assigned Faerie Mastermind (30) to attack P2 Tayam.
+PHASE: P3 RogSi's Declare Blockers Step
+COMBAT: P2 Tayam didn't block Faerie Mastermind (30).
+PHASE: P3 RogSi's Combat Damage Step
+DAMAGE: Faerie Mastermind (30) deals 2 combat damage to P2 Tayam.
+LIFE: Life: P2 Tayam 37 > 35
+TURN: Turn 4 (P0 Kinnan)
+PHASE: P0 Kinnan's Cleanup step
+DISCARD: P0 Kinnan discards Riptide Shapeshifter (75).
+TURN: Turn 4 (P1 Winota)
+PHASE: P1 Winota's Main phase, precombat
+LAND: P1 Winota played Needleverge Pathway (161)
+MANA: Plains (166) - {T}: Add {W}.
+MANA: Needleverge Pathway (161) - {T}: Add {R}.
+MANA: Plateau (172) - {T}: Add {R}.
+MANA: Battlefield Forge (112) - {T}: Add {C}.
+STACK_ADD: P1 Winota cast Winota, Joiner of Forces
+STACK_RESOLVE: Winota, Joiner of Forces - Creature 4 / 4
+PHASE: P1 Winota's Declare Attackers Step
+COMBAT: P1 Winota assigned Soulless Jailer (188) to attack P2 Tayam.
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Soulless Jailer (188)]
+PHASE: P1 Winota's Declare Blockers Step
+COMBAT: P2 Tayam assigned Opposition Agent (266) to block Soulless Jailer (188).
+COMBAT: P3 RogSi didn't block Boromir, Warden of the Tower (116).
+PHASE: P1 Winota's Combat Damage Step
+DAMAGE: Boromir, Warden of the Tower (116) deals 3 combat damage to P3 RogSi.
+DAMAGE: Opposition Agent (266) deals 3 damage to Soulless Jailer (188).
+LIFE: Life: P3 RogSi 36 > 33
+TURN: Turn 4 (P2 Tayam)
+PHASE: P2 Tayam's Main phase, precombat
+EFFECT_REPLACED: Urza's Saga enters with a lore counter on it.
+LAND: P2 Tayam played Urza's Saga (293)
+STACK_ADD: P2 Tayam triggered Urza's Saga
+MANA: Bayou (212) - {T}: Add {G}.
+MANA: Savannah (278) - {T}: Add {G}.
+ZONE_CHANGE: Expedition Map (241) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Expedition Map
+STACK_RESOLVE: Expedition Map (241) - P2 Tayam searches their library for a land card, reveals it, puts it into their hand, then shuffles.
+LAND: City of Brass (224) picked {G}
+LAND: City of Brass (224) picked {G}
+LAND: City of Brass (224) picked {G}
+MANA: City of Brass (224) - {T}: Add one mana of any color.
+LAND: Birds of Paradise (213) picked {G}
+LAND: Birds of Paradise (213) picked {G}
+LAND: Birds of Paradise (213) picked {G}
+MANA: Birds of Paradise (213) - {T}: Add one mana of any color.
+DISCARD: P2 Tayam discards Boseiju, Who Endures (217).
+STACK_ADD: P2 Tayam activated Boseiju, Who Endures targeting [Soulless Jailer (188)]
+STACK_ADD: P2 Tayam triggered City of Brass
+DAMAGE: City of Brass (224) deals 1 non-combat damage to P2 Tayam.
+LIFE: Life: P2 Tayam 35 > 34
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (224)]
+ZONE_CHANGE: Soulless Jailer (188) was put into Graveyard from Battlefield.
+PLAYER_CONTROL: P1 Winota is controlled by P2 Tayam
+EFFECT_REPLACED: While an opponent is searching their library, they exile each card they find. You may play those cards for as long as they remain exiled, and you may spend mana as though it were mana of any color to cast them.
+STACK_RESOLVE: Boseiju, Who Endures (217) - Destroy Soulless Jailer (188). P1 Winota may search their library for a land card, put it onto the battlefield, then shuffle.
+STACK_RESOLVE: I — Urza's Saga gains "{T}: Add {C}." [Added once: Urza's Saga (293)]
+TURN: Turn 4 (P3 RogSi)
+PHASE: P3 RogSi's Main phase, precombat
+MANA: Underground Sea (391) - {T}: Add {U}.
+MANA: Gemstone Caverns (344) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+LIFE: Life: P3 RogSi 33 > 32
+LAND: Mana Confluence (353) picked {B}
+LAND: Mana Confluence (353) picked {B}
+LAND: Mana Confluence (353) picked {B}
+MANA: Mana Confluence (353) - {T}, Pay 1 life: Add one mana of any color.
+STACK_ADD: P3 RogSi cast Silas Renn, Seeker Adept
+STACK_RESOLVE: Silas Renn, Seeker Adept - Creature 2 / 2
+PHASE: P3 RogSi's Declare Attackers Step
+COMBAT: P3 RogSi assigned Faerie Mastermind (30) to attack P2 Tayam.
+PHASE: P3 RogSi's Declare Blockers Step
+COMBAT: P2 Tayam didn't block Faerie Mastermind (30).
+PHASE: P3 RogSi's Combat Damage Step
+DAMAGE: Faerie Mastermind (30) deals 2 combat damage to P2 Tayam.
+LIFE: Life: P2 Tayam 34 > 32
+TURN: Turn 5 (P0 Kinnan)
+PHASE: P0 Kinnan's Cleanup step
+DISCARD: P0 Kinnan discards Rok-Tahk, Budding Scientist (76).
+TURN: Turn 5 (P1 Winota)
+PHASE: P1 Winota's Main phase, precombat
+MANA: Plains (166) - {T}: Add {W}.
+MANA: Needleverge Pathway (161) - {T}: Add {R}.
+MANA: Battlefield Forge (112) - {T}: Add {C}.
+STACK_ADD: P1 Winota cast Archon of Emeria
+STACK_RESOLVE: Archon of Emeria - Creature 2 / 3
+TURN: Turn 5 (P2 Tayam)
+PHASE: P2 Tayam's Main phase, precombat
+STACK_ADD: P2 Tayam triggered Urza's Saga
+STACK_RESOLVE: II — Urza's Saga gains "{2}, {T}: Create a 0/0 colorless Construct artifact creature token with 'This token gets +1/+1 for each artifact you control.'" [Added once: Urza's Saga (293)]
+EFFECT_REPLACED: Nonbasic lands your opponents control enter tapped.
+EFFECT_REPLACED: As Sacred Foundry enters, you may pay 2 life. If you don't, it enters tapped.
+LAND: P2 Tayam played Sacred Foundry (182)
+MANA: Savannah (278) - {T}: Add {W}.
+MANA: Bayou (212) - {T}: Add {B}.
+LAND: Birds of Paradise (213) picked {G}
+LAND: Birds of Paradise (213) picked {G}
+LAND: Birds of Paradise (213) picked {G}
+MANA: Birds of Paradise (213) - {T}: Add one mana of any color.
+MANA: Urza's Saga (293) - {T}: Add {C}.
+STACK_ADD: P2 Tayam cast Tayam, Luminous Enigma
+STACK_RESOLVE: Tayam, Luminous Enigma - Creature 3 / 3
+PHASE: P2 Tayam's End step
+MANA: Plateau (172) - {T}: Add {W}.
+STACK_ADD: P1 Winota cast Swords to Plowshares targeting [Tayam, Luminous Enigma (302)]
+ZONE_CHANGE: Tayam, Luminous Enigma (302) was put into Exile from Battlefield.
+LIFE: Life: P2 Tayam 32 > 35
+STACK_RESOLVE: Swords to Plowshares (191) - Exile Tayam, Luminous Enigma (302). P2 Tayam gains life equal to its power.
+TURN: Turn 5 (P3 RogSi)
+PHASE: P3 RogSi's Main phase, precombat
+MANA: Underground Sea (391) - {T}: Add {U}.
+MANA: Gemstone Caverns (344) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_ADD: P3 RogSi cast Defense Grid
+STACK_RESOLVE: Defense Grid
+TURN: Turn 6 (P0 Kinnan)
+PHASE: P0 Kinnan's Cleanup step
+DISCARD: P0 Kinnan discards Flesh Duplicate (33).
+TURN: Turn 6 (P1 Winota)
+PHASE: P1 Winota's Declare Attackers Step
+COMBAT: P1 Winota assigned Archon of Emeria (108) to attack P3 RogSi.
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Archon of Emeria (108)]
+STACK_ADD: P1 Winota triggered Witch Enchanter targeting [Defense Grid (326)]
+ZONE_CHANGE: Defense Grid (326) was put into Graveyard from Battlefield.
+STACK_RESOLVE: When Witch Enchanter enters, destroy target artifact or enchantment an opponent controls. (Targeting: [[Defense Grid (326)]]) [Zone Changer: Witch Enchanter (199)]
+PHASE: P1 Winota's Declare Blockers Step
+COMBAT: P3 RogSi didn't block Archon of Emeria (108). / P3 RogSi didn't block Witch Enchanter (199).
+PHASE: P1 Winota's Combat Damage Step
+DAMAGE: Archon of Emeria (108) deals 2 combat damage to P3 RogSi.
+DAMAGE: Witch Enchanter (199) deals 2 combat damage to P3 RogSi.
+LIFE: Life: P3 RogSi 32 > 28
+PHASE: P1 Winota's Main phase, postcombat
+MANA: Needleverge Pathway (161) - {T}: Add {R}.
+MANA: Plains (166) - {T}: Add {W}.
+STACK_ADD: P1 Winota cast Phyrexian Revoker
+STACK_RESOLVE: P1 Winota names Kinnan, Bonder Prodigy (Phyrexian Revoker (164)).
+EFFECT_REPLACED: As Phyrexian Revoker enters, choose a nonland card name.
+STACK_RESOLVE: Phyrexian Revoker - Creature 2 / 1
+TURN: Turn 6 (P2 Tayam)
+PHASE: P2 Tayam's Main phase, precombat
+STACK_ADD: P2 Tayam triggered Urza's Saga
+STACK_RESOLVE: III — Search your library for an artifact card with mana cost {0} or {1}, put it onto the battlefield, then shuffle. [Added once: Urza's Saga (293)]
+ZONE_CHANGE: Urza's Saga (293) was put into Graveyard from Battlefield.
+MANA: Sol Ring (284) - {T}: Add {C}{C}.
+LAND: Birds of Paradise (213) picked {W}
+LAND: Birds of Paradise (213) picked {W}
+LAND: Birds of Paradise (213) picked {W}
+MANA: Birds of Paradise (213) - {T}: Add one mana of any color.
+MANA: Bayou (212) - {T}: Add {B}.
+MANA: Savannah (278) - {T}: Add {G}.
+MANA: Sacred Foundry (182) - {T}: Add {R}.
+STACK_ADD: P2 Tayam cast Tayam, Luminous Enigma
+STACK_RESOLVE: Tayam, Luminous Enigma - Creature 3 / 3
+EFFECT_REPLACED: Nonbasic lands your opponents control enter tapped.
+LAND: P2 Tayam played Talon Gates of Madara (288)
+STACK_ADD: P2 Tayam triggered Talon Gates of Madara targeting []
+STACK_RESOLVE: When Talon Gates of Madara enters, up to one target creature phases out. (Targeting: [[]]) [Zone Changer: Talon Gates of Madara (288)]
+TURN: Turn 6 (P3 RogSi)
+PHASE: P3 RogSi's Declare Attackers Step
+COMBAT: P3 RogSi assigned Faerie Mastermind (30) to attack P1 Winota.
+PHASE: P3 RogSi's Declare Blockers Step
+COMBAT: P1 Winota didn't block Faerie Mastermind (30).
+PHASE: P3 RogSi's Combat Damage Step
+DAMAGE: Faerie Mastermind (30) deals 2 combat damage to P1 Winota.
+LIFE: Life: P1 Winota 39 > 37
+TURN: Turn 7 (P0 Kinnan)
+PHASE: P0 Kinnan's Main phase, precombat
+EFFECT_REPLACED: Nonbasic lands your opponents control enter tapped.
+LAND: P0 Kinnan played Command Tower (21)
+TURN: Turn 7 (P1 Winota)
+PHASE: P1 Winota's Declare Attackers Step
+COMBAT: P1 Winota assigned Archon of Emeria (108) and Phyrexian Revoker (164) to attack P3 RogSi.
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Archon of Emeria (108)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Phyrexian Revoker (164)]
+PHASE: P1 Winota's Declare Blockers Step
+COMBAT: P3 RogSi didn't block Archon of Emeria (108). / P3 RogSi didn't block Phyrexian Revoker (164).
+PHASE: P1 Winota's Combat Damage Step
+DAMAGE: Archon of Emeria (108) deals 2 combat damage to P3 RogSi.
+DAMAGE: Phyrexian Revoker (164) deals 2 combat damage to P3 RogSi.
+LIFE: Life: P3 RogSi 28 > 24
+PHASE: P1 Winota's Main phase, postcombat
+MANA: Plains (166) - {T}: Add {W}.
+STACK_ADD: P1 Winota cast Esper Sentinel
+STACK_RESOLVE: Esper Sentinel - Creature 1 / 1
+TURN: Turn 7 (P2 Tayam)
+PHASE: P2 Tayam's Main phase, precombat
+MANA: Sacred Foundry (182) - {T}: Add {W}.
+STACK_ADD: P2 Tayam cast Icatian Moneychanger
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+EFFECT_REPLACED: Icatian Moneychanger enters with three credit counters on it.
+STACK_RESOLVE: Icatian Moneychanger - Creature 0 / 2
+STACK_ADD: P2 Tayam triggered Icatian Moneychanger
+DAMAGE: Icatian Moneychanger (252) deals 3 non-combat damage to P2 Tayam.
+LIFE: Life: P2 Tayam 35 > 32
+STACK_RESOLVE: When Icatian Moneychanger enters, it deals 3 damage to you. [Zone Changer: Icatian Moneychanger (252)]
+MANA: Sol Ring (284) - {T}: Add {C}{C}.
+MANA: Talon Gates of Madara (288) - {T}: Add {C}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Marsh Flats (259), Aven Mindcensor (209) and Overgrown Tomb (268).
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+MANA: Bayou (212) - {T}: Add {B}.
+LAND: City of Brass (224) picked {G}
+LAND: City of Brass (224) picked {G}
+LAND: City of Brass (224) picked {G}
+MANA: City of Brass (224) - {T}: Add one mana of any color.
+ZONE_CHANGE: Expedition Map (241) was put into Graveyard from Battlefield.
+STACK_ADD: P2 Tayam activated Expedition Map
+STACK_ADD: P2 Tayam triggered City of Brass
+DAMAGE: City of Brass (224) deals 1 non-combat damage to P2 Tayam.
+LIFE: Life: P2 Tayam 32 > 31
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (224)]
+STACK_RESOLVE: Expedition Map (241) - P2 Tayam searches their library for a land card, reveals it, puts it into their hand, then shuffles.
+EFFECT_REPLACED: Nonbasic lands your opponents control enter tapped.
+LAND: P2 Tayam played Gavony Township (247)
+TURN: Turn 7 (P3 RogSi)
+PHASE: P3 RogSi's Main phase, precombat
+MANA: Underground Sea (391) - {T}: Add {B}.
+MANA: Gemstone Caverns (344) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_ADD: P3 RogSi cast Grim Monolith
+STACK_ADD: P1 Winota triggered Esper Sentinel
+LIFE: Life: P3 RogSi 24 > 23
+LAND: Mana Confluence (353) picked {B}
+LAND: Mana Confluence (353) picked {B}
+LAND: Mana Confluence (353) picked {B}
+MANA: Mana Confluence (353) - {T}, Pay 1 life: Add one mana of any color.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Grim Monolith (345), Activator: P3 RogSi, SpellAbility: Grim Monolith]
+STACK_RESOLVE: Grim Monolith
+PHASE: P3 RogSi's Declare Attackers Step
+COMBAT: P3 RogSi assigned Faerie Mastermind (30) to attack P2 Tayam.
+PHASE: P3 RogSi's Declare Blockers Step
+COMBAT: P2 Tayam didn't block Faerie Mastermind (30).
+PHASE: P3 RogSi's Combat Damage Step
+DAMAGE: Faerie Mastermind (30) deals 2 combat damage to P2 Tayam.
+LIFE: Life: P2 Tayam 31 > 29
+TURN: Turn 8 (P0 Kinnan)
+PHASE: P0 Kinnan's Main phase, precombat
+LAND: P0 Kinnan picked {G}
+LAND: P0 Kinnan picked {G}
+LAND: P0 Kinnan picked {G}
+MANA: Command Tower (21) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P0 Kinnan cast Citanul Stalwart
+STACK_RESOLVE: Citanul Stalwart - Creature 1 / 1
+MANA: Gaea's Cradle (40) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 Kinnan activated Paradise Mantle targeting [Citanul Stalwart (17)]
+STACK_RESOLVE: Paradise Mantle (69) - Attach Paradise Mantle (69) to Citanul Stalwart (17).
+TURN: Turn 8 (P1 Winota)
+PHASE: P1 Winota's Main phase, precombat
+MANA: Needleverge Pathway (161) - {T}: Add {R}.
+STACK_ADD: P1 Winota cast Mana Vault
+STACK_RESOLVE: Mana Vault
+MANA: Plateau (172) - {T}: Add {R}.
+MANA: Mana Vault (152) - {T}: Add {C}{C}{C}.
+MANA: Plains (166) - {T}: Add {W}.
+ZONE_CHANGE: High Noon (139) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Winota activated High Noon targeting [Tayam, Luminous Enigma (302)]
+DAMAGE: High Noon (139) deals 5 damage to Tayam, Luminous Enigma (302).
+STACK_RESOLVE: High Noon (139) - High Noon (139) deals 5 damage to Tayam, Luminous Enigma (302).
+ZONE_CHANGE: Tayam, Luminous Enigma (302) was put into Graveyard from Battlefield.
+PHASE: P1 Winota's Declare Attackers Step
+COMBAT: P1 Winota assigned Archon of Emeria (108) and Phyrexian Revoker (164) to attack P3 RogSi.
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+EFFECT_REPLACED: As Sanctum Prelate enters, choose a number.
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Archon of Emeria (108)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Phyrexian Revoker (164)]
+PHASE: P1 Winota's Declare Blockers Step
+COMBAT: P3 RogSi didn't block Archon of Emeria (108). / P3 RogSi assigned Rograkh, Son of Rohgahh (404) to block Phyrexian Revoker (164). / P3 RogSi didn't block Sanctum Prelate (183).
+PHASE: P1 Winota's Combat Damage Step
+DAMAGE: Archon of Emeria (108) deals 2 combat damage to P3 RogSi.
+DAMAGE: Phyrexian Revoker (164) deals 2 damage to Rograkh, Son of Rohgahh (404).
+DAMAGE: Sanctum Prelate (183) deals 2 combat damage to P3 RogSi.
+LIFE: Life: P3 RogSi 23 > 19
+ZONE_CHANGE: Rograkh, Son of Rohgahh (404) was put into Graveyard from Battlefield.
+TURN: Turn 8 (P2 Tayam)
+PHASE: P2 Tayam's Upkeep step
+STACK_ADD: P2 Tayam triggered Icatian Moneychanger
+STACK_RESOLVE: At the beginning of your upkeep, put a credit counter on Icatian Moneychanger. [Phase: P2 Tayam]
+PHASE: P2 Tayam's Main phase, precombat
+MANA: Sol Ring (284) - {T}: Add {C}{C}.
+MANA: Bayou (212) - {T}: Add {B}.
+MANA: Savannah (278) - {T}: Add {G}.
+MANA: Sacred Foundry (182) - {T}: Add {W}.
+LAND: Birds of Paradise (213) picked {W}
+LAND: Birds of Paradise (213) picked {W}
+LAND: Birds of Paradise (213) picked {W}
+MANA: Birds of Paradise (213) - {T}: Add one mana of any color.
+MANA: Talon Gates of Madara (288) - {T}: Add {C}.
+MANA: Gavony Township (247) - {T}: Add {C}.
+STACK_ADD: P2 Tayam cast Tayam, Luminous Enigma
+STACK_RESOLVE: Tayam, Luminous Enigma - Creature 3 / 3
+TURN: Turn 8 (P3 RogSi)
+PHASE: P3 RogSi's Upkeep step
+MANA: Underground Sea (391) - {T}: Add {B}.
+LIFE: Life: P3 RogSi 19 > 18
+LAND: Mana Confluence (353) picked {B}
+LAND: Mana Confluence (353) picked {B}
+LAND: Mana Confluence (353) picked {B}
+MANA: Mana Confluence (353) - {T}, Pay 1 life: Add one mana of any color.
+MANA: Grim Monolith (345) - {T}: Add {C}{C}{C}.
+STACK_ADD: P3 RogSi cast Ad Nauseam
+STACK_ADD: P1 Winota triggered Esper Sentinel
+MANA: Gemstone Caverns (344) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Ad Nauseam (304), Activator: P3 RogSi, SpellAbility: Reveal the top card of your library and put that card into your hand. You lose life equal to its mana value. You may repeat this process any number of times.]
+LIFE: Life: P3 RogSi 18 > 17
+LIFE: Life: P3 RogSi 17 > 14
+LIFE: Life: P3 RogSi 14 > 13
+LIFE: Life: P3 RogSi 13 > 11
+STACK_RESOLVE: Ad Nauseam (304) - Reveal the top card of your library and put that card into your hand. You lose life equal to its mana value. You may repeat this process any number of times.
+PHASE: P3 RogSi's Declare Attackers Step
+COMBAT: P3 RogSi assigned Faerie Mastermind (30) to attack P2 Tayam.
+PHASE: P3 RogSi's Declare Blockers Step
+COMBAT: P2 Tayam didn't block Faerie Mastermind (30).
+PHASE: P3 RogSi's Combat Damage Step
+DAMAGE: Faerie Mastermind (30) deals 2 combat damage to P2 Tayam.
+LIFE: Life: P2 Tayam 29 > 27
+PHASE: P3 RogSi's Cleanup step
+DISCARD: P3 RogSi discards Mox Opal (363).
+DISCARD: P3 RogSi discards Gamble (342).
+TURN: Turn 9 (P0 Kinnan)
+PHASE: P0 Kinnan's Main phase, precombat
+LAND: P0 Kinnan picked {U}
+LAND: P0 Kinnan picked {U}
+LAND: P0 Kinnan picked {U}
+MANA: Command Tower (21) - {T}: Add one mana of any color in your commander's color identity.
+MANA: Gaea's Cradle (40) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 Kinnan cast Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+PHASE: P0 Kinnan's Cleanup step
+DISCARD: P0 Kinnan discards Nature's Rhythm (65).
+TURN: Turn 9 (P1 Winota)
+PHASE: P1 Winota's Upkeep step
+STACK_ADD: P1 Winota triggered Mana Vault
+STACK_ADD: P0 Kinnan cast Force of Vigor targeting [Phyrexian Revoker (164), Mana Vault (152)]
+STACK_ADD: P1 Winota triggered Esper Sentinel
+STACK_ADD: P1 Winota triggered Boromir, Warden of the Tower
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: Whenever an opponent casts a spell, if no mana was spent to cast it, counter that spell. [Card: Force of Vigor (36), Activator: P0 Kinnan, SpellAbility: Destroy up to two target artifacts and/or enchantments. (If it's not your turn, you may exile a green card from your hand rather than pay this spell's mana cost.) ]
+LAND: Citanul Stalwart (17) picked {U}
+LAND: Citanul Stalwart (17) picked {U}
+LAND: Citanul Stalwart (17) picked {U}
+MANA: Citanul Stalwart (17) - {T}: Add one mana of any color.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Force of Vigor (36), Activator: P0 Kinnan, SpellAbility: Destroy up to two target artifacts and/or enchantments. (If it's not your turn, you may exile a green card from your hand rather than pay this spell's mana cost.) ]
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P1 Winota]
+PHASE: P1 Winota's Draw step
+STACK_ADD: P1 Winota triggered Mana Vault
+DAMAGE: Mana Vault (152) deals 1 non-combat damage to P1 Winota.
+LIFE: Life: P1 Winota 37 > 36
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: P1 Winota]
+PHASE: P1 Winota's Declare Attackers Step
+COMBAT: P1 Winota assigned Archon of Emeria (108) to attack P3 RogSi.
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Archon of Emeria (108)]
+PHASE: P1 Winota's Declare Blockers Step
+COMBAT: P3 RogSi didn't block Archon of Emeria (108). / P3 RogSi assigned Ragavan, Nimble Pilferer (374) to block Angrath's Marauders (105).
+PHASE: P1 Winota's Combat Damage Step
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+DAMAGE: Archon of Emeria (108) deals 4 combat damage to P3 RogSi.
+DAMAGE: Angrath's Marauders (105) deals 8 damage to Ragavan, Nimble Pilferer (374).
+DAMAGE: Ragavan, Nimble Pilferer (374) deals 2 damage to Angrath's Marauders (105).
+LIFE: Life: P3 RogSi 11 > 7
+ZONE_CHANGE: Ragavan, Nimble Pilferer (374) was put into Graveyard from Battlefield.
+TURN: Turn 9 (P2 Tayam)
+PHASE: P2 Tayam's Upkeep step
+STACK_ADD: P2 Tayam triggered Icatian Moneychanger
+STACK_RESOLVE: At the beginning of your upkeep, put a credit counter on Icatian Moneychanger. [Phase: P2 Tayam]
+PHASE: P2 Tayam's Main phase, precombat
+MANA: Bayou (212) - {T}: Add {G}.
+MANA: Sacred Foundry (182) - {T}: Add {W}.
+MANA: Talon Gates of Madara (288) - {T}: Add {C}.
+LAND: Birds of Paradise (213) picked {G}
+LAND: Birds of Paradise (213) picked {G}
+LAND: Birds of Paradise (213) picked {G}
+MANA: Birds of Paradise (213) - {T}: Add one mana of any color.
+STACK_ADD: P2 Tayam activated Gavony Township
+STACK_RESOLVE: Gavony Township (247) - Put a +1/+1 counter on each valid permanent.
+MANA: Sol Ring (284) - {T}: Add {C}{C}.
+MANA: Savannah (278) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Devoted Druid (231), Command Tower (226) and Nullmage Advocate (265).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+TURN: Turn 9 (P3 RogSi)
+PHASE: P3 RogSi's Main phase, precombat
+EFFECT_REPLACED: Nonbasic lands your opponents control enter tapped.
+LAND: P3 RogSi played Phyrexian Tower (371)
+MANA: Underground Sea (391) - {T}: Add {B}.
+MANA: Gemstone Caverns (344) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_ADD: P3 RogSi cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+TURN: Turn 10 (P0 Kinnan)
+PHASE: P0 Kinnan's Main phase, precombat
+EFFECT_REPLACED: Nonbasic lands your opponents control enter tapped.
+EFFECT_REPLACED: As Soporific Springs enters, you may pay 3 life. If you don't, it enters tapped.
+LAND: P0 Kinnan played Soporific Springs (80)
+MANA: Gaea's Cradle (40) - {T}: Add {G} for each creature you control.
+LAND: Citanul Stalwart (17) picked {G}
+LAND: Citanul Stalwart (17) picked {G}
+LAND: Citanul Stalwart (17) picked {G}
+MANA: Citanul Stalwart (17) - {T}: Add one mana of any color.
+STACK_ADD: P0 Kinnan cast Ulvenwald Oddity
+STACK_RESOLVE: Ulvenwald Oddity - Creature 4 / 4
+TURN: Turn 10 (P1 Winota)
+PHASE: P1 Winota's Upkeep step
+STACK_ADD: P1 Winota triggered Mana Vault
+LAND: P0 Kinnan picked {U}
+LAND: P0 Kinnan picked {U}
+LAND: P0 Kinnan picked {U}
+MANA: Command Tower (21) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P0 Kinnan cast Chain of Vapor targeting [Angrath's Marauders (105)]
+STACK_ADD: P1 Winota triggered Esper Sentinel
+MANA: Needleverge Pathway (161) - {T}: Add {R}.
+STACK_ADD: P1 Winota cast Pyroblast
+LIFE: Life: P3 RogSi 7 > 6
+LAND: Mana Confluence (353) picked {U}
+LAND: Mana Confluence (353) picked {U}
+LAND: Mana Confluence (353) picked {U}
+MANA: Mana Confluence (353) - {T}, Pay 1 life: Add one mana of any color.
+STACK_ADD: P3 RogSi cast An Offer You Can't Refuse targeting [Choose one — / • Counter target spell if it's blue. / • Destroy target permanent if it's blue. /  Counter target spell if it's blue.]
+STACK_ADD: P1 Winota triggered Esper Sentinel
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: An Offer You Can't Refuse (305), Activator: P3 RogSi, SpellAbility: Counter target noncreature spell. Its controller creates two Treasure tokens. (They're artifacts with "{T}, Sacrifice this token: Add one mana of any color.")]
+ZONE_CHANGE: Send countered spell to Graveyard
+STACK_RESOLVE: An Offer You Can't Refuse (305) - Counter Pyroblast (175). Its controller creates two Treasure tokens.
+STACK_RESOLVE: Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is Esper Sentinel's power. [Card: Chain of Vapor (13), Activator: P0 Kinnan, SpellAbility: Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may copy this spell and may choose a new target for that copy. ]
+STACK_ADD: P3 RogSi triggered Faerie Mastermind
+STACK_RESOLVE: Whenever an opponent draws their second card each turn, you draw a card. [Player: P1 Winota]
+STACK_RESOLVE: Chain of Vapor (13) - Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land. If the player does, they may copy this spell and may choose a new target for that copy. (Targeting: Angrath's Marauders (105))
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P1 Winota]
+PHASE: P1 Winota's Draw step
+STACK_ADD: P1 Winota triggered Mana Vault
+DAMAGE: Mana Vault (152) deals 1 non-combat damage to P1 Winota.
+LIFE: Life: P1 Winota 36 > 35
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: P1 Winota]
+PHASE: P1 Winota's Main phase, precombat
+LAND: P1 Winota played Mountain (155)
+PHASE: P1 Winota's Declare Attackers Step
+COMBAT: P1 Winota assigned Archon of Emeria (108) to attack P3 RogSi.
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Archon of Emeria (108)]
+PHASE: P1 Winota's Declare Blockers Step
+COMBAT: P3 RogSi assigned Faerie Mastermind (30) to block Archon of Emeria (108). / P3 RogSi assigned Rograkh, Son of Rohgahh (404) to block Myrel, Shield of Argive (160).
+PHASE: P1 Winota's Combat Damage Step
+DAMAGE: Archon of Emeria (108) deals 2 damage to Faerie Mastermind (30).
+DAMAGE: Myrel, Shield of Argive (160) deals 3 damage to Rograkh, Son of Rohgahh (404).
+DAMAGE: Faerie Mastermind (30) deals 2 damage to Archon of Emeria (108).
+ZONE_CHANGE: Rograkh, Son of Rohgahh (404) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Faerie Mastermind (30) was put into Graveyard from Battlefield.
+TURN: Turn 10 (P2 Tayam)
+PHASE: P2 Tayam's Upkeep step
+STACK_ADD: P2 Tayam triggered Icatian Moneychanger
+STACK_RESOLVE: At the beginning of your upkeep, put a credit counter on Icatian Moneychanger. [Phase: P2 Tayam]
+PHASE: P2 Tayam's Main phase, precombat
+MANA: Bayou (212) - {T}: Add {G}.
+MANA: Sacred Foundry (182) - {T}: Add {W}.
+MANA: Talon Gates of Madara (288) - {T}: Add {C}.
+MANA: Savannah (278) - {T}: Add {W}.
+STACK_ADD: P2 Tayam activated Gavony Township
+STACK_RESOLVE: Gavony Township (247) - Put a +1/+1 counter on each valid permanent.
+MANA: Sol Ring (284) - {T}: Add {C}{C}.
+MANA: Devoted Druid (231) - {T}: Add {G}.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+ZONE_CHANGE: P2 Tayam milled Leyline of Abundance (255), Misty Rainforest (261) and Carrion Feeder (220).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+PHASE: P2 Tayam's Cleanup step
+DISCARD: P2 Tayam discards Nature's Chosen (262).
+TURN: Turn 10 (P3 RogSi)
+PHASE: P3 RogSi's Main phase, precombat
+EFFECT_REPLACED: Nonbasic lands your opponents control enter tapped.
+LAND: P3 RogSi played Command Tower (321)
+MANA: Phyrexian Tower (371) - {T}: Add {C}.
+MANA: Underground Sea (391) - {T}: Add {B}.
+MANA: Gemstone Caverns (344) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+LIFE: Life: P3 RogSi 6 > 5
+LAND: Mana Confluence (353) picked {U}
+LAND: Mana Confluence (353) picked {U}
+LAND: Mana Confluence (353) picked {U}
+MANA: Mana Confluence (353) - {T}, Pay 1 life: Add one mana of any color.
+STACK_ADD: P3 RogSi cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+PHASE: P3 RogSi's End step
+MANA: Plains (166) - {T}: Add {W}.
+LAND: P1 Winota picked {W}
+LAND: P1 Winota picked {W}
+LAND: P1 Winota picked {W}
+DAMAGE: Battlefield Forge (112) deals 1 non-combat damage to P1 Winota.
+LIFE: Life: P1 Winota 35 > 34
+MANA: Battlefield Forge (112) - {T}: Add {R} or {W}. Battlefield Forge deals 1 damage to you.
+MANA: Mountain (155) - {T}: Add {R}.
+STACK_ADD: P1 Winota cast Aven Interrupter
+STACK_RESOLVE: Aven Interrupter - Creature 2 / 2
+LAND: Birds of Paradise (213) picked {G}
+LAND: Birds of Paradise (213) picked {G}
+LAND: Birds of Paradise (213) picked {G}
+MANA: Birds of Paradise (213) - {T}: Add one mana of any color.
+LAND: City of Brass (224) picked {W}
+LAND: City of Brass (224) picked {W}
+LAND: City of Brass (224) picked {W}
+MANA: City of Brass (224) - {T}: Add one mana of any color.
+STACK_ADD: P2 Tayam cast Scryb Ranger
+STACK_ADD: P2 Tayam triggered City of Brass
+DAMAGE: City of Brass (224) deals 1 non-combat damage to P2 Tayam.
+LIFE: Life: P2 Tayam 27 > 26
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (224)]
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Scryb Ranger - Creature 1 / 1
+TURN: Turn 11 (P0 Kinnan)
+PHASE: P0 Kinnan's Main phase, precombat
+MANA: Gaea's Cradle (40) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 Kinnan cast Shang-Chi, Master of Kung Fu
+STACK_RESOLVE: Shang-Chi, Master of Kung Fu - Creature 2 / 2
+TURN: Turn 11 (P1 Winota)
+PHASE: P1 Winota's Upkeep step
+STACK_ADD: P1 Winota triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P1 Winota]
+PHASE: P1 Winota's Draw step
+STACK_ADD: P1 Winota triggered Mana Vault
+DAMAGE: Mana Vault (152) deals 1 non-combat damage to P1 Winota.
+LIFE: Life: P1 Winota 34 > 33
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: P1 Winota]
+PHASE: P1 Winota's Main phase, precombat
+MANA: Mountain (155) - {T}: Add {R}.
+MANA: Needleverge Pathway (161) - {T}: Add {R}.
+MANA: Plateau (172) - {T}: Add {W}.
+MANA: Plains (166) - {T}: Add {W}.
+MANA: Battlefield Forge (112) - {T}: Add {C}.
+ZONE_CHANGE: Treasure Token (411) was put into Graveyard from Battlefield.
+LAND: Treasure Token (411) picked {R}
+LAND: Treasure Token (411) picked {R}
+LAND: Treasure Token (411) picked {R}
+MANA: Treasure Token (411) - {T}, Sacrifice this token: Add one mana of any color.
+ZONE_CHANGE: Treasure Token (412) was put into Graveyard from Battlefield.
+LAND: Treasure Token (412) picked {W}
+LAND: Treasure Token (412) picked {W}
+LAND: Treasure Token (412) picked {W}
+MANA: Treasure Token (412) - {T}, Sacrifice this token: Add one mana of any color.
+STACK_ADD: P1 Winota cast Angrath's Marauders
+STACK_RESOLVE: Angrath's Marauders - Creature 4 / 4
+PHASE: P1 Winota's Declare Attackers Step
+COMBAT: P1 Winota assigned Winota, Joiner of Forces (201), Boromir, Warden of the Tower (116), Archon of Emeria (108), Witch Enchanter (199), Phyrexian Revoker (164), Esper Sentinel (130), Sanctum Prelate (183), Myrel, Shield of Argive (160) and Aven Interrupter (110) to attack P3 RogSi.
+STACK_ADD: P1 Winota triggered Myrel, Shield of Argive
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Archon of Emeria (108)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Phyrexian Revoker (164)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Aven Interrupter (110)]
+STACK_RESOLVE: Whenever Myrel, Shield of Argive attacks, create X 1/1 colorless Soldier artifact creature tokens, where X is the number of Soldiers you control. [Attacker: Myrel, Shield of Argive (160)]
+PHASE: P1 Winota's Declare Blockers Step
+COMBAT: P3 RogSi didn't block Winota, Joiner of Forces (201). / P3 RogSi didn't block Boromir, Warden of the Tower (116). / P3 RogSi didn't block Archon of Emeria (108). / P3 RogSi didn't block Witch Enchanter (199). / P3 RogSi didn't block Phyrexian Revoker (164). / P3 RogSi didn't block Esper Sentinel (130). / P3 RogSi didn't block Sanctum Prelate (183). / P3 RogSi didn't block Myrel, Shield of Argive (160). / P3 RogSi didn't block Aven Interrupter (110). / P3 RogSi didn't block Blade Historian (113). / P3 RogSi didn't block Voice of Victory (196). / P3 RogSi didn't block Professional Face-Breaker (174).
+PHASE: P1 Winota's First Strike Damage Step
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+DAMAGE: Winota, Joiner of Forces (201) deals 8 combat damage to P3 RogSi.
+DAMAGE: Boromir, Warden of the Tower (116) deals 6 combat damage to P3 RogSi.
+DAMAGE: Archon of Emeria (108) deals 4 combat damage to P3 RogSi.
+DAMAGE: Witch Enchanter (199) deals 4 combat damage to P3 RogSi.
+DAMAGE: Phyrexian Revoker (164) deals 4 combat damage to P3 RogSi.
+DAMAGE: Esper Sentinel (130) deals 2 combat damage to P3 RogSi.
+DAMAGE: Sanctum Prelate (183) deals 4 combat damage to P3 RogSi.
+DAMAGE: Myrel, Shield of Argive (160) deals 6 combat damage to P3 RogSi.
+DAMAGE: Aven Interrupter (110) deals 4 combat damage to P3 RogSi.
+DAMAGE: Blade Historian (113) deals 4 combat damage to P3 RogSi.
+DAMAGE: Voice of Victory (196) deals 2 combat damage to P3 RogSi.
+DAMAGE: Professional Face-Breaker (174) deals 4 combat damage to P3 RogSi.
+LIFE: Life: P3 RogSi 5 > -47
+STACK_ADD: P1 Winota triggered Professional Face-Breaker
+STACK_RESOLVE: Whenever one or more creatures you control deal combat damage to a player, create a Treasure token. [Damaged: P3 RogSi, Amount: 52]
+TURN: Turn 11 (P2 Tayam)
+PHASE: P2 Tayam's Upkeep step
+STACK_ADD: P2 Tayam triggered Icatian Moneychanger
+STACK_RESOLVE: At the beginning of your upkeep, put a credit counter on Icatian Moneychanger. [Phase: P2 Tayam]
+PHASE: P2 Tayam's Main phase, precombat
+MANA: Savannah (278) - {T}: Add {G}.
+MANA: Bayou (212) - {T}: Add {G}.
+MANA: Talon Gates of Madara (288) - {T}: Add {C}.
+STACK_ADD: P2 Tayam cast Enduring Vitality
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Enduring Vitality - Creature 3 / 3
+MANA: Sol Ring (284) - {T}: Add {C}{C}.
+LAND: City of Brass (224) picked {W}
+LAND: City of Brass (224) picked {W}
+MANA: City of Brass (224) - {T}: Add one mana of any color.
+STACK_ADD: P2 Tayam activated Tayam, Luminous Enigma
+STACK_ADD: P2 Tayam triggered City of Brass
+DAMAGE: City of Brass (224) deals 1 non-combat damage to P2 Tayam.
+LIFE: Life: P2 Tayam 26 > 25
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (224)]
+ZONE_CHANGE: P2 Tayam milled Ancient Tomb (204), Phyrexian Tower (270) and Orcish Bowmasters (267).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Tayam, Luminous Enigma (302) - Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield. P2 Tayam returns a permanent you own with mana value 3 or less card from their graveyard to the battlefield.
+STACK_ADD: P2 Tayam triggered Orcish Bowmasters targeting [Soldier Token (417)]
+DAMAGE: Orcish Bowmasters (267) deals 1 damage to Soldier Token (417).
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish Bowmasters deals 1 damage to any target. Then amass Orcs 1. (Targeting: [[Soldier Token (417)]]) [Zone Changer: Orcish Bowmasters (267)]
+ZONE_CHANGE: Soldier Token (417) was put into Graveyard from Battlefield.
+TURN: Turn 12 (P0 Kinnan)
+PHASE: P0 Kinnan's Main phase, precombat
+EFFECT_REPLACED: Nonbasic lands your opponents control enter tapped.
+LAND: P0 Kinnan played Tarnished Citadel (89)
+MANA: Gaea's Cradle (40) - {T}: Add {G} for each creature you control.
+MANA: Soporific Springs (80) - {T}: Add {U}.
+LAND: P0 Kinnan picked {U}
+LAND: P0 Kinnan picked {U}
+MANA: Command Tower (21) - {T}: Add one mana of any color in your commander's color identity.
+LAND: Citanul Stalwart (17) picked {G}
+LAND: Citanul Stalwart (17) picked {G}
+MANA: Citanul Stalwart (17) - {T}: Add one mana of any color.
+STACK_ADD: P0 Kinnan activated Ulvenwald Oddity
+STACK_RESOLVE: Ulvenwald Behemoth (91) - Transform Ulvenwald Behemoth (91).
+TURN: Turn 12 (P1 Winota)
+PHASE: P1 Winota's Upkeep step
+STACK_ADD: P1 Winota triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P1 Winota]
+PHASE: P1 Winota's Draw step
+STACK_ADD: P1 Winota triggered Mana Vault
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+DAMAGE: Mana Vault (152) deals 2 non-combat damage to P1 Winota.
+LIFE: Life: P1 Winota 33 > 31
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: P1 Winota]
+PHASE: P1 Winota's Main phase, precombat
+LAND: P1 Winota played Plains (167)
+PHASE: P1 Winota's Declare Attackers Step
+COMBAT: P1 Winota assigned Winota, Joiner of Forces (201), Boromir, Warden of the Tower (116), Archon of Emeria (108), Witch Enchanter (199), Phyrexian Revoker (164), Esper Sentinel (130), Sanctum Prelate (183), Myrel, Shield of Argive (160), Aven Interrupter (110), Angrath's Marauders (105), Blade Historian (113), Voice of Victory (196), Professional Face-Breaker (174), Soldier Token (418) and Soldier Token (419) to attack P2 Tayam.
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P1 Winota triggered Voice of Victory
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P1 Winota triggered Myrel, Shield of Argive
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Archon of Emeria (108)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Phyrexian Revoker (164)]
+STACK_RESOLVE: Whenever Myrel, Shield of Argive attacks, create X 1/1 colorless Soldier artifact creature tokens, where X is the number of Soldiers you control. [Attacker: Myrel, Shield of Argive (160)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Aven Interrupter (110)]
+STACK_RESOLVE: Mobilize 2 (When this creature attacks, create two tapped and attacking 1/1 red Warrior creature tokens. Sacrifice them at the beginning of the next end step.) [Attacker: Voice of Victory (196)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Soldier Token (418)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Soldier Token (419)]
+PHASE: P1 Winota's Declare Blockers Step
+COMBAT: P2 Tayam didn't block Winota, Joiner of Forces (201). / P2 Tayam didn't block Boromir, Warden of the Tower (116). / P2 Tayam didn't block Archon of Emeria (108). / P2 Tayam didn't block Witch Enchanter (199). / P2 Tayam didn't block Phyrexian Revoker (164). / P2 Tayam didn't block Esper Sentinel (130). / P2 Tayam didn't block Sanctum Prelate (183). / P2 Tayam didn't block Myrel, Shield of Argive (160). / P2 Tayam didn't block Aven Interrupter (110). / P2 Tayam didn't block Angrath's Marauders (105). / P2 Tayam didn't block Blade Historian (113). / P2 Tayam didn't block Voice of Victory (196). / P2 Tayam didn't block Professional Face-Breaker (174). / P2 Tayam didn't block Soldier Token (418). / P2 Tayam didn't block Soldier Token (419). / P2 Tayam didn't block Thalia, Heretic Cathar (194). / P2 Tayam didn't block Adeline, Resplendent Cathar (102). / P2 Tayam didn't block Warrior Token (432). / P2 Tayam didn't block Warrior Token (433).
+PHASE: P1 Winota's First Strike Damage Step
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+DAMAGE: Winota, Joiner of Forces (201) deals 8 combat damage to P2 Tayam.
+DAMAGE: Boromir, Warden of the Tower (116) deals 6 combat damage to P2 Tayam.
+DAMAGE: Archon of Emeria (108) deals 4 combat damage to P2 Tayam.
+DAMAGE: Witch Enchanter (199) deals 4 combat damage to P2 Tayam.
+DAMAGE: Phyrexian Revoker (164) deals 4 combat damage to P2 Tayam.
+DAMAGE: Esper Sentinel (130) deals 2 combat damage to P2 Tayam.
+DAMAGE: Sanctum Prelate (183) deals 4 combat damage to P2 Tayam.
+DAMAGE: Myrel, Shield of Argive (160) deals 6 combat damage to P2 Tayam.
+DAMAGE: Aven Interrupter (110) deals 4 combat damage to P2 Tayam.
+DAMAGE: Angrath's Marauders (105) deals 8 combat damage to P2 Tayam.
+DAMAGE: Blade Historian (113) deals 4 combat damage to P2 Tayam.
+DAMAGE: Voice of Victory (196) deals 2 combat damage to P2 Tayam.
+DAMAGE: Professional Face-Breaker (174) deals 4 combat damage to P2 Tayam.
+DAMAGE: Soldier Token (418) deals 2 combat damage to P2 Tayam.
+DAMAGE: Soldier Token (419) deals 2 combat damage to P2 Tayam.
+DAMAGE: Thalia, Heretic Cathar (194) deals 6 combat damage to P2 Tayam.
+DAMAGE: Adeline, Resplendent Cathar (102) deals 50 combat damage to P2 Tayam.
+DAMAGE: Warrior Token (432) deals 2 combat damage to P2 Tayam.
+DAMAGE: Warrior Token (433) deals 2 combat damage to P2 Tayam.
+LIFE: Life: P2 Tayam 25 > -99
+ZONE_CHANGE: Sacred Foundry (182) was put into Exile from Battlefield.
+STACK_ADD: P1 Winota triggered Professional Face-Breaker
+STACK_RESOLVE: Whenever one or more creatures you control deal combat damage to a player, create a Treasure token. [Damaged: P2 Tayam, Amount: 124]
+PHASE: P1 Winota's End step
+STACK_ADD: P1 Winota triggered Voice of Victory
+ZONE_CHANGE: Warrior Token (432) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Warrior Token (433) was put into Graveyard from Battlefield.
+STACK_RESOLVE: Sacrifice Warrior Token (432) and Warrior Token (433) at the beginning of the next end step. ([Warrior Token (432), Warrior Token (433)]) [Phase: P1 Winota]
+TURN: Turn 13 (P0 Kinnan)
+PHASE: P0 Kinnan's Main phase, precombat
+MANA: Gaea's Cradle (40) - {T}: Add {G} for each creature you control.
+STACK_ADD: P0 Kinnan cast Llanowar Elves
+EFFECT_REPLACED: Creatures and nonbasic lands your opponents control enter tapped.
+STACK_RESOLVE: Llanowar Elves - Creature 1 / 1
+TURN: Turn 13 (P1 Winota)
+PHASE: P1 Winota's Upkeep step
+STACK_ADD: P1 Winota triggered Mana Vault
+STACK_RESOLVE: At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact. [Phase: P1 Winota]
+PHASE: P1 Winota's Draw step
+STACK_ADD: P1 Winota triggered Mana Vault
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+DAMAGE: Mana Vault (152) deals 2 non-combat damage to P1 Winota.
+LIFE: Life: P1 Winota 31 > 29
+STACK_RESOLVE: At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you. [Phase: P1 Winota]
+PHASE: P1 Winota's Main phase, precombat
+LAND: P1 Winota played Command Tower (122)
+MANA: Needleverge Pathway (161) - {T}: Add {R}.
+MANA: Mountain (155) - {T}: Add {R}.
+MANA: Plains (166) - {T}: Add {W}.
+STACK_ADD: P1 Winota cast Magus of the Moon
+STACK_RESOLVE: Magus of the Moon - Creature 2 / 2
+PHASE: P1 Winota's Declare Attackers Step
+COMBAT: P1 Winota assigned Winota, Joiner of Forces (201), Boromir, Warden of the Tower (116), Archon of Emeria (108), Witch Enchanter (199), Phyrexian Revoker (164), Esper Sentinel (130), Sanctum Prelate (183), Myrel, Shield of Argive (160), Aven Interrupter (110), Angrath's Marauders (105), Blade Historian (113), Voice of Victory (196), Professional Face-Breaker (174), Soldier Token (418), Soldier Token (419), Soldier Token (425), Soldier Token (426), Soldier Token (427), Soldier Token (428), Soldier Token (429), Soldier Token (430), Thalia, Heretic Cathar (194) and Adeline, Resplendent Cathar (102) to attack P0 Kinnan.
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P1 Winota triggered Voice of Victory
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P1 Winota triggered Myrel, Shield of Argive
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P1 Winota triggered Winota, Joiner of Forces
+STACK_ADD: P1 Winota triggered Adeline, Resplendent Cathar
+STACK_RESOLVE: Whenever you attack, for each opponent, create a 1/1 white Human creature token that's tapped and attacking that player or a planeswalker they control. [Number Attackers: [Winota, Joiner of Forces (201), Boromir, Warden of the Tower (116), Archon of Emeria (108), Witch Enchanter (199), Phyrexian Revoker (164), Esper Sentinel (130), Sanctum Prelate (183), Myrel, Shield of Argive (160), Aven Interrupter (110), Angrath's Marauders (105), Blade Historian (113), Voice of Victory (196), Professional Face-Breaker (174), Soldier Token (418), Soldier Token (419), Soldier Token (425), Soldier Token (426), Soldier Token (427), Soldier Token (428), Soldier Token (429), Soldier Token (430), Thalia, Heretic Cathar (194), Adeline, Resplendent Cathar (102)]]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Archon of Emeria (108)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Phyrexian Revoker (164)]
+STACK_RESOLVE: Whenever Myrel, Shield of Argive attacks, create X 1/1 colorless Soldier artifact creature tokens, where X is the number of Soldiers you control. [Attacker: Myrel, Shield of Argive (160)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Aven Interrupter (110)]
+STACK_ADD: P1 Winota triggered Recruiter of the Guard
+STACK_RESOLVE: When Recruiter of the Guard enters, you may search your library for a creature card with toughness 2 or less, reveal it, put it into your hand, then shuffle. [Zone Changer: Recruiter of the Guard (178)]
+STACK_RESOLVE: Mobilize 2 (When this creature attacks, create two tapped and attacking 1/1 red Warrior creature tokens. Sacrifice them at the beginning of the next end step.) [Attacker: Voice of Victory (196)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Soldier Token (418)]
+STACK_ADD: P1 Winota triggered Ranger-Captain of Eos
+STACK_RESOLVE: When Ranger-Captain of Eos enters, you may search your library for a creature card with mana value 1 or less, reveal that card, reveal it, put it into your hand, then shuffle. [Zone Changer: Ranger-Captain of Eos (177)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Soldier Token (419)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Soldier Token (425)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Soldier Token (426)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Soldier Token (427)]
+STACK_ADD: P1 Winota triggered Imperial Recruiter
+STACK_RESOLVE: When Imperial Recruiter enters, search your library for a creature card with power 2 or less, reveal it, put it into your hand, then shuffle. [Zone Changer: Imperial Recruiter (142)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Soldier Token (428)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Soldier Token (429)]
+STACK_RESOLVE: Whenever a non-Human creature you control attacks, look at the top six cards of your library. You may put a Human creature card from among them onto the battlefield tapped and attacking. It gains indestructible until end of turn. Put the rest of the cards on the bottom of your library in a random order. [Attacker: Soldier Token (430)]
+PHASE: P1 Winota's Declare Blockers Step
+COMBAT: P0 Kinnan didn't block Winota, Joiner of Forces (201). / P0 Kinnan didn't block Boromir, Warden of the Tower (116). / P0 Kinnan didn't block Archon of Emeria (108). / P0 Kinnan didn't block Witch Enchanter (199). / P0 Kinnan didn't block Phyrexian Revoker (164). / P0 Kinnan didn't block Esper Sentinel (130). / P0 Kinnan didn't block Sanctum Prelate (183). / P0 Kinnan didn't block Myrel, Shield of Argive (160). / P0 Kinnan didn't block Aven Interrupter (110). / P0 Kinnan didn't block Angrath's Marauders (105). / P0 Kinnan didn't block Blade Historian (113). / P0 Kinnan didn't block Voice of Victory (196). / P0 Kinnan didn't block Professional Face-Breaker (174). / P0 Kinnan didn't block Soldier Token (418). / P0 Kinnan didn't block Soldier Token (419). / P0 Kinnan didn't block Soldier Token (425). / P0 Kinnan didn't block Soldier Token (426). / P0 Kinnan didn't block Soldier Token (427). / P0 Kinnan didn't block Soldier Token (428). / P0 Kinnan didn't block Soldier Token (429). / P0 Kinnan didn't block Soldier Token (430). / P0 Kinnan didn't block Thalia, Heretic Cathar (194). / P0 Kinnan didn't block Adeline, Resplendent Cathar (102). / P0 Kinnan didn't block Human Token (437). / P0 Kinnan didn't block Recruiter of the Guard (178). / P0 Kinnan didn't block Warrior Token (452). / P0 Kinnan didn't block Warrior Token (453). / P0 Kinnan didn't block Ranger-Captain of Eos (177). / P0 Kinnan didn't block Ethersworn Canonist (131). / P0 Kinnan didn't block Thalia, Guardian of Thraben (193). / P0 Kinnan didn't block Imperial Recruiter (142).
+PHASE: P1 Winota's First Strike Damage Step
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+EFFECT_REPLACED: If a source you control would deal damage to a permanent or player, it deals double that damage to that permanent or player instead.
+DAMAGE: Winota, Joiner of Forces (201) deals 8 combat damage to P0 Kinnan.
+DAMAGE: Boromir, Warden of the Tower (116) deals 6 combat damage to P0 Kinnan.
+DAMAGE: Archon of Emeria (108) deals 4 combat damage to P0 Kinnan.
+DAMAGE: Witch Enchanter (199) deals 4 combat damage to P0 Kinnan.
+DAMAGE: Phyrexian Revoker (164) deals 4 combat damage to P0 Kinnan.
+DAMAGE: Esper Sentinel (130) deals 2 combat damage to P0 Kinnan.
+DAMAGE: Sanctum Prelate (183) deals 4 combat damage to P0 Kinnan.
+DAMAGE: Myrel, Shield of Argive (160) deals 6 combat damage to P0 Kinnan.
+DAMAGE: Aven Interrupter (110) deals 4 combat damage to P0 Kinnan.
+DAMAGE: Angrath's Marauders (105) deals 8 combat damage to P0 Kinnan.
+DAMAGE: Blade Historian (113) deals 4 combat damage to P0 Kinnan.
+DAMAGE: Voice of Victory (196) deals 2 combat damage to P0 Kinnan.
+DAMAGE: Professional Face-Breaker (174) deals 4 combat damage to P0 Kinnan.
+DAMAGE: Soldier Token (418) deals 2 combat damage to P0 Kinnan.
+DAMAGE: Soldier Token (419) deals 2 combat damage to P0 Kinnan.
+DAMAGE: Soldier Token (425) deals 2 combat damage to P0 Kinnan.
+DAMAGE: Soldier Token (426) deals 2 combat damage to P0 Kinnan.
+DAMAGE: Soldier Token (427) deals 2 combat damage to P0 Kinnan.
+DAMAGE: Soldier Token (428) deals 2 combat damage to P0 Kinnan.
+DAMAGE: Soldier Token (429) deals 2 combat damage to P0 Kinnan.
+DAMAGE: Soldier Token (430) deals 2 combat damage to P0 Kinnan.
+DAMAGE: Thalia, Heretic Cathar (194) deals 6 combat damage to P0 Kinnan.
+DAMAGE: Adeline, Resplendent Cathar (102) deals 88 combat damage to P0 Kinnan.
+DAMAGE: Human Token (437) deals 2 combat damage to P0 Kinnan.
+DAMAGE: Recruiter of the Guard (178) deals 2 combat damage to P0 Kinnan.
+DAMAGE: Warrior Token (452) deals 2 combat damage to P0 Kinnan.
+DAMAGE: Warrior Token (453) deals 2 combat damage to P0 Kinnan.
+DAMAGE: Ranger-Captain of Eos (177) deals 6 combat damage to P0 Kinnan.
+DAMAGE: Ethersworn Canonist (131) deals 4 combat damage to P0 Kinnan.
+DAMAGE: Thalia, Guardian of Thraben (193) deals 4 combat damage to P0 Kinnan.
+DAMAGE: Imperial Recruiter (142) deals 2 combat damage to P0 Kinnan.
+LIFE: Life: P0 Kinnan 38 > -156
+PLAYER_CONTROL: P0 Kinnan has restored control over themself
+PLAYER_CONTROL: P1 Winota has restored control over themself
+PLAYER_CONTROL: P2 Tayam has restored control over themself
+PLAYER_CONTROL: P3 RogSi has restored control over themself
+GAME_OUTCOME: Match Duration 29m : 28s
+GAME_OUTCOME: P0 Kinnan has lost because life total reached 0
+GAME_OUTCOME: P1 Winota has won because all opponents have lost
+GAME_OUTCOME: P2 Tayam has lost because life total reached 0
+GAME_OUTCOME: P3 RogSi has lost because life total reached 0
+MATCH_RESULTS: P0 Kinnan: 0 P1 Winota: 1 P2 Tayam: 0 P3 RogSi: 0

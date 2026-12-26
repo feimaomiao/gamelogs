@@ -1,0 +1,52 @@
+{
+  "seats": [
+    {
+      "seat": "P0",
+      "id": "pilot-12",
+      "deck": "tayam",
+      "pilot_label": "Opus medium",
+      "kind": "claude",
+      "model": "opus",
+      "duration_s": 6017.6,
+      "input_tokens": 2363065,
+      "cached_tokens": 2292409,
+      "output_tokens": 14585
+    },
+    {
+      "seat": "P1",
+      "id": "pilot-05",
+      "deck": "tayam",
+      "pilot_label": "Haiku medium",
+      "kind": "claude",
+      "model": "haiku",
+      "duration_s": 6016.5,
+      "input_tokens": 4009930,
+      "cached_tokens": 3921620,
+      "output_tokens": 17383
+    },
+    {
+      "seat": "P2",
+      "id": "pilot-16",
+      "deck": "sisay",
+      "pilot_label": "Haiku medium",
+      "kind": "claude",
+      "model": "haiku",
+      "duration_s": 6012.4,
+      "input_tokens": 2529687,
+      "cached_tokens": 2455525,
+      "output_tokens": 23610
+    },
+    {
+      "seat": "P3",
+      "id": "pilot-14",
+      "deck": "rog-si",
+      "pilot_label": "Haiku medium",
+      "kind": "claude",
+      "model": "haiku",
+      "duration_s": 6009.1,
+      "input_tokens": 3354560,
+      "cached_tokens": 3270908,
+      "output_tokens": 20511
+    }
+  ]
+}

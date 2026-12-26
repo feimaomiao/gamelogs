@@ -1,0 +1,563 @@
+[   3.5] P0 HAND: Savannah; Survival of the Fittest; Shang-Chi, Master of Kung Fu; Nature's Rhythm; Wall of Roots; Nullmage Advocate; Talon Gates of Madara
+[  29.8] P0 REASON: Two lands (Savannah, Talon Gates), no mana creature, no black source; Tayam needs B. Guide says send back hands without early mana. Free mulligan -> mulligan.
+[  30.2] P0: P0 Tayam, you are going first! / Do you want to keep your hand? -> cancel [Mulligan]
+[  30.4] P1 HAND: Sowing Mycospawn; Springleaf Drum; Cloud of Faeries; Mindbreak Trap; Lotus Petal; Birds of Paradise; Breeding Pool
+[  38.5] P1 REASON: Keeping 7 in seat P1 against Tayam (P0), BlueFarm (P2), and Winota (P3). Plan: Turn 1 play Breeding Pool (pay 2 life), cast Rograkh, cast Springleaf Drum, tap Rograkh and Drum for G to cast Birds of Paradise. Turn 2 crack Lotus Petal (or use a drawn land) to cast Sowing Mycospawn for 3G, using its cast trigger (which bypasses Hushbringer) to fetch Gaea's Cradle (tapping for 3 with Rograkh, Birds, and Mycospawn). Turn 3 cast Thrasios and Cloud of Faeries to explode on mana and start activating Thrasios. (1) Key piece and turn: Gaea's Cradle on turn 2 via Sowing Mycospawn (4 creatures on board by turn 3 with Cloud of Faeries). (2) What stops a faster opponent: Mindbreak Trap in hand stops any 3-spell turn from BlueFarm. Note that we are slightly exposed to a turn 1 Cursed Totem or Archon/Rule of Law from Winota, or an early Rhystic Study/Ad Nauseam from BlueFarm if cast with fewer than 3 spells, but the hand is far too fast and resilient to mulligan in a non-RogSi pod.
+[  42.2] P1: P0 Tayam is going first. / P1 RogThras, you are going 2nd. / Do you want to keep your hand? -> ok [Keep]
+[  42.2] P2 HAND: Deflecting Swat; Birgi, God of Storytelling; Spire of Industry; Fellwar Stone; Necrodominance; An Offer You Can't Refuse; Demonic Consultation
+[  46.8] P2 REASON: One land + Fellwar, Necrodominance not castable before T3-4 at best, no plan to win; free mulligan. Stops faster opp: Offer only. Mulligan.
+[  47.0] P2: P0 Tayam is going first. / P2 BlueFarm, you are going 3rd. / Do you want to keep your hand? -> cancel [Mulligan]
+[  47.2] P3 HAND: Legion Warboss; Mana Confluence; Simian Spirit Guide; Signal Pest; Sanctum Prelate; Wooded Foothills; Command Tower
+[  51.7] P3 REASON: Hand: Mana Confluence, Command Tower, Wooded Foothills (fetches Mountain), Signal Pest, Legion Warboss, Simian Spirit Guide, Sanctum Prelate. Plan: T1 Signal Pest, T2 Foothills for Mountain, T3 Warboss (makes a non-Human Goblin each combat, which triggers Winota once she arrives), Prelate with Tower plus Confluence for WW when a number is needed. Winota needs 4 mana, so she is a turn 4 or 5 play. Winning turn: about turn 5 with Winota and goblins. Stopping a faster opponent: nothing in hand beyond Prelate, which is a lock for later. Keeping 3 lands with cheap non-Humans is within the guide.
+[  51.9] P3: P0 Tayam is going first. / P3 Winota, you are going 4th. / Do you want to keep your hand? -> ok [Keep]
+[  51.9] P0 HAND: Scryb Ranger; Temple Garden; Devoted Druid; Drannith Magistrate; Manglehorn; Opposition Agent; Command Tower
+[  58.3] P0 REASON: Keep 7: Temple Garden, Command Tower, Devoted Druid, Drannith, Scryb Ranger, Manglehorn, Opp Agent. T1 Garden, T2 Tower + Druid (or Drannith vs fast starts), T3 Tayam via Tower B + Garden W + Druid G + untap G. Key piece: Tayam T3, Drannith stops all three opposing commanders and Breach. Win: Druid+Centaur Garden later, turn 5-6. What stops faster opponents: Drannith, Opposition Agent vs tutors.
+[  58.7] P0: P0 Tayam, you are going first! / Do you want to keep your hand? -> ok [Keep]
+[  58.7] P2 HAND: Demonic Consultation; Red Elemental Blast; Mana Vault; Verdant Catacombs; Exotic Orchard; Last Chance; Jeska's Will
+[  65.4] P2 REASON: Keep: T1 land+Mana Vault, T2 Kraum (Vault+2 lands) or Tymna, T3 Jeska's Will with commander for cards/mana. Consultation is half an Oracle win; key piece = Kraum T2 + Jeska's Will T3, win ~T4-5. Stopping faster opp: REB (vs blue RogThras), otherwise nothing.
+[  65.5] P2: P0 Tayam is going first. / P2 BlueFarm, you are going 3rd. / Do you want to keep your hand? -> ok [Keep]
+[  65.7] P0 HAND: Scryb Ranger; Temple Garden; Devoted Druid; Drannith Magistrate; Manglehorn; Opposition Agent; Command Tower; The Cabbage Merchant
+[  68.5] P0 -> #87.0 [Play land Temple Garden]
+[  70.9] P0: Do you want to pay 2 life? -> cancel [No]
+[  70.9] P0 HAND: Scryb Ranger; Devoted Druid; Drannith Magistrate; Manglehorn; Opposition Agent; Command Tower; The Cabbage Merchant
+[  74.7] P0 -> yield
+[  75.3] P1 HAND: Sowing Mycospawn; Springleaf Drum; Cloud of Faeries; Mindbreak Trap; Lotus Petal; Birds of Paradise; Breeding Pool; Samut, Hazoret's Champion
+[  89.6] P1 REASON: Turn 1, mana by color: G or U (Breeding Pool), plus any color once via Lotus Petal, plus any color via Springleaf Drum once Rograkh is out. Cannot win this turn. Line: play Breeding Pool paying 2 life (to 38), cast Rograkh, cast Springleaf Drum with Breeding Pool, then tap Rograkh and Drum for G to cast Birds of Paradise. Save Lotus Petal for Turn 2 so we are guaranteed 4 mana for Sowing Mycospawn fetching Gaea's Cradle. Note we drew Samut, Hazoret's Champion (haste for our creatures), which will be great on Turn 2 or 3 with Cradle and dorks.
+[  93.5] P1 -> #109.0 [Play land Breeding Pool]
+[  96.9] P1: Do you want to pay 2 life? -> ok [Yes]
+[  97.0] P1 HAND: Sowing Mycospawn; Springleaf Drum; Cloud of Faeries; Mindbreak Trap; Lotus Petal; Birds of Paradise; Samut, Hazoret's Champion
+[ 100.7] P1 -> #200.0 [Cast Rograkh, Son of Rohgahh [from Command]]
+[ 104.5] P1 -> #183.0 [Cast Springleaf Drum] #109.m1 [Breeding Pool]
+[ 104.7] P1 HAND: Sowing Mycospawn; Cloud of Faeries; Mindbreak Trap; Lotus Petal; Birds of Paradise; Samut, Hazoret's Champion
+[ 108.4] P1 -> #105.0 [Cast Birds of Paradise] #183.m0 [Springleaf Drum]
+[ 108.5] P1 HAND: Sowing Mycospawn; Cloud of Faeries; Mindbreak Trap; Lotus Petal; Samut, Hazoret's Champion
+[ 111.9] P1: Springleaf Drum (183) /  - {T}, Tap an untapped creature you control: Add one mana of any color. / Select a(n) creature to tap (1 left) -> #200 [Rograkh, Son of Rohgahh]
+[ 120.2] P1 -> #149.0 [Cast Lotus Petal]
+[ 120.4] P1 HAND: Sowing Mycospawn; Cloud of Faeries; Mindbreak Trap; Samut, Hazoret's Champion
+[ 124.4] P1 -> yield
+[ 125.0] P2 HAND: Demonic Consultation; Red Elemental Blast; Mana Vault; Verdant Catacombs; Exotic Orchard; Last Chance; Jeska's Will; Underground Sea
+[ 133.3] P2 REASON: T1: mana = Underground Sea (U/B). Cannot win. Line: Sea, Mana Vault; T2 Catacombs->Badlands + Vault = Kraum; T3 Jeska's Will.
+[ 133.3] P2 -> #291.0 [Play land Underground Sea] #251.0 [Mana Vault] ok
+[ 133.5] P2 HAND: Demonic Consultation; Red Elemental Blast; Verdant Catacombs; Exotic Orchard; Last Chance; Jeska's Will
+[ 137.3] P2 -> nextturn
+[ 137.8] P3 HAND: Legion Warboss; Mana Confluence; Simian Spirit Guide; Signal Pest; Sanctum Prelate; Wooded Foothills; Command Tower; Ragavan, Nimble Pilferer
+[ 140.8] P3 REASON: Turn 1 plan: Command Tower for red, cast Ragavan. Turn 2: Mana Confluence plus Tower for Signal Pest and two mana left. Turn 3: Foothills for Mountain, then Warboss. Mana: Tower gives R or W. No win this turn.
+[ 141.0] P3 -> #324.0 [Play land Command Tower] #378.0 [Ragavan, Nimble Pilferer] ok
+[ 141.2] P3 HAND: Legion Warboss; Mana Confluence; Simian Spirit Guide; Signal Pest; Sanctum Prelate; Wooded Foothills
+[ 142.8] P3 -> yield
+[ 149.0] P0 -> pass
+[ 149.2] P0 HAND: Scryb Ranger; Devoted Druid; Drannith Magistrate; Manglehorn; Opposition Agent; Command Tower; The Cabbage Merchant; Windswept Heath
+[ 156.0] P0 REASON: T2: mana W/G Garden + Tower any. Can't win. Line: Drannith Magistrate now — locks Thrasios, Kraum/Tymna, Winota from command zone and Breach. T3 Heath + Druid, T4 Tayam.
+[ 156.4] P0 -> #24.0 [Play land Command Tower] #30.0 [Drannith Magistrate] ok
+[ 156.6] P0 HAND: Scryb Ranger; Devoted Druid; Manglehorn; Opposition Agent; The Cabbage Merchant; Windswept Heath
+[ 159.9] P0 -> yield
+[ 164.6] P1 -> pass
+[ 164.8] P1 HAND: Sowing Mycospawn; Cloud of Faeries; Mindbreak Trap; Samut, Hazoret's Champion; Mox Amber
+[ 183.4] P1 REASON: Turn 2, mana by color: Breeding Pool (G/U), Birds of Paradise (any), Springleaf Drum + Rograkh (any), Lotus Petal (any), plus Mox Amber (R with Rograkh) once cast = 5 mana total. Cannot win this turn; Drannith Magistrate locks out Thrasios. Line: cast Mox Amber (0), cast Sowing Mycospawn (3G) using Breeding Pool (G), Birds, Drum+Rograkh, and Mox Amber (R) while P0 Tayam and P3 Winota are both tapped out (no Opposition Agent / Aven Mindcensor). Fetch Gaea's Cradle (tapping for 3). Hold Lotus Petal, Cloud of Faeries, and Samut in hand for Turn 3 explosion (where Cloud of Faeries will untap Cradle and Breeding Pool for massive mana). Hold Mindbreak Trap for any 3-spell turn.
+[ 186.8] P1 -> #160.0 [Cast Mox Amber]
+[ 186.9] P1 HAND: Sowing Mycospawn; Cloud of Faeries; Mindbreak Trap; Samut, Hazoret's Champion
+[ 190.8] P1 -> #180.0 [Cast Sowing Mycospawn]
+[ 194.4] P1: Choose optional costs [Optional Costs] (for Sowing Mycospawn #180 (Hand)) -> none
+[ 198.1] P1: Sowing Mycospawn - Creature 3 / 3 / Pay Mana Cost: {3}{G} -> ok [pay automatically using [Breeding Pool#109, Mox Amber#160, Birds of Paradise#105…]
+[ 198.2] P1 HAND: Cloud of Faeries; Mindbreak Trap; Samut, Hazoret's Champion
+[ 201.7] P1: Select a card from your library -> 10 [Gaea's Cradle]
+[ 205.2] P1 -> resolve
+[ 210.1] P1 -> yield
+[ 249.7] P2 REASON: T2: mana Sea (U/B) + land drop + Vault CCC. Cannot win this turn. Magistrate stops Kraum/Tymna and Jeska's exile. Line: fetch Badlands, keep Vault untapped, hold REB/Consultation. At P1's end step T3 Consult for Ad Nauseam (not shown for a full round), T3 cast it with Sea, Badlands, Orchard, Vault = 6 mana (1 floating). Don't pay Vault upkeep.
+[ 249.7] P2 -> pass
+[ 257.2] P1 -> yield
+[ 260.4] P2: Mana Vault (251) -  / Pay Mana Cost: {4} -> cancel [do not pay]
+[ 263.7] P2 -> pass
+[ 263.8] P2 HAND: Demonic Consultation; Red Elemental Blast; Verdant Catacombs; Exotic Orchard; Last Chance; Jeska's Will; Sol Ring
+[ 320.7] P2 -> #295.0 [Play land Verdant Catacombs]
+[ 320.8] P2 HAND: Demonic Consultation; Red Elemental Blast; Exotic Orchard; Last Chance; Jeska's Will; Sol Ring
+[ 325.3] P2 -> #295.0 [Activate Verdant Catacombs]
+[ 328.5] P2: Pay 1 life? -> ok [Yes]
+[ 332.6] P1 -> resolve
+[ 335.9] P2: Select a card from your library -> 0 [Badlands #208]
+[ 341.5] P2 -> #283.0 [Cast Sol Ring] #291.m0 [Underground Sea]
+[ 345.5] P1 -> resolve
+[ 345.6] P2 HAND: Demonic Consultation; Red Elemental Blast; Exotic Orchard; Last Chance; Jeska's Will
+[ 349.5] P2 -> yield
+[ 353.7] P1 -> pass
+[ 353.9] P3 HAND: Legion Warboss; Mana Confluence; Simian Spirit Guide; Signal Pest; Sanctum Prelate; Wooded Foothills; Voice of Victory
+[ 363.7] P3 REASON: Turn 2. Tayam cast Drannith Magistrate, so Winota cannot be cast from the command zone while it lives. I need Swords to Plowshares or another removal for Drannith; Swords is in the deck but not in hand. Opponents' board: Rog-Thras has Gaea's Cradle, Birds, Sowing Mycospawn 3/3, Rograkh, Mox Amber, and Thrasios in the command zone. Blue Farm has Mana Vault, Sol Ring, Badlands and Underground Sea, so it has about 6 mana next turn with Kraum or Tymna. Plan: play Mana Confluence, cast Voice of Victory (drawn). Voice stops opponents casting spells on my turn, which covers the instant-speed counters and Oracle-style plays during my attacks. Ragavan stays home because Mycospawn 3/3 and Magistrate 1/3 can block. Say nothing to the table yet.
+[ 363.9] P3 -> #353.0 [Play land Mana Confluence] #398.0 [Voice of Victory] ok
+[ 368.2] P1 -> resolve
+[ 372.2] P2 -> yield
+[ 372.3] P3 HAND: Legion Warboss; Simian Spirit Guide; Signal Pest; Sanctum Prelate; Wooded Foothills
+[ 373.5] P3 -> yield
+[ 377.7] P1 -> pass
+[ 382.9] P0 -> pass
+[ 383.1] P0 HAND: Scryb Ranger; Devoted Druid; Manglehorn; Opposition Agent; The Cabbage Merchant; Windswept Heath; Nature's Chosen
+[ 393.9] P0 -> #96.0 [Play land Windswept Heath]
+[ 393.9] P0 HAND: Scryb Ranger; Devoted Druid; Manglehorn; Opposition Agent; The Cabbage Merchant; Nature's Chosen
+[ 397.0] P0 -> #96.0 [Activate Windswept Heath]
+[ 400.2] P0: Pay 1 life? -> ok [Yes]
+[ 404.4] P1 -> resolve
+[ 408.9] P2 -> yield
+[ 412.2] P0: Select a card from your library -> 0 [Bayou #10]
+[ 417.9] P0 -> #60.0 [Cast Nature's Chosen] #87.m1 [Temple Garden]
+[ 418.0] P0 !! '#87.m1' is not a valid answer here.
+[ 418.0] P0 HAND: Scryb Ranger; Devoted Druid; Manglehorn; Opposition Agent; The Cabbage Merchant
+[ 420.6] P0: Nature's Chosen (60) - Nature's Chosen / Select target creature you control -> #30 [Drannith Magistrate]
+[ 424.0] P0: Nature's Chosen (60) - Attach Nature's Chosen (60) to Drannith Magistrate (30). / Pay Mana Cost: {G} -> #87.m1 [Temple Garden]
+[ 427.7] P1 -> resolve
+[ 431.4] P2 -> yield
+[ 435.7] P0 -> #60.1 [Activate Nature's Chosen]
+[ 438.3] P0: Nature's Chosen (60) - Tap enchanted creature: Untap target artifact, creature, or land. Activate only if enchanted creature is white and untapped and only once… -> #87 [Temple Garden]
+[ 440.9] P0: Nature's Chosen (60) /  - Tap enchanted creature: Untap target artifact, creature, or land. Activate only if enchanted creature is white and untapped and only o… -> #30 [Drannith Magistrate]
+[ 445.3] P1 -> resolve
+[ 448.5] P2 -> yield
+[ 453.3] P0 -> #29.0 [Cast Devoted Druid] #87.m1 [Temple Garden] #24 [Command Tower]
+[ 457.4] P1 -> resolve
+[ 460.8] P2 -> yield
+[ 460.9] P0 HAND: Scryb Ranger; Manglehorn; Opposition Agent; The Cabbage Merchant
+[ 464.0] P0 -> #60.0 [Activate Nature's Chosen]
+[ 468.0] P1 -> resolve
+[ 471.3] P2 -> yield
+[ 474.1] P0 -> yield
+[ 478.9] P1 -> pass
+[ 482.9] P1 -> pass
+[ 483.0] P1 HAND: Cloud of Faeries; Mindbreak Trap; Samut, Hazoret's Champion; Training Grounds
+[ 497.2] P1 REASON: Turn 3, mana by color: Breeding Pool (G/U), Gaea's Cradle (GGG), Birds of Paradise (any), Springleaf Drum + Rograkh (any), Mox Amber (R), Lotus Petal (any) = 8 mana total (7 permanent + Petal). Cannot win this turn; Drannith Magistrate locks out Thrasios. Line: cast Training Grounds (U, using Breeding Pool) so it is ready as soon as Drannith dies, and cast Samut, Hazoret's Champion (1R, using Mox Amber and 1 G from Cradle) for haste and a 4th creature for Cradle. Hold Cloud of Faeries in hand (to untap Cradle+Pool for huge mana on Turn 4, or to cycle in P0's end step if we need a fresh card). Hold Mindbreak Trap for any 3-spell turn. Attack P2 BlueFarm with Samut (2 damage, hasty) while holding back Sowing Mycospawn (3/3) to block Ragavan. Keep Lotus Petal untapped.
+[ 501.0] P1 -> #190.0 [Cast Training Grounds] #109.m0 [Breeding Pool]
+[ 505.3] P2 -> yield
+[ 510.0] P0 -> yield
+[ 510.1] P1 HAND: Cloud of Faeries; Mindbreak Trap; Samut, Hazoret's Champion
+[ 516.0] P1 -> #172.0 [Cast Samut, Hazoret's Champion] #160.m0 [Mox Amber] r
+[ 521.0] P1: Samut, Hazoret's Champion - Creature 2 / 2 / Pay Mana Cost: {1} -> #105 [Birds of Paradise] g
+[ 524.7] P2 -> yield
+[ 527.5] P0 -> yield
+[ 527.6] P1 HAND: Cloud of Faeries; Mindbreak Trap
+[ 539.6] P1 -> pass
+[ 543.4] P1: Select creatures to attack P2 BlueFarm or select player/card you wish to attack. -> #172 [Samut, Hazoret's Champion] ok
+[ 547.4] P1 -> yield
+[ 565.9] P2 -> pass cancel pass
+[ 569.9] P0 -> yield
+[ 574.2] P1 -> yield
+[ 574.3] P2 !! Your sequence's pass was not used: the stack is already empty, so passing would have moved to the next step. Send pass alone if you want that.
+[ 578.6] P2 -> pass
+[ 578.8] P2 HAND: Demonic Consultation; Red Elemental Blast; Exotic Orchard; Last Chance; Jeska's Will; Hexing Squelcher
+[ 620.4] P2 REASON: T3: mana Sea(U/B), Badlands(B/R), Orchard(any opp colour), Sol CC, Vault CCC = 8. Going now: Consultation (Sea B) for Ad Nauseam, cast with Badlands B + Orchard B + Vault CCC, Sol Ring CC left. Why now: Magistrate locks my commanders, Winota (Voice in play) and RogThras (Cradle x5, haste) will add locks/threats within a round; waiting a turn for Squelcher protection is too slow. Risk: P1 holds 2 cards (maybe Force), Winota has 2 lands (Silence possible). Backup: Last Chance for an extra turn after Ad Naus. Silence at the table: no reason to warn anyone.
+[ 620.4] P2 -> #228.0 [Play land Exotic Orchard] #223.0 [Demonic Consultation] #291.m1 [Underground Sea]
+[ 623.5] P0 -> yield
+[ 631.2] P1 REASON: Demonic Consultation (spell 1) by P2 BlueFarm is on the stack. We can hardcast Mindbreak Trap for 2UU (Cradle + Drum/Rograkh + Petal), or cast it free if P2 reaches 3 spells. Letting Consultation resolve because it is a tutor/setup, not the payoff itself: P2 has only one tapped blue source (Underground Sea) and Exotic Orchard/Badlands/Sol Ring/Mana Vault open, so they may be tutoring for Ad Nauseam, Necropotence, Chain of Vapor, or a missing piece of Oracle. Saving Mindbreak Trap for the actual win condition (Oracle+Consultation/Tainted Pact, Ad Nauseam, Necropotence, or Breach—though Drannith stops Breach from graveyard). Saying nothing to avoid revealing Mindbreak Trap.
+[ 637.1] P1 -> resolve
+[ 642.9] P2 HAND: Red Elemental Blast; Last Chance; Jeska's Will; Hexing Squelcher
+[ 646.7] P2: Choose a card name -> =Ad Nauseam
+[ 662.3] P2 REASON: Ad Nauseam was in the top six: whole library exiled. I lose at my next draw step. Nothing in hand prevents that. Will cast Squelcher, keep REB up, and propose a draw once (only way to get a point); expect refusal.
+[ 662.3] P2 -> #241.0 [Cast Hexing Squelcher] #208.m1 [Badlands] #283.m0 [Sol Ring]
+[ 668.1] P0 -> yield
+[ 674.8] P1 REASON: P2 BlueFarm named Ad Nauseam with Demonic Consultation and exiled it in the top 6 cards, emptying their entire library (library 0). Thassa's Oracle, Underworld Breach, Brain Freeze, Necropotence, Necrodominance, Mnemonic Betrayal, and Sevinne's Reclamation are all exiled. P2 is casting Hexing Squelcher with 3 cards in hand and 0 cards in library. Letting it resolve without spending Mindbreak Trap because P2 will lose on their next draw step and cannot win via Oracle or Breach (all exiled). Saying nothing.
+[ 686.4] P1 -> resolve
+[ 686.5] P2 HAND: Red Elemental Blast; Last Chance; Jeska's Will
+[ 691.4] TALK P2 BlueFarm opens a conversation (P2's turn 3, Main phase, precombat).
+[ 691.4] TALK P2 BlueFarm: "My library is gone, so I'm out at my next draw. Before that I still have a full round with Red Elemental Blast and mana up. RogThras has Cradle on five hasty creatures and Winota is a turn from locking everyone: if none of you is sure of beating the other two, a draw now is a point each. I propose a draw."
+[ 691.4] TALK P2 PROPOSES A DRAW. It needs a yes from every player in the match, those knocked out included: P0, P1, P3.
+[ 695.8] P0 REASON: Refusing draw: BlueFarm decked itself; 3-way game with my Drannith locking Thrasios and Winota. My win chance ~1/3 or better is worth more than 1 point.
+[ 698.2] P1 REASON: Refusing P2 BlueFarm's draw proposal. We are ahead on mana with Gaea's Cradle, Training Grounds, Samut, dorks, Cloud of Faeries, and Mindbreak Trap, and P2 is already dead at their next draw step. A win puts us at 10 points toward Top 4; a draw gives only 1 point. P2 also revealed they have Red Elemental Blast (worth remembering when we play blue spells/Thrasios).
+[ 699.9] P3 REASON: Blue Farm proposed a draw. Its library is at 0 and it reports it will lose at its next draw. It cast Demonic Consultation naming Ad Nauseam, so Oracle and most of its engine are exiled. Refusing: a draw gives 1 point and a win gives 5. Blue Farm may still try to win this turn, but I have Voice of Victory on my turns. Rog-Thras is the real threat: Cradle, Samut haste, Mycospawn. Drannith Magistrate stops Thrasios from the command zone too. I am playing on. Telling the table that Blue Farm loses on its next draw, which is true, and I refuse.
+[ 702.0] TALK P0 Tayam: "No thanks, we play on."
+[ 702.0] TALK P0 REFUSES P2's proposal of a draw.
+[ 702.0] TALK P3 Winota: "Refuse. P2's library is at zero, so it loses at its next draw step unless it wins first. I can keep my board back and play on for the win."
+[ 702.0] TALK P3 REFUSES P2's proposal of a draw.
+[ 702.0] TALK P1 RogThras: "No thanks, we'll play it out."
+[ 702.0] TALK P1 REFUSES P2's proposal of a draw.
+[ 702.0] TALK NO DEAL: P2's proposal of a draw fails, because P0, P1, P3 did not agree. The game goes on.
+[ 706.3] TALK The conversation ends (nobody has more to say). P2 now has to decide.
+[ 710.5] P2 -> nextturn
+[ 714.7] P1 -> pass
+[ 714.9] P3 HAND: Legion Warboss; Simian Spirit Guide; Signal Pest; Sanctum Prelate; Wooded Foothills; Soulless Jailer
+[ 728.1] P3 REASON: Turn 3, my mana: Command Tower (R or W), Mana Confluence (any), and Wooded Foothills to fetch a Mountain = 3 mana. Drew Soulless Jailer. Winota is still stuck: Drannith Magistrate from Tayam blocks her cast from the command zone. Jailer stops Tayam's return ability (permanents from graveyards cannot enter) and Rog's graveyard plays. Plan: Jailer for 2 and Signal Pest for 1. I skip attacking: Mycospawn 3/3 and Drannith can block Voice and Ragavan, and Voice must stay alive to stop their spells on my turn. Next turn: Warboss and Prelate. Winning: Drannith must die before Winota comes. Swords to Plowshares is my answer if I draw it. Telling the table nothing.
+[ 728.2] P3 -> #402.0 [Play land Wooded Foothills]
+[ 728.3] P3 HAND: Legion Warboss; Simian Spirit Guide; Signal Pest; Sanctum Prelate; Soulless Jailer
+[ 731.3] P3 -> #402.0 [Activate Wooded Foothills]
+[ 733.0] P3: Pay 1 life? -> ok [Yes]
+[ 735.7] P0 -> yield
+[ 739.6] P1 -> resolve
+[ 741.2] P3: Select a card from your library -> 0 [Mountain #356]
+[ 743.1] P3 -> #390.0 [Cast Soulless Jailer] #356.m0 [Mountain] #324.m0 [Command Tower] ok hold
+[ 747.3] P0 -> yield
+[ 753.1] P1 -> resolve
+[ 753.2] P3 HAND: Legion Warboss; Simian Spirit Guide; Signal Pest; Sanctum Prelate
+[ 754.5] P3 -> #386.0 [Cast Signal Pest] #353.m0 [Mana Confluence] ok
+[ 754.6] P3 HAND: Legion Warboss; Simian Spirit Guide; Sanctum Prelate
+[ 755.9] P3: Select Mana to Produce -> 3 [RED]
+[ 758.6] P0 -> yield
+[ 762.1] P1 -> resolve
+[ 763.4] P3 -> pass
+[ 764.5] P3: Select creatures to attack P0 Tayam or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 768.4] P1 -> pass
+[ 771.2] P0 -> pass
+[ 771.5] P0 HAND: Scryb Ranger; Manglehorn; Opposition Agent; The Cabbage Merchant; Arid Mesa
+[ 778.7] P0 REASON: T4: 4 lands (after Mesa->Scrubland) + Chosen untap + Druid x2 = 7 mana. Can't win. Line: Tayam, then Manglehorn killing Soulless Jailer (it shuts off Tayam returns).
+[ 779.1] P0 -> #4.0 [Play land Arid Mesa] #4.0 [Arid Mesa]
+[ 779.2] P0 HAND: Scryb Ranger; Manglehorn; Opposition Agent; The Cabbage Merchant
+[ 781.7] P0: Pay 1 life? -> ok [Yes]
+[ 785.5] P1 -> resolve
+[ 788.2] P0: Select a card from your library -> 3 [Scrubland #78]
+[ 791.6] P0 -> #100.0 [Cast Tayam, Luminous Enigma [from Command]] #78.m0 [Scrubland] #10.m0 [Bayou] #87.m1 [Temple Garden] #24 [Command Tower]
+[ 795.9] P1 -> resolve
+[ 799.0] P0 -> #60.1 [Activate Nature's Chosen] #87 [Temple Garden] #30 [Drannith Magistrate]
+[ 803.3] P1 -> resolve
+[ 807.8] P0 -> #29.m0 [Devoted Druid] #29.0 [Devoted Druid]
+[ 811.9] P1 -> resolve
+[ 815.3] P0 -> #56.0 [Cast Manglehorn] #29.m0 [Devoted Druid] #87.m1 [Temple Garden]
+[ 818.4] P0: Manglehorn - Creature 2 / 2 / Pay Mana Cost: {1} -> ok [pay automatically with your floating mana]
+[ 828.1] P1 REASON: Manglehorn by P0 Tayam is on the stack (spell 2 this turn). Hardcasting Mindbreak Trap for 2UU (Gaea's Cradle for 4G + Springleaf Drum/Rograkh for U + Lotus Petal for U) to exile Manglehorn. Why it had to be us: P3 Winota is tapped out, P2 BlueFarm is out at their next draw step and only has REB (doesn't hit green). Letting Manglehorn resolve would remove Soulless Jailer, unlocking Tayam's graveyard loop engine with Tayam and Devoted Druid already on board, AND Manglehorn's static ability would force our future artifacts (LED, Candelabra, Sol Ring, Mana Vault) to enter tapped. Leaving Soulless Jailer alive keeps Tayam locked down. Saying nothing.
+[ 831.8] P1 -> #157.0 [Cast Mindbreak Trap]
+[ 831.9] P1 HAND: Cloud of Faeries
+[ 835.8] P1: Select target card -> s66 [Manglehorn - Creature 2 / 2] ok
+[ 835.9] P0 HAND: Scryb Ranger; Opposition Agent; The Cabbage Merchant
+[ 844.2] P0 -> pass
+[ 847.3] P0 -> #60.0 [Activate Nature's Chosen]
+[ 854.2] P1 -> #117.0 [Activate Cloud of Faeries]
+[ 859.7] P1: Cloud of Faeries (117) - Cycling {2} ({2}, Discard this card: Draw a card.) / Pay Mana Cost: {2} -> ok [pay automatically with your floating mana]
+[ 862.4] P0 -> resolve
+[ 866.5] P0 -> yield
+[ 867.3] P1 HAND: Minamo, School at Water's Edge; Taiga
+[ 875.1] P1 REASON: Turn 4, mana by color: Breeding Pool (G/U), Gaea's Cradle (GGGG), Birds of Paradise (any), Springleaf Drum + Rograkh (any), Mox Amber (R), plus Minamo (U, and untaps Cradle for another GGGG!) = 9 mana (12 after Minamo untaps Cradle!). Cannot win this turn because Drannith locks out Thrasios and we have only lands in hand (Minamo, Taiga). Line: play Minamo, School at Water's Edge. Attack P0 Tayam with Sowing Mycospawn (3/3) — forces P0 to take 3, trade Tayam, or trade Drannith Magistrate (which unlocks Thrasios). Hold Samut (2/2) back to block Ragavan. Keep Taiga in hand for next turn.
+[ 879.3] P1 -> #156.0 [Play land Minamo, School at Water's Edge]
+[ 879.4] P1 HAND: Taiga
+[ 883.2] P1 -> pass
+[ 890.1] P1: Select creatures to attack P2 BlueFarm or select player/card you wish to attack. -> p0 [Tayam] #180 [Sowing Mycospawn] ok
+[ 894.5] P0 -> pass
+[ 897.5] P0: Select creatures to block Sowing Mycospawn (180) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[ 901.4] P1 -> yield
+[ 904.4] P0 -> yield
+[ 908.9] P2 -> pass cancel
+[ 911.6] P0 -> yield
+[ 919.8] P1 -> yield
+[ 923.6] P2 -> pass
+[ 924.0] P3 HAND: Legion Warboss; Simian Spirit Guide; Sanctum Prelate; Ethersworn Canonist
+[ 936.8] P3 REASON: Turn 4 (my second turn of the round; table turn 4). Blue Farm is out (its draw from an empty library). Tayam now has Tayam 3/3 out, Devoted Druid, Drannith, Nature's Chosen, and Manglehorn was exiled by Rog's Mindbreak Trap. Rog-Thras has Cradle, Minamo, Samut, Mycospawn 3/3, Rograkh, Birds, Drum, Mox Amber, and 1 card in hand. Winota is still locked by Drannith. Mana this turn: Mountain, Command Tower, Mana Confluence = 3, plus Simian Spirit Guide's R if needed. No land in hand. Plan: no attack, since Tayam 3/3, Samut 2/2, Drannith 1/3, Rograkh and Birds can all block. Cast Legion Warboss in main 2 so no goblin is forced to attack into the blockers. Keep Spirit Guide for later. Winning: Swords on Drannith, or Canonist, Prelate and a wide board. Table talk: none."
+[ 937.0] P3 -> pass
+[ 938.5] P3: Select creatures to attack P0 Tayam or select player/card you wish to attack. -> ok [finish declaring attackers]
+[ 940.5] P3 -> #348.0 [Cast Legion Warboss] #356.m0 [Mountain] #324.m0 [Command Tower] #353.m0 [Mana Confluence] ok
+[ 940.6] P3 HAND: Simian Spirit Guide; Sanctum Prelate; Ethersworn Canonist
+[ 942.1] P3: Select Mana to Produce -> 3 [RED]
+[ 946.5] P0 -> yield
+[ 951.1] P1 -> resolve
+[ 955.6] P1 -> pass
+[ 958.3] P0 -> pass
+[ 958.4] P0 HAND: Scryb Ranger; Opposition Agent; The Cabbage Merchant; Pulsemage Advocate
+[ 969.6] P0 REASON: T5: 6 mana (4 lands, Chosen untap, Druid once). No win; Jailer blocks Tayam returns. Line: Cabbage Merchant now (counters for Tayam later), hold Bayou+Scrubland+Chosen untap for flash Opposition Agent in RogThras's turn vs their tutors.
+[ 970.1] P0 -> #88.0 [Cast The Cabbage Merchant] #29.m0 [Devoted Druid] #87.m1 [Temple Garden] #24 [Command Tower]
+[ 972.1] P1 -> resolve
+[ 972.2] P0 HAND: Scryb Ranger; Opposition Agent; Pulsemage Advocate
+[ 977.3] P0 -> upkeep:on
+[ 984.2] P0 -> #60.1 [Activate Nature's Chosen] #87 [Temple Garden] #30 [Drannith Magistrate]
+[ 986.6] P1 -> resolve
+[ 993.3] P0 -> #60.0 [Activate Nature's Chosen]
+[ 997.2] P1 -> yield
+[1000.6] P0 -> yield
+[1005.2] P1 -> pass
+[1009.6] P0 -> #64.0 [Cast Opposition Agent] #10.m0 [Bayou] #78.m1 [Scrubland] #87.m1 [Temple Garden]
+[1013.9] P1 -> resolve
+[1018.0] P1 -> pass
+[1018.0] P0 HAND: Scryb Ranger; Pulsemage Advocate
+[1020.7] P0 -> yield
+[1020.8] P1 HAND: Taiga; Gemstone Caverns
+[1025.7] P1 REASON: Turn 5, mana by color: Breeding Pool (G/U), Gaea's Cradle (GGGG), Birds of Paradise (any), Springleaf Drum + Rograkh (any), Mox Amber (R), Minamo (U, untaps Cradle for GGGG), plus Taiga (R/G) once played = 10 mana (13 after Minamo). Cannot win or cast Thrasios (Drannith Magistrate); Opposition Agent also locks down library searches. Line: play Taiga, hold Gemstone Caverns in hand, and pass with all creatures back as blockers against Winota and Tayam.
+[1030.0] P1 -> #187.0 [Play land Taiga] yield
+[1035.4] P0 -> yield
+[1035.5] P3 HAND: Simian Spirit Guide; Sanctum Prelate; Ethersworn Canonist; Enlightened Tutor
+[1052.3] P3 REASON: Turn 5 (my third turn). Opposition Agent (flash, Tayam's side) is out. While it is on the battlefield, my Enlightened Tutor search would be controlled by Tayam's player, so I will not cast Tutor now. Mana: Mountain, Command Tower, Mana Confluence = 3, plus Spirit Guide's R from hand = 4. Cast Sanctum Prelate with WW from Command Tower and Confluence, plus Mountain. Prelate number: 2 stops Underworld Breach and Snap, which are Rog's and Blue's main spells, and is cheap. Canonist next turn. No attack: their blockers are Tayam 3/3, Opp Agent 3/2, Mycospawn 3/3, Samut, Merchant, Drannith and Birds, and my attackers are small. Winning plan: Cursed Totem or Swords for Drannith, then Winota with a board of non-Humans. Table talk: none."
+[1052.4] P3 -> #385.0 [Cast Sanctum Prelate]
+[1053.7] P3: Sanctum Prelate - Creature 2 / 2 / Pay Mana Cost: {1}{W}{W} -> ok [pay automatically using [Command Tower#324, Mana Confluence#353, Mountain#356]]
+[1058.1] P0 -> yield
+[1058.1] P1 HAND: Gemstone Caverns
+[1062.3] P1 -> resolve
+[1062.3] P3 HAND: Simian Spirit Guide; Ethersworn Canonist; Enlightened Tutor
+[1064.1] P3: Choose a number -> 2
+[1065.4] P3 -> pass
+[1068.1] P0 -> yield
+[1072.4] P1 -> yield
+[1074.1] P3: Select creatures to attack P0 Tayam or select player/card you wish to attack. -> p1 [RogThras] #407 [Goblin Token] ok
+[1079.4] P1: Select creatures to block Goblin Token (407) or select another attacker to declare blockers for. -> #172 [Samut, Hazoret's Champion] ok
+[1083.7] P0 -> pass
+[1083.8] P0 HAND: Scryb Ranger; Pulsemage Advocate; Forest
+[1094.0] P0 REASON: T6: 7 mana. No win; Soulless Jailer stops all returns, no answer in hand. Line: play Forest, cast Scryb Ranger and Pulsemage Advocate to build counters/board, dig for Boseiju/Solitude/Nullmage.
+[1094.5] P0 -> #42.0 [Play land Forest] #71.0 [Pulsemage Advocate] #78.m0 [Scrubland] #24 [Command Tower] #29.m0 [Devoted Druid]
+[1098.6] P1 -> resolve
+[1098.7] P0 HAND: Scryb Ranger
+[1107.4] P0 -> yield
+[1111.4] P1 -> pass
+[1115.8] P1 -> pass
+[1121.2] P0 -> #79.0 [Cast Scryb Ranger] #42.m0 [Forest] #87.m1 [Temple Garden]
+[1126.2] P1 -> resolve
+[1130.5] P1 -> pass
+[1130.6] P0 HAND: empty
+[1133.6] P0 -> yield
+[1133.7] P1 HAND: Gemstone Caverns; Volcanic Island
+[1137.9] P1 REASON: Turn 6, mana by color: Breeding Pool (G/U), Gaea's Cradle (GGGG), Birds of Paradise (any), Springleaf Drum + Rograkh (any), Mox Amber (R), Minamo (U, untaps Cradle for GGGG), Taiga (R/G), plus Volcanic Island (U/R) once played = 11 mana (14 after Minamo). Cannot cast Thrasios (Drannith Magistrate) or win; drew another land (Volcanic Island). Line: play Volcanic Island, keep Gemstone Caverns in hand, pass with all creatures back as blockers.
+[1144.2] P1 -> #197.0 [Play land Volcanic Island] yield
+[1147.6] P3 -> pass
+[1151.1] P0 -> yield
+[1151.3] P3 HAND: Simian Spirit Guide; Ethersworn Canonist; Enlightened Tutor; Spirit of the Labyrinth
+[1158.4] P3 -> #392.0 [Cast Spirit of the Labyrinth]
+[1159.5] P3: Spirit of the Labyrinth - Creature 3 / 1 / Pay Mana Cost: {1}{W} -> ok [pay automatically using [Command Tower#324, Mountain#356]]
+[1162.3] P0 -> yield
+[1162.3] P1 HAND: Gemstone Caverns
+[1165.7] P1 -> resolve
+[1165.7] P3 HAND: Simian Spirit Guide; Ethersworn Canonist; Enlightened Tutor
+[1169.4] P3 -> #333.0 [Cast Ethersworn Canonist] #353.m0 [Mana Confluence] #388.m0 [Simian Spirit Guide] ok
+[1173.1] P0 -> yield
+[1181.6] P1 -> resolve
+[1184.2] P0 -> yield
+[1193.4] P1 -> yield
+[1193.5] P3 HAND: Enlightened Tutor
+[1195.4] P3: Select creatures to attack P0 Tayam or select player/card you wish to attack. -> p1 [RogThras] #410 [Goblin Token] ok
+[1199.4] P1: Select creatures to block Goblin Token (410) or select another attacker to declare blockers for. -> #172 [Samut, Hazoret's Champion] ok
+[1202.9] P0 -> pass
+[1203.0] P0 HAND: Ancient Tomb
+[1214.7] P0 REASON: T7: 8 mana, no cards. Jailer still blocks returns; milling would bin my answers (Boseiju/Solitude) which Jailer then locks. Line: play Ancient Tomb (it will not deal damage unless tapped), pass, wait for an answer draw.
+[1215.0] P0 -> #2.0 [Play land Ancient Tomb]
+[1215.1] P0 HAND: empty
+[1218.7] P0 -> yield
+[1223.4] P1 -> pass
+[1227.4] P1 -> pass
+[1230.5] P0 -> upkeep:off yield
+[1230.7] P1 HAND: Gemstone Caverns; Mockingbird
+[1241.0] P1 REASON: Turn 7, mana by color: Breeding Pool (G/U), Gaea's Cradle (GGGG), Birds of Paradise (any), Springleaf Drum + Rograkh (any), Mox Amber (R), Minamo (U, untaps Cradle for GGGG), Taiga (R/G), Volcanic Island (U/R) = 11 mana (14 after Minamo). Cannot cast Thrasios (Drannith Magistrate), and P3's Sanctum Prelate on 2 blocks noncreature MV 2 spells while Ethersworn Canonist allows 1 nonartifact spell per turn. Line: play Gemstone Caverns (for colorless land drop), then cast Mockingbird with X=1 (total 2 mana) copying Voice of Victory (MV 2). This gives us permanent turn protection (opponents can't cast spells on our turn, shutting down Opposition Agent/Solitude/Aven Mindcensor/etc. when we eventually break free), plus a 1/3 flyer that mobilizes two 1/1 Warriors on attack. Attack P3 Winota with the hasty flying Voice of Victory? Actually P3 has no flyers, so it flies over safely and makes two 1/1s (though they must attack and may die to blockers, so we can attack or keep it back; actually attacking P3 with just Voice gives free 1 damage + forces P3 to block two 1/1s or take 3).
+[1245.1] P1 -> #141.0 [Play land Gemstone Caverns]
+[1245.2] P1 HAND: Mockingbird
+[1250.8] P1 -> #159.0 [Cast Mockingbird] 1
+[1255.1] P1: Mockingbird - Creature 1 / 1 (X=1) / Pay Mana Cost: {1}{U} -> ok [pay automatically using [Breeding Pool#109, Mox Amber#160]]
+[1258.5] P0 -> yield
+[1258.5] P1 HAND: empty
+[1264.7] P1: Apply replacement effect of Mockingbird? / You may have Mockingbird enter the battlefield as a copy of any creature on the battlefield with mana value less than… -> ok [Yes]
+[1272.0] P1: Mockingbird (159) /  - You may have Mockingbird enter the battlefield as a copy of any creature on the battlefield with mana value less than or equal to the amo… -> #398 [Voice of Victory]
+[1276.4] P1 -> pass
+[1284.1] P1: Select creatures to attack P3 Winota or select player/card you wish to attack. -> #159 [Voice of Victory] ok
+[1288.1] P1 -> yield
+[1290.8] P0 -> yield
+[1295.0] P1: Voice of Victory (159) / Choose which defender to attack with Warrior Token -> p3 [Winota]
+[1303.3] P1: Voice of Victory (159) / Choose which defender to attack with Warrior Token -> p3 [Winota]
+[1309.5] P3: Select creatures to block Warrior Token (413) or select another attacker to declare blockers for. -> #413 [Warrior Token] #390 [Soulless Jailer] #414 [Warrior Token] #348 [Legion Warboss] ok
+[1313.2] P3 -> pass
+[1313.4] P3 HAND: Enlightened Tutor; Sol Ring
+[1323.1] P3 REASON: Turn 7 (mine). Drew Sol Ring. Hand: Enlightened Tutor and Sol Ring. Rog-Thras now has Mockingbird copying my Voice of Victory, plus Samut, Mycospawn, Rograkh, Birds and Cradle, and 0 cards in hand. Tayam side has 0 cards in hand and Opposition Agent on board, so Tutor would hand my search to their side: no Tutor. Cast Sol Ring with the Mountain. The table is in a stall: 12 blockers against my small attackers. Winota is still locked by Drannith. My outs: Swords on Drannith, then Winota; or Cursed Totem once Opp Agent is gone. Table talk: none."
+[1323.3] P3 -> #389.0 [Cast Sol Ring] #356.m0 [Mountain] ok
+[1323.6] P3 !! An opponent acted, so the rest of your sequence was dropped: ok
+[1323.6] P3 HAND: Enlightened Tutor
+[1324.8] P3 -> pass
+[1327.5] P0 -> yield
+[1331.9] P1 -> resolve
+[1333.0] P3 -> pass
+[1334.4] P3 -> pass
+[1335.6] P3 -> pass
+[1338.1] P0 -> yield
+[1343.9] P1 -> yield
+[1345.1] P3: Select creatures to attack P0 Tayam or select player/card you wish to attack. -> p1 [RogThras] #418 [Goblin Token] ok
+[1348.9] P1: Select creatures to block Goblin Token (418) or select another attacker to declare blockers for. -> #172 [Samut, Hazoret's Champion] ok
+[1350.2] P3 -> yield
+[1353.6] P0 -> pass
+[1353.8] P0 HAND: Recruiter of the Guard
+[1364.8] P0 REASON: T8: drew Recruiter. Line: Recruiter (Tomb + Scrubland) fetching Solitude (toughness 2). Canonist limits me to one nonartifact spell per turn, so cast Solitude in RogThras's turn (flash) with Garden W, Tower W, Bayou, Forest, Druid, exiling Soulless Jailer to turn Tayam on.
+[1365.3] P0 -> #74.0 [Cast Recruiter of the Guard] #2.m0 [Ancient Tomb] #78.m0 [Scrubland]
+[1370.0] P1 -> resolve
+[1371.7] P3 -> pass
+[1371.7] P0 HAND: empty
+[1376.6] P0 -> pass
+[1381.3] P1 -> yield
+[1382.3] P3 -> resolve
+[1385.0] P0: Use triggered ability of Recruiter of the Guard (74)? / Triggered by: Recruiter of the Guard (74) -> ok [Yes]
+[1388.5] P0: Select a card from your library -> 25 [Solitude]
+[1388.5] P0 HAND: Solitude
+[1395.2] P0 -> #60.1 [Activate Nature's Chosen] #2 [Ancient Tomb] #30 [Drannith Magistrate]
+[1399.8] P1 -> yield
+[1401.9] P3 -> resolve
+[1404.9] P0 -> #60.0 [Activate Nature's Chosen]
+[1410.8] P1 -> yield
+[1411.8] P3 -> resolve
+[1415.7] P0 -> upkeep:on yield
+[1417.7] P3 -> yield
+[1422.8] P1 -> pass
+[1430.9] P0 -> yield
+[1431.0] P1 HAND: Enduring Vitality
+[1436.9] P1 REASON: Turn 8, mana by color: Breeding Pool (G/U), Gaea's Cradle (GGGGG), Birds of Paradise (any), Springleaf Drum + Rograkh (any), Mox Amber (R), Minamo (U, untaps Cradle for GGGGG), Taiga (R/G), Volcanic Island (U/R), Gemstone Caverns (C) = 13 mana (17 after Minamo). Cannot cast Thrasios (Drannith Magistrate); we drew Enduring Vitality. Our Voice of Victory prevents opponents from casting spells during our turn (so P0 cannot flash in Solitude). Line: cast Enduring Vitality (1GG) for a 3/3 vigilance creature, growing Cradle to 6, and giving all creatures tap-for-any-color mana. Attack P3 Winota with our flying Voice of Victory (1/3) and send both mobilized 1/1 Warriors at P3.
+[1440.9] P1 -> #127.0 [Cast Enduring Vitality]
+[1444.9] P1: Enduring Vitality - Creature 3 / 3 / Pay Mana Cost: {1}{G}{G} -> ok [pay automatically using [Breeding Pool#109, Taiga#187, Mox Amber#160]]
+[1448.4] P0 -> yield
+[1448.5] P1 HAND: empty
+[1453.7] P1 -> pass
+[1458.6] P1: Select creatures to attack P3 Winota or select player/card you wish to attack. -> #159 [Voice of Victory] ok
+[1462.8] P1 -> yield
+[1465.7] P0 -> yield
+[1469.7] P1: Voice of Victory (159) / Choose which defender to attack with Warrior Token -> p3 [Winota]
+[1473.6] P1: Voice of Victory (159) / Choose which defender to attack with Warrior Token -> p3 [Winota]
+[1475.9] P3: Select creatures to block Warrior Token (421) or select another attacker to declare blockers for. -> #421 [Warrior Token] #390 [Soulless Jailer] #422 [Warrior Token] #348 [Legion Warboss] #159 [Voice of Victory] #398 [Voice of Victory] ok
+[1476.0] P3 !! Voice of Victory #398 was not accepted. It cannot block the attacker you are on (can block only #421, #422).
+[1478.0] P3: Select creatures to block Voice of Victory (159) or select another attacker to declare blockers for. -> ok [finish declaring blockers]
+[1479.8] P3 -> pass
+[1482.6] P0 -> yield
+[1482.8] P3 HAND: Enlightened Tutor; Ornithopter
+[1485.1] P3 -> #365.0 [Cast Ornithopter] ok
+[1489.4] P0 -> yield
+[1493.7] P1 -> resolve
+[1493.8] P3 HAND: Enlightened Tutor
+[1495.2] P3 -> pass pass
+[1495.2] P3 !! Your sequence's pass was not used: the stack is already empty, so passing would have moved to the next step. Send pass alone if you want that. Dropped the rest of your sequence: pass
+[1496.3] P3 -> pass
+[1497.7] P3 -> pass
+[1500.4] P0 -> yield
+[1504.7] P1 -> yield
+[1506.3] P3: Select creatures to attack P0 Tayam or select player/card you wish to attack. -> p1 [RogThras] #424 [Goblin Token] ok
+[1510.5] P1: Select creatures to block Goblin Token (424) or select another attacker to declare blockers for. -> #172 [Samut, Hazoret's Champion] ok
+[1511.7] P3 -> yield
+[1516.3] P0 -> pass
+[1516.4] P0 HAND: Solitude; Chord of Calling
+[1556.6] P0 REASON: T9: ~10 mana. No win this turn. Canonist allows one spell: Solitude exiling Soulless Jailer so Tayam returns work again. Keep Chord for next turn (Canonist). Then use Tayam activation with Tomb + Druid/Chosen to mill and return a land/value.
+[1557.0] P0 -> #83.0 [Cast Solitude]
+[1560.7] P0: Solitude - Creature 3 / 2 / Pay Mana Cost: {3}{W}{W} -> ok [pay automatically using [Temple Garden#87, Scrubland#78, Forest#42, Ancient Tomb…]
+[1565.8] P1 -> resolve
+[1567.2] P3 -> pass
+[1567.2] P0 HAND: Chord of Calling
+[1569.7] P0: Solitude (83) - When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. [Zone Changer: Solitude (… -> #390 [Soulless Jailer]
+[1572.7] P0 -> pass
+[1577.3] P1 -> yield
+[1578.8] P3 -> resolve
+[1586.6] P0 -> #60.1 [Activate Nature's Chosen] #2 [Ancient Tomb] #30 [Drannith Magistrate]
+[1592.2] P1 -> yield
+[1593.6] P3 -> resolve
+[1597.3] P0 -> #100.0 [Activate Tayam, Luminous Enigma]
+[1600.4] P0: Tayam, Luminous Enigma (100) - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3 or… -> #2 [Ancient Tomb] #10.m1 [Bayou]
+[1603.5] P0: Tayam, Luminous Enigma (100) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #29 [Devoted Druid] #79 [Scryb Ranger] #74 [Recruiter of the Guard]
+[1608.2] P1 -> nextturn
+[1609.2] P3 -> resolve
+[1613.9] P0: Select a card from your graveyard -> 3 [Windswept Heath #96 (Graveyard)]
+[1621.0] P0 -> #96.0 [Activate Windswept Heath] ok
+[1622.3] P3 -> resolve
+[1626.5] P0: Select a card from your library -> 0 [Dryad Arbor #31]
+[1633.9] P0 -> #60.0 [Activate Nature's Chosen] #29.m0 [Devoted Druid] #29.0 [Devoted Druid]
+[1635.5] P3 -> resolve
+[1639.6] P0 -> #29.m0 [Devoted Druid] #100.0 [Tayam, Luminous Enigma] #24 [Command Tower]
+[1643.5] P0: Tayam, Luminous Enigma (100) - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3 or… -> ok [pay automatically with your floating mana]
+[1646.2] P0: Tayam, Luminous Enigma (100) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #29 [Devoted Druid] #88 [The Cabbage Merchant] #31 [Dryad Arbor]
+[1647.5] P3 -> resolve
+[1650.8] P0: Select a card from your graveyard -> 1 [Carrion Feeder #18 (Graveyard)]
+[1654.4] P0 -> pass
+[1657.7] P0 -> yield
+[1661.1] P3 -> yield
+[1666.2] P1 -> pass
+[1669.4] P0 -> yield
+[1669.5] P1 HAND: Island
+[1675.1] P1 REASON: Turn 9, mana by color: ~18+ mana via Gaea's Cradle (GGGGGG), Minamo untap, Enduring Vitality, Breeding Pool, Taiga, Volcanic Island, Gemstone Caverns, Island, Mox Amber, and Springleaf Drum. Cannot cast Thrasios (Drannith Magistrate); drew Island. P0 Tayam has Lion's Eye Diamond, Carrion Feeder, Devoted Druid, and 7 cards in graveyard—one Centaur Garden or Young Wolf away from winning. Line: play Island and pass with all creatures back as blockers.
+[1679.7] P1 -> #145.0 [Play land Island] yield
+[1681.3] P3 -> pass
+[1686.3] P0 -> yield
+[1686.4] P3 HAND: Enlightened Tutor; Port Razer
+[1689.8] P3 -> #375.0 [Cast Port Razer]
+[1690.9] P3: Port Razer - Creature 4 / 4 / Pay Mana Cost: {3}{R}{R} -> ok [pay automatically using [Mountain#356, Command Tower#324, Sol Ring#389, Mana Con…]
+[1694.1] P0 -> yield
+[1694.2] P1 HAND: empty
+[1698.0] P1 -> resolve
+[1702.2] P0 -> yield
+[1706.5] P1 -> yield
+[1706.7] P3 HAND: Enlightened Tutor
+[1707.7] P3: Select creatures to attack P0 Tayam or select player/card you wish to attack. -> p1 [RogThras] #427 [Goblin Token] ok
+[1716.0] P1: Select creatures to block Goblin Token (427) or select another attacker to declare blockers for. -> #172 [Samut, Hazoret's Champion] ok
+[1719.7] P0 -> pass
+[1719.8] P0 HAND: Chord of Calling; Collector's Cage
+[1793.3] P0 REASON: T10 win attempt. Mana ~10 + convoke. Winota is fully tapped (lands and Sol Ring), RogThras has 0 cards in hand: almost no interaction possible. Line: Chord X=2 (convoke) for Shang-Chi (haste for abilities); Tayam returns Weathered Wayfarer; Wayfarer fetches Centaur Garden; play it; Devoted Druid + Centaur Garden + Tayam loop for mana, mill to find Orcish Bowmasters, then Bowmasters+Carrion Feeder loop to ping both opponents out. Silence at table: no need to advertise.
+[1793.3] P0 -> #21.0 [Cast Chord of Calling]
+[1793.4] P0 HAND: Collector's Cage
+[1796.4] P0: Choose X for Chord of Calling -> 2
+[1800.3] P0: Chord of Calling (21) /  - Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle. / Chord of Calling (21)… -> #100 [Tayam, Luminous Enigma] #88 [The Cabbage Merchant] #79 [Scryb Ranger] #74 [Recruiter of the Guard] #71 [Pulsemage Advocate]
+[1804.2] P0: Chord of Calling (21) /  - Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle. / Chord of Calling (21)… -> ok
+[1809.6] P1 -> nextturn
+[1813.8] P0: Select a card from your library -> 17 [Shang-Chi, Master of Kung Fu #80]
+[1817.9] P0 -> #80.m0 [Shang-Chi, Master of Kung Fu] g #100.0 [Tayam, Luminous Enigma] #10.m1 [Bayou]
+[1823.8] P0: Tayam, Luminous Enigma (100) - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3 or… -> ok [pay automatically with your floating mana]
+[1826.9] P0: Tayam, Luminous Enigma (100) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #64 [Opposition Agent] #71 [Pulsemage Advocate] #83 [Solitude]
+[1830.8] P0: Select a card from your graveyard -> 7 [Weathered Wayfarer #94 (Graveyard)]
+[1835.3] P0 -> #94.0 [Weathered Wayfarer]
+[1835.4] P0 !! '#94.0' is not an available action now.
+[1842.9] P0 -> #79.0 [Activate Scryb Ranger]
+[1847.1] P0: Scryb Ranger (79) - Return a Forest you control to its owner's hand: Untap target creature. Activate only once each turn. / Select target creature -> #80 [Shang-Chi, Master of Kung Fu]
+[1850.1] P0: Scryb Ranger (79) /  - Return a Forest you control to its owner's hand: Untap target creature. Activate only once each turn. / Return 1 Forest card(s) to Hand -> #10 [Bayou]
+[1850.2] P0 HAND: Collector's Cage; Bayou
+[1853.2] P0 -> #94.0 [Activate Weathered Wayfarer] #78.m0 [Scrubland]
+[1856.6] P0: Select a card from your library -> 2 [Centaur Garden #20]
+[1856.7] P0 HAND: Collector's Cage; Bayou; Centaur Garden
+[1866.5] P0 -> #20.0 [Play land Centaur Garden]
+[1866.5] P0 HAND: Collector's Cage; Bayou
+[1870.9] P0 -> #20.0 [Activate Centaur Garden] #29 [Devoted Druid] #42 [Forest]
+[1874.0] P0: Sacrifice Centaur Garden? - Devoted Druid gets +3/+3 until end of turn. -> ok [Yes]
+[1879.9] P0 -> #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid]
+[1883.6] P0 -> #100.0 [Activate Tayam, Luminous Enigma] ok
+[1886.7] P0: Tayam, Luminous Enigma (100) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #29 [Devoted Druid] #29 [Devoted Druid] #29 [Devoted Druid]
+[1889.9] P0: Select a card from your graveyard -> #20 [Centaur Garden]
+[1889.9] P0 !! This decision needs numbers, not '#20'.
+[1920.9] P0: Select a card from your graveyard -> 2 [Centaur Garden #20 (Graveyard)]
+[1931.6] P0 -> #20.0 [Activate Centaur Garden] #29 [Devoted Druid] ok ok #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #100.0 [Tayam, Luminous Enigma] ok #29 [Devoted Druid] #29 [Devoted Druid] #29 [Devoted Druid]
+[1933.1] P0 !! '#29.m0' is not an available action now. Dropped the rest of your sequence: #100.0 ok #29 #29 #29
+[1946.4] P0 -> pass
+[1950.3] P0 -> #100.0 [Activate Tayam, Luminous Enigma] ok #18 [Carrion Feeder] #80 [Shang-Chi, Master of Kung Fu] #94 [Weathered Wayfarer]
+[1956.9] P0: Select a card from your graveyard -> 4 [Devoted Druid #29 (Graveyard)]
+[1963.0] P0 -> #18.0 [Activate Carrion Feeder]
+[1966.5] P0: Carrion Feeder (18) /  - Sacrifice a creature: Put a +1/+1 counter on Carrion Feeder. / Select creature to sacrifice (1 left) -> #74 [Recruiter of the Guard] pass
+[1971.4] P0 -> #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid]
+[1974.9] P0 -> #100.0 [Activate Tayam, Luminous Enigma] ok
+[1978.0] P0: Tayam, Luminous Enigma (100) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #18 [Carrion Feeder] #29 [Devoted Druid] #29 [Devoted Druid]
+[1978.1] P0 !! This decision needs numbers, not '#29'.
+[1981.4] P0: Select type of counters to remove -> 1 [M1M1]
+[1984.4] P0: Tayam, Luminous Enigma (100) /  - {3}, Remove three counters from  among creatures you control: Mill three cards, then return a permanent card with mana value 3… -> #29 [Devoted Druid]
+[1992.1] P0: Select a card from your graveyard -> 3 [Centaur Garden #20 (Graveyard)]
+[1995.7] P0 -> #20.0 [Activate Centaur Garden] #29 [Devoted Druid] #87.m1 [Temple Garden]
+[1999.4] P0: Sacrifice Centaur Garden? - Devoted Druid gets +3/+3 until end of turn. -> ok [Yes]
+[2005.5] P0 -> #29.0 [Activate Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid]
+[2008.9] P0 -> #100.0 [Activate Tayam, Luminous Enigma] ok #29 [Devoted Druid] #29 [Devoted Druid] #29 [Devoted Druid]
+[2022.8] P0: Select a card from your graveyard -> 3 [Centaur Garden #20 (Graveyard)]
+[2035.3] P0 -> #20.0 [Activate Centaur Garden] #29 [Devoted Druid] ok ok
+[2042.1] P0 -> #29.0 [Activate Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #100.0 [Tayam, Luminous Enigma] ok #29 [Devoted Druid] #29 [Devoted Druid] #29 [Devoted Druid]
+[2047.4] P0: Select a card from your graveyard -> 3 [Centaur Garden #20 (Graveyard)]
+[2052.2] P0 -> #20.0 [Activate Centaur Garden] #29 [Devoted Druid] ok ok
+[2058.7] P0 -> #29.0 [Activate Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #100.0 [Tayam, Luminous Enigma] ok #29 [Devoted Druid] #29 [Devoted Druid] #29 [Devoted Druid]
+[2065.4] P0: Select a card from your graveyard -> 4 [Centaur Garden #20 (Graveyard)]
+[2080.7] P0 -> #29.0 [Activate Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #100.0 [Tayam, Luminous Enigma] ok #29 [Devoted Druid] #29 [Devoted Druid] #29 [Devoted Druid]
+[2092.2] P0: Select a card from your graveyard -> 0 [Agatha's Soul Cauldron]
+[2098.1] P0 -> loop 20 until me.library:0 #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #100.0 [Tayam, Luminous Enigma] ok #29 [Devoted Druid] #29 [Devoted Druid] #29 [Devoted Druid] 0
+[2103.7] P1: P0 Tayam demonstrates a loop and proposes a shortcut. -> agree
+[2106.4] P3 REASON: Tayam proposed a loop that mills its own library to zero, about 13 repetitions. I have no instant-speed answer (hand: Enlightened Tutor only), so I have no real choice. If their library empties without a win, they lose at their next draw. Agreeing. Winota is still locked by Drannith. My board now has Port Razer, which I can attack with next turn. Table talk: none.
+[2106.6] P3: P0 Tayam demonstrates a loop and proposes a shortcut. -> agree
+[2106.6] LOOP P0 proposed until me.library:0 max 20: #29.0 pass #29.m0 #29.0 pass #29.m0 #29.0 pass #29.m0 #100.0 ok #29 #29 #29 0 | everyone agreed
+[2106.9] P0 !! LOOP paused in repetition 3: your answers for one repetition do not cover this question. Answer it and the loop goes on, or send endloop to stop the loop here.
+[2111.4] P0: Choose a creature type -> =Elf
+[2117.9] P0 !! LOOP paused in repetition 16: your answers for one repetition do not cover this question. Answer it and the loop goes on, or send endloop to stop the loop here.
+[2126.0] P0: Badgermole Cub (8) - When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter… -> #78 [Scrubland]
+[2126.2] LOOP by P0 ended after 16 complete repetitions: the goal me.library:0 is reached. (6980 ms)
+[2131.4] P0 -> #29.0 [Activate Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #100.0 [Tayam, Luminous Enigma] ok #29 [Devoted Druid] #29 [Devoted Druid] #29 [Devoted Druid]
+[2139.1] P0: Select a card from your graveyard -> 27 [Orcish Bowmasters]
+[2147.1] P0: Orcish Bowmasters (65) - When Orcish Bowmasters enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, Orcish … -> p3 [Winota]
+[2150.9] P0 -> pass #18.0 [Carrion Feeder] #65 [Orcish Bowmasters] pass
+[2157.0] P0 -> loop 30 until p3.life:0 #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #100.0 [Tayam, Luminous Enigma] ok #29 [Devoted Druid] #29 [Devoted Druid] #29 [Devoted Druid] 27 p3 [Winota] pass #18.0 [Carrion Feeder] #65 [Orcish Bowmasters] pass
+[2163.5] P1: P0 Tayam demonstrates a loop and proposes a shortcut. -> agree
+[2174.8] P3 REASON: Tayam's loop now pings me with Orcish Bowmasters each repetition, and it proposes to run until my life is 0 (28 repetitions). My lands are all tapped and my hand is only Enlightened Tutor, so I have no answer. Stopping it now with stop:2 and then proposing a draw to the table. A draw gives 1 point; a loss gives 0. Rog-Thras also loses if Tayam wins, so he has a reason to agree.
+[2174.9] P3: P0 Tayam demonstrates a loop and proposes a shortcut. -> stop:2
+[2174.9] LOOP P0 proposed until p3.life:0 max 30: #29.0 pass #29.m0 #29.0 pass #29.m0 #29.0 pass #29.m0 #100.0 ok #29 #29 #29 27 p3 pass #18.0 #65 pass | P3 will act after repetition 2
+[2176.1] LOOP by P0 ended after 3 complete repetitions: P3 stopped it here but did not act. (1114 ms)
+[2179.9] P0 -> loop 30 until p3.life:0 #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #100.0 [Tayam, Luminous Enigma] ok #29 [Devoted Druid] #29 [Devoted Druid] #29 [Devoted Druid] 27 p3 [Winota] pass #18.0 [Carrion Feeder] #65 [Orcish Bowmasters] pass
+[2192.1] P1: P0 Tayam demonstrates a loop and proposes a shortcut. -> agree
+[2192.1] LOOP P0 proposed until p3.life:0 max 30: #29.0 pass #29.m0 #29.0 pass #29.m0 #29.0 pass #29.m0 #100.0 ok #29 #29 #29 27 p3 pass #18.0 #65 pass | everyone agreed
+[2218.9] LOOP by P0 ended after 27 complete repetitions: the goal p3.life:0 is reached. (26841 ms)
+[2223.7] P0 -> loop 40 until p1.life:0 #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #29.0 [Devoted Druid] pass #29.m0 [Devoted Druid] #100.0 [Tayam, Luminous Enigma] ok #29 [Devoted Druid] #29 [Devoted Druid] #29 [Devoted Druid] 27 p1 [RogThras] pass #18.0 [Carrion Feeder] #65 [Orcish Bowmasters] pass
+[2230.4] P1: P0 Tayam demonstrates a loop and proposes a shortcut. -> agree
+[2230.4] LOOP P0 proposed until p1.life:0 max 40: #29.0 pass #29.m0 #29.0 pass #29.m0 #29.0 pass #29.m0 #100.0 ok #29 #29 #29 27 p1 pass #18.0 #65 pass | everyone agreed
+[2255.0] GAME OVER Winner: P0 Tayam Turn 10.
+P0 Tayam has won because all opponents have lost
+P1 RogThras has lost because life total reached 0
+P2 BlueFarm has lost trying to draw cards from empty library
+P3 Winota has lost because life total reached 0
+OUTCOME P0 Tayam: win
+OUTCOME P1 RogThras: loss
+OUTCOME P2 BlueFarm: loss
+OUTCOME P3 Winota: loss
+
+P0 Tayam: decisions 172, tokens executed 1569, timeouts 0
+P1 RogThras: decisions 123, tokens executed 143, timeouts 0
+P2 BlueFarm: decisions 29, tokens executed 38, timeouts 0
+P3 Winota: decisions 65, tokens executed 102, timeouts 0
+

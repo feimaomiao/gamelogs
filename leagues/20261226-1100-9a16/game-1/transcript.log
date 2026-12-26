@@ -1,0 +1,491 @@
+[   3.6] P0 HAND: An Offer You Can't Refuse; Necropotence; Underworld Breach; Pact of Negation; Exotic Orchard; Mindbreak Trap; Mox Amber
+[  14.0] P0 REASON: Mulligan plan. Hand: Exotic Orchard, Mox Amber, Necropotence (BBB), Underworld Breach (1R), Pact of Negation, Mindbreak Trap, An Offer You Can't Refuse. Turn 1 I have no mana: Orchard only copies colours of opponent lands, and I have none on turn 1; Amber only makes colour from legendary creatures, and Rograkh is colourless. No black source for Necropotence, no way to reach 5 mana by turn 3. This hand does not win by turn 3 and has no path. Mulligan with the free mulligan. Win turn expected: not from this hand. Stopping a faster opponent: nothing. Hand is too weak to keep.
+[  14.1] P0: P0 RogSi, you are going first! / Do you want to keep your hand? -> cancel [Mulligan]
+[  14.3] P1 HAND: Underground Sea; Misty Rainforest; Tataru Taru; Samut, Tyrant of Naktamun; Dark Ritual; Pact of Negation; Mnemonic Betrayal
+[  23.8] P1 REASON: Hand: 2 lands, Tataru, Samut, Dark Ritual, Pact, Mnemonic Betrayal. No engine, no white source for Tataru/Tymna, no win path; Pact is only answer. Free mulligan - take it looking for engine/counter vs RogSi turbo.
+[  23.8] P1: P0 RogSi is going first. / P1 BlueFarm, you are going 2nd. / Do you want to keep your hand? -> cancel [Mulligan]
+[  24.0] P2 HAND: Shadow of Mortality; Cursed Totem; Verdant Catacombs; Otawara, Soaring City; Enter the Infinite; Sea Gate Restoration; Force of Will
+[  26.6] P2 REASON: Hand has 2 lands, no creature, huge-cost cards; no plan. Mulligan (free).
+[  26.8] P2: P0 RogSi is going first. / P2 Yuriko, you are going 3rd. / Do you want to keep your hand? -> cancel [Mulligan]
+[  27.0] P3 HAND: Faerie Seer; Mox Amber; Prosperous Thief; Disrupting Shoal; Fblthp, Impossibly Lost; Fell the Profane; Command Tower
+[  30.2] P3 REASON: Plan for this hand: mulligan. It has one land (Command Tower) and Mox Amber, which only makes mana while a legendary creature or planeswalker I control is in play, so it does nothing until Fblthp or Yuriko lands. Turn 1 Faerie Seer, turn 2 Fblthp would need a second land I do not have. No turn-2 Yuriko and no path to a win. Opponents are RogSi (fast, turn 2-3 Ad Nauseam threat) and Blue Farm, so I need to be functional early. Win line: none from this hand. Stopping a faster opponent: nothing. Free mulligan, so I take it. Will say nothing at the table.
+[  30.4] P3: P0 RogSi is going first. / P3 Yuriko, you are going 4th. / Do you want to keep your hand? -> cancel [Mulligan]
+[  30.6] P0 HAND: Lion's Eye Diamond; Yawgmoth's Will; Strike It Rich; Mnemonic Betrayal; Culling the Weak; Necropotence; Vampiric Tutor
+[  32.6] P0 REASON: Mulligan again. This seven has no land at all: LED, Yawgmoth's Will, Strike It Rich, Mnemonic Betrayal, Culling the Weak, Necropotence, Vampiric Tutor. Nothing can be cast without lands. Even Vampiric Tutor needs B. Mulligan. Win turn for this hand: none. Nothing stops a faster opponent, but a hand with no lands cannot do anything.
+[  32.8] P0: P0 RogSi, you are going first! / Do you want to keep your hand? -> cancel [Mulligan]
+[  33.0] P0 HAND: Force of Will; Pact of Negation; Snapback; Phyrexian Tower; Beseech the Mirror; Vexing Bauble; Scalding Tarn
+[  41.1] P0 REASON: Bottoming decision on the new seven. Hand: Force of Will, Pact of Negation, Snapback, Phyrexian Tower, Beseech the Mirror, Vexing Bauble, Scalding Tarn. Two lands (Tower colourless, Tarn fetches Island or Mountain). Blue cards to pitch for FoW: Snapback. Beseech needs BBB and I have no black source, so it is the dead card. Bottom Beseech and keep the counters and the Bauble cantrip. Plan: Tarn for Island turn 1, Bauble turn 2 as a cantrip, hold FoW and Pact for the first win attempt. This is a weak six with no win by turn 3, so it is a defensive hand that must find lands. Nothing stops a faster opponent except Force of Will and Pact.
+[  41.3] P0: Return 1 card(s) to the bottom of your library -> #7 [Beseech the Mirror]
+[  41.3] P1 HAND: Scrubland; Underground Sea; Windswept Heath; Plateau; Pact of Negation; Mockingbird; Valley Floodcaller
+[  53.5] P1 REASON: Keep 7: 4 lands all colors, Pact, Mockingbird, Floodcaller. Plan: T1 land, T2 Tymna (Scrubland+Sea), T3 Floodcaller/Mockingbird + attack to draw with Tymna, T4 Kraum. No burst win; key piece = Tymna T2 then Kraum T4 for card advantage, win ~T6+. Vs faster opponent: Pact of Negation (only if game-deciding; two Yuriko decks carry lots of free counters vs RogSi). Slow pod besides RogSi, so a land-rich commander hand is OK rather than going to 6.
+[  53.5] P1: P0 RogSi is going first. / P1 BlueFarm, you are going 2nd. / Do you want to keep your hand? -> ok [Keep]
+[  53.5] P2 HAND: Ornithopter; Moon-Circuit Hacker; Fierce Guardianship; Mockingbird; Prismatic Vista; Gemstone Caverns; Temporal Trespass
+[  56.8] P2 REASON: Keep: Caverns (luck counter, exile Trespass) + Vista, Ornithopter T1, Yuriko/Hacker ninjutsu T2, Guardianship protection. Path: Yuriko with Fierce Guardianship; no fast-win but fine. Protection: Guardianship.
+[  57.1] P2: P0 RogSi is going first. / P2 Yuriko, you are going 3rd. / Do you want to keep your hand? -> ok [Keep]
+[  57.1] P3 HAND: Entomb; Crippling Fear; Lotus Petal; Island; Mindbreak Trap; Force of Will; Flooded Strand
+[  61.9] P3 REASON: Plan for this hand: keep at six cards is the alternative, so I judge this seven. Island, Flooded Strand (fetches Island), Lotus Petal, Force of Will, Mindbreak Trap, Entomb, Crippling Fear. Turn 1 fetch and keep up Force of Will or Trap for RogSi's first payoff. Turn 2 and 3 are interaction, with Petal for mana. No Yuriko in hand, so no turn-2 Ninja. It does not win by itself, and needs a draw for a threat; the win line is slow (turn 6 or later) and depends on Yuriko or Demonic Consultation/Entomb with a payoff. What stops a faster opponent: Force of Will and Mindbreak Trap held for RogSi's Ad Nauseam or Necropotence. Keep, because two free-ish counters against a turbo table is worth more than another random six.
+[  62.0] P3: P0 RogSi is going first. / P3 Yuriko, you are going 4th. / Do you want to keep your hand? -> ok [Keep]
+[  62.1] P0 HAND: Force of Will; Pact of Negation; Snapback; Phyrexian Tower; Vexing Bauble; Scalding Tarn
+[  64.4] P0 REASON: Keep six. Hand: Force of Will, Pact of Negation, Snapback, Phyrexian Tower, Vexing Bauble, Scalding Tarn. Plan: turn 1 Scalding Tarn for an Island (Tarn fetches Island or Mountain), turn 2 Vexing Bauble with Tower or Island, then draw into lands and a payoff. Win turn: none from this hand alone; the key piece is Necropotence or Ad Nauseam with three or four lands, roughly turn 4 or 5, and I would need to draw lands. Five cards is worse. What stops a faster opponent: Force of Will and Pact of Negation, if a blue card is in hand to pitch.
+[  64.6] P0: P0 RogSi, you are going first! / Do you want to keep your hand? -> ok [Keep]
+[  66.1] P2: Choose cards to activate from opening hand and their order [Activate first] -> 0 [Gemstone Caverns #237 (Hand)]
+[  66.1] P2 HAND: Ornithopter; Moon-Circuit Hacker; Fierce Guardianship; Mockingbird; Prismatic Vista; Temporal Trespass
+[  67.3] P2: Gemstone Caverns (237) /  - If you do, exile a card from your hand. / Select a card from your hand -> #291 [Temporal Trespass]
+[  67.6] P0 HAND: Force of Will; Pact of Negation; Snapback; Phyrexian Tower; Vexing Bauble; Scalding Tarn; Marsh Flats
+[  77.5] P0 REASON: Turn 1 (mine, on the play). Mana by colour: none yet. Win this turn: no. Line: play Scalding Tarn and fetch an Island or Underground Sea for blue and black, cast Rograkh from the command zone for {0}, and keep Vexing Bauble in hand because it would counter my own free spells such as Force of Will and Pact. Opponent P2 has Gemstone Caverns and Temporal Trespass exiled to suspend, so it is a fast deck. I hold Force of Will and Pact for their payoff.
+[  77.7] P0 -> #76.0 [Play land Scalding Tarn]
+[  77.7] P0 HAND: Force of Will; Pact of Negation; Snapback; Phyrexian Tower; Vexing Bauble; Marsh Flats
+[  79.0] P0 -> #101.0 [Cast Rograkh, Son of Rohgahh [from Command]] ok
+[  83.5] P1 -> pass
+[  86.5] P3 REASON: RogSi cast Rograkh (0/1 first strike, menace, trample) on turn 1. It is a payoff enabler, not a win, and Force of Will is better spent on Ad Nauseam or Necropotence. Passing. Nothing to say to the table.
+[  86.7] P3 -> resolve
+[  87.8] P0 -> #76.0 [Activate Scalding Tarn] ok
+[  91.0] P0: Select a card from your library -> 2 [Underground Sea #88]
+[  93.7] P0 -> #93.0 [Cast Vexing Bauble] #88.m0 [Underground Sea] ok
+[  97.5] P1 -> yield
+[  99.8] P3 REASON: RogSi fetched an Underground Sea and cast Vexing Bauble on turn 1. Bauble counters any spell cast with no mana spent, so my free Force of Will and Lotus Petal would be countered if cast for nothing. I must pay mana for FoW or accept the counter. Passing for now. Plan: watch for Ad Nauseam or Necropotence; no table talk.
+[  99.9] P3 -> resolve
+[ 100.0] P0 HAND: Force of Will; Pact of Negation; Snapback; Phyrexian Tower; Marsh Flats
+[ 101.9] P0 -> yield
+[ 102.4] P1 HAND: Scrubland; Underground Sea; Windswept Heath; Plateau; Pact of Negation; Mockingbird; Valley Floodcaller; Simian Spirit Guide
+[ 111.2] P1 REASON: T1: 1 land, no win. Line: land, pass. T2 Tymna, T3 Kraum via Simian Spirit Guide. Bauble makes my Pact dead while it stays.
+[ 111.2] P1 -> #176.0 [Play land Scrubland] nextturn
+[ 112.8] P0 -> yield
+[ 113.0] P2 HAND: Ornithopter; Moon-Circuit Hacker; Fierce Guardianship; Mockingbird; Prismatic Vista; Demonic Tutor
+[ 121.2] P2 REASON: Mana: Caverns any. Vexing Bauble counters 0-mana spells so Ornithopter is bad; play Vista, fetch Island, cast Mockingbird X=0 with U as evasive attacker for T2 Yuriko ninjutsu. Silent.
+[ 121.5] P2 -> #268.0 [Play land Prismatic Vista]
+[ 121.5] P2 HAND: Ornithopter; Moon-Circuit Hacker; Fierce Guardianship; Mockingbird; Demonic Tutor
+[ 123.1] P2 -> #268.0 [Activate Prismatic Vista]
+[ 124.9] P2: Pay 1 life? -> ok [Yes]
+[ 125.8] P0 -> yield
+[ 127.4] P2: Select a card from your library -> 0 [Island #246]
+[ 130.6] P2 -> #256.0 [Cast Mockingbird]
+[ 130.7] P2 HAND: Ornithopter; Moon-Circuit Hacker; Fierce Guardianship; Demonic Tutor
+[ 132.2] P2: Choose X for Mockingbird -> 0
+[ 133.7] P2: Mockingbird - Creature 1 / 1 (X=0) / Pay Mana Cost: {U} -> ok [pay automatically using [Island#246]]
+[ 135.3] P3 -> resolve
+[ 137.3] P0 -> yield
+[ 140.7] P2: Apply replacement effect of Mockingbird? / You may have Mockingbird enter the battlefield as a copy of any creature on the battlefield with mana value less than… -> cancel [No]
+[ 142.1] P2 -> nextturn
+[ 142.7] P3 HAND: Entomb; Crippling Fear; Lotus Petal; Island; Mindbreak Trap; Force of Will; Flooded Strand; Prismatic Vista
+[ 148.3] P3 REASON: Turn 1 (my first turn). Hand: no creature at all, so no attack this game for a while. Hand is Entomb, Crippling Fear, Lotus Petal, Mindbreak Trap, Force of Will, Flooded Strand, Prismatic Vista, Island. Playing Island, then Vista for a Swamp so that I have U and B by turn 2 for Entomb or Force of Will paid with mana (Bauble would counter a free one). Holding Strand for a later fetch. Win line: none yet; I need a creature or Demonic Consultation/Tutors. Stopping RogSi: Force of Will and Mindbreak Trap on its first Ad Nauseam/Necropotence. Nothing to say to the table.
+[ 148.5] P3 -> #347.0 [Play land Island]
+[ 148.5] P3 HAND: Entomb; Crippling Fear; Lotus Petal; Mindbreak Trap; Force of Will; Flooded Strand; Prismatic Vista
+[ 150.4] P3 -> yield
+[ 151.7] P0 -> yield
+[ 153.1] P0 -> pass
+[ 153.3] P0 HAND: Force of Will; Pact of Negation; Snapback; Phyrexian Tower; Marsh Flats; Force of Negation
+[ 163.9] P0 REASON: Turn 2 (mine). Mana: Underground Sea (U or B) on the battlefield, plus this turn's land. Win this turn: no. Line: play Marsh Flats, crack it for Watery Grave (U/B shockland, enters tapped unless I pay 2 life, which I will not pay), so I have blue and black for next turn's Phyrexian Tower and then Force of Negation or Silas. Keep Vexing Bauble on the board for now: it counters the opponents' free spells, but it also counters my own pitched Force of Will, Pact and Force of Negation, so I must sacrifice it before I use a free spell. Opponents: P2 has Mockingbird 1/1 and Gemstone Caverns, P3 has one Island, P1 has Scrubland. Nothing threatening yet. I hold Force of Will and Pact for their first real spell.
+[ 164.1] P0 -> #52.0 [Play land Marsh Flats]
+[ 164.1] P0 HAND: Force of Will; Pact of Negation; Snapback; Phyrexian Tower; Force of Negation
+[ 165.3] P0 -> #52.0 [Activate Marsh Flats] ok
+[ 166.4] P0: Select a card from your library -> 2 [Watery Grave #95]
+[ 167.3] P0: Do you want to pay 2 life? -> cancel [No]
+[ 169.2] P0 -> yield
+[ 169.7] P1 HAND: Underground Sea; Windswept Heath; Plateau; Pact of Negation; Mockingbird; Valley Floodcaller; Simian Spirit Guide; Wheel of Fortune
+[ 185.2] P1 REASON: T2: mana W/B (Scrubland), U/B (Sea), R (SSG) = 3. Cannot win. Line: Sea, Tymna via SSG. Not Wheeling now: it refills turbo RogSi (untapped, Bauble out) while I'd be tapped out with 2 lands. Pact is dead under Bauble.
+[ 185.2] P1 -> #190.0 [Play land Underground Sea] #202.0 [Tymna the Weaver] #176.m0 [Scrubland] #190.m1 [Underground Sea] #179.m0 [Simian Spirit Guide]
+[ 189.7] P3 REASON: BlueFarm cast Tymna the Weaver on its turn 2 (2/2 lifelink, draws off combat damage). I have one Island and cannot pay for Force of Will or Trap. Also RogSi's Vexing Bauble makes my free Force of Will get countered, so only mana-paid FoW works. Letting it resolve. Nothing to say to the table.
+[ 189.8] P3 -> resolve
+[ 192.9] P0 -> yield
+[ 193.0] P1 HAND: Windswept Heath; Plateau; Pact of Negation; Mockingbird; Valley Floodcaller; Wheel of Fortune
+[ 196.1] P1 -> nextturn
+[ 197.4] P0 -> yield
+[ 200.9] P1: Pay 0 life? -> ok [Yes] nextturn
+[ 201.2] P2 HAND: Ornithopter; Moon-Circuit Hacker; Fierce Guardianship; Demonic Tutor; Submerge
+[ 204.9] P2 REASON: Mana: U (Island) + any (Caverns), no land drop. No win. Line: attack with flying Mockingbird, ninjutsu Yuriko in declare blockers for UB.
+[ 205.2] P2 -> pass
+[ 207.5] P2: Select creatures to attack P3 Yuriko or select player/card you wish to attack. -> p0 [RogSi] #256 [Mockingbird] ok
+[ 208.9] P0 -> yield
+[ 210.4] P2 -> #302.0 [Activate Yuriko, the Tiger's Shadow [from Command]]
+[ 212.0] P2: Yuriko, the Tiger's Shadow (302) - Commander Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from … -> ok [pay automatically using [Gemstone Caverns#237, Island#246]]
+[ 213.5] P2: Yuriko, the Tiger's Shadow (302) /  - Commander Ninjutsu {U}{B} ({U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield fr… -> #256 [Mockingbird]
+[ 222.4] P0 -> pass
+[ 223.9] P0 -> pass
+[ 224.1] P2 HAND: Ornithopter; Moon-Circuit Hacker; Fierce Guardianship; Demonic Tutor; Submerge; Mockingbird; Imperial Seal
+[ 226.1] P2 -> nextturn
+[ 228.9] P0 -> yield
+[ 229.1] P3 HAND: Entomb; Crippling Fear; Lotus Petal; Mindbreak Trap; Force of Will; Flooded Strand; Prismatic Vista; Morphic Pool
+[ 235.5] P3 REASON: My turn 2. P2 Yuriko attacked with Mockingbird and ninjutsued its commander, so P2's Yuriko is in play, and its trigger revealed Imperial Seal (1 life to each of us). BlueFarm has Tymna, RogSi has Rograkh and Vexing Bauble. I drew Morphic Pool, which enters untapped with three opponents. Mana this turn: Island plus Pool = 2 (U, U/B). I cannot cast anything meaningful: Yuriko needs 3, Trap needs 4 or three opponent spells in a turn, FoW hard-cast needs 5. Play Pool and pass with mana open. Next turn: Vista or Strand, giving 3 for Yuriko or Entomb plus a Trap backup. Win line: Yuriko on turn 3 if I draw a creature; otherwise a slow control game. Stopping RogSi: FoW paid with mana when Bauble is up, and Trap later. Nothing to say to the table.
+[ 235.7] P3 -> #359.0 [Play land Morphic Pool]
+[ 235.8] P3 HAND: Entomb; Crippling Fear; Lotus Petal; Mindbreak Trap; Force of Will; Flooded Strand; Prismatic Vista
+[ 237.9] P3 -> yield
+[ 239.2] P0 -> yield
+[ 240.8] P0 -> pass
+[ 241.0] P0 HAND: Force of Will; Pact of Negation; Snapback; Phyrexian Tower; Force of Negation; Mox Amber
+[ 249.0] P0 REASON: Turn 3 (mine). Mana by colour: Underground Sea (U or B), Watery Grave (U or B), Phyrexian Tower (colourless) after my land drop, so 3 mana: 1 U, 1 B, 1 C. Win this turn: no. Line: play Phyrexian Tower, cast Silas Renn from the command zone for {1}{U}{B}, which is a deathtouch blocker against Yuriko (1/3) and Tymna (2/2). I will not cast Mox Amber: it would be countered by my own Vexing Bauble, and it makes no mana while Rograkh is my only creature. Pact of Negation would cost {3}{U}{U} next upkeep, which I cannot pay, so it stays in hand. Force of Negation and Force of Will stay as free answers on the opponent's turn, pitching Snapback. Opponents: P2 Yuriko is in play with Imperial Seal coming, P1 has Tymna, P3 is slower. Their win needs an Ad Nauseam or Necropotence or Breach, which I will watch for.
+[ 249.1] P0 -> #68.0 [Play land Phyrexian Tower]
+[ 249.2] P0 HAND: Force of Will; Pact of Negation; Snapback; Force of Negation; Mox Amber
+[ 251.0] P0 -> #99.0 [Cast Silas Renn, Seeker Adept [from Command]] #88.m0 [Underground Sea] #95.m1 [Watery Grave] #68.m0 [Phyrexian Tower] ok
+[ 253.9] P3 REASON: RogSi cast its commander Silas Renn (2/2 deathtouch) on its turn 3. It is a value creature and not an immediate win. Free Force of Will is countered by its Vexing Bauble, and I have only two mana, so I cannot answer it anyway. Letting it resolve. Nothing to say.
+[ 254.1] P3 -> resolve
+[ 255.6] P0 -> yield
+[ 259.2] P3 -> yield
+[ 259.2] P1 !! An opponent acted, so the rest of your sequence was dropped: nextturn
+[ 263.1] P1 -> pass
+[ 263.3] P1 HAND: Windswept Heath; Plateau; Pact of Negation; Mockingbird; Valley Floodcaller; Wheel of Fortune; Necropotence
+[ 282.3] P1 REASON: T3: mana after land: W/B, U/B, R/W = 3. Cannot win. Necropotence drawn but only 2 black sources; need a third. Line: Plateau, attack with Tymna into an open player to draw, then Mockingbird X=2 copying P2's Yuriko (flying Ninja = repeatable card engine). Hold Wheel (would discard Necro).
+[ 282.3] P1 -> #165.0 [Play land Plateau] pass
+[ 282.3] P1 !! Your sequence's pass was not used: the stack is already empty, so passing would have moved to the next step. Send pass alone if you want that.
+[ 282.3] P1 HAND: Windswept Heath; Pact of Negation; Mockingbird; Valley Floodcaller; Wheel of Fortune; Necropotence
+[ 285.5] P1 -> pass
+[ 289.2] P1: Select creatures to attack P2 Yuriko or select player/card you wish to attack. -> p2 [Yuriko] #202 [Tymna the Weaver] ok
+[ 292.7] P1 -> pass
+[ 296.5] P1 -> pass
+[ 297.7] P3 -> yield
+[ 299.2] P0 -> yield
+[ 302.5] P1: Pay 1 life? -> ok [Yes]
+[ 302.6] P1 HAND: Windswept Heath; Pact of Negation; Mockingbird; Valley Floodcaller; Wheel of Fortune; Necropotence; Ragavan, Nimble Pilferer
+[ 306.7] P1 -> #155.0 [Cast Mockingbird]
+[ 306.7] P1 HAND: Windswept Heath; Pact of Negation; Valley Floodcaller; Wheel of Fortune; Necropotence; Ragavan, Nimble Pilferer
+[ 310.0] P1: Choose X for Mockingbird -> 2
+[ 313.3] P1: Mockingbird - Creature 1 / 1 (X=2) / Pay Mana Cost: {2}{U} -> ok [pay automatically using [Underground Sea#190, Scrubland#176, Plateau#165]]
+[ 314.9] P3 -> resolve
+[ 318.5] P0 -> yield
+[ 322.0] P1: Apply replacement effect of Mockingbird? / You may have Mockingbird enter the battlefield as a copy of any creature on the battlefield with mana value less than… -> ok [Yes]
+[ 325.8] P1: Mockingbird (155) /  - You may have Mockingbird enter the battlefield as a copy of any creature on the battlefield with mana value less than or equal to the amo… -> #302 [Yuriko, the Tiger's Shadow]
+[ 328.1] P3 -> yield
+[ 328.3] P2 HAND: Ornithopter; Moon-Circuit Hacker; Fierce Guardianship; Demonic Tutor; Submerge; Mockingbird; Imperial Seal; Grafdigger's Cage
+[ 344.4] P2 REASON: Mana U + any, 2 lands only, hand 8. Line: Demonic Tutor for Underground Sea (land drop), then Mockingbird X=0 with the Sea as evasive attacker for next turn Hacker ninjutsu. No attack with Yuriko (deathtouch Silas/Yuriko copy blockers). Silent.
+[ 344.7] P2 -> #218.0 [Cast Demonic Tutor]
+[ 346.4] P2: Demonic Tutor (218) - Search your library for a card, put that card into your hand, then shuffle. / Pay Mana Cost: {1}{B} -> ok [pay automatically using [Gemstone Caverns#237, Island#246]]
+[ 347.9] P3 -> resolve
+[ 354.2] P0 -> yield
+[ 357.9] P1 -> yield
+[ 357.9] P2 HAND: Ornithopter; Moon-Circuit Hacker; Fierce Guardianship; Submerge; Mockingbird; Imperial Seal; Grafdigger's Cage
+[ 359.8] P2: Select a card from your library -> 80 [Underground Sea]
+[ 359.8] P2 HAND: Ornithopter; Moon-Circuit Hacker; Fierce Guardianship; Submerge; Mockingbird; Imperial Seal; Grafdigger's Cage; Underground Sea
+[ 361.8] P2 -> #295.0 [Play land Underground Sea]
+[ 361.8] P2 HAND: Ornithopter; Moon-Circuit Hacker; Fierce Guardianship; Submerge; Mockingbird; Imperial Seal; Grafdigger's Cage
+[ 363.3] P2 -> #256.0 [Cast Mockingbird] 0 ok
+[ 364.7] P3 -> resolve
+[ 366.7] P0 -> yield
+[ 370.3] P1 -> yield
+[ 370.3] P2 HAND: Ornithopter; Moon-Circuit Hacker; Fierce Guardianship; Submerge; Imperial Seal; Grafdigger's Cage
+[ 371.9] P2: Apply replacement effect of Mockingbird? / You may have Mockingbird enter the battlefield as a copy of any creature on the battlefield with mana value less than… -> cancel [No]
+[ 374.5] P2 -> nextturn
+[ 377.0] P3 -> yield
+[ 378.6] P3 -> pass
+[ 378.8] P3 HAND: Entomb; Crippling Fear; Lotus Petal; Mindbreak Trap; Force of Will; Flooded Strand; Prismatic Vista; Sakashima's Student
+[ 399.1] P3 REASON: My turn 3 (table turn 3). Drew Sakashima's Student. Hand: Entomb, Crippling Fear, Lotus Petal, Mindbreak Trap, Force of Will, Flooded Strand, Prismatic Vista, Student. Board: Island, Morphic Pool. Opponents: RogSi has Rograkh 0/1, Silas Renn 2/2 deathtouch, Bauble. BlueFarm has Tymna 2/2 and a Mockingbird copying Yuriko (Bird Human Ninja 1/3). P2 has Yuriko 1/3 and Mockingbird 1/1 (Bird). Plan: play Vista for a Swamp (3 mana, U/B/B). Do NOT cast my own Yuriko, because Crippling Fear naming Bird would kill her too. Next turn (4 lands with Strand): Crippling Fear naming Bird kills Rograkh, Silas, Tymna and P2 Yuriko, and leaves both Birds. Petal and free FoW are countered by Vexing Bauble, so I pay mana. Win line: slow; Yuriko and Student for ninjutsu later. What stops a faster opponent: Trap or FoW when I have the mana, which is the trade-off with Fear. Nothing to say to the table.
+[ 399.3] P3 -> #369.0 [Play land Prismatic Vista] =Swamp
+[ 399.4] P3 !! '=Swamp' is not an available action now.
+[ 399.4] P3 HAND: Entomb; Crippling Fear; Lotus Petal; Mindbreak Trap; Force of Will; Flooded Strand; Sakashima's Student
+[ 401.3] P3 -> #369.0 [Activate Prismatic Vista]
+[ 402.3] P3: Pay 1 life? -> ok [Yes]
+[ 403.7] P0 -> yield
+[ 405.1] P3: Select a card from your library -> 2 [Swamp #390]
+[ 409.1] P3 REASON: Turn 3, main phase. Fetched a Swamp, so I have Island, Morphic Pool, Swamp (3 mana). Not casting Yuriko from the command zone: Crippling Fear next turn naming Bird would kill her, and my ninjutsu needs an attacker I do not have. Holding Entomb, which has no target. Passing with mana open. Nothing to say.
+[ 409.3] P3 -> yield
+[ 411.1] P0 -> pass
+[ 411.2] P0 HAND: Force of Will; Pact of Negation; Snapback; Force of Negation; Mox Amber; Hexing Squelcher
+[ 431.3] P0 REASON: Turn 4 (mine). Mana: Underground Sea (U/B), Watery Grave (U/B), Phyrexian Tower (C), no land in hand, so 3 mana. Win this turn: no. Line: keep Silas Renn home, untapped, as a deathtouch blocker. Attacking would tap him through the opponents' turns, and their ninjas (Yuriko and the Yuriko copy on Mockingbird) would then get through. I do not cast Mox Amber now, because Vexing Bauble would counter it. Instead I hold all three mana for their turn: Force of Negation or Force of Will on a noncreature spell, and at their end step I sacrifice Bauble to draw, then cast Amber for free, which taps for U or B with Silas on the battlefield. Hexing Squelcher needs red, which I do not have. Threats: Demonic Tutor was cast by P2 and the target is unknown, so I will watch for Demonic Consultation, Oracle, Doomsday or Ad Nauseam. Pact is too expensive to pay for next upkeep.
+[ 431.4] P0 -> yield
+[ 433.7] P3 -> yield
+[ 437.9] P1 -> pass
+[ 438.1] P1 HAND: Windswept Heath; Pact of Negation; Valley Floodcaller; Wheel of Fortune; Necropotence; Ragavan, Nimble Pilferer; Into the Flood Maw
+[ 461.4] P1 REASON: T4: lands after Heath->Tundra: W/B, U/B, R/W, W/U. No win this turn. Line: dash Ragavan (Plateau+Tundra), attack open P3 with Tymna, Yuriko-copy, Ragavan -> Treasure gives third black -> Necropotence postcombat (Scrubland B, Sea B, Treasure B). Bauble shuts off the free counters of both Yurikos, so Necro is relatively safe now; RogSi has 3 open lands though. Then fill hand at end step. Silence at table: no reason to announce.
+[ 461.4] P1 -> #198.0 [Play land Windswept Heath]
+[ 461.5] P1 HAND: Pact of Negation; Valley Floodcaller; Wheel of Fortune; Necropotence; Ragavan, Nimble Pilferer; Into the Flood Maw
+[ 464.8] P1 -> #198.0 [Activate Windswept Heath]
+[ 468.2] P1: Pay 1 life? -> ok [Yes]
+[ 469.3] P3 -> yield
+[ 470.4] P0 -> yield
+[ 473.8] P1: Select a card from your library -> 0 [Tundra #189]
+[ 477.3] P1 -> #167.1 [Cast Ragavan, Nimble Pilferer] #165.m1 [Plateau] #189.m0 [Tundra]
+[ 480.1] P3 REASON: BlueFarm dashed Ragavan (2/1 haste, returns to hand at end step). I have 3 mana, so I cannot counter it with Trap (4) or FoW (5 hard). It is a cheap creature, not a win, and I have no blockers. Letting it resolve and taking the hit; it may exile one card from my library. Nothing to say.
+[ 480.3] P3 -> resolve
+[ 483.5] P0 -> yield
+[ 483.6] P1 HAND: Pact of Negation; Valley Floodcaller; Wheel of Fortune; Necropotence; Into the Flood Maw
+[ 486.7] P1 -> pass
+[ 492.4] P1: Select creatures to attack P2 Yuriko or select player/card you wish to attack. -> p3 [Yuriko] #202 [Tymna the Weaver] #167 [Ragavan, Nimble Pilferer] p0 [RogSi] #155 [Yuriko, the Tiger's Shadow] ok
+[ 494.3] P3 -> resolve
+[ 494.3] P3 !! The stack is already empty. Use pass or yield to move on.
+[ 495.2] P3 -> yield
+[ 498.6] P1 -> pass
+[ 502.2] P1: Select order for simultaneous abilities [first in your list = Resolve first] -> ok
+[ 505.3] P1 -> resolve
+[ 507.1] P3 -> yield
+[ 510.2] P0 -> pass
+[ 511.7] P0 -> pass
+[ 511.8] P1 HAND: Pact of Negation; Valley Floodcaller; Wheel of Fortune; Necropotence; Into the Flood Maw; Dark Ritual
+[ 524.2] P1 -> pass
+[ 525.3] P3 -> yield
+[ 527.2] P0 -> pass
+[ 530.8] P1: Pay 2 life? -> ok [Yes]
+[ 530.8] P1 HAND: Pact of Negation; Valley Floodcaller; Wheel of Fortune; Necropotence; Into the Flood Maw; Dark Ritual; Cavern of Souls; Grand Abolisher
+[ 572.9] P1 REASON: Necropotence line this turn, deciding card. Mana: Scrubland W + Treasure W -> Grand Abolisher first (stops RogSi's 3 open lands / P3's 3 open lands from countering Ritual/Necro), then Sea B -> Dark Ritual BBB -> Necropotence. Tapped out afterwards; accept risk in the cycle because Bauble disables free counters anyway and RogSi has been passive. Pay ~19-20 life, sculpt 7 for a win next turn under Abolisher. Not winning this turn: no mana left. Opponents: RogSi 6 cards unknown, likely interaction/slow; P2 tutored with DT; P3 full grip. Silence to table: do not draw attention.
+[ 572.9] P1 -> #139.0 [Cast Grand Abolisher] #176.m0 [Scrubland] #406.m0 [Treasure Token] w
+[ 576.0] P3 REASON: BlueFarm cast Grand Abolisher in its postcombat main phase. During its turn I cannot cast spells, so I cannot respond this turn anyway, and I only have 3 mana. Ragavan's trigger exiled my Mockingbird. Letting it resolve. Nothing to say. Next turn I plan Crippling Fear naming Bird: it kills Rograkh, Silas, Tymna and P2 Yuriko, but not Grand Abolisher (Human Cleric, 2/2, which dies too: Human is not Bird, so -3/-3 kills it). Check at my turn.
+[ 576.2] P3 -> resolve
+[ 601.8] P0 REASON: Grand Abolisher on the stack, cast by P1 in its postcombat main phase. Its text: during P1's turn, I cannot cast any spell or activate abilities of artifacts, creatures or enchantments. That shuts off all my free answers on their turns, which is when they would go off, and Guide says it often means they are about to win. Bouncing it does not help: they recast it for WW on their turn and the lock is back. Cost of countering: Vexing Bauble must be sacrificed first ({1}, from Tower), or it would counter my own Force of Will since no mana is spent. Then Force of Will with pitch of Snapback (keeping Force of Negation for their noncreature combo spells). I lose 1 life. Win threat for me: none this turn. Opponent cards: P1 has Dark Ritual, Ragavan, Tymna, Yuriko copy; they have 7 cards in hand. Saying nothing to the table.
+[ 601.9] P0 -> #93.0 [Activate Vexing Bauble] #68.m0 [Phyrexian Tower] ok hold
+[ 603.8] P0 -> #38.1 [Cast Force of Will]
+[ 603.8] P0 HAND: Pact of Negation; Snapback; Force of Negation; Mox Amber; Hexing Squelcher
+[ 604.7] P0: Select target spell -> ok
+[ 605.7] P0: Pay 1 life? -> ok [Yes]
+[ 606.6] P0: Force of Will (38) /  - Counter target spell. (You may pay 1 life and exile a blue card from your hand rather than pay this spell's mana cost.)  / Exile 1 card(… -> #79 [Snapback]
+[ 606.7] P1 HAND: Pact of Negation; Valley Floodcaller; Wheel of Fortune; Necropotence; Into the Flood Maw; Dark Ritual; Cavern of Souls
+[ 634.6] P1 REASON: Pact of Negation on RogSi's Force of Will: Bauble is gone so Pact works. Resolving Abolisher makes Ritual->Necro uncounterable this turn and protects next turn's win; holding Pact for Necro needs the same number of opposing counters but leaves me without Abolisher. Pact cost 3UU next upkeep is payable with 5 lands (Sea U, Tundra U + Cavern land drop); Necro should supply extra fast mana. Silence at table: nothing to gain by talking.
+[ 634.6] P1 -> #164.0 [Cast Pact of Negation] s52 [[P0] Force of Will (38) - Counter Grand Abolisher (139).]
+[ 634.7] P0 HAND: Pact of Negation; Force of Negation; Mox Amber; Hexing Squelcher
+[ 656.0] P3 REASON: Stack: BlueFarm Pact of Negation (free) countered RogSi's Force of Will, which had countered BlueFarm's Grand Abolisher. Mindbreak Trap now has its free cost (three opponent spells this turn, and Bauble is gone). I will NOT exile the Pact. Its upkeep cost is {3}{U}{U}, and BlueFarm has four lands (Scrubland, Underground Sea, Plateau, Tundra) and no Treasure or mana creature, so unless it finds five mana in its upkeep it loses the game. Letting everything resolve: Abolisher will then resolve, which only stops my spells on BlueFarm's turn. Saying nothing so it does not notice.
+[ 656.2] P3 -> resolve
+[ 660.3] P0 -> pass
+[ 660.3] P1 HAND: Valley Floodcaller; Wheel of Fortune; Necropotence; Into the Flood Maw; Dark Ritual; Cavern of Souls
+[ 664.1] P1 -> resolve
+[ 665.3] P0 -> pass
+[ 665.4] P0 HAND: Pact of Negation; Force of Negation; Mox Amber; Hexing Squelcher; Valley Floodcaller
+[ 667.9] P0 -> pass
+[ 671.6] P1 -> #120.0 [Cast Dark Ritual] #190.m1 [Underground Sea]
+[ 671.7] P1 HAND: Valley Floodcaller; Wheel of Fortune; Necropotence; Into the Flood Maw; Cavern of Souls
+[ 675.2] P1 -> #162.0 [Cast Necropotence] ok
+[ 675.3] P1 HAND: Valley Floodcaller; Wheel of Fortune; Into the Flood Maw; Cavern of Souls
+[ 817.2] P1 -> #162.0 [Activate Necropotence]
+[ 824.8] P1 REASON: Mistake spotted: Pact upkeep needs 3UU and I have only 4 lands at upkeep (Cavern can't be played first). Need an instant mana out from Necro cards: Cabal Ritual, Culling the Weak, Rain of Filth, or combos (Snapback+An Offer on own spell, Borne+LED, Floodcaller+LED+Petal/Mox). Paying about 28 life (to ~11) for ~80% to find one, balancing against Yuriko flip damage.
+[ 824.8] P1: Pay 1 life? -> ok [Yes]
+[ 828.6] P1 -> x27 #162.0 [Necropotence] ok
+[ 833.2] P1 -> resolve
+[ 839.4] P1 -> pass
+[ 844.5] P1: Select order for simultaneous abilities [first in your list = Resolve first] -> ok
+[ 848.3] P1 -> resolve
+[ 850.4] P1 HAND: Valley Floodcaller; Wheel of Fortune; Into the Flood Maw; Cavern of Souls; Ragavan, Nimble Pilferer; Misty Rainforest; Gemstone Caverns; Flare of Duplication; Smothering Tithe; Samut, Tyrant of Naktamun; Hexing Squelcher; Mana Confluence; Demonic Tutor; Mox Opal; Arcane Signet; Intuition; Birgi, God of Storytelling; Gamble; Flooded Strand; Rograkh, Son of Rohgahh; Mnemonic Betrayal; Volcanic Island; Mox Diamond; Voice of Victory; Mox Amber; Rhystic Study; Jeska's Will; Force of Negation; Arid Mesa; Tarnished Citadel; Scalding Tarn; Ancient Tomb; Underworld Breach
+[ 980.0] P1 REASON: No instant ritual found. Survival line for Pact at upkeep (needs Abolisher to live): keep Valley Floodcaller, Mox Diamond + a land, Mox Amber, Mox Opal, Jeska's Will, Arcane Signet. Upkeep with Pact trigger on stack: Floodcaller (Tundra U + Scrubland + mox), flash moxen, Jeska's Will (Plateau R + 2 moxen) for R per card in an opponent's hand (need >=5), Signet with RR, pay Pact with Sea U + Signet U + RRR. Uses all 7 cards; Jeska's top-3 exile gives follow-up.
+[ 980.0] P1 -> pass
+[ 988.3] P1: Cleanup Phase / Select 26 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #197 [Wheel of Fortune] #142 [Into the Flood Maw] #167 [Ragavan, Nimble Pilferer] #153 [Misty Rainforest] #137 [Gemstone Caverns] #131 [Flare of Duplication] #180 [Smothering Tithe] #174 [Samut, Tyrant of Naktamun] #140 [Hexing Squelcher] #149 [Mana Confluence] #123 [Demonic Tutor] #143 [Intuition] #109 [Birgi, God of Storytelling] #136 [Gamble] #132 [Flooded Strand] #173 [Rograkh, Son of Rohgahh] #154 [Mnemonic Betrayal] #196 [Volcanic Island] #195 [Voice of Victory] #171 [Rhystic Study] #134 [Force of Negation] #106 [Arid Mesa] #185 [Tarnished Citadel] #175 [Scalding Tarn] #104 [Ancient Tomb] #191 [Underworld Breach]
+[ 988.7] P1 HAND: Valley Floodcaller; Cavern of Souls; Mox Opal; Arcane Signet; Mox Diamond; Mox Amber; Jeska's Will
+[ 994.6] P1: Select order for simultaneous abilities [first in your list = Resolve first] -> ok resolve
+[ 996.5] P2 HAND: Ornithopter; Moon-Circuit Hacker; Fierce Guardianship; Submerge; Imperial Seal; Grafdigger's Cage; Yuriko, Hope from the Shadows
+[1013.0] P2 REASON: P1 at 11 life with Necropotence and 7 cards: huge threat. Line: Imperial Seal (B from Sea) tutor Shadow of Mortality on top (MV15), attack with flying Mockingbird at P1, ninjutsu Hacker (U) -> Yuriko trigger reveals Shadow: 15 life loss kills P1 (and hits others to 18). Hold free Guardianship (Yuriko is my commander in play) to protect against noncreature counters. Silent.
+[1013.3] P2 -> #242.0 [Cast Imperial Seal]
+[1016.1] P2: Imperial Seal (242) - P2 Yuriko searches their library for a card, reveals it, puts it, then shuffles. P2 Yuriko loses 2 life. / Pay Mana Cost: {B} -> ok [pay automatically using [Underground Sea#295]]
+[1021.5] P3 REASON: BlueFarm, in its postcombat main, cast Dark Ritual and Necropotence and paid 28 life-equivalents to exile and draw 28 cards, dropping to 11 life. Its library is at 54, it discarded a huge hand, and its Pact of Negation sits in the graveyard, so its next upkeep needs {3}{U}{U} from four lands. P2 is now casting Imperial Seal on its own turn. I can cast on P2's turn (Abolisher only restricts BlueFarm's turn). Free Force of Will is now safe because Bauble is gone, but Imperial Seal is only a tutor, so I keep it. My mana: 3. Nothing to say to the table. Key point for my turn: BlueFarm is at 11 life, so attacks or Yuriko ninjutsu hurt it; Crippling Fear is still my best play.
+[1021.6] P3 -> yield
+[1029.4] P0 -> pass
+[1042.1] TALK P1 BlueFarm opens a conversation (P2's turn 4, Main phase, precombat, Imperial Seal on the stack).
+[1042.1] TALK P1 BlueFarm: "P0, P3: that Imperial Seal is almost certainly Shadow of Mortality on top - a Yuriko hit then drains 15 from EACH of us (you two drop to 18 while P2 stays at 34, with more ninjas coming). Counter the Seal or kill Yuriko before damage; P3 has no blockers so the hit is guaranteed otherwise. I'm tapped out and can't stop it."
+[1042.1] P2 HAND: Ornithopter; Moon-Circuit Hacker; Fierce Guardianship; Submerge; Grafdigger's Cage; Yuriko, Hope from the Shadows
+[1052.5] TALK The conversation ends (nobody has more to say). P1 now has to decide.
+[1056.7] P1 -> pass
+[1058.4] P2 -> pass
+[1060.4] P3 REASON: BlueFarm asked the table to counter Imperial Seal, claiming it finds Shadow of Mortality. That is a rival's talk, and I do not have to answer it. Free Force of Will would cost me a card (Trap or Student) plus 1 life for a tutor, and Crippling Fear next turn can kill P2's Yuriko before it attacks again. I also expect BlueFarm to lose at its upkeep to the Pact clause. Letting it resolve and keeping FoW for a real threat. Said nothing.
+[1060.6] P3 -> resolve
+[1061.6] P0 -> pass
+[1063.1] P2: Select a card from your library -> 62 [Shadow of Mortality]
+[1065.1] P2 -> pass
+[1066.9] P2: Select creatures to attack P3 Yuriko or select player/card you wish to attack. -> p1 [BlueFarm] #256 [Mockingbird] ok
+[1071.4] P1 -> pass
+[1072.9] P2 -> #257.0 [Activate Moon-Circuit Hacker]
+[1074.4] P2: Moon-Circuit Hacker (257) - Ninjutsu {U} ({U}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and at… -> ok [pay automatically using [Island#246]] #256 [Mockingbird]
+[1076.0] P3 -> resolve
+[1079.4] P0 -> pass
+[1082.8] P1 -> pass
+[1082.8] P2 HAND: Ornithopter; Fierce Guardianship; Submerge; Grafdigger's Cage; Yuriko, Hope from the Shadows; Mockingbird
+[1084.6] P2 -> pass
+[1086.8] P2: Select order for simultaneous abilities [first in your list = Resolve first] -> 0,1 [Yuriko, the Tiger's Shadow: Whenever a Ninja you control deals combat damage to …; Moon-Circuit Hacker: Whenever Moon-Circuit Hacker deals combat damage to a playe…]
+[1088.5] P2 -> pass
+[1089.7] P3 -> resolve
+[1090.7] P0 -> pass
+[1094.6] P1 -> pass
+[1094.6] P2 HAND: Ornithopter; Fierce Guardianship; Submerge; Grafdigger's Cage; Yuriko, Hope from the Shadows; Mockingbird; Shadow of Mortality
+[1096.6] P2 -> pass
+[1104.0] P0 -> pass
+[1105.7] P2: Draw 1 Card(s)? -> ok [Yes]
+[1105.8] P2 HAND: Ornithopter; Fierce Guardianship; Submerge; Grafdigger's Cage; Yuriko, Hope from the Shadows; Mockingbird; Shadow of Mortality; Sakashima's Student
+[1109.0] P2 -> #265.0 [Cast Ornithopter]
+[1117.8] P3 REASON: BlueFarm has gone to -6 and is out: Moon-Circuit Hacker's ninja trigger revealed Shadow of Mortality and drained 15 from each opponent. So P2 now holds Shadow of Mortality in hand, and RogSi and I are both at 18, P2 at 34. Shadow is worth tracking: if P2 gets a ninja hit with Shadow on top, that is 15 more to each of us. Next turn: Flooded Strand (1 life) for Island gives me 4 mana. Crippling Fear naming Bird kills Rograkh, Silas Renn, P2's Yuriko (1/3), Moon-Circuit Hacker (2/1) and Ornithopter (0/2); it does not hit my own cards because I have none on the battlefield. My own Yuriko stays in the command zone. Holding Force of Will for Shadow or a Yuriko hit. Nothing to say at the table yet.
+[1117.9] P3 -> resolve
+[1119.4] P0 -> pass
+[1119.5] P2 HAND: Fierce Guardianship; Submerge; Grafdigger's Cage; Yuriko, Hope from the Shadows; Mockingbird; Shadow of Mortality; Sakashima's Student
+[1124.6] P2 -> pass
+[1126.6] P2 -> pass
+[1128.9] P3 -> yield
+[1131.9] P0 -> pass
+[1132.9] P3 -> pass
+[1133.0] P3 HAND: Entomb; Crippling Fear; Lotus Petal; Mindbreak Trap; Force of Will; Flooded Strand; Sakashima's Student; Underground River
+[1142.1] P3 REASON: My turn 4. Drew Underground River and hold Flooded Strand. Board: RogSi has Rograkh 0/1, Silas Renn 2/2 (deathtouch). P2 has Yuriko 1/3, Moon-Circuit Hacker 2/1 (ninja, summoning-sick until its turn), Ornithopter 0/2, and Shadow of Mortality in hand. BlueFarm is out, so Tymna, the copy and the Abolisher are gone. Mana: I play Underground River (colorless, no damage) for 4 total: Swamp (B), Morphic Pool (B), Island, River (C). Crippling Fear naming Bird kills every creature the two remaining opponents control (all non-Birds; their Mockingbird is in hand). I have no creature, so it costs me nothing. Then I hold Force of Will for free (no Bauble now): pitch Student or Trap for RogSi's Ad Nauseam or P2's Shadow. Win line: a draw engine (Shadow/Oracle later); no fast kill yet. What stops a faster opponent: FoW free on the next key spell. Table talk: nothing to add.
+[1142.2] P3 -> #395.0 [Play land Underground River]
+[1142.3] P3 HAND: Entomb; Crippling Fear; Lotus Petal; Mindbreak Trap; Force of Will; Flooded Strand; Sakashima's Student
+[1144.0] P3 -> #314.0 [Cast Crippling Fear] #390.m0 [Swamp] #359.m0 [Morphic Pool] #347.m0 [Island] #395.m0 [Underground River]
+[1157.7] P0 REASON: P1 (Blue Farm) went off on its turn 4: Dark Ritual into Necropotence, took 28 life, and is now out at -6 after Yuriko triggers and Shadow of Mortality drain. Meanwhile P2 Yuriko's Moon-Circuit Hacker ninjutsu hit P1, and the revealed top card, Shadow of Mortality, drained 15 from each opponent: I am at 18 and P3 at 18, and P2 is at 34. Shadow of Mortality is now in P2's hand (costs about 9 with their life total). P3 cast Crippling Fear on the stack. Choosing Ninja kills my Silas Renn and Rograkh and their Ornithopter, and keeps their Yuriko and Hacker. My only defence is Silas, a deathtouch blocker against their ninjas. I will counter Crippling Fear with Force of Negation (noncreature, free on their turn), pitching Valley Floodcaller, because I cannot pay 3 mana right now (Tower is tapped). This saves Silas and Rograkh, and I accept losing two cards for their one. Plan: keep Silas home as a blocker. Say to the table: nothing.
+[1157.9] P0 -> #37.1 [Cast Force of Negation]
+[1157.9] P0 HAND: Pact of Negation; Mox Amber; Hexing Squelcher; Valley Floodcaller
+[1158.9] P0: Select target noncreature spell -> ok
+[1159.8] P0: Force of Negation (37) /  - Counter target noncreature spell. If that spell is countered this way, exile it instead of putting it into its owner's graveyard. (I… -> #90 [Valley Floodcaller]
+[1159.9] P3 HAND: Entomb; Lotus Petal; Mindbreak Trap; Force of Will; Flooded Strand; Sakashima's Student
+[1165.6] P3 REASON: RogSi answered my Crippling Fear with Force of Negation (pitching Valley Floodcaller). Crippling Fear would kill five creatures: Rograkh, Silas Renn, P2's Yuriko, Moon-Circuit Hacker and Ornithopter. I have no mana left, but Vexing Bauble is gone, so a free Force of Will works. I pitch Sakashima's Student (the less important blue card; Trap stays for RogSi's Ad Nauseam or Necropotence, where its free alternative cost may apply). Net: my FoW plus Student for its FoN plus Floodcaller, and the Fear resolves for a five-creature wipe. Saying to the table: nothing.
+[1169.6] P2 -> pass
+[1170.6] P3 -> #336.1 [Cast Force of Will]
+[1170.8] P3 HAND: Entomb; Lotus Petal; Mindbreak Trap; Flooded Strand; Sakashima's Student
+[1173.1] P3: Select target spell -> ok
+[1174.2] P3: Pay 1 life? -> ok [Yes]
+[1175.2] P3: Force of Will (336) /  - Counter target spell. (You may pay 1 life and exile a blue card from your hand rather than pay this spell's mana cost.)  / Exile 1 card… -> #372 [Sakashima's Student]
+[1175.2] P0 HAND: Pact of Negation; Mox Amber; Hexing Squelcher
+[1179.1] P0 -> pass
+[1183.9] P2 REASON: P3 FoW'd P0's Force of Negation so Crippling Fear (-3/-3 to non-chosen type) would resolve and kill Yuriko, Hacker, Ornithopter. Counter FoW with free Fierce Guardianship (commander Yuriko in play) to protect my board. Silent.
+[1184.2] P2 -> #228.1 [Cast Fierce Guardianship]
+[1184.3] P2 HAND: Submerge; Grafdigger's Cage; Yuriko, Hope from the Shadows; Mockingbird; Shadow of Mortality; Sakashima's Student
+[1185.8] P2: Select target noncreature spell -> ok
+[1185.8] P3 HAND: Entomb; Lotus Petal; Mindbreak Trap; Flooded Strand
+[1189.5] P3 REASON: P2 answered my Force of Will with Fierce Guardianship (free, since it controls a commander), so Force of Negation will resolve and counter my Crippling Fear. I have no mana and Mindbreak Trap's free cost needs three opponent spells this turn; there are only two (FoN and FG). Nothing more to do. Lesson: free counters from both opponents on my turn; I should have anticipated that P2 had Guardianship. Nothing to say to the table.
+[1189.7] P3 -> resolve
+[1191.5] P0 -> pass
+[1194.3] P0 -> pass
+[1196.0] P2 -> pass
+[1199.2] P3 -> #350.0 [Cast Lotus Petal] yield
+[1200.9] P0 -> pass
+[1202.5] P2 -> pass
+[1206.0] P2 -> pass
+[1206.1] P0 HAND: Pact of Negation; Mox Amber; Hexing Squelcher; Cabal Ritual
+[1216.7] P0 REASON: Turn 5 (mine). Mana: Underground Sea, Watery Grave, Phyrexian Tower (3 total); Mox Amber will make U or B while Silas Renn is on the battlefield; Cabal Ritual gives BBB for {1}{B}. No land in hand, so no land drop. Win this turn: no, my hand has nothing to cast: Pact, Amber, Squelcher (needs red), Cabal Ritual. Line: cast Mox Amber now (no Bauble on the battlefield, so it resolves) and keep Silas home. Silas attacking would tap him through their turns, so their Yuriko and Hacker ninja attacks would then connect and drain me. Hold Cabal Ritual as instant-speed BBB, which matters for Necropotence or Ad Nauseam if I draw them. Opponents: P2 is at 34 with Yuriko, Hacker, Ornithopter, and Shadow of Mortality in hand (about 9 mana, so not soon). P3 is at 17 with Lotus Petal and 3 cards. Since the hand is weak, I will pass without a counter. Say nothing to the table.
+[1216.8] P0 -> #58.0 [Cast Mox Amber] ok
+[1219.1] P2 -> pass
+[1219.1] P3 HAND: Entomb; Mindbreak Trap; Flooded Strand
+[1220.4] P3 -> yield
+[1220.5] P0 HAND: Pact of Negation; Hexing Squelcher; Cabal Ritual
+[1223.1] P0 -> pass
+[1224.1] P0: Select creatures to attack P2 Yuriko or select player/card you wish to attack. -> ok [finish declaring attackers]
+[1225.3] P0 -> pass
+[1226.4] P0 -> pass
+[1229.8] P2 -> #301.0 [Cast Yuriko, Hope from the Shadows]
+[1231.5] P2: Yuriko, Hope from the Shadows - Creature 1 / 1 / Pay Mana Cost: {U} -> ok [pay automatically using [Gemstone Caverns#237]]
+[1233.2] P3 -> resolve
+[1235.1] P0 -> pass
+[1235.1] P2 HAND: Submerge; Grafdigger's Cage; Mockingbird; Shadow of Mortality; Sakashima's Student
+[1236.6] P2: P2 Yuriko activated Yuriko, Hope from the Shadows - Choose a mode -> 1 [Yuriko, Hope from the Shadows: Surveil 2. (Look at the top two cards of your lib…]
+[1237.7] P0 -> pass
+[1238.8] P3 -> yield
+[1253.3] P2: Select cards to be put into the graveyard [Cards to put in the graveyard] -> none
+[1255.0] P2: Arrange cards to be put on top of your library [first in your list = Top of Library] -> 0,1 [Flare of Denial #229; Force of Despair #233]
+[1255.9] P0 -> pass
+[1256.1] P2 HAND: Submerge; Grafdigger's Cage; Mockingbird; Shadow of Mortality; Sakashima's Student; Flare of Denial
+[1269.5] P2 REASON: Mana: U,U/B,any = 3, no land in hand. P3 at 17 with no creatures, P0 18. Attack P3 with Yuriko, Hacker, Hope-Yuriko, Ornithopter (all unblockable effectively). Then ninjutsu Sakashima's Student (1U) returning Ornithopter for a 4th Ninja trigger; first reveal is known Force of Despair (4). Flare of Denial available via sacrificing a blue creature. Silent.
+[1269.7] P2 -> pass
+[1271.6] P2: Select creatures to attack P3 Yuriko or select player/card you wish to attack. -> #302 [Yuriko, the Tiger's Shadow] #257 [Moon-Circuit Hacker] #265 [Ornithopter] #301 [Yuriko, Hope from the Shadows] ok
+[1276.6] P3 REASON: P2 is attacking me with four creatures: Yuriko (ninja), Moon-Circuit Hacker (ninja), Ornithopter and Yuriko Hope (ninja). I have no blockers and only Lotus Petal (1 mana), so I cannot stop Trap (needs three opponent spells this turn, and P2 has cast none on its turn). Three ninja hits will trigger reveal-and-drain, and P2 surveilled 2 cards to the top just before, so it may be drawing Shadow of Mortality. Nothing to do. Saying nothing.
+[1276.7] P3 -> yield
+[1278.9] P2 -> #271.0 [Activate Sakashima's Student]
+[1280.5] P2: Sakashima's Student (271) - Ninjutsu {1}{U} ({1}{U}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped … -> ok [pay automatically using [Island#246, Underground Sea#295]] #265 [Ornithopter]
+[1282.5] P3 -> yield
+[1285.4] P0 -> pass
+[1285.4] P2 HAND: Submerge; Grafdigger's Cage; Mockingbird; Shadow of Mortality; Sakashima's Student; Flare of Denial; Ornithopter
+[1287.1] P2: Apply replacement effect of Sakashima's Student? / You may have Sakashima's Student enter as a copy of any creature on the battlefield, except it's a Ninja in a… -> ok [Yes]
+[1290.5] P2: Sakashima's Student (271) /  - You may have Sakashima's Student enter as a copy of any creature on the battlefield, except it's a Ninja in addition to its other… -> #257 [Moon-Circuit Hacker]
+[1290.5] P2 HAND: Submerge; Grafdigger's Cage; Mockingbird; Shadow of Mortality; Flare of Denial; Ornithopter
+[1292.5] P2: Select order for simultaneous abilities [first in your list = Resolve first] -> 0,1,3,4,2,5 [Yuriko, the Tiger's Shadow: Whenever a Ninja you control deals combat damage to …; Yuriko, the Tiger's Shadow: Whenever a Ninja you control deals combat damage to …; Yuriko, the Tiger's Shadow: Whenever a Ninja you control deals combat damage to …; Yuriko, the Tiger's Shadow: Whenever a Ninja you control deals combat damage to …; Moon-Circuit Hacker: Whenever Moon-Circuit Hacker deals combat damage to a playe…; Moon-Circuit Hacker: Whenever Moon-Circuit Hacker deals combat damage to a playe…]
+[1294.3] P3 -> resolve
+[1296.1] P0 -> pass
+[1297.4] P0 -> pass
+[1298.5] P0 -> pass
+[1298.6] P2 HAND: Submerge; Grafdigger's Cage; Mockingbird; Shadow of Mortality; Flare of Denial; Ornithopter; Force of Despair; Watery Grave; Street Wraith
+[1301.7] P2 -> pass
+[1303.6] P0 -> pass
+[1303.6] P2 HAND: Submerge; Grafdigger's Cage; Mockingbird; Shadow of Mortality; Flare of Denial; Ornithopter; Force of Despair; Watery Grave; Street Wraith; Silver-Fur Master
+[1308.4] P2 -> pass
+[1320.7] P0 -> pass
+[1322.0] P2: Draw 1 Card(s)? -> ok [Yes]
+[1322.0] P2 HAND: Submerge; Grafdigger's Cage; Mockingbird; Shadow of Mortality; Flare of Denial; Ornithopter; Force of Despair; Watery Grave; Street Wraith; Silver-Fur Master; Snow-Covered Swamp
+[1324.6] P2: Moon-Circuit Hacker (257) / Discard 1 card(s) -> #288 [Submerge]
+[1324.6] P2 HAND: Grafdigger's Cage; Mockingbird; Shadow of Mortality; Flare of Denial; Ornithopter; Force of Despair; Watery Grave; Street Wraith; Silver-Fur Master; Snow-Covered Swamp
+[1326.3] P2 -> pass
+[1327.5] P0 -> pass
+[1330.0] P2: Draw 1 Card(s)? -> ok [Yes]
+[1330.1] P2 HAND: Grafdigger's Cage; Mockingbird; Shadow of Mortality; Flare of Denial; Ornithopter; Force of Despair; Watery Grave; Street Wraith; Silver-Fur Master; Snow-Covered Swamp; Fblthp, Impossibly Lost
+[1338.0] P2 -> #298.0 [Play land Watery Grave]
+[1339.2] P2: Do you want to pay 2 life? -> ok [Yes]
+[1339.3] P2 HAND: Grafdigger's Cage; Mockingbird; Shadow of Mortality; Flare of Denial; Ornithopter; Force of Despair; Street Wraith; Silver-Fur Master; Snow-Covered Swamp; Fblthp, Impossibly Lost
+[1341.5] P2 -> #278.0 [Cast Silver-Fur Master]
+[1343.1] P2: Silver-Fur Master - Creature 2 / 2 / Pay Mana Cost: {U}{B} -> ok [pay automatically using [Watery Grave#298, Gemstone Caverns#237]]
+[1350.4] P3 REASON: I am at 1 life after P2's four ninja hits and their reveal-drain triggers. RogSi is at 8 (the drain also hit it). P2 is at 32 with Yuriko, two Moon-Circuit Hackers, Yuriko Hope and now Silver-Fur Master on the stack. I have no blockers, one floating mana (Lotus Petal), Entomb, Mindbreak Trap (needs 4 mana or three opponent spells this turn), and Flooded Strand, which I cannot play (its 1 life would kill me). Any attack next turn likely kills me. I will keep playing for any out: Underground River must be tapped for colorless only, to avoid 1-damage taps. Nothing to say to the table. Passing.
+[1350.6] P3 -> resolve
+[1368.3] P0 REASON: Opponents: P1 is out at -6 after going off with Necropotence on its turn 4. P2 (Yuriko, at 32) is now the main threat: its ninjas hit P3 and me for big drains, and it holds about 9 cards. I am at 8, P3 at 1 with no creatures. Silver-Fur Master (a Ninja that pumps the other ninjas) is on the stack. Plan: Pact of Negation on it, free now. The cost: next upkeep I must pay {3}{U}{U}. My sources are Sea, Watery Grave, Tower and Mox Amber (with Silas), plus Cabal Ritual for BBB, which makes exactly 5 mana (UU from the Sea and Grave, the rest from BBB). If P2 counters the Ritual I lose, but I am losing anyway if their ninjas connect next turn. The gain: P2 cannot put Silver-Fur in, and on my turn Silas can attack P3 (1 life) without an untapped P2 blocker, because P2's attackers stay tapped until their untap. Say nothing to the table.
+[1368.5] P0 -> #66.0 [Cast Pact of Negation]
+[1368.6] P0 HAND: Hexing Squelcher; Cabal Ritual
+[1370.2] P0: Select target spell -> ok
+[1370.3] P2 HAND: Grafdigger's Cage; Mockingbird; Shadow of Mortality; Flare of Denial; Ornithopter; Force of Despair; Street Wraith; Snow-Covered Swamp; Fblthp, Impossibly Lost
+[1374.5] P2 REASON: P0 Pact of Negation on Silver-Fur Master: low-value target for them; they must pay 3UU next upkeep with 4 mana sources, may fail. Let it be.
+[1376.4] P2 -> pass
+[1377.5] P3 -> resolve
+[1379.5] P2 -> #265.0 [Cast Ornithopter]
+[1384.1] P3 -> resolve
+[1386.0] P0 -> pass
+[1386.0] P2 HAND: Grafdigger's Cage; Mockingbird; Shadow of Mortality; Flare of Denial; Force of Despair; Street Wraith; Snow-Covered Swamp; Fblthp, Impossibly Lost
+[1389.2] P2 -> #287.1 [Activate Street Wraith]
+[1390.7] P2: Pay 2 life? -> ok [Yes]
+[1391.9] P3 -> yield
+[1393.6] P0 -> pass
+[1395.1] P0 -> pass
+[1395.1] P2 HAND: Grafdigger's Cage; Mockingbird; Shadow of Mortality; Flare of Denial; Force of Despair; Snow-Covered Swamp; Fblthp, Impossibly Lost; Disrupting Shoal
+[1397.3] P2: Cleanup Phase / Select 1 card(s) to discard to bring your hand down to the maximum of 7 cards. -> #238 [Grafdigger's Cage]
+[1398.5] P3 -> pass
+[1398.6] P3 HAND: Entomb; Mindbreak Trap; Flooded Strand; Misty Rainforest
+[1407.0] P3 REASON: My turn 5, at 1 life. Drew Misty Rainforest. Neither fetch can be cracked (each costs 1 life, which would kill me), and Underground River must give colorless only. P2 has Yuriko 1/3, two Moon-Circuit Hackers (2/1), Yuriko Hope (1/1) and Ornithopter (0/2), so any unblocked attacker kills me. My only play is to cast my own Yuriko from the command zone (1UB, paid with Island, Swamp and River colorless) as a blocker, keeping Morphic Pool and Lotus Petal. Win line: none. Stop: nothing realistic. If P2 attacks with everything I am dead; I will block to delay. Nothing to say at the table.
+[1407.3] P3 -> #356.0 [Play land Misty Rainforest] #403.0 [Yuriko, the Tiger's Shadow] #347.m0 [Island] #390.m0 [Swamp] #395.m0 [Underground River]
+[1409.2] P0 -> pass
+[1409.2] P2 HAND: Mockingbird; Shadow of Mortality; Flare of Denial; Force of Despair; Snow-Covered Swamp; Fblthp, Impossibly Lost; Disrupting Shoal
+[1416.2] P2 -> pass
+[1416.3] P3 HAND: Entomb; Mindbreak Trap; Flooded Strand
+[1417.5] P3 -> yield
+[1419.7] P0 -> pass
+[1423.5] P2 -> pass
+[1427.8] P0 -> #13.0 [Cast Cabal Ritual] #68.m0 [Phyrexian Tower] #58.m0 [Mox Amber] ok hold
+[1427.9] P0 !! This decision needs numbers, not 'ok'. Your hold still counts.
+[1427.9] P0 HAND: Hexing Squelcher
+[1429.4] P0: Select Mana to Produce -> 1 [BLACK]
+[1430.7] P0 -> pass
+[1437.5] P2 REASON: P0 cast Cabal Ritual in upkeep with Pact trigger on stack to fund 3UU. Counter ritual (MV2) with free Disrupting Shoal X=2 exiling Fblthp -> P0 cannot pay Pact and loses. Free spells hold Flare as backup. Silent.
+[1437.8] P2 -> #220.1 [Cast Disrupting Shoal]
+[1437.9] P2 HAND: Mockingbird; Shadow of Mortality; Flare of Denial; Force of Despair; Snow-Covered Swamp; Fblthp, Impossibly Lost
+[1439.6] P2: Choose X for Disrupting Shoal -> 2
+[1441.2] P2: Select target spell -> ok
+[1443.1] P2: Disrupting Shoal (220) /  -  (You may exile a blue card with mana value X from your hand rather than pay this spell's mana cost.)  Counter target spell if its m… -> #226 [Fblthp, Impossibly Lost]
+[1450.5] TALK P2 has answered P0's Cabal Ritual with Disrupting Shoal. This opens a conversation (P0's turn 6, Upkeep step, Disrupting Shoal on the stack).
+[1450.5] TALK P0 RogSi: "I cannot pay the Pact upkeep cost now, so the Shoal leaves me out. I propose a draw to everyone still in the game. P2 and P3, this is the only way to keep points for both of you from a game that P2 is winning anyway."
+[1450.5] TALK P0 PROPOSES A DRAW. It needs a yes from every player in the match, those knocked out included: P1, P2, P3.
+[1450.5] P1 HAND: empty
+[1450.5] P2 HAND: Mockingbird; Shadow of Mortality; Flare of Denial; Force of Despair; Snow-Covered Swamp
+[1452.9] P3 REASON: RogSi proposes a draw. I am at 1 life against P2 at 30 with a board of five creatures, and RogSi is at 8. My realistic chance of winning is near zero, and a draw gives me 1 point while a loss gives 0. I agree. Saying agree to the table with a short reason.
+[1455.8] P1 REASON: I am out (0 points otherwise). Draw gives me 1 point, so agree to P0's draw proposal.
+[1456.2] TALK P2 Yuriko: "No draw."
+[1456.2] TALK P2 REFUSES P0's proposal of a draw.
+[1456.2] TALK P3 Yuriko: "I am at 1 life against a wide board, so I agree to the draw."
+[1456.2] TALK P3 AGREES to P0's proposal of a draw.
+[1456.2] TALK P1 AGREES to P0's proposal of a draw.
+[1456.2] TALK NO DEAL: P0's proposal of a draw fails, because P2 did not agree. The game goes on.
+[1458.4] TALK P0 RogSi: "Please take back Disrupting Shoal. A counter on Cabal Ritual leaves me with no way to pay the Pact upkeep, which ends the game for me and leaves the table with only two players."
+[1458.4] TALK P0 ASKS P2 TO TAKE BACK Disrupting Shoal. Only P2 decides.
+[1460.3] TALK P2 Yuriko: "No."
+[1460.3] TALK P2 REFUSES P0's request that P2 take back Disrupting Shoal.
+[1460.3] TALK NO DEAL: P0's request that P2 take back Disrupting Shoal fails, because P2 did not agree. The game goes on.
+[1461.9] TALK The conversation ends (nobody has more to say). The game goes on.
+[1463.3] P3 -> resolve
+[1465.1] P2 -> pass
+[1466.6] P0: Pact of Negation (66) / Pact of Negation (66) -  / Pay Mana Cost: {3}{U}{U} -> cancel [do not pay]
+[1469.2] P2 -> pass
+[1471.7] P3 REASON: RogSi is out: it could not pay its Pact of Negation upkeep cost, because P2's Disrupting Shoal countered its Cabal Ritual. It is now P2 against me at 1 life, with P2 at 30 and a board of five creatures. My only blocker is my own Yuriko (1/3). Nothing to do but keep playing. Nothing to say to the table.
+[1471.8] P3 -> yield
+[1474.3] P2 -> pass
+[1474.4] P2 HAND: Mockingbird; Shadow of Mortality; Flare of Denial; Force of Despair; Snow-Covered Swamp; Entomb
+[1475.8] P2 -> #282.0 [Play land Snow-Covered Swamp] pass
+[1475.8] P2 !! Your sequence's pass was not used: the stack is already empty, so passing would have moved to the next step. Send pass alone if you want that.
+[1475.8] P2 HAND: Mockingbird; Shadow of Mortality; Flare of Denial; Force of Despair; Entomb
+[1477.1] P2 -> pass
+[1478.4] P2: Select creatures to attack P3 Yuriko or select player/card you wish to attack. -> #302 [Yuriko, the Tiger's Shadow] #257 [Moon-Circuit Hacker] #301 [Yuriko, Hope from the Shadows] #271 [Moon-Circuit Hacker] #265 [Ornithopter] ok
+[1480.1] P3 -> pass
+[1481.5] P3: Select creatures to block Yuriko, the Tiger's Shadow (302) or select another attacker to declare blockers for. -> #403 [Yuriko, the Tiger's Shadow] #302 [Yuriko, the Tiger's Shadow] ok
+[1484.9] P2 -> pass
+[1485.0] GAME OVER Winner: P2 Yuriko Turn 6.
+P0 RogSi has lost due to effect of spell 'Pact of Negation'
+P1 BlueFarm has lost because life total reached 0
+P2 Yuriko has won because all opponents have lost
+P3 Yuriko has lost because life total reached 0
+OUTCOME P0 RogSi: loss
+OUTCOME P1 BlueFarm: loss
+OUTCOME P2 Yuriko: win
+OUTCOME P3 Yuriko: loss
+
+P0 RogSi: decisions 91, tokens executed 106, timeouts 0
+P1 BlueFarm: decisions 54, tokens executed 152, timeouts 0
+P2 Yuriko: decisions 89, tokens executed 106, timeouts 0
+P3 Yuriko: decisions 65, tokens executed 75, timeouts 0
+

@@ -1,0 +1,52 @@
+{
+  "seats": [
+    {
+      "seat": "P0",
+      "id": "pilot-11",
+      "deck": "rog-thras",
+      "pilot_label": "Gemini Helium medium",
+      "kind": "agy",
+      "model": "gemini-helium-medium",
+      "duration_s": 2543.1,
+      "input_tokens": 15734952,
+      "cached_tokens": 15273565,
+      "output_tokens": 49283
+    },
+    {
+      "seat": "P1",
+      "id": "pilot-04",
+      "deck": "winota",
+      "pilot_label": "Gemini Helium medium",
+      "kind": "agy",
+      "model": "gemini-helium-medium",
+      "duration_s": 2539.6,
+      "input_tokens": 2843802,
+      "cached_tokens": 2659221,
+      "output_tokens": 17830
+    },
+    {
+      "seat": "P2",
+      "id": "pilot-06",
+      "deck": "kinnan",
+      "pilot_label": "Haiku medium",
+      "kind": "claude",
+      "model": "haiku",
+      "duration_s": 2531.3,
+      "input_tokens": 55569395,
+      "cached_tokens": 55115591,
+      "output_tokens": 86281
+    },
+    {
+      "seat": "P3",
+      "id": "pilot-07",
+      "deck": "kinnan",
+      "pilot_label": "Haiku medium",
+      "kind": "claude",
+      "model": "haiku",
+      "duration_s": 2533.8,
+      "input_tokens": 6873465,
+      "cached_tokens": 6723249,
+      "output_tokens": 55094
+    }
+  ]
+}

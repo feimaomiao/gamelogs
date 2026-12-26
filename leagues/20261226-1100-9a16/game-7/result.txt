@@ -1,0 +1,14 @@
+Winner: P1 Winota Turn 13.
+P0 Kinnan has lost because life total reached 0
+P1 Winota has won because all opponents have lost
+P2 Tayam has lost because life total reached 0
+P3 RogSi has lost because life total reached 0
+OUTCOME P0 Kinnan: loss
+OUTCOME P1 Winota: win
+OUTCOME P2 Tayam: loss
+OUTCOME P3 RogSi: loss
+
+P0 Kinnan: decisions 77, tokens executed 91, timeouts 0
+P1 Winota: decisions 237, tokens executed 316, timeouts 0
+P2 Tayam: decisions 120, tokens executed 168, timeouts 0
+P3 RogSi: decisions 124, tokens executed 171, timeouts 0

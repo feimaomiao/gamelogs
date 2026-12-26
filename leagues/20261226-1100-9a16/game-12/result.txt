@@ -1,0 +1,14 @@
+Winner: P2 RogThras Turn 7.
+P0 BlueFarm has lost because life total reached 0
+P1 RogSi has lost because life total reached 0
+P2 RogThras has won because all opponents have lost
+P3 Kinnan has lost because life total reached 0
+OUTCOME P0 BlueFarm: loss
+OUTCOME P1 RogSi: loss
+OUTCOME P2 RogThras: win
+OUTCOME P3 Kinnan: loss
+
+P0 BlueFarm: decisions 85, tokens executed 117, timeouts 0
+P1 RogSi: decisions 134, tokens executed 151, timeouts 0
+P2 RogThras: decisions 221, tokens executed 410, timeouts 0
+P3 Kinnan: decisions 59, tokens executed 71, timeouts 0

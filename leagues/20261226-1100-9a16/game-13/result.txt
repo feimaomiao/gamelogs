@@ -1,0 +1,14 @@
+Winner: P2 Tayam Turn 6.
+P0 RogSi has lost because life total reached 0
+P1 BlueFarm has lost because life total reached 0
+P2 Tayam has won because all opponents have lost
+P3 Winota has lost because life total reached 0
+OUTCOME P0 RogSi: loss
+OUTCOME P1 BlueFarm: loss
+OUTCOME P2 Tayam: win
+OUTCOME P3 Winota: loss
+
+P0 RogSi: decisions 58, tokens executed 74, timeouts 0
+P1 BlueFarm: decisions 49, tokens executed 66, timeouts 0
+P2 Tayam: decisions 108, tokens executed 1959, timeouts 0
+P3 Winota: decisions 28, tokens executed 48, timeouts 0

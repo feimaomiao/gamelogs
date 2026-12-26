@@ -1,0 +1,23 @@
+game,p0_pilot,p0_model,p1_pilot,p1_model,p2_pilot,p2_model,p3_pilot,p3_model,result,turn,seed
+1,pilot-08/rog-si,Haiku medium,pilot-01/blue-farm,Fable medium,pilot-13/yuriko,Sonnet medium,pilot-10/yuriko,Haiku medium,P2 Yuriko,6,263856054600300266
+0,pilot-11/rog-thras,Gemini Helium medium,pilot-04/winota,Gemini Helium medium,pilot-06/kinnan,Haiku medium,pilot-07/kinnan,Haiku medium,P0 RogThras,8,359745739777341107
+3,pilot-02/sisay,Opus medium,pilot-15/blue-farm,Haiku medium,pilot-09/rog-thras,Sonnet medium,pilot-03/winota,Haiku medium,P2 RogThras,6,219597818662260996
+2,pilot-12/tayam,Opus medium,pilot-05/tayam,Haiku medium,pilot-16/sisay,Haiku medium,pilot-14/rog-si,Haiku medium,draw,4,857172825918904938
+6,pilot-14/rog-si,Haiku medium,pilot-10/yuriko,Haiku medium,pilot-11/rog-thras,Gemini Helium medium,pilot-15/blue-farm,Haiku medium,P1 Yuriko,3,36663925413055343
+4,pilot-13/yuriko,Sonnet medium,pilot-12/tayam,Opus medium,pilot-07/kinnan,Haiku medium,pilot-09/rog-thras,Sonnet medium,P2 Kinnan,6,841859066474079094
+7,pilot-06/kinnan,Haiku medium,pilot-03/winota,Haiku medium,pilot-05/tayam,Haiku medium,pilot-08/rog-si,Haiku medium,P1 Winota,13,101591523183895015
+5,pilot-16/sisay,Haiku medium,pilot-02/sisay,Opus medium,pilot-04/winota,Gemini Helium medium,pilot-01/blue-farm,Fable medium,P2 Winota,12,527724705369462116
+10,pilot-15/blue-farm,Haiku medium,pilot-06/kinnan,Haiku medium,pilot-13/yuriko,Sonnet medium,pilot-16/sisay,Haiku medium,P2 Yuriko,9,987453790244118803
+11,pilot-12/tayam,Opus medium,pilot-11/rog-thras,Gemini Helium medium,pilot-01/blue-farm,Fable medium,pilot-03/winota,Haiku medium,P0 Tayam,10,413749930630432970
+8,pilot-07/kinnan,Haiku medium,pilot-08/rog-si,Haiku medium,pilot-14/rog-si,Haiku medium,pilot-02/sisay,Opus medium,P3 Sisay,5,327081174035719877
+9,pilot-04/winota,Gemini Helium medium,pilot-09/rog-thras,Sonnet medium,pilot-10/yuriko,Haiku medium,pilot-05/tayam,Haiku medium,P3 Tayam,16,505055167097667457
+15,pilot-05/tayam,Haiku medium,pilot-13/yuriko,Sonnet medium,pilot-11/rog-thras,Gemini Helium medium,pilot-02/sisay,Opus medium,P1 Yuriko,5,958009185219553725
+14,pilot-10/yuriko,Haiku medium,pilot-16/sisay,Haiku medium,pilot-03/winota,Haiku medium,pilot-07/kinnan,Haiku medium,P0 Yuriko,8,658499705419204274
+13,pilot-08/rog-si,Haiku medium,pilot-15/blue-farm,Haiku medium,pilot-12/tayam,Opus medium,pilot-04/winota,Gemini Helium medium,P2 Tayam,6,357131298832396390
+12,pilot-01/blue-farm,Fable medium,pilot-14/rog-si,Haiku medium,pilot-09/rog-thras,Sonnet medium,pilot-06/kinnan,Haiku medium,P2 RogThras,7,408601965899664348
+19,pilot-03/winota,Haiku medium,pilot-14/rog-si,Haiku medium,pilot-04/winota,Gemini Helium medium,pilot-13/yuriko,Sonnet medium,P0 Winota,6,627783228117577254
+16,pilot-01/blue-farm,Fable medium,pilot-07/kinnan,Haiku medium,pilot-15/blue-farm,Haiku medium,pilot-05/tayam,Haiku medium,P0 BlueFarm,6,854143021296170364
+17,pilot-09/rog-thras,Sonnet medium,pilot-16/sisay,Haiku medium,pilot-08/rog-si,Haiku medium,pilot-11/rog-thras,Gemini Helium medium,P3 RogThras,5,503100547733135820
+18,pilot-10/yuriko,Haiku medium,pilot-06/kinnan,Haiku medium,pilot-02/sisay,Opus medium,pilot-12/tayam,Opus medium,P2 Sisay,7,385603806545504892
+20,pilot-13/yuriko,Sonnet medium,pilot-12/tayam,Opus medium,pilot-09/rog-thras,Sonnet medium,pilot-10/yuriko,Haiku medium,aborted,6,176144333301022551
+41,pilot-13/yuriko,Sonnet medium,pilot-12/tayam,Opus medium,pilot-09/rog-thras,Sonnet medium,pilot-10/yuriko,Haiku medium,P0 Yuriko,6,311939882394285669

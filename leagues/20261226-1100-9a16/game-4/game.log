@@ -1,0 +1,490 @@
+MULLIGAN: P0 Yuriko has mulliganed down to 7 cards.
+MULLIGAN: P3 RogThras has mulliganed down to 7 cards.
+MULLIGAN: P0 Yuriko has mulliganed down to 6 cards.
+MULLIGAN: P3 RogThras has mulliganed down to 6 cards.
+MULLIGAN: P0 Yuriko has mulliganed down to 5 cards.
+MULLIGAN: P0 Yuriko has kept a hand of 5 cards
+MULLIGAN: P1 Tayam has kept a hand of 7 cards
+MULLIGAN: P2 Kinnan has kept a hand of 7 cards
+MULLIGAN: P3 RogThras has kept a hand of 6 cards
+TURN: Turn 1 (P0 Yuriko)
+PHASE: P0 Yuriko's Main phase, precombat
+EFFECT_REPLACED: Morphic Pool enters tapped unless you have two or more opponents.
+LAND: P0 Yuriko played Morphic Pool (56)
+LAND: P0 Yuriko picked {U}
+LAND: P0 Yuriko picked {U}
+LAND: P0 Yuriko picked {U}
+MANA: Morphic Pool (56) - {T}: Add {U} or {B}.
+STACK_ADD: P0 Yuriko cast Faerie Seer
+STACK_RESOLVE: Faerie Seer - Creature 1 / 1
+STACK_ADD: P0 Yuriko triggered Faerie Seer
+STACK_RESOLVE: P0 Yuriko scried 1 card(s) to the top of the library and 1 card(s) to the bottom of the library
+STACK_RESOLVE: When Faerie Seer enters, scry 2. [Zone Changer: Faerie Seer (23)]
+TURN: Turn 1 (P1 Tayam)
+PHASE: P1 Tayam's Main phase, precombat
+LAND: P1 Tayam played Bayou (111)
+MANA: Bayou (111) - {T}: Add {G}.
+STACK_ADD: P1 Tayam cast Birds of Paradise
+STACK_RESOLVE: Birds of Paradise - Creature 0 / 1
+TURN: Turn 1 (P2 Kinnan)
+PHASE: P2 Kinnan's Main phase, precombat
+LAND: P2 Kinnan played City of Brass (220)
+LAND: City of Brass (220) picked {G}
+LAND: City of Brass (220) picked {G}
+LAND: City of Brass (220) picked {G}
+MANA: City of Brass (220) - {T}: Add one mana of any color.
+STACK_ADD: P2 Kinnan cast Citanul Stalwart
+STACK_ADD: P2 Kinnan triggered City of Brass
+DAMAGE: City of Brass (220) deals 1 non-combat damage to P2 Kinnan.
+LIFE: Life: P2 Kinnan 40 > 39
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (220)]
+STACK_RESOLVE: Citanul Stalwart - Creature 1 / 1
+TURN: Turn 1 (P3 RogThras)
+PHASE: P3 RogThras' Main phase, precombat
+LAND: P3 RogThras played Deserted Temple (324)
+STACK_ADD: P3 RogThras cast Rograkh, Son of Rohgahh
+STACK_RESOLVE: Rograkh, Son of Rohgahh - Creature 0 / 1
+MANA: Gemstone Caverns (343) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+STACK_ADD: P3 RogThras cast Llanowar Elves
+STACK_RESOLVE: Llanowar Elves - Creature 1 / 1
+TURN: Turn 2 (P0 Yuriko)
+PHASE: P0 Yuriko's Main phase, precombat
+LAND: P0 Yuriko played Command Tower (8)
+PHASE: P0 Yuriko's Declare Attackers Step
+COMBAT: P0 Yuriko assigned Faerie Seer (23) to attack P3 RogThras.
+PHASE: P0 Yuriko's Declare Blockers Step
+COMBAT: P3 RogThras didn't block Faerie Seer (23).
+LAND: P0 Yuriko picked {U}
+LAND: P0 Yuriko picked {U}
+LAND: P0 Yuriko picked {U}
+MANA: Morphic Pool (56) - {T}: Add {U} or {B}.
+LAND: P0 Yuriko picked {B}
+LAND: P0 Yuriko picked {B}
+LAND: P0 Yuriko picked {B}
+MANA: Command Tower (8) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P0 Yuriko activated Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Yuriko, the Tiger's Shadow (100) - Put Yuriko, the Tiger's Shadow (100) onto the battlefield.
+PHASE: P0 Yuriko's Combat Damage Step
+DAMAGE: Yuriko, the Tiger's Shadow (100) deals 1 combat damage to P3 RogThras.
+LIFE: Life: P3 RogThras 40 > 39
+STACK_ADD: P0 Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, the Tiger's Shadow (100), Damaged: P3 RogThras, Amount: 1]
+TURN: Turn 2 (P1 Tayam)
+PHASE: P1 Tayam's Main phase, precombat
+LAND: P1 Tayam played Verdant Catacombs (193)
+LIFE: Life: P1 Tayam 40 > 39
+ZONE_CHANGE: Verdant Catacombs (193) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Tayam activated Verdant Catacombs
+STACK_RESOLVE: Verdant Catacombs (193) - P1 Tayam searches their library for a Swamp or Forest card, puts it onto the battlefield, then shuffles.
+MANA: Bayou (111) - {T}: Add {G}.
+MANA: Savannah (177) - {T}: Add {G}.
+LAND: Birds of Paradise (112) picked {W}
+LAND: Birds of Paradise (112) picked {W}
+LAND: Birds of Paradise (112) picked {W}
+MANA: Birds of Paradise (112) - {T}: Add one mana of any color.
+STACK_ADD: P1 Tayam cast Green Sun's Zenith
+STACK_RESOLVE: Green Sun's Zenith (149) - Search your library for a green creature card with mana value X or less, put it onto the battlefield, then shuffle. Shuffle into its owner's library. (X=2)
+MANA: Wall of Roots (194) - Put a -0/-1 counter on Wall of Roots: Add {G}. Activate only once each turn.
+TURN: Turn 2 (P2 Kinnan)
+PHASE: P2 Kinnan's Main phase, precombat
+LAND: P2 Kinnan played Island (251)
+LAND: City of Brass (220) picked {G}
+LAND: City of Brass (220) picked {G}
+LAND: City of Brass (220) picked {G}
+MANA: City of Brass (220) - {T}: Add one mana of any color.
+MANA: Island (251) - {T}: Add {U}.
+STACK_ADD: P2 Kinnan cast Kinnan, Bonder Prodigy
+STACK_ADD: P2 Kinnan triggered City of Brass
+DAMAGE: City of Brass (220) deals 1 non-combat damage to P2 Kinnan.
+LIFE: Life: P2 Kinnan 39 > 38
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (220)]
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+LAND: Citanul Stalwart (219) picked {G}
+LAND: Citanul Stalwart (219) picked {G}
+LAND: Citanul Stalwart (219) picked {G}
+MANA: Citanul Stalwart (219) - {T}, Tap an untapped artifact or creature you control: Add one mana of any color.
+STACK_ADD: P2 Kinnan cast Badgermole Cub
+STACK_RESOLVE: Badgermole Cub - Creature 2 / 2
+STACK_ADD: P2 Kinnan triggered Badgermole Cub targeting [Island (251)]
+STACK_RESOLVE: When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.) (Targeting: [[Island (251)]]) [Zone Changer: Badgermole Cub (206)]
+PHASE: P2 Kinnan's End step
+MANA: Wall of Roots (194) - Put a -0/-1 counter on Wall of Roots: Add {G}. Activate only once each turn.
+TURN: Turn 2 (P3 RogThras)
+PHASE: P3 RogThras' Main phase, precombat
+LAND: P3 RogThras played Boseiju, Who Endures (309)
+MANA: Gemstone Caverns (343) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+MANA: Boseiju, Who Endures (309) - {T}: Add {G}.
+MANA: Deserted Temple (324) - {T}: Add {C}.
+STACK_ADD: P3 RogThras cast Rhystic Study
+STACK_RESOLVE: Rhystic Study
+PHASE: P3 RogThras' End step
+MANA: Wall of Roots (194) - Put a -0/-1 counter on Wall of Roots: Add {G}. Activate only once each turn.
+TURN: Turn 3 (P0 Yuriko)
+PHASE: P0 Yuriko's Main phase, precombat
+LAND: P0 Yuriko played Snow-Covered Island (79)
+MANA: Snow-Covered Island (79) - {T}: Add {U}.
+STACK_ADD: P0 Yuriko cast Faerie Seer
+STACK_ADD: P3 RogThras triggered Rhystic Study
+LAND: P0 Yuriko picked {B}
+LAND: P0 Yuriko picked {B}
+LAND: P0 Yuriko picked {B}
+MANA: Morphic Pool (56) - {T}: Add {U} or {B}.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Faerie Seer (23), Activator: P0 Yuriko, SpellAbility: Faerie Seer - Creature 1 / 1]
+STACK_RESOLVE: Faerie Seer - Creature 1 / 1
+STACK_ADD: P0 Yuriko triggered Faerie Seer
+STACK_RESOLVE: P0 Yuriko scried 2 card(s) to the top of the library
+STACK_RESOLVE: When Faerie Seer enters, scry 2. [Zone Changer: Faerie Seer (23)]
+LAND: P0 Yuriko picked {B}
+LAND: P0 Yuriko picked {B}
+LAND: P0 Yuriko picked {B}
+MANA: Command Tower (8) - {T}: Add one mana of any color in your commander's color identity.
+STACK_ADD: P0 Yuriko cast Faerie Dreamthief
+STACK_ADD: P3 RogThras triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Faerie Dreamthief (22), Activator: P0 Yuriko, SpellAbility: Faerie Dreamthief - Creature 1 / 1]
+STACK_RESOLVE: Faerie Dreamthief - Creature 1 / 1
+STACK_ADD: P0 Yuriko triggered Faerie Dreamthief
+STACK_RESOLVE: P0 Yuriko surveiled 1 card(s) to the top of the library
+STACK_RESOLVE: When Faerie Dreamthief enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.) [Zone Changer: Faerie Dreamthief (22)]
+PHASE: P0 Yuriko's End step
+MANA: Wall of Roots (194) - Put a -0/-1 counter on Wall of Roots: Add {G}. Activate only once each turn.
+TURN: Turn 3 (P1 Tayam)
+TURN: Turn 3 (P2 Kinnan)
+PHASE: P2 Kinnan's Main phase, precombat
+LAND: P2 Kinnan played Gaea's Cradle (242)
+LAND: City of Brass (220) picked {U}
+LAND: City of Brass (220) picked {U}
+LAND: City of Brass (220) picked {U}
+MANA: City of Brass (220) - {T}: Add one mana of any color.
+MANA: Island (251) - {T}: Add {U}.
+MANA: Gaea's Cradle (242) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 Kinnan activated Kinnan, Bonder Prodigy
+STACK_ADD: P2 Kinnan triggered City of Brass
+DAMAGE: City of Brass (220) deals 1 non-combat damage to P2 Kinnan.
+LIFE: Life: P2 Kinnan 38 > 37
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (220)]
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - P2 Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_ADD: P2 Kinnan triggered Woodland Bellower
+STACK_RESOLVE: When Woodland Bellower enters, you may search your library for a nonlegendary green creature card with mana value 3 or less, put it onto the battlefield, then shuffle. [Zone Changer: Woodland Bellower (299)]
+LAND: Badgermole Cub (206) picked {U}
+LAND: Badgermole Cub (206) picked {U}
+LAND: Badgermole Cub (206) picked {U}
+MANA: Badgermole Cub (206) - {T}: Add one mana of any color.
+LAND: Kinnan, Bonder Prodigy (302) picked {G}
+LAND: Kinnan, Bonder Prodigy (302) picked {G}
+LAND: Kinnan, Bonder Prodigy (302) picked {G}
+MANA: Kinnan, Bonder Prodigy (302) - {T}: Add one mana of any color.
+LAND: Citanul Stalwart (219) picked {G}
+LAND: Citanul Stalwart (219) picked {G}
+LAND: Citanul Stalwart (219) picked {G}
+MANA: Citanul Stalwart (219) - {T}, Tap an untapped artifact or creature you control: Add one mana of any color.
+STACK_ADD: P2 Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - P2 Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+TURN: Turn 3 (P3 RogThras)
+PHASE: P3 RogThras' Main phase, precombat
+STACK_ADD: P3 RogThras cast Mox Amber
+STACK_RESOLVE: Mox Amber
+MANA: Gemstone Caverns (343) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+MANA: Boseiju, Who Endures (309) - {T}: Add {G}.
+STACK_ADD: P3 RogThras cast Thrasios, Triton Hero
+STACK_RESOLVE: Thrasios, Triton Hero - Creature 1 / 3
+MANA: Mox Amber (362) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+MANA: Deserted Temple (324) - {T}: Add {C}.
+MANA: Llanowar Elves (350) - {T}: Add {G}.
+STACK_ADD: P3 RogThras cast Relic of Legends
+STACK_RESOLVE: Relic of Legends
+TURN: Turn 4 (P0 Yuriko)
+PHASE: P0 Yuriko's Main phase, precombat
+LAND: P0 Yuriko played Prismatic Vista (66)
+TURN: Turn 4 (P1 Tayam)
+PHASE: P1 Tayam's Main phase, precombat
+LAND: P1 Tayam played Marsh Flats (158)
+LIFE: Life: P1 Tayam 39 > 38
+ZONE_CHANGE: Marsh Flats (158) was put into Graveyard from Battlefield.
+STACK_ADD: P1 Tayam activated Marsh Flats
+STACK_RESOLVE: Marsh Flats (158) - P1 Tayam searches their library for a Plains or Swamp card, puts it onto the battlefield, then shuffles.
+MANA: Bayou (111) - {T}: Add {G}.
+MANA: Savannah (177) - {T}: Add {W}.
+MANA: Scrubland (179) - {T}: Add {B}.
+LAND: Birds of Paradise (112) picked {G}
+LAND: Birds of Paradise (112) picked {G}
+LAND: Birds of Paradise (112) picked {G}
+MANA: Birds of Paradise (112) - {T}: Add one mana of any color.
+STACK_ADD: P1 Tayam cast Tayam, Luminous Enigma
+STACK_ADD: P3 RogThras triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Tayam, Luminous Enigma (201), Activator: P1 Tayam, SpellAbility: Tayam, Luminous Enigma - Creature 3 / 3]
+STACK_RESOLVE: Tayam, Luminous Enigma - Creature 3 / 3
+TURN: Turn 4 (P2 Kinnan)
+PHASE: P2 Kinnan's Main phase, precombat
+LAND: P2 Kinnan played Gemstone Caverns (243)
+MANA: Gaea's Cradle (242) - {T}: Add {G} for each creature you control.
+MANA: Circle of Dreams Druid (218) - {T}: Add {G} for each creature you control.
+LAND: Woodland Bellower (299) picked {U}
+LAND: Woodland Bellower (299) picked {U}
+LAND: Woodland Bellower (299) picked {U}
+MANA: Woodland Bellower (299) - {T}: Add one mana of any color.
+LAND: Enduring Vitality (231) picked {U}
+LAND: Enduring Vitality (231) picked {U}
+LAND: Enduring Vitality (231) picked {U}
+MANA: Enduring Vitality (231) - {T}: Add one mana of any color.
+LAND: Badgermole Cub (206) picked {U}
+LAND: Badgermole Cub (206) picked {U}
+LAND: Badgermole Cub (206) picked {U}
+MANA: Badgermole Cub (206) - {T}: Add one mana of any color.
+LAND: Kinnan, Bonder Prodigy (302) picked {U}
+LAND: Kinnan, Bonder Prodigy (302) picked {U}
+LAND: Kinnan, Bonder Prodigy (302) picked {U}
+MANA: Kinnan, Bonder Prodigy (302) - {T}: Add one mana of any color.
+STACK_ADD: P2 Kinnan cast Formidable Speaker
+STACK_ADD: P3 RogThras triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Formidable Speaker (240), Activator: P2 Kinnan, SpellAbility: Formidable Speaker - Creature 2 / 4]
+STACK_RESOLVE: Formidable Speaker - Creature 2 / 4
+STACK_ADD: P2 Kinnan triggered Formidable Speaker
+DISCARD: P2 Kinnan discards Mox Diamond (265).
+STACK_RESOLVE: When this creature enters, you may discard a card. If you do, search your library for a creature card, reveal it, put it into your hand, then shuffle. [Zone Changer: Formidable Speaker (240)]
+STACK_ADD: P2 Kinnan cast Ulvenwald Oddity
+STACK_ADD: P3 RogThras triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Ulvenwald Oddity (293), Activator: P2 Kinnan, SpellAbility: Ulvenwald Oddity - Creature 4 / 4]
+STACK_RESOLVE: Ulvenwald Oddity - Creature 4 / 4
+STACK_ADD: P2 Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - P2 Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_ADD: P2 Kinnan triggered Rok-Tahk, Budding Scientist
+STACK_ADD: P2 Kinnan activated Ulvenwald Oddity
+STACK_RESOLVE: Ulvenwald Behemoth (293) - Transform Ulvenwald Behemoth (293).
+STACK_ADD: P2 Kinnan activated Formidable Speaker targeting [Circle of Dreams Druid (218)]
+STACK_RESOLVE: Formidable Speaker (240) - Untap Circle of Dreams Druid (218).
+MANA: Circle of Dreams Druid (218) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 Kinnan activated Kinnan, Bonder Prodigy
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - P2 Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_RESOLVE: When Rok-Tahk enters, create Murf, a legendary 0/1 green Ooze Slug creature token with indestructible. [Zone Changer: Rok-Tahk, Budding Scientist (278)]
+LAND: Murf (406) picked {U}
+LAND: Murf (406) picked {U}
+LAND: Murf (406) picked {U}
+MANA: Murf (406) - {T}: Add one mana of any color.
+STACK_ADD: P2 Kinnan activated Kinnan, Bonder Prodigy
+EFFECT_REPLACED: You may have Ulvenwald Behemoth enter as a copy of any creature on the battlefield, except it has "{X}: This creature has base power and toughness of X/X."
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - P2 Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+LAND: Elvish Spirit Guide (230) picked {U}
+LAND: Elvish Spirit Guide (230) picked {U}
+LAND: Elvish Spirit Guide (230) picked {U}
+MANA: Elvish Spirit Guide (230) - {T}: Add one mana of any color.
+STACK_ADD: P2 Kinnan activated Kinnan, Bonder Prodigy
+EFFECT_REPLACED: You may have Ulvenwald Behemoth enter as a copy of any creature on the battlefield, except it has vanishing 3 if that creature doesn't have vanishing. (A permanent with vanishing 3 enters with three time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)
+EFFECT_REPLACED: Vanishing 3 (This permanent enters with three time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - P2 Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+PHASE: P2 Kinnan's Declare Attackers Step
+COMBAT: P2 Kinnan assigned Ulvenwald Behemoth (245) and Rok-Tahk, Budding Scientist (278) to attack P3 RogThras. / P2 Kinnan assigned Ulvenwald Behemoth (293) and Island (251) to attack P0 Yuriko. / P2 Kinnan assigned Ulvenwald Behemoth (235) and Citanul Stalwart (219) to attack P1 Tayam.
+PHASE: P2 Kinnan's Declare Blockers Step
+COMBAT: P3 RogThras didn't block Ulvenwald Behemoth (245). / P3 RogThras didn't block Rok-Tahk, Budding Scientist (278).
+COMBAT: P0 Yuriko didn't block Ulvenwald Behemoth (293). / P0 Yuriko didn't block Island (251).
+COMBAT: P1 Tayam didn't block Ulvenwald Behemoth (235). / P1 Tayam didn't block Citanul Stalwart (219).
+PHASE: P2 Kinnan's Combat Damage Step
+DAMAGE: Ulvenwald Behemoth (293) deals 10 combat damage to P0 Yuriko.
+DAMAGE: Island (251) deals 4 combat damage to P0 Yuriko.
+DAMAGE: Ulvenwald Behemoth (245) deals 10 combat damage to P3 RogThras.
+DAMAGE: Rok-Tahk, Budding Scientist (278) deals 8 combat damage to P3 RogThras.
+DAMAGE: Ulvenwald Behemoth (235) deals 10 combat damage to P1 Tayam.
+DAMAGE: Citanul Stalwart (219) deals 4 combat damage to P1 Tayam.
+LIFE: Life: P0 Yuriko 40 > 26
+LIFE: Life: P1 Tayam 38 > 24
+LIFE: Life: P3 RogThras 39 > 21
+TURN: Turn 4 (P3 RogThras)
+PHASE: P3 RogThras' Main phase, precombat
+MANA: Boseiju, Who Endures (309) - {T}: Add {G}.
+STACK_ADD: P3 RogThras cast Mana Vault
+STACK_RESOLVE: Mana Vault
+MANA: Mox Amber (362) - {T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+MANA: Mana Vault (355) - {T}: Add {C}{C}{C}.
+STACK_ADD: P3 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P3 RogThras scried 1 card(s) to the top of the library
+STACK_RESOLVE: Thrasios, Triton Hero (404) - P3 RogThras scries 1. P3 RogThras reveals the top card of their library. P3 RogThras draws a card.
+MANA: Deserted Temple (324) - {T}: Add {C}.
+MANA: Llanowar Elves (350) - {T}: Add {G}.
+MANA: Gemstone Caverns (343) - {T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.
+LAND: Relic of Legends (372) picked {G}
+LAND: Relic of Legends (372) picked {G}
+LAND: Relic of Legends (372) picked {G}
+MANA: Relic of Legends (372) - {T}: Add one mana of any color.
+STACK_ADD: P3 RogThras activated Thrasios, Triton Hero
+STACK_RESOLVE: P3 RogThras scried 1 card(s) to the bottom of the library
+STACK_RESOLVE: Thrasios, Triton Hero (404) - P3 RogThras scries 1. P3 RogThras reveals the top card of their library. P3 RogThras draws a card.
+LAND: Relic of Legends (372) picked {U}
+LAND: Relic of Legends (372) picked {U}
+LAND: Relic of Legends (372) picked {U}
+MANA: Relic of Legends (372) - Tap an untapped legendary creature you control: Add one mana of any color.
+LAND: Relic of Legends (372) picked {G}
+LAND: Relic of Legends (372) picked {G}
+LAND: Relic of Legends (372) picked {G}
+MANA: Relic of Legends (372) - Tap an untapped legendary creature you control: Add one mana of any color.
+STACK_ADD: P3 RogThras cast Mockingbird
+EFFECT_REPLACED: You may have Kinnan, Bonder Prodigy enter the battlefield as a copy of any creature on the battlefield with mana value less than or equal to the amount of mana spent to cast Kinnan, Bonder Prodigy, except it's a Bird in addition to its other types and it has flying.
+STACK_RESOLVE: Mockingbird - Creature 1 / 1 (X=1)
+TURN: Turn 5 (P0 Yuriko)
+PHASE: P0 Yuriko's Main phase, precombat
+EFFECT_REPLACED: As Agadeem, the Undercrypt enters, you may pay 3 life. If you don't, it enters tapped.
+LAND: P0 Yuriko played Agadeem, the Undercrypt (1)
+PHASE: P0 Yuriko's Declare Attackers Step
+COMBAT: P0 Yuriko assigned Yuriko, the Tiger's Shadow (100), Faerie Seer (23) and Faerie Dreamthief (22) to attack P2 Kinnan.
+PHASE: P0 Yuriko's Declare Blockers Step
+COMBAT: P2 Kinnan didn't block Yuriko, the Tiger's Shadow (100). / P2 Kinnan didn't block Faerie Seer (23). / P2 Kinnan didn't block Faerie Dreamthief (22).
+LAND: P0 Yuriko picked {B}
+LAND: P0 Yuriko picked {B}
+LAND: P0 Yuriko picked {B}
+MANA: Morphic Pool (56) - {T}: Add {U} or {B}.
+MANA: Snow-Covered Island (79) - {T}: Add {U}.
+STACK_ADD: P0 Yuriko activated Silver-Fur Master
+STACK_RESOLVE: Silver-Fur Master (76) - P0 Yuriko puts Silver-Fur Master (76) from their hand onto the battlefield tapped and attacking.
+PHASE: P0 Yuriko's Combat Damage Step
+DAMAGE: Yuriko, the Tiger's Shadow (100) deals 2 combat damage to P2 Kinnan.
+DAMAGE: Faerie Dreamthief (22) deals 1 combat damage to P2 Kinnan.
+DAMAGE: Silver-Fur Master (76) deals 2 combat damage to P2 Kinnan.
+LIFE: Life: P2 Kinnan 37 > 32
+STACK_ADD: P0 Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_ADD: P0 Yuriko triggered Yuriko, the Tiger's Shadow
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Yuriko, the Tiger's Shadow (100), Damaged: P2 Kinnan, Amount: 2]
+LIFE: Life: P1 Tayam 24 > 23
+LIFE: Life: P2 Kinnan 32 > 31
+LIFE: Life: P3 RogThras 21 > 20
+STACK_RESOLVE: Whenever a Ninja you control deals combat damage to a player, reveal the top card of your library and put that card into your hand. Each opponent loses life equal to that card's mana value. [Damage Source: Silver-Fur Master (76), Damaged: P2 Kinnan, Amount: 2]
+PHASE: P0 Yuriko's Main phase, postcombat
+LIFE: Life: P0 Yuriko 26 > 25
+ZONE_CHANGE: Prismatic Vista (66) was put into Graveyard from Battlefield.
+STACK_ADD: P0 Yuriko activated Prismatic Vista
+STACK_RESOLVE: Prismatic Vista (66) - P0 Yuriko searches their library for a basic land card, puts it onto the battlefield, then shuffles.
+MANA: Island (44) - {T}: Add {U}.
+STACK_ADD: P0 Yuriko cast Faerie Seer
+STACK_ADD: P3 RogThras triggered Rhystic Study
+LAND: P0 Yuriko picked {U}
+LAND: P0 Yuriko picked {U}
+LAND: P0 Yuriko picked {U}
+MANA: Command Tower (8) - {T}: Add one mana of any color in your commander's color identity.
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Faerie Seer (23), Activator: P0 Yuriko, SpellAbility: Faerie Seer - Creature 1 / 1]
+STACK_RESOLVE: Faerie Seer - Creature 1 / 1
+STACK_ADD: P0 Yuriko triggered Faerie Seer
+STACK_RESOLVE: P0 Yuriko scried 1 card(s) to the top of the library and 1 card(s) to the bottom of the library
+STACK_RESOLVE: When Faerie Seer enters, scry 2. [Zone Changer: Faerie Seer (23)]
+TURN: Turn 5 (P1 Tayam)
+PHASE: P1 Tayam's Main phase, precombat
+LAND: P1 Tayam played Phyrexian Tower (169)
+TURN: Turn 5 (P2 Kinnan)
+PHASE: P2 Kinnan's Upkeep step
+STACK_ADD: P2 Kinnan triggered Ulvenwald Behemoth
+STACK_RESOLVE: At the beginning of your upkeep, if Ulvenwald Behemoth has a time counter on it, remove a time counter from it. [Phase: P2 Kinnan]
+PHASE: P2 Kinnan's Main phase, precombat
+MANA: Gaea's Cradle (242) - {T}: Add {G} for each creature you control.
+MANA: Circle of Dreams Druid (218) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 Kinnan activated Formidable Speaker targeting [Circle of Dreams Druid (218)]
+STACK_RESOLVE: Formidable Speaker (240) - Untap Circle of Dreams Druid (218).
+MANA: Circle of Dreams Druid (218) - {T}: Add {G} for each creature you control.
+STACK_ADD: P2 Kinnan activated Ulvenwald Behemoth
+MANA: Savannah (177) - {T}: Add {W}.
+MANA: Scrubland (179) - {T}: Add {W}.
+MANA: Bayou (111) - {T}: Add {B}.
+MANA: Phyrexian Tower (169) - {T}: Add {C}.
+LAND: Birds of Paradise (112) picked {W}
+LAND: Birds of Paradise (112) picked {W}
+LAND: Birds of Paradise (112) picked {W}
+MANA: Birds of Paradise (112) - {T}: Add one mana of any color.
+STACK_ADD: P1 Tayam cast Solitude
+STACK_ADD: P3 RogThras triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Solitude (184), Activator: P1 Tayam, SpellAbility: Solitude - Creature 3 / 2]
+EFFECT_REPLACED: Each other creature you control enters with an additional vigilance counter on it.
+STACK_RESOLVE: Solitude - Creature 3 / 2
+STACK_ADD: P1 Tayam triggered Solitude targeting [Ulvenwald Behemoth (245)]
+ZONE_CHANGE: Ulvenwald Behemoth (245) was put into Exile from Battlefield.
+LIFE: Life: P2 Kinnan 31 > 41
+STACK_RESOLVE: When Solitude enters, exile up to one other target creature. That creature's controller gains life equal to its power. (Targeting: [[Ulvenwald Behemoth (245)]]) [Zone Changer: Solitude (184)]
+STACK_RESOLVE: Ulvenwald Behemoth (245) - Ulvenwald Behemoth (245) has base power and toughness 38/38. (X=38)
+LAND: Murf (406) picked {U}
+LAND: Murf (406) picked {U}
+LAND: Murf (406) picked {U}
+MANA: Murf (406) - {T}: Add one mana of any color.
+STACK_ADD: P2 Kinnan activated Kinnan, Bonder Prodigy
+EFFECT_REPLACED: You may have Ulvenwald Behemoth enter as a copy of any creature on the battlefield, except it's an Illusion in addition to its other types and it has "When this creature becomes the target of a spell or ability, sacrifice it."
+STACK_RESOLVE: Kinnan, Bonder Prodigy (302) - P2 Kinnan looks at the top five cards of their library. They may put a nonhuman creature card from among them onto the battlefield and put the rest on the bottom of their library in a random order.
+STACK_ADD: P2 Kinnan cast Faerie Mastermind
+STACK_ADD: P3 RogThras triggered Rhystic Study
+STACK_RESOLVE: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}. [Card: Faerie Mastermind (232), Activator: P2 Kinnan, SpellAbility: Faerie Mastermind - Creature 2 / 1]
+STACK_RESOLVE: Faerie Mastermind - Creature 2 / 1
+PHASE: P2 Kinnan's Declare Attackers Step
+COMBAT: P2 Kinnan assigned Ulvenwald Behemoth (293), Rok-Tahk, Budding Scientist (278) and Citanul Stalwart (219) to attack P3 RogThras. / P2 Kinnan assigned Ulvenwald Behemoth (272), Badgermole Cub (206), Elvish Spirit Guide (230), Faerie Mastermind (232) and Island (251) to attack P0 Yuriko. / P2 Kinnan assigned Ulvenwald Behemoth (235), Woodland Bellower (299), Enduring Vitality (231) and Kinnan, Bonder Prodigy (302) to attack P1 Tayam.
+PHASE: P2 Kinnan's Declare Blockers Step
+COMBAT: P3 RogThras assigned Kinnan, Bonder Prodigy (361) to block Ulvenwald Behemoth (293). / P3 RogThras didn't block Rok-Tahk, Budding Scientist (278). / P3 RogThras didn't block Citanul Stalwart (219).
+COMBAT: P0 Yuriko assigned Faerie Seer (23) to block Ulvenwald Behemoth (272). / P0 Yuriko didn't block Badgermole Cub (206). / P0 Yuriko didn't block Elvish Spirit Guide (230). / P0 Yuriko didn't block Faerie Mastermind (232). / P0 Yuriko didn't block Island (251).
+COMBAT: P1 Tayam assigned Wall of Roots (194) to block Ulvenwald Behemoth (235). / P1 Tayam didn't block Woodland Bellower (299). / P1 Tayam didn't block Enduring Vitality (231). / P1 Tayam assigned Tayam, Luminous Enigma (201) and Solitude (184) to block Kinnan, Bonder Prodigy (302).
+PHASE: P2 Kinnan's Combat Damage Step
+DAMAGE: Ulvenwald Behemoth (293) deals 8 combat damage to P3 RogThras.
+DAMAGE: Ulvenwald Behemoth (293) deals 2 damage to Kinnan, Bonder Prodigy (361).
+DAMAGE: Rok-Tahk, Budding Scientist (278) deals 8 combat damage to P3 RogThras.
+DAMAGE: Citanul Stalwart (219) deals 4 combat damage to P3 RogThras.
+DAMAGE: Ulvenwald Behemoth (272) deals 9 combat damage to P0 Yuriko.
+DAMAGE: Ulvenwald Behemoth (272) deals 1 damage to Faerie Seer (23).
+DAMAGE: Badgermole Cub (206) deals 5 combat damage to P0 Yuriko.
+DAMAGE: Elvish Spirit Guide (230) deals 5 combat damage to P0 Yuriko.
+DAMAGE: Faerie Mastermind (232) deals 5 combat damage to P0 Yuriko.
+DAMAGE: Island (251) deals 4 combat damage to P0 Yuriko.
+DAMAGE: Ulvenwald Behemoth (235) deals 9 combat damage to P1 Tayam.
+DAMAGE: Ulvenwald Behemoth (235) deals 1 damage to Wall of Roots (194).
+DAMAGE: Woodland Bellower (299) deals 9 combat damage to P1 Tayam.
+DAMAGE: Enduring Vitality (231) deals 6 combat damage to P1 Tayam.
+DAMAGE: Kinnan, Bonder Prodigy (302) deals 2 damage to Solitude (184).
+DAMAGE: Kinnan, Bonder Prodigy (302) deals 3 damage to Tayam, Luminous Enigma (201).
+DAMAGE: Kinnan, Bonder Prodigy (361) deals 2 damage to Ulvenwald Behemoth (293).
+DAMAGE: Faerie Seer (23) deals 1 damage to Ulvenwald Behemoth (272).
+DAMAGE: Tayam, Luminous Enigma (201) deals 3 damage to Kinnan, Bonder Prodigy (302).
+DAMAGE: Solitude (184) deals 3 damage to Kinnan, Bonder Prodigy (302).
+LIFE: Life: P1 Tayam 23 > 26
+LIFE: Life: P0 Yuriko 25 > -3
+LIFE: Life: P1 Tayam 26 > 2
+LIFE: Life: P3 RogThras 20 > 0
+ZONE_CHANGE: Kinnan, Bonder Prodigy (302) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Wall of Roots (194) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Tayam, Luminous Enigma (201) was put into Graveyard from Battlefield.
+ZONE_CHANGE: Solitude (184) was put into Graveyard from Battlefield.
+PHASE: P2 Kinnan's Main phase, postcombat
+LAND: City of Brass (220) picked {U}
+MANA: City of Brass (220) - {T}: Add one mana of any color.
+MANA: Enduring Vitality (231) - {T}: Add {G}{G}.
+STACK_ADD: P2 Kinnan cast Kinnan, Bonder Prodigy
+STACK_ADD: P2 Kinnan triggered City of Brass
+DAMAGE: City of Brass (220) deals 1 non-combat damage to P2 Kinnan.
+LIFE: Life: P2 Kinnan 41 > 40
+STACK_RESOLVE: Whenever City of Brass becomes tapped, it deals 1 damage to you. [Tapped: City of Brass (220)]
+STACK_RESOLVE: Kinnan, Bonder Prodigy - Creature 2 / 2
+TURN: Turn 6 (P1 Tayam)
+PHASE: P1 Tayam's Main phase, precombat
+LAND: P1 Tayam played Boseiju, Who Endures (116)
+TURN: Turn 6 (P2 Kinnan)
+PHASE: P2 Kinnan's Upkeep step
+STACK_ADD: P2 Kinnan triggered Ulvenwald Behemoth
+STACK_RESOLVE: At the beginning of your upkeep, if Ulvenwald Behemoth has a time counter on it, remove a time counter from it. [Phase: P2 Kinnan]
+PHASE: P2 Kinnan's Declare Attackers Step
+COMBAT: P2 Kinnan assigned Citanul Stalwart (219), Island (251), Badgermole Cub (206), Woodland Bellower (299), Enduring Vitality (231), Circle of Dreams Druid (218), Formidable Speaker (240), Ulvenwald Behemoth (293), Rok-Tahk, Budding Scientist (278), Elvish Spirit Guide (230), Murf (406), Ulvenwald Behemoth (235), Ulvenwald Behemoth (272), Faerie Mastermind (232) and Kinnan, Bonder Prodigy (302) to attack P1 Tayam.
+PHASE: P2 Kinnan's Declare Blockers Step
+COMBAT: P1 Tayam didn't block Citanul Stalwart (219). / P1 Tayam didn't block Island (251). / P1 Tayam didn't block Badgermole Cub (206). / P1 Tayam didn't block Woodland Bellower (299). / P1 Tayam didn't block Enduring Vitality (231). / P1 Tayam didn't block Circle of Dreams Druid (218). / P1 Tayam didn't block Formidable Speaker (240). / P1 Tayam didn't block Ulvenwald Behemoth (293). / P1 Tayam didn't block Rok-Tahk, Budding Scientist (278). / P1 Tayam didn't block Elvish Spirit Guide (230). / P1 Tayam didn't block Murf (406). / P1 Tayam didn't block Ulvenwald Behemoth (235). / P1 Tayam didn't block Ulvenwald Behemoth (272). / P1 Tayam didn't block Faerie Mastermind (232). / P1 Tayam didn't block Kinnan, Bonder Prodigy (302).
+PHASE: P2 Kinnan's Combat Damage Step
+DAMAGE: Citanul Stalwart (219) deals 4 combat damage to P1 Tayam.
+DAMAGE: Island (251) deals 4 combat damage to P1 Tayam.
+DAMAGE: Badgermole Cub (206) deals 5 combat damage to P1 Tayam.
+DAMAGE: Woodland Bellower (299) deals 9 combat damage to P1 Tayam.
+DAMAGE: Enduring Vitality (231) deals 6 combat damage to P1 Tayam.
+DAMAGE: Circle of Dreams Druid (218) deals 5 combat damage to P1 Tayam.
+DAMAGE: Formidable Speaker (240) deals 5 combat damage to P1 Tayam.
+DAMAGE: Ulvenwald Behemoth (293) deals 10 combat damage to P1 Tayam.
+DAMAGE: Rok-Tahk, Budding Scientist (278) deals 8 combat damage to P1 Tayam.
+DAMAGE: Elvish Spirit Guide (230) deals 5 combat damage to P1 Tayam.
+DAMAGE: Murf (406) deals 3 combat damage to P1 Tayam.
+DAMAGE: Ulvenwald Behemoth (235) deals 10 combat damage to P1 Tayam.
+DAMAGE: Ulvenwald Behemoth (272) deals 10 combat damage to P1 Tayam.
+DAMAGE: Faerie Mastermind (232) deals 5 combat damage to P1 Tayam.
+DAMAGE: Kinnan, Bonder Prodigy (302) deals 5 combat damage to P1 Tayam.
+LIFE: Life: P1 Tayam 2 > -92
+PLAYER_CONTROL: P0 Yuriko has restored control over themself
+PLAYER_CONTROL: P1 Tayam has restored control over themself
+PLAYER_CONTROL: P2 Kinnan has restored control over themself
+PLAYER_CONTROL: P3 RogThras has restored control over themself
+GAME_OUTCOME: Match Duration 22m : 06s
+GAME_OUTCOME: P0 Yuriko has lost because life total reached 0
+GAME_OUTCOME: P1 Tayam has lost because life total reached 0
+GAME_OUTCOME: P2 Kinnan has won because all opponents have lost
+GAME_OUTCOME: P3 RogThras has lost because life total reached 0
+MATCH_RESULTS: P0 Yuriko: 0 P1 Tayam: 0 P2 Kinnan: 1 P3 RogThras: 0
